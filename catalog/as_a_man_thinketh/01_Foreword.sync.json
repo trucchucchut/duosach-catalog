@@ -6,7 +6,7 @@
     "translation": "Lời nói đầu",
     "para": 0,
     "viStart": 0.0,
-    "viEnd": 0.78
+    "viEnd": 0.594
   },
   {
     "start": 24.18,
@@ -14,8 +14,8 @@
     "text": "THIS little volume (the result of meditation and experience) is not intended as an exhaustive treatise on the much-written-upon subject of the power of thought.",
     "translation": "Cuốn sách nhỏ này (kết quả của sự chiêm nghiệm và trải nghiệm) không nhằm mục đích trở thành một chuyên luận đầy đủ về sức mạnh của tư tưởng — một chủ đề vốn đã được viết rất nhiều.",
     "para": 1,
-    "viStart": 1.02,
-    "viEnd": 8.51
+    "viStart": 0.794,
+    "viEnd": 6.097
   },
   {
     "start": 34.54,
@@ -23,8 +23,8 @@
     "text": "It is suggestive rather than explanatory, its object being to stimulate men and women to the discovery and perception of the truth that —",
     "translation": "Tác phẩm mang tính gợi mở hơn là giải thích, với mục đích khơi dậy ở cả nam lẫn nữ sự khám phá và nhận thức về chân lý rằng —",
     "para": 1,
-    "viStart": 8.75,
-    "viEnd": 14.15
+    "viStart": 6.297,
+    "viEnd": 10.046
   },
   {
     "start": 42.78,
@@ -32,8 +32,8 @@
     "text": "\"They themselves are makers of themselves.\"",
     "translation": "\"Chính họ là người kiến tạo nên bản thân mình.\"",
     "para": 1,
-    "viStart": 14.39,
-    "viEnd": 16.17
+    "viStart": 10.246,
+    "viEnd": 11.526
   },
   {
     "start": 46.1,
@@ -41,8 +41,8 @@
     "text": "by virtue of the thoughts, which they choose and encourage; that mind is the master-weaver, both of the inner garment of character and the outer garment of circumstance, and that, as they may have hitherto woven in ignorance and pain they may now weave in enlightenment and happiness.",
     "translation": "nhờ vào những tư tưởng mà họ lựa chọn và nuôi dưỡng; rằng tâm trí chính là bậc thầy dệt nên cả tấm áo nội tâm của nhân cách lẫn tấm áo bên ngoài của hoàn cảnh, và nếu từ trước đến nay họ từng dệt trong vô minh và khổ đau, thì nay họ hoàn toàn có thể dệt trong giác ngộ và hạnh phúc.",
     "para": 1,
-    "viStart": 16.41,
-    "viEnd": 28.17
+    "viStart": 11.726,
+    "viEnd": 20.411
   },
   {
     "start": 64.36,
@@ -50,8 +50,8 @@
     "text": "JAMES ALLEN.",
     "translation": "JAMES ALLEN.",
     "para": 2,
-    "viStart": 28.41,
-    "viEnd": 29.14
+    "viStart": 20.611,
+    "viEnd": 21.251
   },
   {
     "start": 65.24,
@@ -59,8 +59,8 @@
     "text": "BROAD PARK AVENUE,",
     "translation": "ĐẠI LỘ BROAD PARK,",
     "para": 2,
-    "viStart": 29.38,
-    "viEnd": 30.34
+    "viStart": 21.451,
+    "viEnd": 22.137
   },
   {
     "start": 66.08,
@@ -68,8 +68,8 @@
     "text": "ILFRACOMBE,",
     "translation": "ILFRACOMBE,",
     "para": 2,
-    "viStart": 30.58,
-    "viEnd": 31.27
+    "viStart": 22.337,
+    "viEnd": 22.931
   },
   {
     "start": 66.92,
@@ -77,8 +77,8 @@
     "text": "ENGLAND",
     "translation": "NƯỚC ANH",
     "para": 2,
-    "viStart": 31.51,
-    "viEnd": 32.01
+    "viStart": 23.131,
+    "viEnd": 23.589
   },
   {
     "start": 67.76,
@@ -86,7 +86,7 @@
     "text": "AS A MAN THINKETH",
     "translation": "CON NGƯỜI NGHĨ SAO THÌ LÀ NHƯ VẬY",
     "para": 2,
-    "viStart": 32.25,
-    "viEnd": 33.67
+    "viStart": 23.789,
+    "viEnd": 24.886
   }
 ]
