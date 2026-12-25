@@ -139,7 +139,9 @@
       "sentenceCount": 135,
       "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_11_wells_64kb.mp3",
       "durationMs": 926418,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_time_machine/11_The_Palace_of_Green_Porcelain.vi.mp3",
+      "durationMsVi": 607656
     },
     {
       "index": 12,
