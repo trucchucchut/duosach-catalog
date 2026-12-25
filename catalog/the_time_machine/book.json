@@ -82,7 +82,9 @@
       "sentenceCount": 107,
       "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_06_wells_64kb.mp3",
       "durationMs": 881000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_time_machine/06_The_Sunset_of_Mankind.vi.mp3",
+      "durationMsVi": 539832
     },
     {
       "index": 7,
