@@ -108,7 +108,9 @@
       "sentenceCount": 215,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_08_doyle_64kb.mp3",
       "durationMs": 1423000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_study_in_scarlet/08_Part2_Ch1_On_the_Great_Alkali_Plain.vi.mp3",
+      "durationMsVi": 861936
     },
     {
       "index": 9,
