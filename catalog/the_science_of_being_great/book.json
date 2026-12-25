@@ -30,7 +30,9 @@
       "sentenceCount": 38,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_02_wattles_64kb.mp3",
       "durationMs": 365375,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/02_Heredity_and_Opportunity.vi.mp3",
+      "durationMsVi": 209472
     },
     {
       "index": 3,
@@ -153,7 +155,9 @@
       "sentenceCount": 57,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_13_wattles_64kb.mp3",
       "durationMs": 389878,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/13_Thought.vi.mp3",
+      "durationMsVi": 272832
     },
     {
       "index": 14,
