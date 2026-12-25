@@ -1,0 +1,74 @@
+{
+  "id": "on_liberty",
+  "titleEn": "On Liberty",
+  "titleVi": "Bàn Về Tự Do",
+  "author": "John Stuart Mill",
+  "year": 1859,
+  "category": "Philosophy & Society",
+  "level": "C1",
+  "source": "Project Gutenberg #34901 (Public Domain)",
+  "chapters": [
+    {
+      "index": 1,
+      "slug": "01_Introductory",
+      "titleEn": "Chapter I: Introductory",
+      "titleVi": "Chương 1: Dẫn nhập",
+      "syncFile": "01_Introductory.sync.json",
+      "sentenceCount": 145,
+      "audioUrl": "https://archive.org/download/on_liberty_librivox/on_liberty_1_mill_64kb.mp3",
+      "durationMs": 2690000
+    },
+    {
+      "index": 2,
+      "slug": "02a_Liberty_of_Thought_pt1",
+      "titleEn": "Chapter II (Part 1): Liberty of Thought & Discussion",
+      "titleVi": "Chương 2 (Phần 1): Tự do Tư tưởng & Thảo luận",
+      "syncFile": "02a_Liberty_of_Thought_pt1.sync.json",
+      "sentenceCount": 203,
+      "audioUrl": "https://archive.org/download/on_liberty_librivox/on_liberty_2a_mill_64kb.mp3",
+      "durationMs": 3152000
+    },
+    {
+      "index": 3,
+      "slug": "02b_Liberty_of_Thought_pt2",
+      "titleEn": "Chapter II (Part 2): Liberty of Thought & Discussion",
+      "titleVi": "Chương 2 (Phần 2): Tự do Tư tưởng & Thảo luận",
+      "syncFile": "02b_Liberty_of_Thought_pt2.sync.json",
+      "sentenceCount": 235,
+      "audioUrl": "https://archive.org/download/on_liberty_librivox/on_liberty_2b_mill_64kb.mp3",
+      "durationMs": 3640000
+    },
+    {
+      "index": 4,
+      "slug": "03_Of_Individuality",
+      "titleEn": "Chapter III: Of Individuality",
+      "titleVi": "Chương 3: Về Cá tính",
+      "syncFile": "03_Of_Individuality.sync.json",
+      "sentenceCount": 245,
+      "audioUrl": "https://archive.org/download/on_liberty_librivox/on_liberty_3_mill_64kb.mp3",
+      "durationMs": 2941000
+    },
+    {
+      "index": 5,
+      "slug": "04_Limits_to_Authority_of_Society",
+      "titleEn": "Chapter IV: Of the Limits to the Authority of Society over the Individual",
+      "titleVi": "Chương 4: Giới hạn quyền lực của xã hội đối với cá nhân",
+      "syncFile": "04_Limits_to_Authority_of_Society.sync.json",
+      "sentenceCount": 202,
+      "audioUrl": "https://archive.org/download/on_liberty_librivox/on_liberty_4_mill_64kb.mp3",
+      "durationMs": 3018000
+    },
+    {
+      "index": 6,
+      "slug": "05_Applications",
+      "titleEn": "Chapter V: Applications",
+      "titleVi": "Chương 5: Những ứng dụng thực tiễn",
+      "syncFile": "05_Applications.sync.json",
+      "sentenceCount": 220,
+      "audioUrl": "https://archive.org/download/on_liberty_librivox/on_liberty_5_mill_64kb.mp3",
+      "durationMs": 3873000
+    }
+  ],
+  "librivoxId": 304,
+  "totalTime": "5:21:54"
+}

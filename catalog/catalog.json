@@ -1,0 +1,76 @@
+{
+  "books": [
+    {
+      "id": "as_a_man_thinketh",
+      "titleEn": "As a Man Thinketh",
+      "titleVi": "Người Ta Nghĩ Gì Thì Là Thế Ấy",
+      "author": "James Allen",
+      "year": 1903,
+      "category": "Self-Help & Philosophy",
+      "level": "B1",
+      "chapterCount": 8,
+      "sentenceCount": 296,
+      "totalDurationMs": 3247000
+    },
+    {
+      "id": "the_prophet",
+      "titleEn": "The Prophet",
+      "titleVi": "Ngôn Sứ",
+      "author": "Kahlil Gibran",
+      "year": 1923,
+      "category": "Philosophy & Poetry",
+      "level": "B2",
+      "chapterCount": 28,
+      "sentenceCount": 859,
+      "totalDurationMs": 5250000
+    },
+    {
+      "id": "a_study_in_scarlet",
+      "titleEn": "A Study in Scarlet",
+      "titleVi": "Chiếc Nhẫn Tình Cờ (Sherlock Holmes)",
+      "author": "Arthur Conan Doyle",
+      "year": 1887,
+      "category": "Mystery & Detective",
+      "level": "B2",
+      "chapterCount": 14,
+      "sentenceCount": 2630,
+      "totalDurationMs": 15416000
+    },
+    {
+      "id": "on_liberty",
+      "titleEn": "On Liberty",
+      "titleVi": "Bàn Về Tự Do",
+      "author": "John Stuart Mill",
+      "year": 1859,
+      "category": "Philosophy & Society",
+      "level": "C1",
+      "chapterCount": 6,
+      "sentenceCount": 1250,
+      "totalDurationMs": 19314000
+    },
+    {
+      "id": "walden",
+      "titleEn": "Walden",
+      "titleVi": "Walden — Một Mình Sống Trong Rừng",
+      "author": "Henry David Thoreau",
+      "year": 1854,
+      "category": "Philosophy & Nature",
+      "level": "C1",
+      "chapterCount": 23,
+      "sentenceCount": 3727,
+      "totalDurationMs": 51472000
+    },
+    {
+      "id": "a_tale_of_two_cities",
+      "titleEn": "A Tale of Two Cities",
+      "titleVi": "Chuyện Hai Thành Phố",
+      "author": "Charles Dickens",
+      "year": 1859,
+      "category": "Classic Fiction",
+      "level": "C1",
+      "chapterCount": 45,
+      "sentenceCount": 7497,
+      "totalDurationMs": 53975000
+    }
+  ]
+}

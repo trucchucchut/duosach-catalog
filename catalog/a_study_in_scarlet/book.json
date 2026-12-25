@@ -1,0 +1,154 @@
+{
+  "id": "a_study_in_scarlet",
+  "titleEn": "A Study in Scarlet",
+  "titleVi": "Chiếc Nhẫn Tình Cờ (Sherlock Holmes)",
+  "author": "Arthur Conan Doyle",
+  "year": 1887,
+  "category": "Mystery & Detective",
+  "level": "B2",
+  "source": "Project Gutenberg #244 (Public Domain)",
+  "chapters": [
+    {
+      "index": 1,
+      "slug": "01_Part1_Ch1_Mr_Sherlock_Holmes",
+      "titleEn": "Part I, Ch. 1: Mr. Sherlock Holmes",
+      "titleVi": "Phần 1, Chương 1: Ông Sherlock Holmes",
+      "syncFile": "01_Part1_Ch1_Mr_Sherlock_Holmes.sync.json",
+      "sentenceCount": 184,
+      "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_01_doyle_64kb.mp3",
+      "durationMs": 1095000
+    },
+    {
+      "index": 2,
+      "slug": "02_Part1_Ch2_The_Science_of_Deduction",
+      "titleEn": "Part I, Ch. 2: The Science of Deduction",
+      "titleVi": "Phần 1, Chương 2: Khoa học Suy luận",
+      "syncFile": "02_Part1_Ch2_The_Science_of_Deduction.sync.json",
+      "sentenceCount": 221,
+      "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_02_doyle_64kb.mp3",
+      "durationMs": 1416000
+    },
+    {
+      "index": 3,
+      "slug": "03_Part1_Ch3_The_Lauriston_Gardens_Mystery",
+      "titleEn": "Part I, Ch. 3: The Lauriston Gardens Mystery",
+      "titleVi": "Phần 1, Chương 3: Bí ẩn ở Vườn Lauriston",
+      "syncFile": "03_Part1_Ch3_The_Lauriston_Gardens_Mystery.sync.json",
+      "sentenceCount": 262,
+      "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_03_doyle_64kb.mp3",
+      "durationMs": 1588000
+    },
+    {
+      "index": 4,
+      "slug": "04_Part1_Ch4_What_John_Rance_Had_to_Tell",
+      "titleEn": "Part I, Ch. 4: What John Rance Had to Tell",
+      "titleVi": "Phần 1, Chương 4: Lời kể của John Rance",
+      "syncFile": "04_Part1_Ch4_What_John_Rance_Had_to_Tell.sync.json",
+      "sentenceCount": 175,
+      "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_04_doyle_64kb.mp3",
+      "durationMs": 909000
+    },
+    {
+      "index": 5,
+      "slug": "05_Part1_Ch5_Our_Advertisement_Brings_a_Visitor",
+      "titleEn": "Part I, Ch. 5: Our Advertisement Brings a Visitor",
+      "titleVi": "Phần 1, Chương 5: Mẫu quảng cáo dẫn đến một vị khách",
+      "syncFile": "05_Part1_Ch5_Our_Advertisement_Brings_a_Visitor.sync.json",
+      "sentenceCount": 182,
+      "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_05_doyle_64kb.mp3",
+      "durationMs": 836000
+    },
+    {
+      "index": 6,
+      "slug": "06_Part1_Ch6_Tobias_Gregson_Shows_What_He_Can_Do",
+      "titleEn": "Part I, Ch. 6: Tobias Gregson Shows What He Can Do",
+      "titleVi": "Phần 1, Chương 6: Tobias Gregson trổ tài",
+      "syncFile": "06_Part1_Ch6_Tobias_Gregson_Shows_What_He_Can_Do.sync.json",
+      "sentenceCount": 241,
+      "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_06_doyle_64kb.mp3",
+      "durationMs": 1144000
+    },
+    {
+      "index": 7,
+      "slug": "07_Part1_Ch7_Light_in_the_Darkness",
+      "titleEn": "Part I, Ch. 7: Light in the Darkness",
+      "titleVi": "Phần 1, Chương 7: Ánh sáng trong bóng tối",
+      "syncFile": "07_Part1_Ch7_Light_in_the_Darkness.sync.json",
+      "sentenceCount": 198,
+      "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_07_doyle_64kb.mp3",
+      "durationMs": 1098000
+    },
+    {
+      "index": 8,
+      "slug": "08_Part2_Ch1_On_the_Great_Alkali_Plain",
+      "titleEn": "Part II, Ch. 1: On the Great Alkali Plain",
+      "titleVi": "Phần 2, Chương 1: Trên bình nguyên Kiềm bao la",
+      "syncFile": "08_Part2_Ch1_On_the_Great_Alkali_Plain.sync.json",
+      "sentenceCount": 215,
+      "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_08_doyle_64kb.mp3",
+      "durationMs": 1423000
+    },
+    {
+      "index": 9,
+      "slug": "09_Part2_Ch2_The_Flower_of_Utah",
+      "titleEn": "Part II, Ch. 2: The Flower of Utah",
+      "titleVi": "Phần 2, Chương 2: Bông hoa xứ Utah",
+      "syncFile": "09_Part2_Ch2_The_Flower_of_Utah.sync.json",
+      "sentenceCount": 126,
+      "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_09_doyle_64kb.mp3",
+      "durationMs": 998000
+    },
+    {
+      "index": 10,
+      "slug": "10_Part2_Ch3_John_Ferrier_Talks_with_the_Prophet",
+      "titleEn": "Part II, Ch. 3: John Ferrier Talks with the Prophet",
+      "titleVi": "Phần 2, Chương 3: John Ferrier nói chuyện với Nhà Tiên tri",
+      "syncFile": "10_Part2_Ch3_John_Ferrier_Talks_with_the_Prophet.sync.json",
+      "sentenceCount": 109,
+      "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_10_doyle_64kb.mp3",
+      "durationMs": 590000
+    },
+    {
+      "index": 11,
+      "slug": "11_Part2_Ch4_A_Flight_for_Life",
+      "titleEn": "Part II, Ch. 4: A Flight for Life",
+      "titleVi": "Phần 2, Chương 4: Cuộc chạy trốn tìm sự sống",
+      "syncFile": "11_Part2_Ch4_A_Flight_for_Life.sync.json",
+      "sentenceCount": 195,
+      "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_11_doyle_64kb.mp3",
+      "durationMs": 1322000
+    },
+    {
+      "index": 12,
+      "slug": "12_Part2_Ch5_The_Avenging_Angels",
+      "titleEn": "Part II, Ch. 5: The Avenging Angels",
+      "titleVi": "Phần 2, Chương 5: Những Thiên thần Báo thù",
+      "syncFile": "12_Part2_Ch5_The_Avenging_Angels.sync.json",
+      "sentenceCount": 166,
+      "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_12_doyle_64kb.mp3",
+      "durationMs": 1334000
+    },
+    {
+      "index": 13,
+      "slug": "13_Part2_Ch6_Reminiscences_of_John_Watson",
+      "titleEn": "Part II, Ch. 6: Reminiscences of John Watson, M.D.",
+      "titleVi": "Phần 2, Chương 6: Tiếp theo hồi ký của Bác sĩ John Watson",
+      "syncFile": "13_Part2_Ch6_Reminiscences_of_John_Watson.sync.json",
+      "sentenceCount": 238,
+      "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_13_doyle_64kb.mp3",
+      "durationMs": 1091000
+    },
+    {
+      "index": 14,
+      "slug": "14_Part2_Ch7_The_Conclusion",
+      "titleEn": "Part II, Ch. 7: The Conclusion",
+      "titleVi": "Phần 2, Chương 7: Kết luận",
+      "syncFile": "14_Part2_Ch7_The_Conclusion.sync.json",
+      "sentenceCount": 118,
+      "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_14_doyle_64kb.mp3",
+      "durationMs": 572000
+    }
+  ],
+  "librivoxId": 1172,
+  "totalTime": "4:16:56"
+}

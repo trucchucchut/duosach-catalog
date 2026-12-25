@@ -1,0 +1,464 @@
+{
+  "id": "a_tale_of_two_cities",
+  "titleEn": "A Tale of Two Cities",
+  "titleVi": "Chuyện Hai Thành Phố",
+  "author": "Charles Dickens",
+  "year": 1859,
+  "category": "Classic Fiction",
+  "level": "C1",
+  "source": "Project Gutenberg #98 (Public Domain)",
+  "chapters": [
+    {
+      "index": 1,
+      "slug": "01_B1_The_Period",
+      "titleEn": "Book I, Chapter I: The Period",
+      "titleVi": "Quyển I, Chương I: Thời đại",
+      "syncFile": "01_B1_The_Period.sync.json",
+      "sentenceCount": 20,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_01_dickens_64kb.mp3",
+      "durationMs": 409000
+    },
+    {
+      "index": 2,
+      "slug": "02_B1_The_Mail",
+      "titleEn": "Book I, Chapter Ii: The Mail",
+      "titleVi": "Quyển I, Chương II: Chuyến xe thư",
+      "syncFile": "02_B1_The_Mail.sync.json",
+      "sentenceCount": 124,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_02_dickens_64kb.mp3",
+      "durationMs": 893000
+    },
+    {
+      "index": 3,
+      "slug": "03_B1_The_Night_Shadows",
+      "titleEn": "Book I, Chapter Iii: The Night Shadows",
+      "titleVi": "Quyển I, Chương III: Những bóng đêm",
+      "syncFile": "03_B1_The_Night_Shadows.sync.json",
+      "sentenceCount": 76,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_03_dickens_64kb.mp3",
+      "durationMs": 727000
+    },
+    {
+      "index": 4,
+      "slug": "04_B1_The_Preparation",
+      "titleEn": "Book I, Chapter Iv: The Preparation",
+      "titleVi": "Quyển I, Chương IV: Sự chuẩn bị",
+      "syncFile": "04_B1_The_Preparation.sync.json",
+      "sentenceCount": 234,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_04_dickens_64kb.mp3",
+      "durationMs": 1797000
+    },
+    {
+      "index": 5,
+      "slug": "05_B1_The_Wine_shop",
+      "titleEn": "Book I, Chapter V: The Wine-shop",
+      "titleVi": "Quyển I, Chương V: Quán rượu",
+      "syncFile": "05_B1_The_Wine_shop.sync.json",
+      "sentenceCount": 207,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_05_dickens_64kb.mp3",
+      "durationMs": 1583000
+    },
+    {
+      "index": 6,
+      "slug": "06_B1_The_Shoemaker",
+      "titleEn": "Book I, Chapter Vi: The Shoemaker",
+      "titleVi": "Quyển I, Chương VI: Người thợ đóng giày",
+      "syncFile": "06_B1_The_Shoemaker.sync.json",
+      "sentenceCount": 236,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_06_dickens_64kb.mp3",
+      "durationMs": 1422000
+    },
+    {
+      "index": 7,
+      "slug": "07_B2_Five_Years_Later",
+      "titleEn": "Book II, Chapter I: Five Years Later",
+      "titleVi": "Phần II, Chương I: Năm năm sau",
+      "syncFile": "07_B2_Five_Years_Later.sync.json",
+      "sentenceCount": 105,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_07_dickens_64kb.mp3",
+      "durationMs": 859000
+    },
+    {
+      "index": 8,
+      "slug": "08_B2_A_Sight",
+      "titleEn": "Book II, Chapter Ii: A Sight",
+      "titleVi": "Phần II, Chương II: Một cảnh tượng",
+      "syncFile": "08_B2_A_Sight.sync.json",
+      "sentenceCount": 114,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_08_dickens_64kb.mp3",
+      "durationMs": 1075000
+    },
+    {
+      "index": 9,
+      "slug": "09_B2_A_Disappointment",
+      "titleEn": "Book II, Chapter Iii: A Disappointment",
+      "titleVi": "Phần II, Chương III: Một nỗi thất vọng",
+      "syncFile": "09_B2_A_Disappointment.sync.json",
+      "sentenceCount": 311,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_09_dickens_64kb.mp3",
+      "durationMs": 2174000
+    },
+    {
+      "index": 10,
+      "slug": "10_B2_Congratulatory",
+      "titleEn": "Book II, Chapter Iv: Congratulatory",
+      "titleVi": "Quyển II, Chương IV: Lời chúc mừng",
+      "syncFile": "10_B2_Congratulatory.sync.json",
+      "sentenceCount": 139,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_10_dickens_64kb.mp3",
+      "durationMs": 1053000
+    },
+    {
+      "index": 11,
+      "slug": "11_B2_The_Jackal",
+      "titleEn": "Book II, Chapter V: The Jackal",
+      "titleVi": "Quyển II, Chương V: Con chó rừng",
+      "syncFile": "11_B2_The_Jackal.sync.json",
+      "sentenceCount": 121,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_11_dickens_64kb.mp3",
+      "durationMs": 870000
+    },
+    {
+      "index": 12,
+      "slug": "12_B2_Hundreds_of_People",
+      "titleEn": "Book II, Chapter Vi: Hundreds of People",
+      "titleVi": "Quyển II, Chương VI: Hàng trăm con người",
+      "syncFile": "12_B2_Hundreds_of_People.sync.json",
+      "sentenceCount": 221,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_12_dickens_64kb.mp3",
+      "durationMs": 1580000
+    },
+    {
+      "index": 13,
+      "slug": "13_B2_Monseigneur_in_Town",
+      "titleEn": "Book II, Chapter Vii: Monseigneur in Town",
+      "titleVi": "Quyển II, Chương VII: Monseigneur ở kinh thành",
+      "syncFile": "13_B2_Monseigneur_in_Town.sync.json",
+      "sentenceCount": 126,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_13_dickens_64kb.mp3",
+      "durationMs": 1360000
+    },
+    {
+      "index": 14,
+      "slug": "14_B2_Monseigneur_in_the_Country",
+      "titleEn": "Book II, Chapter Viii: Monseigneur in the Country",
+      "titleVi": "Quyển II, Chương VIII: Monseigneur ở miền quê",
+      "syncFile": "14_B2_Monseigneur_in_the_Country.sync.json",
+      "sentenceCount": 118,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_14_dickens_64kb.mp3",
+      "durationMs": 817000
+    },
+    {
+      "index": 15,
+      "slug": "15_B2_The_Gorgon_s_Head",
+      "titleEn": "Book II, Chapter Ix: The Gorgon’s Head",
+      "titleVi": "Quyển II, Chương IX: Đầu quái vật Gorgon",
+      "syncFile": "15_B2_The_Gorgon_s_Head.sync.json",
+      "sentenceCount": 222,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_15_dickens_64kb.mp3",
+      "durationMs": 1664000
+    },
+    {
+      "index": 16,
+      "slug": "16_B2_Two_Promises",
+      "titleEn": "Book II, Chapter X: Two Promises",
+      "titleVi": "Quyển II, Chương X: Hai Lời Hứa",
+      "syncFile": "16_B2_Two_Promises.sync.json",
+      "sentenceCount": 180,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_16_dickens_64kb.mp3",
+      "durationMs": 1267000
+    },
+    {
+      "index": 17,
+      "slug": "17_B2_A_Companion_Picture",
+      "titleEn": "Book II, Chapter Xi: A Companion Picture",
+      "titleVi": "Quyển II, Chương XI: Một Bức Tranh Đối Chiếu",
+      "syncFile": "17_B2_A_Companion_Picture.sync.json",
+      "sentenceCount": 88,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_17_dickens_64kb.mp3",
+      "durationMs": 473000
+    },
+    {
+      "index": 18,
+      "slug": "18_B2_The_Fellow_of_Delicacy",
+      "titleEn": "Book II, Chapter Xii: The Fellow of Delicacy",
+      "titleVi": "Quyển II, Chương XII: Gã Đàn Ông Tinh Tế",
+      "syncFile": "18_B2_The_Fellow_of_Delicacy.sync.json",
+      "sentenceCount": 138,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_18_dickens_64kb.mp3",
+      "durationMs": 886000
+    },
+    {
+      "index": 19,
+      "slug": "19_B2_The_Fellow_of_No_Delicacy",
+      "titleEn": "Book II, Chapter Xiii: The Fellow of No Delicacy",
+      "titleVi": "Quyển II, Chương XIII: Kẻ Chẳng Chút Tinh Tế",
+      "syncFile": "19_B2_The_Fellow_of_No_Delicacy.sync.json",
+      "sentenceCount": 101,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_19_dickens_64kb.mp3",
+      "durationMs": 1098000
+    },
+    {
+      "index": 20,
+      "slug": "20_B2_The_Honest_Tradesman",
+      "titleEn": "Book II, Chapter Xiv: The Honest Tradesman",
+      "titleVi": "Quyển II, Chương XIV: Người Thợ Buôn Lương Thiện",
+      "syncFile": "20_B2_The_Honest_Tradesman.sync.json",
+      "sentenceCount": 209,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_20_dickens_64kb.mp3",
+      "durationMs": 1496000
+    },
+    {
+      "index": 21,
+      "slug": "21_B2_Knitting",
+      "titleEn": "Book II, Chapter Xv: Knitting",
+      "titleVi": "Quyển II, Chương XV: Đan Len",
+      "syncFile": "21_B2_Knitting.sync.json",
+      "sentenceCount": 227,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_21_dickens_64kb.mp3",
+      "durationMs": 1576000
+    },
+    {
+      "index": 22,
+      "slug": "22_B2_Still_Knitting",
+      "titleEn": "Book II, Chapter Xvi: Still Knitting",
+      "titleVi": "Quyển II, Chương XVI: Vẫn Đan Len",
+      "syncFile": "22_B2_Still_Knitting.sync.json",
+      "sentenceCount": 239,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_22_dickens_64kb.mp3",
+      "durationMs": 1834000
+    },
+    {
+      "index": 23,
+      "slug": "23_B2_One_Night",
+      "titleEn": "Book II, Chapter Xvii: One Night",
+      "titleVi": "Quyển II, Chương XVII: Một Đêm",
+      "syncFile": "23_B2_One_Night.sync.json",
+      "sentenceCount": 103,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_23_dickens_64kb.mp3",
+      "durationMs": 713000
+    },
+    {
+      "index": 24,
+      "slug": "24_B2_Nine_Days",
+      "titleEn": "Book II, Chapter Xviii: Nine Days",
+      "titleVi": "Quyển II, Chương XVIII: Chín Ngày",
+      "syncFile": "24_B2_Nine_Days.sync.json",
+      "sentenceCount": 126,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_24_dickens_64kb.mp3",
+      "durationMs": 1017000
+    },
+    {
+      "index": 25,
+      "slug": "25_B2_An_Opinion",
+      "titleEn": "Book II, Chapter Xix: An Opinion",
+      "titleVi": "Quyển II, Chương XIX: Một lời khuyên",
+      "syncFile": "25_B2_An_Opinion.sync.json",
+      "sentenceCount": 161,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_25_dickens_64kb.mp3",
+      "durationMs": 1269000
+    },
+    {
+      "index": 26,
+      "slug": "26_B2_A_Plea",
+      "titleEn": "Book II, Chapter Xx: A Plea",
+      "titleVi": "Quyển II, Chương XX: Một lời cầu xin",
+      "syncFile": "26_B2_A_Plea.sync.json",
+      "sentenceCount": 89,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_26_dickens_64kb.mp3",
+      "durationMs": 445000
+    },
+    {
+      "index": 27,
+      "slug": "27_B2_Echoing_Footsteps",
+      "titleEn": "Book II, Chapter Xxi: Echoing Footsteps",
+      "titleVi": "Quyển II, Chương XXI: Tiếng bước chân vang vọng",
+      "syncFile": "27_B2_Echoing_Footsteps.sync.json",
+      "sentenceCount": 201,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_27_dickens_64kb.mp3",
+      "durationMs": 1578000
+    },
+    {
+      "index": 28,
+      "slug": "28_B2_The_Sea_Still_Rises",
+      "titleEn": "Book II, Chapter Xxii: The Sea Still Rises",
+      "titleVi": "Quyển II, Chương XXII: Biển Vẫn Dâng Cao",
+      "syncFile": "28_B2_The_Sea_Still_Rises.sync.json",
+      "sentenceCount": 98,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_28_dickens_64kb.mp3",
+      "durationMs": 781000
+    },
+    {
+      "index": 29,
+      "slug": "29_B2_Fire_Rises",
+      "titleEn": "Book II, Chapter Xxiii: Fire Rises",
+      "titleVi": "Quyển II, Chương XXIII: Lửa Bùng Lên",
+      "syncFile": "29_B2_Fire_Rises.sync.json",
+      "sentenceCount": 115,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_29_dickens_64kb.mp3",
+      "durationMs": 1191000
+    },
+    {
+      "index": 30,
+      "slug": "30_B2_Drawn_to_the_Loadstone_Rock",
+      "titleEn": "Book II, Chapter Xxiv: Drawn to the Loadstone Rock",
+      "titleVi": "Quyển II, Chương XXIV: Bị Hút Về Tảng Đá Nam Châm",
+      "syncFile": "30_B2_Drawn_to_the_Loadstone_Rock.sync.json",
+      "sentenceCount": 207,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_30_dickens_64kb.mp3",
+      "durationMs": 1800000
+    },
+    {
+      "index": 31,
+      "slug": "31_B3_In_Secret",
+      "titleEn": "Book III, Chapter I: In Secret",
+      "titleVi": "Quyển III, Chương I: Biệt giam bí mật",
+      "syncFile": "31_B3_In_Secret.sync.json",
+      "sentenceCount": 227,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_31_dickens_64kb.mp3",
+      "durationMs": 1591000
+    },
+    {
+      "index": 32,
+      "slug": "32_B3_The_Grindstone",
+      "titleEn": "Book III, Chapter Ii: The Grindstone",
+      "titleVi": "Quyển III, Chương II: Đá mài",
+      "syncFile": "32_B3_The_Grindstone.sync.json",
+      "sentenceCount": 117,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_32_dickens_64kb.mp3",
+      "durationMs": 884000
+    },
+    {
+      "index": 33,
+      "slug": "33_B3_The_Shadow",
+      "titleEn": "Book III, Chapter Iii: The Shadow",
+      "titleVi": "Quyển III, Chương III: Bóng tối",
+      "syncFile": "33_B3_The_Shadow.sync.json",
+      "sentenceCount": 111,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_33_dickens_64kb.mp3",
+      "durationMs": 764000
+    },
+    {
+      "index": 34,
+      "slug": "34_B3_Calm_in_Storm",
+      "titleEn": "Book III, Chapter Iv: Calm in Storm",
+      "titleVi": "Quyển III, Chương IV: Tĩnh lặng giữa bão giông",
+      "syncFile": "34_B3_Calm_in_Storm.sync.json",
+      "sentenceCount": 61,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_34_dickens_64kb.mp3",
+      "durationMs": 902000
+    },
+    {
+      "index": 35,
+      "slug": "35_B3_The_Wood_Sawyer",
+      "titleEn": "Book III, Chapter V: The Wood-Sawyer",
+      "titleVi": "Quyển III, Chương V: Người Thợ Cưa Gỗ",
+      "syncFile": "35_B3_The_Wood_Sawyer.sync.json",
+      "sentenceCount": 151,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_35_dickens_64kb.mp3",
+      "durationMs": 1003000
+    },
+    {
+      "index": 36,
+      "slug": "36_B3_Triumph",
+      "titleEn": "Book III, Chapter Vi: Triumph",
+      "titleVi": "Quyển III, Chương VI: Khải Hoàn",
+      "syncFile": "36_B3_Triumph.sync.json",
+      "sentenceCount": 108,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_36_dickens_64kb.mp3",
+      "durationMs": 1049000
+    },
+    {
+      "index": 37,
+      "slug": "37_B3_A_Knock_at_the_Door",
+      "titleEn": "Book III, Chapter Vii: A Knock at the Door",
+      "titleVi": "Quyển III, Chương VII: Tiếng Gõ Cửa",
+      "syncFile": "37_B3_A_Knock_at_the_Door.sync.json",
+      "sentenceCount": 119,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_37_dickens_64kb.mp3",
+      "durationMs": 705000
+    },
+    {
+      "index": 38,
+      "slug": "38_B3_A_Hand_at_Cards",
+      "titleEn": "Book III, Chapter Viii: A Hand at Cards",
+      "titleVi": "Quyển III, Chương VIII: Một ván bài",
+      "syncFile": "38_B3_A_Hand_at_Cards.sync.json",
+      "sentenceCount": 302,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_38_dickens_64kb.mp3",
+      "durationMs": 1826000
+    },
+    {
+      "index": 39,
+      "slug": "39_B3_The_Game_Made",
+      "titleEn": "Book III, Chapter Ix: The Game Made",
+      "titleVi": "Quyển III, Chương IX: Ván bài đã định",
+      "syncFile": "39_B3_The_Game_Made.sync.json",
+      "sentenceCount": 290,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_39_dickens_64kb.mp3",
+      "durationMs": 1665000
+    },
+    {
+      "index": 40,
+      "slug": "40_B3_The_Substance_of_the_Shadow",
+      "titleEn": "Book III, Chapter X: The Substance of the Shadow",
+      "titleVi": "Quyển III, Chương X: Bản chất của bóng tối",
+      "syncFile": "40_B3_The_Substance_of_the_Shadow.sync.json",
+      "sentenceCount": 304,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_40_dickens_64kb.mp3",
+      "durationMs": 2149000
+    },
+    {
+      "index": 41,
+      "slug": "41_B3_Dusk",
+      "titleEn": "Book III, Chapter Xi: Dusk",
+      "titleVi": "Quyển III, Chương XI: Chạng vạng",
+      "syncFile": "41_B3_Dusk.sync.json",
+      "sentenceCount": 112,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_41_dickens_64kb.mp3",
+      "durationMs": 555000
+    },
+    {
+      "index": 42,
+      "slug": "42_B3_Darkness",
+      "titleEn": "Book III, Chapter Xii: Darkness",
+      "titleVi": "Quyển III, Chương XII: Bóng Tối",
+      "syncFile": "42_B3_Darkness.sync.json",
+      "sentenceCount": 224,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_42_dickens_64kb.mp3",
+      "durationMs": 1170000
+    },
+    {
+      "index": 43,
+      "slug": "43_B3_Fifty_two",
+      "titleEn": "Book III, Chapter Xiii: Fifty-two",
+      "titleVi": "Quyển III, Chương XIII: Năm Mươi Hai",
+      "syncFile": "43_B3_Fifty_two.sync.json",
+      "sentenceCount": 331,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_43_dickens_64kb.mp3",
+      "durationMs": 1432000
+    },
+    {
+      "index": 44,
+      "slug": "44_B3_The_Knitting_Done",
+      "titleEn": "Book III, Chapter Xiv: The Knitting Done",
+      "titleVi": "Quyển III, Chương XIV: Mũi Đan Đã Xong",
+      "syncFile": "44_B3_The_Knitting_Done.sync.json",
+      "sentenceCount": 258,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_44_dickens_64kb.mp3",
+      "durationMs": 1696000
+    },
+    {
+      "index": 45,
+      "slug": "45_B3_The_Footsteps_Die_Out_For_Ever",
+      "titleEn": "Book III, Chapter Xv: The Footsteps Die Out For Ever",
+      "titleVi": "Quyển III, Chương XV: Tiếng Bước Chân Tắt Hẳn Muôn Đời",
+      "syncFile": "45_B3_The_Footsteps_Die_Out_For_Ever.sync.json",
+      "sentenceCount": 126,
+      "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_45_dickens_64kb.mp3",
+      "durationMs": 877000
+    }
+  ],
+  "librivoxId": 510,
+  "totalTime": "14:59:35"
+}

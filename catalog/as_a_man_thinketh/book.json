@@ -1,0 +1,94 @@
+{
+  "id": "as_a_man_thinketh",
+  "titleEn": "As a Man Thinketh",
+  "titleVi": "Người Ta Nghĩ Gì Thì Là Thế Ấy",
+  "author": "James Allen",
+  "year": 1903,
+  "category": "Self-Help & Philosophy",
+  "level": "B1",
+  "source": "Project Gutenberg #4507 (Public Domain)",
+  "chapters": [
+    {
+      "index": 1,
+      "slug": "01_Foreword",
+      "titleEn": "Foreword",
+      "titleVi": "Lời mở đầu",
+      "syncFile": "01_Foreword.sync.json",
+      "sentenceCount": 10,
+      "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_0_allen_64kb.mp3",
+      "durationMs": 68000
+    },
+    {
+      "index": 2,
+      "slug": "02_Thought_and_Character",
+      "titleEn": "Thought and Character",
+      "titleVi": "Tư duy và Nhân cách",
+      "syncFile": "02_Thought_and_Character.sync.json",
+      "sentenceCount": 22,
+      "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_1_allen_64kb.mp3",
+      "durationMs": 311000
+    },
+    {
+      "index": 3,
+      "slug": "03_Effect_of_Thought_on_Circumstances",
+      "titleEn": "Effect of Thought on Circumstances",
+      "titleVi": "Ảnh hưởng của Tư duy lên Hoàn cảnh",
+      "syncFile": "03_Effect_of_Thought_on_Circumstances.sync.json",
+      "sentenceCount": 91,
+      "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_2_allen_64kb.mp3",
+      "durationMs": 1153000
+    },
+    {
+      "index": 4,
+      "slug": "04_Effect_of_Thought_on_Health_and_the_Body",
+      "titleEn": "Effect of Thought on Health and the Body",
+      "titleVi": "Ảnh hưởng của Tư duy lên Sức khỏe và Cơ thể",
+      "syncFile": "04_Effect_of_Thought_on_Health_and_the_Body.sync.json",
+      "sentenceCount": 37,
+      "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_3_allen_64kb.mp3",
+      "durationMs": 270000
+    },
+    {
+      "index": 5,
+      "slug": "05_Thought_and_Purpose",
+      "titleEn": "Thought and Purpose",
+      "titleVi": "Tư duy và Mục đích",
+      "syncFile": "05_Thought_and_Purpose.sync.json",
+      "sentenceCount": 27,
+      "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_4_allen_64kb.mp3",
+      "durationMs": 303000
+    },
+    {
+      "index": 6,
+      "slug": "06_The_Thought_Factor_in_Achievement",
+      "titleEn": "The Thought-Factor in Achievement",
+      "titleVi": "Yếu tố Tư duy trong Thành tựu",
+      "syncFile": "06_The_Thought_Factor_in_Achievement.sync.json",
+      "sentenceCount": 38,
+      "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_5_allen_64kb.mp3",
+      "durationMs": 407000
+    },
+    {
+      "index": 7,
+      "slug": "07_Visions_and_Ideals",
+      "titleEn": "Visions and Ideals",
+      "titleVi": "Tầm nhìn và Lý tưởng",
+      "syncFile": "07_Visions_and_Ideals.sync.json",
+      "sentenceCount": 47,
+      "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_6_allen_64kb.mp3",
+      "durationMs": 495000
+    },
+    {
+      "index": 8,
+      "slug": "08_Serenity",
+      "titleEn": "Serenity",
+      "titleVi": "Sự Tĩnh tại",
+      "syncFile": "08_Serenity.sync.json",
+      "sentenceCount": 24,
+      "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_7_allen_64kb.mp3",
+      "durationMs": 240000
+    }
+  ],
+  "librivoxId": 1968,
+  "totalTime": "0:54:07"
+}

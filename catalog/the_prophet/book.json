@@ -1,0 +1,294 @@
+{
+  "id": "the_prophet",
+  "titleEn": "The Prophet",
+  "titleVi": "Ngôn Sứ",
+  "author": "Kahlil Gibran",
+  "year": 1923,
+  "category": "Philosophy & Poetry",
+  "level": "B2",
+  "source": "Project Gutenberg #58585 (Public Domain)",
+  "chapters": [
+    {
+      "index": 1,
+      "slug": "01_The_Coming_of_the_Ship",
+      "titleEn": "The Coming of the Ship",
+      "titleVi": "Con tàu trở về",
+      "syncFile": "01_The_Coming_of_the_Ship.sync.json",
+      "sentenceCount": 79,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_01_gibran_64kb.mp3",
+      "durationMs": 484000
+    },
+    {
+      "index": 2,
+      "slug": "02_On_Love",
+      "titleEn": "On Love",
+      "titleVi": "Bàn về Tình yêu",
+      "syncFile": "02_On_Love.sync.json",
+      "sentenceCount": 39,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_02_gibran_64kb.mp3",
+      "durationMs": 207000
+    },
+    {
+      "index": 3,
+      "slug": "03_On_Marriage",
+      "titleEn": "On Marriage",
+      "titleVi": "Bàn về Hôn nhân",
+      "syncFile": "03_On_Marriage.sync.json",
+      "sentenceCount": 19,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_03_gibran_64kb.mp3",
+      "durationMs": 97000
+    },
+    {
+      "index": 4,
+      "slug": "04_On_Children",
+      "titleEn": "On Children",
+      "titleVi": "Bàn về Con cái",
+      "syncFile": "04_On_Children.sync.json",
+      "sentenceCount": 17,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_04_gibran_64kb.mp3",
+      "durationMs": 90000
+    },
+    {
+      "index": 5,
+      "slug": "05_On_Giving",
+      "titleEn": "On Giving",
+      "titleVi": "Bàn về Cho đi",
+      "syncFile": "05_On_Giving.sync.json",
+      "sentenceCount": 34,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_05_gibran_64kb.mp3",
+      "durationMs": 223000
+    },
+    {
+      "index": 6,
+      "slug": "06_On_Eating_and_Drinking",
+      "titleEn": "On Eating and Drinking",
+      "titleVi": "Bàn về Ăn uống",
+      "syncFile": "06_On_Eating_and_Drinking.sync.json",
+      "sentenceCount": 19,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_06_gibran_64kb.mp3",
+      "durationMs": 123000
+    },
+    {
+      "index": 7,
+      "slug": "07_On_Work",
+      "titleEn": "On Work",
+      "titleVi": "Bàn về Lao động",
+      "syncFile": "07_On_Work.sync.json",
+      "sentenceCount": 33,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_07_gibran_64kb.mp3",
+      "durationMs": 231000
+    },
+    {
+      "index": 8,
+      "slug": "08_On_Joy_and_Sorrow",
+      "titleEn": "On Joy and Sorrow",
+      "titleVi": "Bàn về Niềm vui và Nỗi buồn",
+      "syncFile": "08_On_Joy_and_Sorrow.sync.json",
+      "sentenceCount": 17,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_08_gibran_64kb.mp3",
+      "durationMs": 118000
+    },
+    {
+      "index": 9,
+      "slug": "09_On_Houses",
+      "titleEn": "On Houses",
+      "titleVi": "Bàn về Nhà cửa",
+      "syncFile": "09_On_Houses.sync.json",
+      "sentenceCount": 33,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_09_gibran_64kb.mp3",
+      "durationMs": 223000
+    },
+    {
+      "index": 10,
+      "slug": "10_On_Clothes",
+      "titleEn": "On Clothes",
+      "titleVi": "Bàn về Y phục",
+      "syncFile": "10_On_Clothes.sync.json",
+      "sentenceCount": 14,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_10_gibran_64kb.mp3",
+      "durationMs": 88000
+    },
+    {
+      "index": 11,
+      "slug": "11_On_Buying_and_Selling",
+      "titleEn": "On Buying and Selling",
+      "titleVi": "Bàn về Mua bán",
+      "syncFile": "11_On_Buying_and_Selling.sync.json",
+      "sentenceCount": 16,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_11_gibran_64kb.mp3",
+      "durationMs": 118000
+    },
+    {
+      "index": 12,
+      "slug": "12_On_Crime_and_Punishment",
+      "titleEn": "On Crime and Punishment",
+      "titleVi": "Bàn về Tội ác và Trừng phạt",
+      "syncFile": "12_On_Crime_and_Punishment.sync.json",
+      "sentenceCount": 51,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_12_gibran_64kb.mp3",
+      "durationMs": 301000
+    },
+    {
+      "index": 13,
+      "slug": "13_On_Laws",
+      "titleEn": "On Laws",
+      "titleVi": "Bàn về Luật pháp",
+      "syncFile": "13_On_Laws.sync.json",
+      "sentenceCount": 25,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_13_gibran_64kb.mp3",
+      "durationMs": 157000
+    },
+    {
+      "index": 14,
+      "slug": "14_On_Freedom",
+      "titleEn": "On Freedom",
+      "titleVi": "Bàn về Tự do",
+      "syncFile": "14_On_Freedom.sync.json",
+      "sentenceCount": 22,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_14_gibran_64kb.mp3",
+      "durationMs": 183000
+    },
+    {
+      "index": 15,
+      "slug": "15_On_Reason_and_Passion",
+      "titleEn": "On Reason and Passion",
+      "titleVi": "Bàn về Lý trí và Đam mê",
+      "syncFile": "15_On_Reason_and_Passion.sync.json",
+      "sentenceCount": 16,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_15_gibran_64kb.mp3",
+      "durationMs": 150000
+    },
+    {
+      "index": 16,
+      "slug": "16_On_Pain",
+      "titleEn": "On Pain",
+      "titleVi": "Bàn về Nỗi đau",
+      "syncFile": "16_On_Pain.sync.json",
+      "sentenceCount": 11,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_16_gibran_64kb.mp3",
+      "durationMs": 89000
+    },
+    {
+      "index": 17,
+      "slug": "17_On_Self_Knowledge",
+      "titleEn": "On Self-Knowledge",
+      "titleVi": "Bàn về Tự hiểu mình",
+      "syncFile": "17_On_Self_Knowledge.sync.json",
+      "sentenceCount": 19,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_17_gibran_64kb.mp3",
+      "durationMs": 99000
+    },
+    {
+      "index": 18,
+      "slug": "18_On_Teaching",
+      "titleEn": "On Teaching",
+      "titleVi": "Bàn về Dạy học",
+      "syncFile": "18_On_Teaching.sync.json",
+      "sentenceCount": 11,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_18_gibran_64kb.mp3",
+      "durationMs": 93000
+    },
+    {
+      "index": 19,
+      "slug": "19_On_Friendship",
+      "titleEn": "On Friendship",
+      "titleVi": "Bàn về Tình bạn",
+      "syncFile": "19_On_Friendship.sync.json",
+      "sentenceCount": 21,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_19_gibran_64kb.mp3",
+      "durationMs": 125000
+    },
+    {
+      "index": 20,
+      "slug": "20_On_Talking",
+      "titleEn": "On Talking",
+      "titleVi": "Bàn về Lời nói",
+      "syncFile": "20_On_Talking.sync.json",
+      "sentenceCount": 16,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_20_gibran_64kb.mp3",
+      "durationMs": 100000
+    },
+    {
+      "index": 21,
+      "slug": "21_On_Time",
+      "titleEn": "On Time",
+      "titleVi": "Bàn về Thời gian",
+      "syncFile": "21_On_Time.sync.json",
+      "sentenceCount": 14,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_21_gibran_64kb.mp3",
+      "durationMs": 104000
+    },
+    {
+      "index": 22,
+      "slug": "22_On_Good_and_Evil",
+      "titleEn": "On Good and Evil",
+      "titleVi": "Bàn về Thiện và Ác",
+      "syncFile": "22_On_Good_and_Evil.sync.json",
+      "sentenceCount": 30,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_22_gibran_64kb.mp3",
+      "durationMs": 179000
+    },
+    {
+      "index": 23,
+      "slug": "23_On_Prayer",
+      "titleEn": "On Prayer",
+      "titleVi": "Bàn về Cầu nguyện",
+      "syncFile": "23_On_Prayer.sync.json",
+      "sentenceCount": 23,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_23_gibran_64kb.mp3",
+      "durationMs": 153000
+    },
+    {
+      "index": 24,
+      "slug": "24_On_Pleasure",
+      "titleEn": "On Pleasure",
+      "titleVi": "Bàn về Khoái lạc",
+      "syncFile": "24_On_Pleasure.sync.json",
+      "sentenceCount": 43,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_24_gibran_64kb.mp3",
+      "durationMs": 220000
+    },
+    {
+      "index": 25,
+      "slug": "25_On_Beauty",
+      "titleEn": "On Beauty",
+      "titleVi": "Bàn về Cái đẹp",
+      "syncFile": "25_On_Beauty.sync.json",
+      "sentenceCount": 31,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_25_gibran_64kb.mp3",
+      "durationMs": 180000
+    },
+    {
+      "index": 26,
+      "slug": "26_On_Religion",
+      "titleEn": "On Religion",
+      "titleVi": "Bàn về Tôn giáo",
+      "syncFile": "26_On_Religion.sync.json",
+      "sentenceCount": 25,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_26_gibran_64kb.mp3",
+      "durationMs": 152000
+    },
+    {
+      "index": 27,
+      "slug": "27_On_Death",
+      "titleEn": "On Death",
+      "titleVi": "Bàn về Cái chết",
+      "syncFile": "27_On_Death.sync.json",
+      "sentenceCount": 19,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_27_gibran_64kb.mp3",
+      "durationMs": 137000
+    },
+    {
+      "index": 28,
+      "slug": "28_The_Farewell",
+      "titleEn": "The Farewell",
+      "titleVi": "Lời từ biệt",
+      "syncFile": "28_The_Farewell.sync.json",
+      "sentenceCount": 162,
+      "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_28_gibran_64kb.mp3",
+      "durationMs": 826000
+    }
+  ],
+  "librivoxId": 17033,
+  "totalTime": "01:27:30"
+}
