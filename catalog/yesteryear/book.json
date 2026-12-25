@@ -17,13 +17,13 @@
       "syncFile": "01_Part_One_Part_1.sync.json",
       "sentenceCount": 160,
       "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/01_Part_One_Part_1.mp3",
-      "durationMs": 694872,
+      "durationMs": 736200,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/01_Part_One_Part_1.vi.mp3",
-      "durationMsVi": 588552
+      "durationMsVi": 639768
     }
   ],
-  "totalTime": "0:11:34",
+  "totalTime": "0:12:16",
   "whisperAligned": true,
   "coverFile": "cover.jpg"
 }
