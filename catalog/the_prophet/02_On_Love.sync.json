@@ -4,272 +4,350 @@
     "end": 11.02,
     "text": "On Love",
     "translation": "Về Tình Yêu",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 0.68
   },
   {
     "start": 12.46,
     "end": 16.2,
     "text": "Then said Almitra, Speak to us of Love.",
     "translation": "Bấy giờ Almitra thưa: Xin hãy nói với chúng tôi về Tình Yêu.",
-    "para": 1
+    "para": 1,
+    "viStart": 0.855,
+    "viEnd": 3.255
   },
   {
     "start": 16.9,
     "end": 22.96,
     "text": "And he raised his head and looked upon the people, and there fell a stillness upon them.",
     "translation": "Người ngẩng đầu lên, đưa mắt nhìn khắp dân chúng, và một sự tĩnh lặng bỗng bao trùm lấy họ.",
-    "para": 1
+    "para": 1,
+    "viStart": 3.43,
+    "viEnd": 7.03
   },
   {
     "start": 23.22,
     "end": 25.34,
     "text": "And with a great voice he said:",
     "translation": "Rồi bằng một giọng nói vang dội, người cất lời:",
-    "para": 1
+    "para": 1,
+    "viStart": 7.205,
+    "viEnd": 9.085
   },
   {
     "start": 25.86,
     "end": 28.5,
     "text": "When love beckons to you, follow him,",
     "translation": "Khi tình yêu vẫy gọi các bạn, hãy đi theo người,",
-    "para": 1
+    "para": 1,
+    "viStart": 9.26,
+    "viEnd": 11.18
   },
   {
     "start": 28.54,
     "end": 30.32,
     "text": "Though his ways are hard and steep.",
     "translation": "Dẫu những nẻo đường của người có gian nan và cheo leo.",
-    "para": 1
+    "para": 1,
+    "viStart": 11.355,
+    "viEnd": 13.395
   },
   {
     "start": 31.26,
     "end": 35.0,
     "text": "And when his wings enfold you yield to him,",
     "translation": "Và khi đôi cánh của người ôm ấp các bạn, hãy buông mình theo người,",
-    "para": 2
+    "para": 2,
+    "viStart": 13.57,
+    "viEnd": 16.01
   },
   {
     "start": 35.4,
     "end": 38.98,
     "text": "Though the sword hidden among his pinions may wound you.",
     "translation": "Dẫu thanh gươm ẩn giấu giữa những chiếc lông cánh kia có thể làm các bạn bị thương.",
-    "para": 2
+    "para": 2,
+    "viStart": 16.185,
+    "viEnd": 19.305
   },
   {
     "start": 39.7,
     "end": 42.26,
     "text": "And when he speaks to you believe in him,",
     "translation": "Và khi người cất tiếng với các bạn, hãy tin vào người,",
-    "para": 2
+    "para": 2,
+    "viStart": 19.48,
+    "viEnd": 21.48
   },
   {
     "start": 42.64,
     "end": 47.3,
     "text": "Though his voice may shatter your dreams as the north wind lays waste the garden.",
     "translation": "Dẫu giọng nói của người có thể làm tan vỡ những giấc mơ của các bạn như ngọn gió bấc tàn phá khu vườn.",
-    "para": 2
+    "para": 2,
+    "viStart": 21.655,
+    "viEnd": 25.455
   },
   {
     "start": 48.7,
     "end": 53.16,
     "text": "For even as love crowns you so shall he crucify you.",
     "translation": "Bởi cũng như tình yêu đội vương miện cho các bạn, người sẽ đóng đinh các bạn lên thập giá.",
-    "para": 3
+    "para": 3,
+    "viStart": 25.63,
+    "viEnd": 28.79
   },
   {
     "start": 53.56,
     "end": 57.38,
     "text": "Even as he is for your growth so is he for your pruning.",
     "translation": "Cũng như người giúp các bạn lớn lên, người sẽ cắt tỉa các bạn.",
-    "para": 3
+    "para": 3,
+    "viStart": 28.965,
+    "viEnd": 31.325
   },
   {
     "start": 58.1,
     "end": 64.74,
     "text": "Even as he ascends to your height and caresses your tenderest branches that quiver in the sun,",
     "translation": "Cũng như người vươn lên đỉnh cao của các bạn và vuốt ve những cành non mềm mại nhất đang run rẩy dưới ánh mặt trời,",
-    "para": 3
+    "para": 3,
+    "viStart": 31.5,
+    "viEnd": 35.82
   },
   {
     "start": 64.9,
     "end": 69.46,
     "text": "So shall he descend to your roots and shake them in their clinging to the earth.",
     "translation": "Người cũng sẽ đi xuống tận gốc rễ các bạn và lay chuyển chúng đang bám chặt vào lòng đất.",
-    "para": 3
+    "para": 3,
+    "viStart": 35.995,
+    "viEnd": 39.395
   },
   {
     "start": 70.5,
     "end": 73.72,
     "text": "Like sheaves of corn he gathers you unto himself.",
     "translation": "Như những bó lúa mì, người gom các bạn về với mình.",
-    "para": 4
+    "para": 4,
+    "viStart": 39.57,
+    "viEnd": 41.49
   },
   {
     "start": 74.54,
     "end": 76.58,
     "text": "He threshes you to make you naked.",
     "translation": "Người đập lúa để các bạn trở nên trần trụi.",
-    "para": 4
+    "para": 4,
+    "viStart": 41.665,
+    "viEnd": 43.225
   },
   {
     "start": 77.46,
     "end": 80.46,
     "text": "He sifts you to free you from your husks.",
     "translation": "Người sàng sảy để giải thoát các bạn khỏi lớp vỏ trấu.",
-    "para": 4
+    "para": 4,
+    "viStart": 43.4,
+    "viEnd": 45.36
   },
   {
     "start": 81.22,
     "end": 82.9,
     "text": "He grinds you to whiteness.",
     "translation": "Người nghiền các bạn thành bột trắng tinh.",
-    "para": 4
+    "para": 4,
+    "viStart": 45.535,
+    "viEnd": 46.855
   },
   {
     "start": 82.9,
     "end": 85.84,
     "text": "He kneads you until you are pliant;",
     "translation": "Người nhào nặn cho đến khi các bạn trở nên mềm dẻo;",
-    "para": 4
+    "para": 4,
+    "viStart": 47.03,
+    "viEnd": 49.07
   },
   {
     "start": 86.24,
     "end": 93.12,
     "text": "And then he assigns you to his sacred fire, that you may become sacred bread for God’s sacred feast.",
     "translation": "Rồi sau đó người đưa các bạn vào ngọn lửa thiêng của mình, để các bạn hóa thành tấm bánh thiêng cho bữa tiệc thánh của Thượng Đế.",
-    "para": 4
+    "para": 4,
+    "viStart": 49.245,
+    "viEnd": 53.725
   },
   {
     "start": 94.22,
     "end": 102.5,
     "text": "All these things shall love do unto you that you may know the secrets of your heart, and in that knowledge become a fragment of Life’s heart.",
     "translation": "Tất cả những điều ấy tình yêu sẽ làm với các bạn, để các bạn thấu hiểu những bí mật của trái tim mình, và trong sự thấu hiểu ấy trở thành một mảnh của trái tim Sự Sống.",
-    "para": 5
+    "para": 5,
+    "viStart": 53.9,
+    "viEnd": 60.22
   },
   {
     "start": 104.2,
     "end": 108.42,
     "text": "But if in your fear you would seek only love’s peace and love’s pleasure,",
     "translation": "Nhưng nếu trong nỗi sợ hãi, các bạn chỉ tìm kiếm sự bình yên của tình yêu và niềm khoái lạc của tình yêu,",
-    "para": 6
+    "para": 6,
+    "viStart": 60.395,
+    "viEnd": 64.395
   },
   {
     "start": 109.34,
     "end": 114.46,
     "text": "Then it is better for you that you cover your nakedness and pass out of love’s threshing-floor,",
     "translation": "Thì thà rằng các bạn hãy che đậy sự trần trụi của mình mà bước ra khỏi sân đập lúa của tình yêu,",
-    "para": 6
+    "para": 6,
+    "viStart": 64.57,
+    "viEnd": 68.33
   },
   {
     "start": 115.1,
     "end": 121.92,
     "text": "Into the seasonless world where you shall laugh, but not all of your laughter, and weep, but not all of your tears.",
     "translation": "Để đi vào thế giới không có bốn mùa, nơi các bạn sẽ cười, nhưng chẳng thể cười trọn vẹn tiếng cười của mình, và khóc, nhưng chẳng thể khóc cạn những giọt lệ của mình.",
-    "para": 6
+    "para": 6,
+    "viStart": 68.505,
+    "viEnd": 74.945
   },
   {
     "start": 123.4,
     "end": 126.98,
     "text": "Love gives naught but itself and takes naught but from itself.",
     "translation": "Tình yêu chẳng ban tặng gì ngoài chính nó và cũng chẳng nhận lấy gì ngoài từ chính nó.",
-    "para": 7
+    "para": 7,
+    "viStart": 75.12,
+    "viEnd": 78.16
   },
   {
     "start": 128.52,
     "end": 131.78,
     "text": "Love possesses not nor would it be possessed;",
     "translation": "Tình yêu không chiếm hữu và cũng không muốn bị chiếm hữu;",
-    "para": 8
+    "para": 8,
+    "viStart": 78.335,
+    "viEnd": 80.335
   },
   {
     "start": 132.4,
     "end": 134.98,
     "text": "For love is sufficient unto love.",
     "translation": "Bởi tình yêu tự nó đã đủ đầy cho tình yêu.",
-    "para": 8
+    "para": 8,
+    "viStart": 80.51,
+    "viEnd": 82.35
   },
   {
     "start": 136.12,
     "end": 141.94,
     "text": "When you love you should not say, “God is in my heart,” but rather, “I am in the heart of God.”",
     "translation": "Khi yêu, các bạn đừng nói: \"Thượng Đế ở trong trái tim tôi,\" mà hãy nói: \"Tôi ở trong trái tim của Thượng Đế.\"",
-    "para": 8
+    "para": 8,
+    "viStart": 82.525,
+    "viEnd": 86.685
   },
   {
     "start": 142.76,
     "end": 150.66,
     "text": "And think not you can direct the course of love, for love, if it finds you worthy, directs your course.",
     "translation": "Và đừng nghĩ rằng các bạn có thể điều khiển lối đi của tình yêu, bởi tình yêu, nếu thấy các bạn xứng đáng, sẽ tự dẫn lối cho các bạn.",
-    "para": 8
+    "para": 8,
+    "viStart": 86.86,
+    "viEnd": 92.02
   },
   {
     "start": 151.56,
     "end": 154.7,
     "text": "Love has no other desire but to fulfil itself.",
     "translation": "Tình yêu không có khát vọng nào khác ngoài việc tự hoàn thiện chính mình.",
-    "para": 9
+    "para": 9,
+    "viStart": 92.195,
+    "viEnd": 94.755
   },
   {
     "start": 155.14,
     "end": 160.44,
     "text": "But if you love and must needs have desires, let these be your desires:",
     "translation": "Nhưng nếu các bạn yêu và buộc phải mang những khát vọng, thì hãy để đây là những khát vọng của các bạn:",
-    "para": 9
+    "para": 9,
+    "viStart": 94.93,
+    "viEnd": 98.77
   },
   {
     "start": 161.36,
     "end": 166.56,
     "text": "To melt and be like a running brook that sings its melody to the night.",
     "translation": "Tan chảy và trở nên như dòng suối nhỏ đang róc rách hát khúc nhạc của mình cho màn đêm nghe.",
-    "para": 9
+    "para": 9,
+    "viStart": 98.945,
+    "viEnd": 102.185
   },
   {
     "start": 167.28,
     "end": 169.58,
     "text": "To know the pain of too much tenderness.",
     "translation": "Biết đến nỗi đau của sự dịu dàng quá đỗi.",
-    "para": 9
+    "para": 9,
+    "viStart": 102.36,
+    "viEnd": 104.08
   },
   {
     "start": 170.52,
     "end": 173.86,
     "text": "To be wounded by your own understanding of love;",
     "translation": "Bị thương bởi chính sự thấu hiểu tình yêu của mình;",
-    "para": 10
+    "para": 10,
+    "viStart": 104.255,
+    "viEnd": 105.975
   },
   {
     "start": 173.86,
     "end": 176.56,
     "text": "And to bleed willingly and joyfully.",
     "translation": "Và đổ máu trong sự tự nguyện cùng niềm hoan hỉ.",
-    "para": 10
+    "para": 10,
+    "viStart": 106.15,
+    "viEnd": 107.95
   },
   {
     "start": 177.68,
     "end": 182.84,
     "text": "To wake at dawn with a winged heart and give thanks for another day of loving;",
     "translation": "Thức dậy lúc bình minh với trái tim chắp cánh và dâng lời tạ ơn cho một ngày mới lại được yêu thương;",
-    "para": 10
+    "para": 10,
+    "viStart": 108.125,
+    "viEnd": 111.565
   },
   {
     "start": 183.86,
     "end": 186.1,
     "text": "To rest at the noon hour and meditate love’s ecstacy;",
     "translation": "Nghỉ ngơi vào giờ chính ngọ và chiêm nghiệm niềm ngây ngất của tình yêu;",
-    "para": 10
+    "para": 10,
+    "viStart": 111.74,
+    "viEnd": 114.1
   },
   {
     "start": 188.0,
     "end": 190.38,
     "text": "To return home at eventide with gratitude;",
     "translation": "Trở về nhà lúc hoàng hôn với tấm lòng biết ơn;",
-    "para": 11
+    "para": 11,
+    "viStart": 114.275,
+    "viEnd": 116.075
   },
   {
     "start": 191.16,
     "end": 198.32,
     "text": "And then to sleep with a prayer for the beloved in your heart and a song of praise upon your lips.",
     "translation": "Rồi chìm vào giấc ngủ với lời cầu nguyện cho người yêu dấu trong tim và khúc ca ngợi trên môi.",
-    "para": 11
+    "para": 11,
+    "viStart": 116.25,
+    "viEnd": 119.49
   }
 ]
