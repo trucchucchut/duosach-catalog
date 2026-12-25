@@ -43,7 +43,9 @@
       "sentenceCount": 41,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_03_wattles_64kb.mp3",
       "durationMs": 322377,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/03_The_Source_of_Power.vi.mp3",
+      "durationMsVi": 198960
     },
     {
       "index": 4,
@@ -54,7 +56,9 @@
       "sentenceCount": 50,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_04_wattles_64kb.mp3",
       "durationMs": 362736,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/04_The_Mind_of_God.vi.mp3",
+      "durationMsVi": 221112
     },
     {
       "index": 5,
@@ -168,7 +172,9 @@
       "sentenceCount": 53,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_14_wattles_64kb.mp3",
       "durationMs": 370939,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/14_Action_at_Home.vi.mp3",
+      "durationMsVi": 256320
     },
     {
       "index": 15,

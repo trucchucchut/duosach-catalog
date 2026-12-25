@@ -4,349 +4,449 @@
     "end": 10.32,
     "text": "Chapter 4: The Mind of God",
     "translation": "Chương 4: Tâm trí của Thượng đế",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.4
   },
   {
     "start": 10.88,
     "end": 15.36,
     "text": "THERE is a Cosmic Intelligence that is in all things and through all things.",
     "translation": "Có một Trí tuệ Vũ trụ hiện hữu trong vạn vật và xuyên suốt vạn vật.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.54,
+    "viEnd": 4.18
   },
   {
     "start": 16.02,
     "end": 17.42,
     "text": "This is the one real substance.",
     "translation": "Đó là bản thể thực hữu duy nhất.",
-    "para": 1
+    "para": 1,
+    "viStart": 4.32,
+    "viEnd": 5.6
   },
   {
     "start": 18.14,
     "end": 19.56,
     "text": "From it all things proceed.",
     "translation": "Mọi sự vật đều sinh ra từ đó.",
-    "para": 1
+    "para": 1,
+    "viStart": 5.74,
+    "viEnd": 7.1
   },
   {
     "start": 20.44,
     "end": 23.04,
     "text": "It is Intelligent Substance or Mind Stuff.",
     "translation": "Đó là Bản thể Thông tuệ hay Chất liệu Tâm trí.",
-    "para": 1
+    "para": 1,
+    "viStart": 7.24,
+    "viEnd": 9.12
   },
   {
     "start": 23.54,
     "end": 24.32,
     "text": "It is God.",
     "translation": "Đó chính là Thượng đế.",
-    "para": 1
+    "para": 1,
+    "viStart": 9.26,
+    "viEnd": 10.22
   },
   {
     "start": 25.46,
     "end": 31.12,
     "text": "Where there is no substance there can be no intelligence; for where there is no substance there is nothing.",
     "translation": "Nơi nào không có bản thể thì không thể có trí tuệ; bởi nơi nào không có bản thể thì chẳng có gì tồn tại cả.",
-    "para": 1
+    "para": 1,
+    "viStart": 10.36,
+    "viEnd": 14.64
   },
   {
     "start": 32.06,
     "end": 35.44,
     "text": "Where there is thought there must be a substance which thinks.",
     "translation": "Nơi nào có tư tưởng thì tất phải có một bản thể đang tư duy.",
-    "para": 1
+    "para": 1,
+    "viStart": 14.78,
+    "viEnd": 17.14
   },
   {
     "start": 35.92,
     "end": 43.12,
     "text": "Thought cannot be a function; for function is motion, and it is inconceivable that mere motion should think.",
     "translation": "Tư tưởng không thể chỉ là một chức năng; vì chức năng là sự vận động, và không thể nào tưởng tượng được chuyện sự vận động thuần túy lại biết tư duy.",
-    "para": 1
+    "para": 1,
+    "viStart": 17.28,
+    "viEnd": 22.6
   },
   {
     "start": 44.34,
     "end": 50.96,
     "text": "Thought cannot be vibration, for vibration is motion, and that motion should be intelligent is not thinkable.",
     "translation": "Tư tưởng không thể là sự rung động, vì rung động cũng là chuyển động, và chuyện chuyển động có trí tuệ là điều phi lý không thể nghĩ tới.",
-    "para": 1
+    "para": 1,
+    "viStart": 22.74,
+    "viEnd": 27.66
   },
   {
     "start": 51.46,
     "end": 58.9,
     "text": "Motion is nothing but the moving of substance; if there be intelligence shown it must be in the substance and not in the motion.",
     "translation": "Chuyển động chẳng qua chỉ là sự di chuyển của bản thể; nếu có trí tuệ biểu lộ, trí tuệ ấy nhất định phải nằm trong bản thể chứ không phải trong chuyển động.",
-    "para": 1
+    "para": 1,
+    "viStart": 27.8,
+    "viEnd": 33.48
   },
   {
     "start": 59.96,
     "end": 69.44,
     "text": "Thought cannot be the result of motions in the brain; if thought is in the brain it must be in the brain’s substance and not in the motions which brain substance makes.",
     "translation": "Tư tưởng không thể là kết quả của các chuyển động trong bộ não; nếu tư tưởng ở trong não, nó phải nằm trong bản chất của não chứ không phải trong những chuyển động do chất não tạo ra.",
-    "para": 1
+    "para": 1,
+    "viStart": 33.62,
+    "viEnd": 40.42
   },
   {
     "start": 71.1,
     "end": 77.82,
     "text": "But thought is not in the brain substance, for brain substance, without life, is quite unintelligent and dead.",
     "translation": "Thế nhưng tư tưởng cũng không nằm trong vật chất của bộ não, bởi vật chất não bộ khi không có sự sống thì hoàn toàn vô tri và bất động.",
-    "para": 2
+    "para": 2,
+    "viStart": 40.56,
+    "viEnd": 45.28
   },
   {
     "start": 77.82,
     "end": 84.88,
     "text": "Thought is in the life-principle that animates the brain, in the spirit substance, which is the real man.",
     "translation": "Tư tưởng nằm trong nguyên lý sự sống đang thổi hồn vào bộ não — tức là trong bản thể tinh thần, con người đích thực bên trong.",
-    "para": 2
+    "para": 2,
+    "viStart": 45.42,
+    "viEnd": 49.74
   },
   {
     "start": 85.46,
     "end": 90.72,
     "text": "The brain does not think, the man thinks and expresses his thought through the brain.",
     "translation": "Bộ não không tư duy; chính con người tư duy và biểu lộ tư tưởng của mình thông qua bộ não.",
-    "para": 2
+    "para": 2,
+    "viStart": 49.88,
+    "viEnd": 53.36
   },
   {
     "start": 91.56,
     "end": 93.78,
     "text": "There is a spirit substance that thinks.",
     "translation": "Có một bản thể tinh thần biết tư duy.",
-    "para": 3
+    "para": 3,
+    "viStart": 53.5,
+    "viEnd": 54.98
   },
   {
     "start": 94.5,
     "end": 106.16,
     "text": "Just as the spirit substance of man permeates his body, and thinks and knows in the body, so the Original Spirit Substance, God, permeates all nature and thinks and knows in nature.",
     "translation": "Cũng giống như bản thể tinh thần của con người thấm đẫm cơ thể, tư duy và nhận biết trong cơ thể ấy, thì Bản thể Tinh thần Nguyên thủy — tức Thượng đế — cũng thấm đẫm toàn bộ tự nhiên, tư duy và nhận biết trong tự nhiên.",
-    "para": 3
+    "para": 3,
+    "viStart": 55.12,
+    "viEnd": 63.4
   },
   {
     "start": 106.7,
     "end": 112.52,
     "text": "Nature is as intelligent as man, and knows more than man; nature knows all things.",
     "translation": "Tự nhiên cũng thông tuệ như con người, thậm chí hiểu biết hơn cả con người; tự nhiên thấu suốt vạn vật.",
-    "para": 3
+    "para": 3,
+    "viStart": 63.54,
+    "viEnd": 67.3
   },
   {
     "start": 113.22,
     "end": 118.72,
     "text": "The All-Mind has been in touch with all things from the beginning; and it contains all knowledge.",
     "translation": "Tâm trí Toàn thể đã giao hòa với vạn vật từ thuở sơ khai và hàm chứa mọi tri thức.",
-    "para": 3
+    "para": 3,
+    "viStart": 67.44,
+    "viEnd": 70.68
   },
   {
     "start": 119.4,
     "end": 132.92,
     "text": "Man’s experience covers a few things, and these things man knows; but God’s experience covers all the things that have happened since the creation, from the wreck of a planet or the passing of a comet to the fall of a sparrow.",
     "translation": "Kinh nghiệm của con người chỉ bao quát đôi ba sự việc và con người chỉ biết những điều ấy; còn kinh nghiệm của Thượng đế bao trùm mọi biến cố từ thuở khai thiên lập địa, từ sự tan vỡ của một hành tinh hay đường bay của một sao chổi cho đến lúc một chú chim sẻ rơi xuống đất.",
-    "para": 3
+    "para": 3,
+    "viStart": 70.82,
+    "viEnd": 80.68
   },
   {
     "start": 133.58,
     "end": 141.76,
     "text": "All that is and all that has been are present in the Intelligence that is wrapped about us and enfolds us and presses upon us from every side.",
     "translation": "Tất cả những gì đang hiện hữu và từng hiện hữu đều có mặt trong Trí tuệ đang bao bọc, ôm ấp và chạm đến chúng ta từ mọi phía.",
-    "para": 3
+    "para": 3,
+    "viStart": 80.82,
+    "viEnd": 85.62
   },
   {
     "start": 142.72,
     "end": 151.66,
     "text": "All the encyclopedias men have written are but trivial affairs compared to the vast knowledge held by the mind in which men live, move, and have their being.",
     "translation": "Mọi bộ bách khoa toàn thư nhân loại từng viết ra đều chỉ là những điều nhỏ bé tầm thường nếu đem so với kho tàng tri thức mênh mông của tâm trí mà trong đó con người sống, vận động và hiện hữu.",
-    "para": 4
+    "para": 4,
+    "viStart": 85.76,
+    "viEnd": 92.52
   },
   {
     "start": 152.54,
     "end": 156.76,
     "text": "The truths men perceive by inspiration are thoughts held in this mind.",
     "translation": "Những chân lý mà con người nhận biết qua linh cảm chính là những tư tưởng được lưu giữ trong tâm trí ấy.",
-    "para": 5
+    "para": 5,
+    "viStart": 92.66,
+    "viEnd": 96.18
   },
   {
     "start": 156.76,
     "end": 171.38,
     "text": "If they were not thoughts men could not perceive them, for they would have no existence; and they could not exist as thoughts unless there is a mind for them to exist in; and a mind can be nothing else than a substance which thinks.",
     "translation": "Nếu chúng không phải là tư tưởng, con người đã chẳng thể nhận biết được, vì chúng sẽ không tồn tại; và chúng không thể tồn tại như những tư tưởng nếu không có một tâm trí để chứa đựng chúng; mà tâm trí chẳng thể là gì khác ngoài một bản thể biết tư duy.",
-    "para": 5
+    "para": 5,
+    "viStart": 96.32,
+    "viEnd": 105.62
   },
   {
     "start": 172.58,
     "end": 183.8,
     "text": "Man is thinking substance, a portion of the Cosmic Substance; but man is limited, while the Cosmic Intelligence from which he sprang, which Jesus calls the Father, is unlimited.",
     "translation": "Con người là một bản thể tư duy, một phần của Bản thể Vũ trụ; nhưng con người hữu hạn, trong khi Trí tuệ Vũ trụ — cội nguồn sinh ra con người, Đấng mà Jesus gọi là Cha — lại vô hạn.",
-    "para": 6
+    "para": 6,
+    "viStart": 105.76,
+    "viEnd": 113.12
   },
   {
     "start": 184.52,
     "end": 188.32,
     "text": "All intelligence, power, and force come from the Father.",
     "translation": "Mọi trí tuệ, sức mạnh và nội lực đều bắt nguồn từ Đấng Cha.",
-    "para": 6
+    "para": 6,
+    "viStart": 113.26,
+    "viEnd": 115.58
   },
   {
     "start": 189.28,
     "end": 192.28,
     "text": "Jesus recognized this and stated it very plainly.",
     "translation": "Jesus đã thấu hiểu điều này và tuyên bố vô cùng rõ ràng.",
-    "para": 6
+    "para": 6,
+    "viStart": 115.72,
+    "viEnd": 117.96
   },
   {
     "start": 192.9,
     "end": 200.2,
     "text": "Over and over again he ascribed all his wisdom and power to his unity with the Father, and to his perceiving the thoughts of God.",
     "translation": "Hết lần này đến lần khác, Người quy mọi trí tuệ và quyền năng của mình về sự hợp nhất với Đấng Cha, và về khả năng thấu hiểu những tư tưởng của Thượng đế.",
-    "para": 6
+    "para": 6,
+    "viStart": 118.1,
+    "viEnd": 123.62
   },
   {
     "start": 200.96,
     "end": 202.74,
     "text": "“My Father and I are one.”",
     "translation": "“Ta và Cha là một.”",
-    "para": 6
+    "para": 6,
+    "viStart": 123.76,
+    "viEnd": 124.6
   },
   {
     "start": 203.98,
     "end": 206.6,
     "text": "This was the foundation of his knowledge and power.",
     "translation": "Đó chính là nền tảng cho tri thức và quyền năng của Người.",
-    "para": 7
+    "para": 7,
+    "viStart": 124.74,
+    "viEnd": 126.9
   },
   {
     "start": 207.06,
     "end": 213.88,
     "text": "He showed the people the necessity of becoming spiritually awakened; of hearing his voice and becoming like him.",
     "translation": "Người đã chỉ cho nhân loại thấy sự cấp thiết của việc thức tỉnh tâm linh, lắng nghe tiếng Người và trở nên giống như Người.",
-    "para": 7
+    "para": 7,
+    "viStart": 127.04,
+    "viEnd": 131.2
   },
   {
     "start": 214.14,
     "end": 222.44,
     "text": "He compared the unthinking man who is the prey and sport of circumstances to the dead man in a tomb, and besought him to hear and come forth.",
     "translation": "Người ví kẻ không chịu tư duy, cam chịu làm con mồi và trò đùa của hoàn cảnh, như người chết nằm trong nấm mồ, và khẩn thiết gọi họ lắng nghe để bước ra ánh sáng.",
-    "para": 7
+    "para": 7,
+    "viStart": 131.34,
+    "viEnd": 137.54
   },
   {
     "start": 223.6,
     "end": 230.28,
     "text": "“God is spirit,” he said; “be born again, become spiritually awake, and you may see his kingdom.",
     "translation": "“Thượng đế là tinh thần,” Người nói; “hãy tái sinh, hãy thức tỉnh về mặt tâm linh, rồi các ngươi sẽ thấy vương quốc của Người.",
-    "para": 8
+    "para": 8,
+    "viStart": 137.68,
+    "viEnd": 142.08
   },
   {
     "start": 231.3,
     "end": 236.22,
     "text": "Hear my voice; see what I am and what I do, and come forth and live.",
     "translation": "Hãy nghe tiếng ta; hãy nhìn xem ta là ai và ta làm gì, rồi hãy bước ra và sống.",
-    "para": 8
+    "para": 8,
+    "viStart": 142.22,
+    "viEnd": 145.46
   },
   {
     "start": 236.94,
     "end": 243.92,
     "text": "The words I speak are spirit and life; accept them and they will cause a well of water to spring up within you.",
     "translation": "Những lời ta nói là tinh thần và sự sống; hãy đón nhận chúng, chúng sẽ khơi dậy một mạch nước sống tuôn trào trong lòng các ngươi.",
-    "para": 8
+    "para": 8,
+    "viStart": 145.6,
+    "viEnd": 150.24
   },
   {
     "start": 244.2,
     "end": 246.32,
     "text": "Then you will have life within yourself.”",
     "translation": "Khi ấy, các ngươi sẽ có sự sống ngay trong chính mình.”",
-    "para": 8
+    "para": 8,
+    "viStart": 150.38,
+    "viEnd": 152.42
   },
   {
     "start": 247.52,
     "end": 252.36,
     "text": "“I do what I see the Father do,” he said, meaning that he read the thoughts of God.",
     "translation": "“Ta làm điều ta thấy Cha làm,” Người nói, ngụ ý rằng Người đọc được những tư tưởng của Thượng đế.",
-    "para": 9
+    "para": 9,
+    "viStart": 152.56,
+    "viEnd": 156.0
   },
   {
     "start": 253.14,
     "end": 255.28,
     "text": "“The Father shows all things to the son.”",
     "translation": "“Cha tỏ bày mọi sự cho con.”",
-    "para": 9
+    "para": 9,
+    "viStart": 156.14,
+    "viEnd": 157.38
   },
   {
     "start": 256.24,
     "end": 259.9,
     "text": "“If any man has the will to do the will of God, he shall know truth.”",
     "translation": "“Ai có ý muốn làm theo ý Thượng đế sẽ nhận biết chân lý.”",
-    "para": 9
+    "para": 9,
+    "viStart": 157.52,
+    "viEnd": 159.84
   },
   {
     "start": 260.76,
     "end": 264.06,
     "text": "“My teaching is not my own, but his that sent me.”",
     "translation": "“Giáo lý của ta không phải của riêng ta, mà là của Đấng đã sai ta đến.”",
-    "para": 9
+    "para": 9,
+    "viStart": 159.98,
+    "viEnd": 162.82
   },
   {
     "start": 264.06,
     "end": 267.76,
     "text": "“You shall know the truth and the truth shall make you free.”",
     "translation": "“Các ngươi sẽ biết chân lý, và chân lý sẽ giải phóng các ngươi.”",
-    "para": 9
+    "para": 9,
+    "viStart": 162.96,
+    "viEnd": 165.48
   },
   {
     "start": 268.4,
     "end": 270.18,
     "text": "“The spirit shall guide you into all truth.”",
     "translation": "“Thánh linh sẽ dẫn dắt các ngươi vào mọi chân lý.”",
-    "para": 9
+    "para": 9,
+    "viStart": 165.62,
+    "viEnd": 167.46
   },
   {
     "start": 271.78,
     "end": 275.9,
     "text": "We are immersed in mind and that mind contains all knowledge and all truth.",
     "translation": "Chúng ta đang đắm mình trong một tâm trí, và tâm trí ấy hàm chứa mọi tri thức cùng mọi chân lý.",
-    "para": 10
+    "para": 10,
+    "viStart": 167.6,
+    "viEnd": 171.12
   },
   {
     "start": 276.84,
     "end": 282.54,
     "text": "It is seeking to give us this knowledge, for our Father delights to give good gifts to his children.",
     "translation": "Tâm trí ấy luôn mong mỏi trao cho ta nguồn tri thức đó, bởi Đấng Cha luôn vui lòng ban những món quà tốt đẹp cho con cái Người.",
-    "para": 10
+    "para": 10,
+    "viStart": 171.26,
+    "viEnd": 175.94
   },
   {
     "start": 283.5,
     "end": 292.42,
     "text": "The prophets and seers and great men and women, past and present, were made great by what they received from God, not by what they were taught by men.",
     "translation": "Các nhà tiên tri, bậc thấu thị và những vĩ nhân xưa nay trở nên vĩ đại là nhờ những gì họ đón nhận từ Thượng đế, chứ không phải nhờ những gì họ được con người dạy dỗ.",
-    "para": 10
+    "para": 10,
+    "viStart": 176.08,
+    "viEnd": 182.56
   },
   {
     "start": 293.42,
     "end": 301.06,
     "text": "This limitless reservoir of wisdom and power is open to you; you can draw upon it, as you will, according to your needs.",
     "translation": "Kho tàng trí tuệ và sức mạnh vô tận này luôn rộng mở trước bạn; bạn có thể tùy ý đón nhận theo nhu cầu của mình.",
-    "para": 10
+    "para": 10,
+    "viStart": 182.7,
+    "viEnd": 186.82
   },
   {
     "start": 301.78,
     "end": 307.7,
     "text": "You can make yourself what you desire to be; you can do what you wish to do; you can have what you want.",
     "translation": "Bạn có thể rèn giũa bản thân thành con người bạn khao khát; bạn có thể làm điều bạn muốn; bạn có thể có được điều bạn mong cầu.",
-    "para": 10
+    "para": 10,
+    "viStart": 186.96,
+    "viEnd": 191.52
   },
   {
     "start": 308.46,
     "end": 323.74,
     "text": "To accomplish this you must learn to become one with the Father so that you may perceive truth; so that you may have wisdom and know the right ends to seek and the right means to use to attain those ends, and so that you may secure power and ability to use the means.",
     "translation": "Để đạt được điều đó, bạn phải học cách hợp nhất với Đấng Cha để thấu thị chân lý, để có trí tuệ biết đâu là mục đích đúng đắn cần theo đuổi và phương tiện đúng đắn cần sử dụng, đồng thời có đủ sức mạnh và năng lực để vận dụng những phương tiện ấy.",
-    "para": 11
+    "para": 11,
+    "viStart": 191.66,
+    "viEnd": 200.96
   },
   {
     "start": 324.4,
     "end": 332.34,
     "text": "In closing this chapter resolve that you will now lay aside all else and concentrate upon the attainment of conscious unity with God.",
     "translation": "Khép lại chương này, hãy kiên quyết gác lại mọi thứ khác và dồn toàn tâm vào việc đạt tới sự hợp nhất có ý thức với Thượng đế.",
-    "para": 11
+    "para": 11,
+    "viStart": 201.1,
+    "viEnd": 205.7
   },
   {
     "start": 333.4,
     "end": 354.88,
     "text": "“Oh, when I am safe in my sylvan home, I tread on the pride of Greece and Rome, and when I am stretched beneath the pines, where the evenings tar so holy shines, I laugh at the lore and pride of man, at the Sophist schools and the learned clan, for what are they all in their high conceit, when man in the bush with God may meet?”",
     "translation": "“Ôi, khi bình yên giữa chốn rừng sâu quê nhà, ta bước qua niềm kiêu hãnh của Hy Lạp và La Mã; khi ngả lưng dưới những tán thông, nơi sao hôm tỏa sáng linh thiêng, ta mỉm cười trước kiến thức và sự tự phụ của người đời, trước các trường phái biện sĩ cùng giới học giả; bởi tất cả những thứ ấy nào có nghĩa lý gì với vẻ kiêu kỳ của chúng, khi giữa bụi rậm rừng hoang, con người có thể tương phùng cùng Thượng đế?”",
-    "para": 12
+    "para": 12,
+    "viStart": 205.84,
+    "viEnd": 220.96
   }
 ]
