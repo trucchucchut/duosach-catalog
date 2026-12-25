@@ -30,7 +30,9 @@
       "sentenceCount": 101,
       "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_02_wells_64kb.mp3",
       "durationMs": 526640,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_time_machine/02_The_Machine.vi.mp3",
+      "durationMsVi": 317424
     },
     {
       "index": 3,
@@ -107,7 +109,9 @@
       "sentenceCount": 113,
       "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_09_wells_64kb.mp3",
       "durationMs": 786808,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_time_machine/09_The_Morlocks.vi.mp3",
+      "durationMsVi": 508944
     },
     {
       "index": 10,
