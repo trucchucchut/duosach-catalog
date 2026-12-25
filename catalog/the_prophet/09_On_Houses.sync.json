@@ -4,230 +4,296 @@
     "end": 11.44,
     "text": "On Houses",
     "translation": "Về Nhà Cửa",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 0.68
   },
   {
     "start": 13.42,
     "end": 17.56,
     "text": "Then a mason came forth and said, Speak to us of Houses.",
     "translation": "Bấy giờ một người thợ nề bước ra thưa: Xin hãy nói với chúng tôi về Nhà Cửa.",
-    "para": 1
+    "para": 1,
+    "viStart": 0.855,
+    "viEnd": 3.895
   },
   {
     "start": 18.6,
     "end": 20.7,
     "text": "And he answered and said:",
     "translation": "Và người đáp lời rằng:",
-    "para": 1
+    "para": 1,
+    "viStart": 4.07,
+    "viEnd": 4.99
   },
   {
     "start": 20.7,
     "end": 27.14,
     "text": "Build of your imaginings a bower in the wilderness ere you build a house within the city walls.",
     "translation": "Hãy dựng lên bằng trí tưởng tượng của mình một lều cây giữa chốn hoang vu trước khi các bạn xây một ngôi nhà bên trong tường thành.",
-    "para": 1
+    "para": 1,
+    "viStart": 5.165,
+    "viEnd": 9.805
   },
   {
     "start": 27.86,
     "end": 34.98,
     "text": "For even as you have home-comings in your twilight, so has the wanderer in you, the ever distant and alone.",
     "translation": "Bởi cũng như các bạn có những buổi chiều quay về nhà lúc chạng vạng, kẻ lữ hành trong lòng các bạn, kẻ luôn xa xăm và cô độc, cũng có chốn trở về của riêng mình.",
-    "para": 1
+    "para": 1,
+    "viStart": 9.98,
+    "viEnd": 16.14
   },
   {
     "start": 36.42,
     "end": 38.78,
     "text": "Your house is your larger body.",
     "translation": "Ngôi nhà của các bạn là thân thể lớn lao hơn của các bạn.",
-    "para": 2
+    "para": 2,
+    "viStart": 16.315,
+    "viEnd": 18.515
   },
   {
     "start": 39.44,
     "end": 45.42,
     "text": "It grows in the sun and sleeps in the stillness of the night; and it is not dreamless.",
     "translation": "Nó lớn lên dưới ánh mặt trời và ngủ yên trong sự tĩnh lặng của màn đêm; và nó chẳng phải không có giấc mơ.",
-    "para": 2
+    "para": 2,
+    "viStart": 18.69,
+    "viEnd": 22.73
   },
   {
     "start": 46.08,
     "end": 51.96,
     "text": "Does not your house dream? and dreaming, leave the city for grove or hilltop?",
     "translation": "Chẳng lẽ ngôi nhà của các bạn không biết mơ sao? Và khi mơ, nó chẳng rời bỏ thành phố để tìm về lùm cây hay đỉnh đồi sao?",
-    "para": 2
+    "para": 2,
+    "viStart": 22.905,
+    "viEnd": 28.145
   },
   {
     "start": 52.62,
     "end": 59.22,
     "text": "Would that I could gather your houses into my hand, and like a sower scatter them in forest and meadow.",
     "translation": "Ước gì ta có thể gom tất cả nhà cửa của các bạn vào lòng bàn tay, rồi như người gieo hạt, rải chúng ra khắp rừng sâu và đồng cỏ.",
-    "para": 2
+    "para": 2,
+    "viStart": 28.32,
+    "viEnd": 33.36
   },
   {
     "start": 60.34,
     "end": 70.02,
     "text": "Would the valleys were your streets, and the green paths your alleys, that you might seek one another through vineyards, and come with the fragrance of the earth in your garments.",
     "translation": "Ước gì những thung lũng là đường phố của các bạn, và những lối mòn xanh mướt là ngõ nhỏ của các bạn, để các bạn tìm đến nhau băng qua những vườn nho, và bước tới với hương đất trời vương vấn trên áo quần.",
-    "para": 3
+    "para": 3,
+    "viStart": 33.535,
+    "viEnd": 40.895
   },
   {
     "start": 70.84,
     "end": 73.02,
     "text": "But these things are not yet to be.",
     "translation": "Nhưng những điều ấy chưa thể đến vào lúc này.",
-    "para": 3
+    "para": 3,
+    "viStart": 41.07,
+    "viEnd": 42.67
   },
   {
     "start": 73.78,
     "end": 78.18,
     "text": "In their fear your forefathers gathered you too near together.",
     "translation": "Trong nỗi sợ hãi, cha ông các bạn đã quy tụ các bạn lại quá gần bên nhau.",
-    "para": 3
+    "para": 3,
+    "viStart": 42.845,
+    "viEnd": 45.725
   },
   {
     "start": 78.66,
     "end": 80.98,
     "text": "And that fear shall endure a little longer.",
     "translation": "Và nỗi sợ hãi ấy sẽ còn kéo dài thêm ít lâu nữa.",
-    "para": 3
+    "para": 3,
+    "viStart": 45.9,
+    "viEnd": 48.26
   },
   {
     "start": 82.08,
     "end": 85.94,
     "text": "A little longer shall your city walls separate your hearths from your fields.",
     "translation": "Thêm ít lâu nữa, những bức tường thành của các bạn sẽ còn ngăn cách bếp lửa nhà các bạn với những cánh đồng.",
-    "para": 4
+    "para": 4,
+    "viStart": 48.435,
+    "viEnd": 52.355
   },
   {
     "start": 87.16,
     "end": 91.3,
     "text": "And tell me, people of Orphalese, what have you in these houses?",
     "translation": "Và hãy nói cho ta biết, hỡi người dân thành Orphalese, các bạn có gì trong những ngôi nhà ấy?",
-    "para": 5
+    "para": 5,
+    "viStart": 52.53,
+    "viEnd": 56.05
   },
   {
     "start": 92.04,
     "end": 95.06,
     "text": "And what is it you guard with fastened doors?",
     "translation": "Và các bạn đang canh giữ điều gì sau những cánh cửa cài then?",
-    "para": 5
+    "para": 5,
+    "viStart": 56.225,
+    "viEnd": 58.545
   },
   {
     "start": 96.4,
     "end": 100.28,
     "text": "Have you peace, the quiet urge that reveals your power?",
     "translation": "Các bạn có sự bình an, niềm thôi thúc lặng thầm làm hiển lộ sức mạnh của các bạn không?",
-    "para": 6
+    "para": 6,
+    "viStart": 58.72,
+    "viEnd": 62.04
   },
   {
     "start": 100.28,
     "end": 106.32,
     "text": "Have you remembrances, the glimmering arches that span the summits of the mind?",
     "translation": "Các bạn có những ký ức, những vòm cầu lấp lánh bắc ngang qua những đỉnh cao của tâm trí không?",
-    "para": 6
+    "para": 6,
+    "viStart": 62.215,
+    "viEnd": 65.855
   },
   {
     "start": 107.4,
     "end": 112.24,
     "text": "Have you beauty, that leads the heart from things fashioned of wood and stone to the holy mountain?",
     "translation": "Các bạn có cái đẹp, thứ dẫn dắt trái tim rời khỏi những vật tạo tác bằng gỗ đá để hướng về ngọn núi thiêng không?",
-    "para": 6
+    "para": 6,
+    "viStart": 66.03,
+    "viEnd": 70.15
   },
   {
     "start": 113.26,
     "end": 115.92,
     "text": "Tell me, have you these in your houses?",
     "translation": "Hãy nói cho ta nghe, các bạn có những điều ấy trong ngôi nhà của mình chăng?",
-    "para": 6
+    "para": 6,
+    "viStart": 70.325,
+    "viEnd": 72.965
   },
   {
     "start": 116.76,
     "end": 126.28,
     "text": "Or have you only comfort, and the lust for comfort, that stealthy thing that enters the house a guest, and then becomes a host, and then a master?",
     "translation": "Hay các bạn chỉ có sự tiện nghi, và nỗi ham muốn tiện nghi, thứ sinh vật lén lút bước vào nhà như một vị khách, rồi trở thành chủ nhà, và cuối cùng thành ông chủ?",
-    "para": 7
+    "para": 7,
+    "viStart": 73.14,
+    "viEnd": 79.38
   },
   {
     "start": 128.8,
     "end": 134.22,
     "text": "Ay, and it becomes a tamer, and with hook and scourge makes puppets of your larger desires.",
     "translation": "Phải, nó trở thành kẻ thuần hóa, dùng móc sắt và roi vọt biến những khát vọng lớn lao của các bạn thành những con rối.",
-    "para": 8
+    "para": 8,
+    "viStart": 79.555,
+    "viEnd": 83.995
   },
   {
     "start": 135.16,
     "end": 138.72,
     "text": "Though its hands are silken, its heart is of iron.",
     "translation": "Dẫu bàn tay nó mềm như lụa, trái tim nó lại bằng sắt đá.",
-    "para": 8
+    "para": 8,
+    "viStart": 84.17,
+    "viEnd": 86.45
   },
   {
     "start": 139.64,
     "end": 145.28,
     "text": "It lulls you to sleep only to stand by your bed and jeer at the dignity of the flesh.",
     "translation": "Nó ru các bạn vào giấc ngủ chỉ để đứng bên giường mà chế giễu phẩm giá của thân xác.",
-    "para": 8
+    "para": 8,
+    "viStart": 86.625,
+    "viEnd": 90.025
   },
   {
     "start": 146.46,
     "end": 151.54,
     "text": "It makes mock of your sound senses, and lays them in thistledown like fragile vessels.",
     "translation": "Nó nhạo báng những giác quan lành mạnh của các bạn, rồi đặt chúng lên lớp bông cỏ kế như những chiếc bình dễ vỡ.",
-    "para": 9
+    "para": 9,
+    "viStart": 90.2,
+    "viEnd": 94.32
   },
   {
     "start": 152.56,
     "end": 158.86,
     "text": "Verily the lust for comfort murders the passion of the soul, and then walks grinning in the funeral.",
     "translation": "Quả thật, nỗi ham muốn tiện nghi sát hại niềm đam mê của tâm hồn, rồi nhăn răng cười bước theo đám tang.",
-    "para": 9
+    "para": 9,
+    "viStart": 94.495,
+    "viEnd": 98.335
   },
   {
     "start": 160.2,
     "end": 166.82,
     "text": "But you, children of space, you restless in rest, you shall not be trapped nor tamed.",
     "translation": "Nhưng các bạn, hỡi những đứa con của không gian, những kẻ chẳng chịu yên ngay trong lúc nghỉ ngơi, các bạn sẽ không bị giam cầm hay thuần hóa.",
-    "para": 10
+    "para": 10,
+    "viStart": 98.51,
+    "viEnd": 103.51
   },
   {
     "start": 167.72,
     "end": 171.16,
     "text": "Your house shall be not an anchor but a mast.",
     "translation": "Ngôi nhà của các bạn không phải là chiếc mỏ neo mà phải là cột buồm.",
-    "para": 10
+    "para": 10,
+    "viStart": 103.685,
+    "viEnd": 106.325
   },
   {
     "start": 172.08,
     "end": 177.78,
     "text": "It shall not be a glistening film that covers a wound, but an eyelid that guards the eye.",
     "translation": "Nó không phải là lớp màng bóng loáng che phủ vết thương, mà là mí mắt che chở cho đôi mắt.",
-    "para": 10
+    "para": 10,
+    "viStart": 106.5,
+    "viEnd": 109.82
   },
   {
     "start": 178.52,
     "end": 189.9,
     "text": "You shall not fold your wings that you may pass through doors, nor bend your heads that they strike not against a ceiling, nor fear to breathe lest walls should crack and fall down.",
     "translation": "Các bạn đừng xếp đôi cánh mình lại chỉ để đi qua những khung cửa, đừng cúi gập đầu kẻo chạm trần nhà, và cũng đừng sợ hãi không dám thở kẻo tường vách nứt toác đổ sập xuống.",
-    "para": 10
+    "para": 10,
+    "viStart": 109.995,
+    "viEnd": 116.235
   },
   {
     "start": 190.96,
     "end": 194.64,
     "text": "You shall not dwell in tombs made by the dead for the living.",
     "translation": "Các bạn đừng sống trong những nấm mồ do người chết dựng lên cho người sống.",
-    "para": 11
+    "para": 11,
+    "viStart": 116.41,
+    "viEnd": 118.97
   },
   {
     "start": 195.62,
     "end": 203.02,
     "text": "And though of magnificence and splendour, your house shall not hold your secret nor shelter your longing.",
     "translation": "Và dẫu có nguy nga tráng lệ đến đâu, ngôi nhà của các bạn cũng chẳng thể chứa nổi bí mật hay che chở được niềm khao khát của các bạn.",
-    "para": 11
+    "para": 11,
+    "viStart": 119.145,
+    "viEnd": 124.345
   },
   {
     "start": 203.7,
     "end": 213.84,
     "text": "For that which is boundless in you abides in the mansion of the sky, whose door is the morning mist, and whose windows are the songs and the silences of night.",
     "translation": "Bởi phần vô biên trong các bạn vốn ngự trong tòa lâu đài của bầu trời, nơi cánh cửa là màn sương sớm, và khung cửa sổ là những khúc hát cùng khoảng lặng của màn đêm.",
-    "para": 11
+    "para": 11,
+    "viStart": 124.52,
+    "viEnd": 130.64
   }
 ]
