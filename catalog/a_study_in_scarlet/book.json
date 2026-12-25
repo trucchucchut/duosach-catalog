@@ -56,7 +56,9 @@
       "sentenceCount": 175,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_04_doyle_64kb.mp3",
       "durationMs": 909000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_study_in_scarlet/04_Part1_Ch4_What_John_Rance_Had_to_Tell.vi.mp3",
+      "durationMsVi": 589200
     },
     {
       "index": 5,
@@ -67,7 +69,9 @@
       "sentenceCount": 182,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_05_doyle_64kb.mp3",
       "durationMs": 836000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_study_in_scarlet/05_Part1_Ch5_Our_Advertisement_Brings_a_Visitor.vi.mp3",
+      "durationMsVi": 576648
     },
     {
       "index": 6,
