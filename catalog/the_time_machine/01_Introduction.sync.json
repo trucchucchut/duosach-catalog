@@ -4,895 +4,1151 @@
     "end": 22.1,
     "text": "Chapter I: Introduction",
     "translation": "Chương I: Giới thiệu",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 0.88
   },
   {
     "start": 22.1,
     "end": 22.2,
     "text": "Introduction",
     "translation": "Giới thiệu",
-    "para": 1
+    "para": 1,
+    "viStart": 1.02,
+    "viEnd": 1.58
   },
   {
     "start": 22.1,
     "end": 31.18,
     "text": "The Time Traveller (for so it will be convenient to speak of him) was expounding a recondite matter to us.",
     "translation": "Nhà Du Hành Thời Gian (gọi ông như vậy cho tiện) đang giảng giải cho chúng tôi một vấn đề hết sức thâm thúy.",
-    "para": 2
+    "para": 2,
+    "viStart": 1.72,
+    "viEnd": 5.52
   },
   {
     "start": 31.6,
     "end": 37.32,
     "text": "His grey eyes shone and twinkled, and his usually pale face was flushed and animated.",
     "translation": "Đôi mắt xám của ông ánh lên vẻ lấp lánh tinh anh, còn gương mặt vốn xanh xao nay ửng hồng và đầy sức sống.",
-    "para": 2
+    "para": 2,
+    "viStart": 5.66,
+    "viEnd": 9.94
   },
   {
     "start": 38.46,
     "end": 47.02,
     "text": "The fire burnt brightly, and the soft radiance of the incandescent lights in the lilies of silver caught the bubbles that flashed and passed in our glasses.",
     "translation": "Ngọn lửa trong lò sưởi cháy bùng rực rỡ, và ánh sáng dịu êm từ những ngọn đèn dây tóc trong chao hoa bách hợp bằng bạc bắt lấy từng bọt khí lấp lánh đang tan vỡ trong những ly rượu của chúng tôi.",
-    "para": 2
+    "para": 2,
+    "viStart": 10.08,
+    "viEnd": 16.96
   },
   {
     "start": 48.18,
     "end": 60.72,
     "text": "Our chairs, being his patents, embraced and caressed us rather than submitted to be sat upon, and there was that luxurious after-dinner atmosphere, when thought runs gracefully free of the trammels of precision.",
     "translation": "Những chiếc ghế bành do chính tay ông sáng chế như ôm ấp và vỗ về lấy chúng tôi hơn là chỉ để ngồi lên, và cả căn phòng tràn ngập bầu không khí khoan khoái sau bữa tối, khi tư tưởng được tự do bay bổng mà không bị trói buộc bởi những đòi hỏi khắt khe của sự chính xác.",
-    "para": 2
+    "para": 2,
+    "viStart": 17.1,
+    "viEnd": 27.04
   },
   {
     "start": 61.72,
     "end": 73.86,
     "text": "And he put it to us in this way—marking the points with a lean forefinger—as we sat and lazily admired his earnestness over this new paradox (as we thought it) and his fecundity.",
     "translation": "Ông trình bày với chúng tôi theo cách ấy—dùng ngón trỏ gầy gò nhấn mạnh từng luận điểm—trong lúc chúng tôi ngồi tựa lưng, thong thả tán thưởng vẻ nhiệt thành của ông trước điều mà chúng tôi cứ ngỡ là một nghịch lý mới mẻ, cùng sức sáng tạo dồi dào của ông.",
-    "para": 2
+    "para": 2,
+    "viStart": 27.18,
+    "viEnd": 36.32
   },
   {
     "start": 75.08,
     "end": 76.78,
     "text": "“You must follow me carefully.",
     "translation": "“Các vị phải theo dõi tôi thật kỹ đấy.",
-    "para": 3
+    "para": 3,
+    "viStart": 36.46,
+    "viEnd": 37.9
   },
   {
     "start": 77.44,
     "end": 81.28,
     "text": "I shall have to controvert one or two ideas that are almost universally accepted.",
     "translation": "Tôi sẽ phải bác bỏ một hai quan niệm vốn được gần như tất thảy mọi người thừa nhận.",
-    "para": 3
+    "para": 3,
+    "viStart": 38.04,
+    "viEnd": 41.24
   },
   {
     "start": 81.9,
     "end": 86.26,
     "text": "The geometry, for instance, they taught you at school is founded on a misconception.”",
     "translation": "Chẳng hạn, môn hình học mà họ dạy các vị ở trường được xây dựng trên một sự ngộ nhận.”",
-    "para": 3
+    "para": 3,
+    "viStart": 41.38,
+    "viEnd": 44.74
   },
   {
     "start": 87.64,
     "end": 90.98,
     "text": "“Is not that rather a large thing to expect us to begin upon?”",
     "translation": "“Chẳng phải đòi hỏi chúng tôi bắt đầu từ một điều lớn lao như thế là hơi quá sao?”",
-    "para": 4
+    "para": 4,
+    "viStart": 44.88,
+    "viEnd": 48.04
   },
   {
     "start": 91.32,
     "end": 94.66,
     "text": "said Filby, an argumentative person with red hair.",
     "translation": "Filby, một người tóc đỏ ưa tranh biện, lên tiếng.",
-    "para": 4
+    "para": 4,
+    "viStart": 48.18,
+    "viEnd": 50.18
   },
   {
     "start": 95.36,
     "end": 99.78,
     "text": "“I do not mean to ask you to accept anything without reasonable ground for it.",
     "translation": "“Tôi không có ý yêu cầu các vị chấp nhận bất cứ điều gì mà không có cơ sở hợp lý.",
-    "para": 5
+    "para": 5,
+    "viStart": 50.32,
+    "viEnd": 53.52
   },
   {
     "start": 100.1,
     "end": 102.64,
     "text": "You will soon admit as much as I need from you.",
     "translation": "Các vị sẽ sớm thừa nhận đúng chừng mực tôi cần thôi.",
-    "para": 5
+    "para": 5,
+    "viStart": 53.66,
+    "viEnd": 55.58
   },
   {
     "start": 103.2,
     "end": 109.08,
     "text": "You know of course that a mathematical line, a line of thickness nil, has no real existence.",
     "translation": "Hẳn các vị đều biết rằng một đường thẳng toán học, tức một đường có bề dày bằng không, vốn không tồn tại trong thực tế.",
-    "para": 5
+    "para": 5,
+    "viStart": 55.72,
+    "viEnd": 59.96
   },
   {
     "start": 109.08,
     "end": 111.28,
     "text": "They taught you that?",
     "translation": "Họ có dạy các vị điều đó không?",
-    "para": 5
+    "para": 5,
+    "viStart": 60.1,
+    "viEnd": 61.38
   },
   {
     "start": 111.6,
     "end": 113.34,
     "text": "Neither has a mathematical plane.",
     "translation": "Một mặt phẳng toán học cũng vậy.",
-    "para": 5
+    "para": 5,
+    "viStart": 61.52,
+    "viEnd": 62.8
   },
   {
     "start": 113.94,
     "end": 115.96,
     "text": "These things are mere abstractions.”",
     "translation": "Những thứ ấy chỉ thuần túy là khái niệm trừu tượng.”",
-    "para": 5
+    "para": 5,
+    "viStart": 62.94,
+    "viEnd": 64.74
   },
   {
     "start": 116.74,
     "end": 118.46,
     "text": "“That is all right,” said the Psychologist.",
     "translation": "“Điều đó thì đúng,” Nhà Tâm lý học nói.",
-    "para": 6
+    "para": 6,
+    "viStart": 64.88,
+    "viEnd": 66.6
   },
   {
     "start": 119.78,
     "end": 125.3,
     "text": "“Nor, having only length, breadth, and thickness, can a cube have a real existence.”",
     "translation": "“Cũng thế, một khối lập phương chỉ có chiều dài, chiều rộng và bề dày thì không thể tồn tại thực sự.”",
-    "para": 7
+    "para": 7,
+    "viStart": 66.74,
+    "viEnd": 70.74
   },
   {
     "start": 126.2,
     "end": 128.24,
     "text": "“There I object,” said Filby.",
     "translation": "“Điểm này thì tôi phản đối,” Filby nói.",
-    "para": 8
+    "para": 8,
+    "viStart": 70.88,
+    "viEnd": 72.6
   },
   {
     "start": 129.0,
     "end": 130.3,
     "text": "“Of course a solid body may exist.",
     "translation": "“Dĩ nhiên một vật thể rắn có thể tồn tại chứ.",
-    "para": 8
+    "para": 8,
+    "viStart": 72.74,
+    "viEnd": 74.38
   },
   {
     "start": 130.98,
     "end": 131.94,
     "text": "All real things—”",
     "translation": "Mọi vật có thực đều—”",
-    "para": 8
+    "para": 8,
+    "viStart": 74.52,
+    "viEnd": 75.48
   },
   {
     "start": 131.94,
     "end": 133.7,
     "text": "“So most people think.",
     "translation": "“Đa số mọi người đều nghĩ vậy.",
-    "para": 9
+    "para": 9,
+    "viStart": 75.62,
+    "viEnd": 76.78
   },
   {
     "start": 133.7,
     "end": 135.38,
     "text": "But wait a moment.",
     "translation": "Nhưng hãy khoan đã.",
-    "para": 9
+    "para": 9,
+    "viStart": 76.92,
+    "viEnd": 77.76
   },
   {
     "start": 135.92,
     "end": 138.54,
     "text": "Can an instantaneous cube exist?”",
     "translation": "Một khối lập phương chỉ tồn tại trong tích tắc liệu có thể tồn tại hay không?”",
-    "para": 9
+    "para": 9,
+    "viStart": 77.9,
+    "viEnd": 80.5
   },
   {
     "start": 139.56,
     "end": 141.64,
     "text": "“Don’t follow you,” said Filby.",
     "translation": "“Tôi không theo kịp ông,” Filby đáp.",
-    "para": 10
+    "para": 10,
+    "viStart": 80.64,
+    "viEnd": 82.08
   },
   {
     "start": 142.4,
     "end": 146.82,
     "text": "“Can a cube that does not last for any time at all, have a real existence?”",
     "translation": "“Một khối lập phương không kéo dài qua bất kỳ khoảng thời gian nào cả liệu có tồn tại thực sự được không?”",
-    "para": 11
+    "para": 11,
+    "viStart": 82.22,
+    "viEnd": 85.78
   },
   {
     "start": 148.22,
     "end": 149.56,
     "text": "Filby became pensive.",
     "translation": "Filby đâm ra trầm ngâm.",
-    "para": 12
+    "para": 12,
+    "viStart": 85.92,
+    "viEnd": 87.08
   },
   {
     "start": 150.5,
     "end": 160.58,
     "text": "“Clearly,” the Time Traveller proceeded, “any real body must have extension in four directions: it must have Length, Breadth, Thickness, and—Duration.",
     "translation": "“Rõ ràng,” Nhà Du Hành Thời Gian tiếp lời, “bất kỳ vật thể có thực nào cũng phải trải rộng theo bốn phương: nó phải có Chiều Dài, Chiều Rộng, Bề Dày và—Khoảng Thời Gian tồn tại.",
-    "para": 12
+    "para": 12,
+    "viStart": 87.22,
+    "viEnd": 93.78
   },
   {
     "start": 160.58,
     "end": 167.66,
     "text": "But through a natural infirmity of the flesh, which I will explain to you in a moment, we incline to overlook this fact.",
     "translation": "Thế nhưng vì một hạn chế tự nhiên của thân xác phàm trần, điều mà lát nữa tôi sẽ giải thích, chúng ta thường có khuynh hướng bỏ qua sự thật ấy.",
-    "para": 12
+    "para": 12,
+    "viStart": 93.92,
+    "viEnd": 99.48
   },
   {
     "start": 168.52,
     "end": 175.54,
     "text": "There are really four dimensions, three which we call the three planes of Space, and a fourth, Time.",
     "translation": "Thực chất có tới bốn chiều: ba chiều mà ta gọi là ba mặt phẳng của Không gian, và chiều thứ tư là Thời gian.",
-    "para": 12
+    "para": 12,
+    "viStart": 99.62,
+    "viEnd": 103.94
   },
   {
     "start": 176.52,
     "end": 190.44,
     "text": "There is, however, a tendency to draw an unreal distinction between the former three dimensions and the latter, because it happens that our consciousness moves intermittently in one direction along the latter from the beginning to the end of our lives.”",
     "translation": "Tuy nhiên, người ta lại có thói quen vạch ra một ranh giới giả tạo giữa ba chiều đầu với chiều sau cùng, bởi lẽ ý thức của chúng ta ngẫu nhiên chỉ di chuyển từng chặng theo một hướng duy nhất dọc theo chiều sau cùng ấy, từ lúc chào đời cho đến tận cuối đời.”",
-    "para": 12
+    "para": 12,
+    "viStart": 104.08,
+    "viEnd": 113.62
   },
   {
     "start": 191.48,
     "end": 197.84,
     "text": "“That,” said a very young man, making spasmodic efforts to relight his cigar over the lamp; “that . . .",
     "translation": "“Điều đó,” một chàng trai trẻ lên tiếng, vừa loay hoay châm lại điếu xì gà trên ngọn đèn; “điều đó...",
-    "para": 13
+    "para": 13,
+    "viStart": 113.76,
+    "viEnd": 117.6
   },
   {
     "start": 198.24,
     "end": 199.34,
     "text": "very clear indeed.”",
     "translation": "thật quá đỗi rõ ràng.”",
-    "para": 13
+    "para": 13,
+    "viStart": 117.74,
+    "viEnd": 118.66
   },
   {
     "start": 200.44,
     "end": 208.4,
     "text": "“Now, it is very remarkable that this is so extensively overlooked,” continued the Time Traveller, with a slight accession of cheerfulness.",
     "translation": "“Quả thật rất đáng ngạc nhiên khi một điều như vậy lại bị bỏ qua một cách rộng rãi đến thế,” Nhà Du Hành Thời Gian nói tiếp, vẻ mặt ánh lên chút phấn chấn.",
-    "para": 14
+    "para": 14,
+    "viStart": 118.8,
+    "viEnd": 124.68
   },
   {
     "start": 209.16,
     "end": 217.08,
     "text": "“Really this is what is meant by the Fourth Dimension, though some people who talk about the Fourth Dimension do not know they mean it.",
     "translation": "“Thực ra đây chính là ý nghĩa của Chiều thứ Tư, dẫu một số người nói về Chiều thứ Tư lại chẳng hề biết mình đang nói tới điều đó.",
-    "para": 14
+    "para": 14,
+    "viStart": 124.82,
+    "viEnd": 129.46
   },
   {
     "start": 217.84,
     "end": 220.32,
     "text": "It is only another way of looking at Time.",
     "translation": "Nó chẳng qua chỉ là một cách nhìn khác về Thời gian mà thôi.",
-    "para": 14
+    "para": 14,
+    "viStart": 129.6,
+    "viEnd": 131.64
   },
   {
     "start": 220.88,
     "end": 227.86,
     "text": "There is no difference between Time and any of the three dimensions of Space except that our consciousness moves along it.",
     "translation": "Không có sự khác biệt nào giữa Thời gian và bất kỳ chiều nào trong ba chiều của Không gian, ngoại trừ việc ý thức của chúng ta dịch chuyển dọc theo nó.",
-    "para": 14
+    "para": 14,
+    "viStart": 131.78,
+    "viEnd": 136.94
   },
   {
     "start": 228.48,
     "end": 232.32,
     "text": "But some foolish people have got hold of the wrong side of that idea.",
     "translation": "Nhưng một vài kẻ khờ khạo đã hiểu sai lệch ý tưởng ấy.",
-    "para": 14
+    "para": 14,
+    "viStart": 137.08,
+    "viEnd": 139.12
   },
   {
     "start": 233.1,
     "end": 236.26,
     "text": "You have all heard what they have to say about this Fourth Dimension?”",
     "translation": "Chắc các vị đều đã nghe họ bàn tán gì về Chiều thứ Tư này rồi chứ?”",
-    "para": 14
+    "para": 14,
+    "viStart": 139.26,
+    "viEnd": 141.7
   },
   {
     "start": 237.18,
     "end": 239.58,
     "text": "“I have not,” said the Provincial Mayor.",
     "translation": "“Tôi thì chưa,” Thị trưởng tỉnh đáp.",
-    "para": 15
+    "para": 15,
+    "viStart": 141.84,
+    "viEnd": 143.12
   },
   {
     "start": 240.6,
     "end": 241.6,
     "text": "“It is simply this.",
     "translation": "“Đơn giản là thế này.",
-    "para": 16
+    "para": 16,
+    "viStart": 143.26,
+    "viEnd": 144.26
   },
   {
     "start": 242.06,
     "end": 256.22,
     "text": "That Space, as our mathematicians have it, is spoken of as having three dimensions, which one may call Length, Breadth, and Thickness, and is always definable by reference to three planes, each at right angles to the others.",
     "translation": "Không gian, theo cách nói của các nhà toán học chúng ta, được coi là có ba chiều, có thể gọi là Chiều Dài, Chiều Rộng và Bề Dày, và luôn xác định được bằng cách quy chiếu tới ba mặt phẳng đôi một vuông góc với nhau.",
-    "para": 16
+    "para": 16,
+    "viStart": 144.4,
+    "viEnd": 152.2
   },
   {
     "start": 257.06,
     "end": 269.42,
     "text": "But some philosophical people have been asking why three dimensions particularly—why not another direction at right angles to the other three?—and have even tried to construct a Four-Dimensional geometry.",
     "translation": "Nhưng một số người có đầu óc triết học lại tự hỏi tại sao nhất thiết phải là ba chiều—tại sao không có thêm một phương nữa vuông góc với cả ba phương kia?—và thậm chí họ còn thử xây dựng một môn hình học Bốn Chiều.",
-    "para": 16
+    "para": 16,
+    "viStart": 152.34,
+    "viEnd": 160.14
   },
   {
     "start": 270.34,
     "end": 276.38,
     "text": "Professor Simon Newcomb was expounding this to the New York Mathematical Society only a month or so ago.",
     "translation": "Giáo sư Simon Newcomb mới cách đây chừng một tháng đã thuyết trình về vấn đề này trước Hội Toán học New York.",
-    "para": 16
+    "para": 16,
+    "viStart": 160.28,
+    "viEnd": 164.52
   },
   {
     "start": 277.4,
     "end": 293.22,
     "text": "You know how on a flat surface, which has only two dimensions, we can represent a figure of a three-dimensional solid, and similarly they think that by models of three dimensions they could represent one of four—if they could master the perspective of the thing.",
     "translation": "Các vị biết đấy, trên một mặt phẳng chỉ có hai chiều, ta có thể biểu diễn hình ảnh của một khối rắn ba chiều; tương tự, họ cho rằng bằng các mô hình ba chiều, người ta có thể biểu diễn một vật thể bốn chiều—nếu nắm vững được phép phối cảnh của nó.",
-    "para": 16
+    "para": 16,
+    "viStart": 164.66,
+    "viEnd": 174.2
   },
   {
     "start": 293.66,
     "end": 294.04,
     "text": "See?”",
     "translation": "Các vị hiểu chứ?”",
-    "para": 16
+    "para": 16,
+    "viStart": 174.34,
+    "viEnd": 175.06
   },
   {
     "start": 294.84,
     "end": 305.46,
     "text": "“I think so,” murmured the Provincial Mayor; and, knitting his brows, he lapsed into an introspective state, his lips moving as one who repeats mystic words.",
     "translation": "“Tôi nghĩ là hiểu,” Thị trưởng tỉnh lẩm bẩm; rồi nhíu mày lại, ông rơi vào trạng thái trầm tư, đôi môi mấp máy như kẻ đang niệm những lời thần chú huyền bí.",
-    "para": 17
+    "para": 17,
+    "viStart": 175.2,
+    "viEnd": 181.2
   },
   {
     "start": 306.22,
     "end": 312.14,
     "text": "“Yes, I think I see it now,” he said after some time, brightening in a quite transitory manner.",
     "translation": "“Phải, tôi nghĩ giờ mình đã hiểu ra rồi,” hồi lâu sau ông nói, gương mặt sáng bừng lên trong thoáng chốc.",
-    "para": 17
+    "para": 17,
+    "viStart": 181.34,
+    "viEnd": 185.14
   },
   {
     "start": 313.16,
     "end": 318.58,
     "text": "“Well, I do not mind telling you I have been at work upon this geometry of Four Dimensions for some time.",
     "translation": "“Chà, tôi cũng chẳng ngại nói với các vị rằng bấy lâu nay tôi vẫn đang nghiên cứu môn hình học Bốn Chiều này.",
-    "para": 18
+    "para": 18,
+    "viStart": 185.28,
+    "viEnd": 189.2
   },
   {
     "start": 319.32,
     "end": 321.04,
     "text": "Some of my results are curious.",
     "translation": "Một vài kết quả tôi thu được khá kỳ thú.",
-    "para": 18
+    "para": 18,
+    "viStart": 189.34,
+    "viEnd": 190.98
   },
   {
     "start": 321.04,
     "end": 332.04,
     "text": "For instance, here is a portrait of a man at eight years old, another at fifteen, another at seventeen, another at twenty-three, and so on.",
     "translation": "Chẳng hạn, đây là bức chân dung của một người đàn ông năm tám tuổi, một bức khác năm mười lăm tuổi, bức nữa năm mười bảy tuổi, rồi năm hai mươi ba tuổi, cứ thế tiếp diễn.",
-    "para": 18
+    "para": 18,
+    "viStart": 191.12,
+    "viEnd": 197.32
   },
   {
     "start": 332.52,
     "end": 341.88,
     "text": "All these are evidently sections, as it were, Three-Dimensional representations of his Four-Dimensioned being, which is a fixed and unalterable thing.”",
     "translation": "Tất cả những bức ảnh này hiển nhiên chỉ là những mặt cắt, có thể nói là các biểu diễn Ba Chiều của bản thể Bốn Chiều nơi ông ta, một thực thể cố định và bất biến.”",
-    "para": 18
+    "para": 18,
+    "viStart": 197.46,
+    "viEnd": 203.34
   },
   {
     "start": 342.78,
     "end": 352.42,
     "text": "“Scientific people,” proceeded the Time Traveller, after the pause required for the proper assimilation of this, “know very well that Time is only a kind of Space.",
     "translation": "“Giới khoa học,” Nhà Du Hành Thời Gian tiếp tục sau một thoáng dừng để mọi người kịp thấm thía, “biết rất rõ rằng Thời gian chẳng qua chỉ là một dạng Không gian.",
-    "para": 19
+    "para": 19,
+    "viStart": 203.48,
+    "viEnd": 209.32
   },
   {
     "start": 353.28,
     "end": 356.72,
     "text": "Here is a popular scientific diagram, a weather record.",
     "translation": "Đây là một biểu đồ khoa học phổ thông, một bản ghi thời tiết.",
-    "para": 19
+    "para": 19,
+    "viStart": 209.46,
+    "viEnd": 211.7
   },
   {
     "start": 357.4,
     "end": 361.4,
     "text": "This line I trace with my finger shows the movement of the barometer.",
     "translation": "Đường nét tôi đang lần theo bằng ngón tay này cho thấy sự lên xuống của khí áp kế.",
-    "para": 19
+    "para": 19,
+    "viStart": 211.84,
+    "viEnd": 214.84
   },
   {
     "start": 362.16,
     "end": 369.64,
     "text": "Yesterday it was so high, yesterday night it fell, then this morning it rose again, and so gently upward to here.",
     "translation": "Hôm qua nó cao chừng này, tối qua nó hạ xuống, rồi sáng nay lại dâng lên, và cứ thế thoai thoải vươn tới đây.",
-    "para": 19
+    "para": 19,
+    "viStart": 214.98,
+    "viEnd": 219.14
   },
   {
     "start": 370.48,
     "end": 374.38,
     "text": "Surely the mercury did not trace this line in any of the dimensions of Space generally recognised?",
     "translation": "Chắc chắn cột thủy ngân không hề vẽ ra đường này trong bất kỳ chiều Không gian thông thường nào mà ta vẫn công nhận, đúng không?",
-    "para": 19
+    "para": 19,
+    "viStart": 219.28,
+    "viEnd": 223.84
   },
   {
     "start": 376.02,
     "end": 383.48,
     "text": "But certainly it traced such a line, and that line, therefore, we must conclude, was along the Time-Dimension.”",
     "translation": "Thế nhưng chắc chắn nó đã vẽ nên một đường như thế, và bởi vậy ta buộc phải kết luận rằng đường ấy nằm dọc theo Chiều Thời Gian.”",
-    "para": 19
+    "para": 19,
+    "viStart": 223.98,
+    "viEnd": 228.78
   },
   {
     "start": 384.7,
     "end": 397.4,
     "text": "“But,” said the Medical Man, staring hard at a coal in the fire, “if Time is really only a fourth dimension of Space, why is it, and why has it always been, regarded as something different?",
     "translation": "“Nhưng,” Bác sĩ lên tiếng, mắt nhìn chằm chằm vào một hòn than trong lò sưởi, “nếu Thời gian thực sự chỉ là chiều thứ tư của Không gian, thì tại sao nó lại—và từ xưa tới nay vẫn luôn—được xem là một thứ khác biệt?",
-    "para": 20
+    "para": 20,
+    "viStart": 228.92,
+    "viEnd": 236.88
   },
   {
     "start": 397.78,
     "end": 402.26,
     "text": "And why cannot we move about in Time as we move about in the other dimensions of Space?”",
     "translation": "Và tại sao chúng ta không thể đi lại trong Thời gian như cách ta đi lại trong các chiều khác của Không gian?”",
-    "para": 20
+    "para": 20,
+    "viStart": 237.02,
+    "viEnd": 240.86
   },
   {
     "start": 403.0,
     "end": 404.76,
     "text": "The Time Traveller smiled.",
     "translation": "Nhà Du Hành Thời Gian mỉm cười.",
-    "para": 21
+    "para": 21,
+    "viStart": 241.0,
+    "viEnd": 242.16
   },
   {
     "start": 405.68,
     "end": 408.58,
     "text": "“Are you so sure we can move freely in Space?",
     "translation": "“Ông có chắc chắn là chúng ta có thể di chuyển tự do trong Không gian không?",
-    "para": 21
+    "para": 21,
+    "viStart": 242.3,
+    "viEnd": 244.9
   },
   {
     "start": 409.66,
     "end": 415.48,
     "text": "Right and left we can go, backward and forward freely enough, and men always have done so.",
     "translation": "Sang phải sang trái, tiến tới lùi lại thì ta đi khá tự do, và con người xưa nay vẫn luôn làm vậy.",
-    "para": 21
+    "para": 21,
+    "viStart": 245.04,
+    "viEnd": 249.2
   },
   {
     "start": 416.14,
     "end": 418.38,
     "text": "I admit we move freely in two dimensions.",
     "translation": "Tôi thừa nhận ta di chuyển tự do trong hai chiều.",
-    "para": 21
+    "para": 21,
+    "viStart": 249.34,
+    "viEnd": 251.14
   },
   {
     "start": 419.1,
     "end": 420.96,
     "text": "But how about up and down?",
     "translation": "Nhưng còn lên và xuống thì sao?",
-    "para": 21
+    "para": 21,
+    "viStart": 251.28,
+    "viEnd": 252.48
   },
   {
     "start": 421.3,
     "end": 423.04,
     "text": "Gravitation limits us there.”",
     "translation": "Trọng lực giam hãm chúng ta ở phương ấy.”",
-    "para": 21
+    "para": 21,
+    "viStart": 252.62,
+    "viEnd": 254.1
   },
   {
     "start": 423.72,
     "end": 425.9,
     "text": "“Not exactly,” said the Medical Man.",
     "translation": "“Không hẳn thế,” Bác sĩ đáp.",
-    "para": 22
+    "para": 22,
+    "viStart": 254.24,
+    "viEnd": 255.36
   },
   {
     "start": 426.0,
     "end": 426.86,
     "text": "“There are balloons.”",
     "translation": "“Có khinh khí cầu đấy thôi.”",
-    "para": 22
+    "para": 22,
+    "viStart": 255.5,
+    "viEnd": 256.62
   },
   {
     "start": 427.66,
     "end": 435.92,
     "text": "“But before the balloons, save for spasmodic jumping and the inequalities of the surface, man had no freedom of vertical movement.”",
     "translation": "“Nhưng trước khi có khinh khí cầu, ngoại trừ những cú nhảy chốc lát và địa hình lồi lõm trên mặt đất, con người đâu có quyền tự do di chuyển theo chiều thẳng đứng.”",
-    "para": 23
+    "para": 23,
+    "viStart": 256.76,
+    "viEnd": 262.32
   },
   {
     "start": 436.9,
     "end": 440.48,
     "text": "“Still they could move a little up and down,” said the Medical Man.",
     "translation": "“Dẫu sao họ vẫn có thể nhích lên xuống đôi chút,” Bác sĩ nói.",
-    "para": 24
+    "para": 24,
+    "viStart": 262.46,
+    "viEnd": 264.94
   },
   {
     "start": 441.12,
     "end": 444.12,
     "text": "“Easier, far easier down than up.”",
     "translation": "“Xuống thì dễ, dễ hơn nhiều so với lên.”",
-    "para": 25
+    "para": 25,
+    "viStart": 265.08,
+    "viEnd": 266.72
   },
   {
     "start": 444.66,
     "end": 448.9,
     "text": "“And you cannot move at all in Time, you cannot get away from the present moment.”",
     "translation": "“Còn trong Thời gian thì ông chẳng thể nhúc nhích chút nào, ông không thể thoát khỏi khoảnh khắc hiện tại.”",
-    "para": 26
+    "para": 26,
+    "viStart": 266.86,
+    "viEnd": 270.62
   },
   {
     "start": 450.1,
     "end": 453.72,
     "text": "“My dear sir, that is just where you are wrong.",
     "translation": "“Thưa ông bạn quý mến, đó chính là chỗ ông nhầm lẫn.",
-    "para": 27
+    "para": 27,
+    "viStart": 270.76,
+    "viEnd": 272.88
   },
   {
     "start": 453.72,
     "end": 457.28,
     "text": "That is just where the whole world has gone wrong.",
     "translation": "Đó chính là chỗ cả thế gian này đều nhầm lẫn.",
-    "para": 27
+    "para": 27,
+    "viStart": 273.02,
+    "viEnd": 274.86
   },
   {
     "start": 457.86,
     "end": 460.2,
     "text": "We are always getting away from the present moment.",
     "translation": "Chúng ta lúc nào cũng đang rời khỏi khoảnh khắc hiện tại.",
-    "para": 27
+    "para": 27,
+    "viStart": 275.0,
+    "viEnd": 276.96
   },
   {
     "start": 460.74,
     "end": 470.52,
     "text": "Our mental existences, which are immaterial and have no dimensions, are passing along the Time-Dimension with a uniform velocity from the cradle to the grave.",
     "translation": "Đời sống tinh thần của ta, vốn phi vật chất và không có kích thước, đang trôi dọc theo Chiều Thời Gian với một vận tốc đều đặn từ lúc lọt lòng cho đến khi xuống mồ.",
-    "para": 27
+    "para": 27,
+    "viStart": 277.1,
+    "viEnd": 283.06
   },
   {
     "start": 471.04,
     "end": 475.72,
     "text": "Just as we should travel down if we began our existence fifty miles above the earth’s surface.”",
     "translation": "Cũng hệt như ta sẽ rơi xuống vậy nếu bắt đầu sự tồn tại của mình ở độ cao năm mươi dặm phía trên mặt đất.”",
-    "para": 27
+    "para": 27,
+    "viStart": 283.2,
+    "viEnd": 287.48
   },
   {
     "start": 476.74,
     "end": 480.32,
     "text": "“But the great difficulty is this,” interrupted the Psychologist.",
     "translation": "“Nhưng khó khăn lớn nhất là ở chỗ này,” Nhà Tâm lý học ngắt lời.",
-    "para": 28
+    "para": 28,
+    "viStart": 287.62,
+    "viEnd": 290.26
   },
   {
     "start": 480.32,
     "end": 486.16,
     "text": "“You can move about in all directions of Space, but you cannot move about in Time.”",
     "translation": "“Ông có thể di chuyển qua lại theo mọi hướng của Không gian, nhưng ông không thể di chuyển qua lại trong Thời gian.”",
-    "para": 28
+    "para": 28,
+    "viStart": 290.4,
+    "viEnd": 294.28
   },
   {
     "start": 487.24,
     "end": 489.82,
     "text": "“That is the germ of my great discovery.",
     "translation": "“Đó chính là mầm mống cho phát kiến vĩ đại của tôi.",
-    "para": 29
+    "para": 29,
+    "viStart": 294.42,
+    "viEnd": 296.26
   },
   {
     "start": 490.6,
     "end": 493.58,
     "text": "But you are wrong to say that we cannot move about in Time.",
     "translation": "Nhưng ông đã lầm khi bảo rằng ta không thể di chuyển qua lại trong Thời gian.",
-    "para": 29
+    "para": 29,
+    "viStart": 296.4,
+    "viEnd": 299.16
   },
   {
     "start": 494.3,
     "end": 502.98,
     "text": "For instance, if I am recalling an incident very vividly I go back to the instant of its occurrence: I become absent-minded, as you say.",
     "translation": "Chẳng hạn, nếu tôi hồi tưởng một biến cố nào đó thật sống động, tôi quay trở về đúng khoảnh khắc nó xảy ra: tôi trở nên đãng trí, như cách các vị vẫn nói.",
-    "para": 29
+    "para": 29,
+    "viStart": 299.3,
+    "viEnd": 305.18
   },
   {
     "start": 503.56,
     "end": 504.8,
     "text": "I jump back for a moment.",
     "translation": "Tôi nhảy ngược về quá khứ trong thoáng chốc.",
-    "para": 29
+    "para": 29,
+    "viStart": 305.32,
+    "viEnd": 306.84
   },
   {
     "start": 505.46,
     "end": 513.22,
     "text": "Of course we have no means of staying back for any length of Time, any more than a savage or an animal has of staying six feet above the ground.",
     "translation": "Dĩ nhiên ta không có phương tiện nào để lưu lại quá khứ lâu dài, cũng giống như một người hoang dã hay một con thú không có cách nào lơ lửng trên mặt đất sáu bộ vậy.",
-    "para": 29
+    "para": 29,
+    "viStart": 306.98,
+    "viEnd": 312.9
   },
   {
     "start": 514.04,
     "end": 517.76,
     "text": "But a civilised man is better off than the savage in this respect.",
     "translation": "Nhưng con người văn minh hơn hẳn kẻ hoang dã ở phương diện này.",
-    "para": 29
+    "para": 29,
+    "viStart": 313.04,
+    "viEnd": 315.2
   },
   {
     "start": 518.38,
     "end": 531.92,
     "text": "He can go up against gravitation in a balloon, and why should he not hope that ultimately he may be able to stop or accelerate his drift along the Time-Dimension, or even turn about and travel the other way?”",
     "translation": "Anh ta có thể bay lên chống lại trọng lực bằng khinh khí cầu, vậy thì tại sao anh ta lại không thể hy vọng rằng rốt cuộc mình sẽ dừng lại hoặc tăng tốc độ trôi dọc theo Chiều Thời Gian, hay thậm chí quay đầu lại và du hành theo chiều ngược lại?”",
-    "para": 29
+    "para": 29,
+    "viStart": 315.34,
+    "viEnd": 324.52
   },
   {
     "start": 532.74,
     "end": 535.64,
     "text": "“Oh, this,” began Filby, “is all—”",
     "translation": "“Ôi, chuyện này,” Filby mở lời, “đúng là—”",
-    "para": 30
+    "para": 30,
+    "viStart": 324.66,
+    "viEnd": 326.54
   },
   {
     "start": 535.7,
     "end": 536.54,
     "text": "“Why not?”",
     "translation": "“Tại sao lại không?”",
-    "para": 31
+    "para": 31,
+    "viStart": 326.68,
+    "viEnd": 327.44
   },
   {
     "start": 536.9,
     "end": 537.8,
     "text": "said the Time Traveller.",
     "translation": "Nhà Du Hành Thời Gian hỏi lại.",
-    "para": 31
+    "para": 31,
+    "viStart": 327.58,
+    "viEnd": 328.74
   },
   {
     "start": 538.46,
     "end": 540.24,
     "text": "“It’s against reason,” said Filby.",
     "translation": "“Nó trái với lẽ thường,” Filby nói.",
-    "para": 32
+    "para": 32,
+    "viStart": 328.88,
+    "viEnd": 330.32
   },
   {
     "start": 541.18,
     "end": 542.4,
     "text": "“What reason?”",
     "translation": "“Lẽ thường nào?”",
-    "para": 33
+    "para": 33,
+    "viStart": 330.46,
+    "viEnd": 331.14
   },
   {
     "start": 542.4,
     "end": 543.26,
     "text": "said the Time Traveller.",
     "translation": "Nhà Du Hành Thời Gian đáp.",
-    "para": 33
+    "para": 33,
+    "viStart": 331.28,
+    "viEnd": 332.28
   },
   {
     "start": 544.04,
     "end": 548.82,
     "text": "“You can show black is white by argument,” said Filby, “but you will never convince me.”",
     "translation": "“Ông có thể dùng lý lẽ để chứng minh đen là trắng,” Filby bảo, “nhưng ông sẽ chẳng bao giờ thuyết phục được tôi đâu.”",
-    "para": 34
+    "para": 34,
+    "viStart": 332.42,
+    "viEnd": 336.62
   },
   {
     "start": 549.58,
     "end": 551.66,
     "text": "“Possibly not,” said the Time Traveller.",
     "translation": "“Có lẽ vậy,” Nhà Du Hành Thời Gian đáp.",
-    "para": 35
+    "para": 35,
+    "viStart": 336.76,
+    "viEnd": 338.28
   },
   {
     "start": 552.24,
     "end": 557.56,
     "text": "“But now you begin to see the object of my investigations into the geometry of Four Dimensions.",
     "translation": "“Nhưng giờ đây các vị đã bắt đầu thấy được mục đích những nghiên cứu của tôi về môn hình học Bốn Chiều.",
-    "para": 35
+    "para": 35,
+    "viStart": 338.42,
+    "viEnd": 341.94
   },
   {
     "start": 558.38,
     "end": 561.2,
     "text": "Long ago I had a vague inkling of a machine—”",
     "translation": "Từ lâu tôi đã có một ý niệm mơ hồ về một cỗ máy—”",
-    "para": 35
+    "para": 35,
+    "viStart": 342.08,
+    "viEnd": 344.32
   },
   {
     "start": 562.22,
     "end": 563.76,
     "text": "“To travel through Time!”",
     "translation": "“Để du hành xuyên Thời gian!”",
-    "para": 36
+    "para": 36,
+    "viStart": 344.46,
+    "viEnd": 345.54
   },
   {
     "start": 564.3,
     "end": 565.94,
     "text": "exclaimed the Very Young Man.",
     "translation": "Chàng trai trẻ thốt lên.",
-    "para": 36
+    "para": 36,
+    "viStart": 345.68,
+    "viEnd": 346.6
   },
   {
     "start": 566.72,
     "end": 572.52,
     "text": "“That shall travel indifferently in any direction of Space and Time, as the driver determines.”",
     "translation": "“Một cỗ máy có thể di chuyển tùy ý theo bất kỳ hướng nào của Không gian và Thời gian, tùy theo ý muốn của người điều khiển.”",
-    "para": 37
+    "para": 37,
+    "viStart": 346.74,
+    "viEnd": 351.1
   },
   {
     "start": 574.44,
     "end": 575.62,
     "text": "Filby contented himself with laughter.",
     "translation": "Filby chỉ cười trừ cho qua chuyện.",
-    "para": 38
+    "para": 38,
+    "viStart": 351.24,
+    "viEnd": 352.56
   },
   {
     "start": 576.38,
     "end": 579.76,
     "text": "“But I have experimental verification,” said the Time Traveller.",
     "translation": "“Nhưng tôi có bằng chứng thực nghiệm,” Nhà Du Hành Thời Gian nói.",
-    "para": 39
+    "para": 39,
+    "viStart": 352.7,
+    "viEnd": 354.94
   },
   {
     "start": 580.7,
     "end": 585.52,
     "text": "“It would be remarkably convenient for the historian,” the Psychologist suggested.",
     "translation": "“Điều đó sẽ vô cùng tiện lợi cho các nhà sử học,” Nhà Tâm lý học gợi ý.",
-    "para": 40
+    "para": 40,
+    "viStart": 355.08,
+    "viEnd": 357.92
   },
   {
     "start": 586.0,
     "end": 590.44,
     "text": "“One might travel back and verify the accepted account of the Battle of Hastings, for instance!”",
     "translation": "“Chẳng hạn, người ta có thể quay ngược về quá khứ để kiểm chứng lại bản tường thuật chính thống về Trận chiến Hastings!”",
-    "para": 40
+    "para": 40,
+    "viStart": 358.06,
+    "viEnd": 362.14
   },
   {
     "start": 591.44,
     "end": 593.24,
     "text": "“Don’t you think you would attract attention?”",
     "translation": "“Ông không nghĩ mình sẽ gây sự chú ý sao?”",
-    "para": 41
+    "para": 41,
+    "viStart": 362.28,
+    "viEnd": 363.8
   },
   {
     "start": 593.6,
     "end": 594.62,
     "text": "said the Medical Man.",
     "translation": "Bác sĩ nói.",
-    "para": 41
+    "para": 41,
+    "viStart": 363.94,
+    "viEnd": 364.66
   },
   {
     "start": 595.22,
     "end": 597.64,
     "text": "“Our ancestors had no great tolerance for anachronisms.”",
     "translation": "“Tổ tiên chúng ta chẳng mấy khoan dung với những thứ lạc điệu với thời đại đâu.”",
-    "para": 41
+    "para": 41,
+    "viStart": 364.8,
+    "viEnd": 367.6
   },
   {
     "start": 599.14,
     "end": 604.24,
     "text": "“One might get one’s Greek from the very lips of Homer and Plato,” the Very Young Man thought.",
     "translation": "“Người ta có thể học tiếng Hy Lạp trực tiếp từ chính đôi môi của Homer và Plato,” Chàng trai trẻ suy tư.",
-    "para": 42
+    "para": 42,
+    "viStart": 367.74,
+    "viEnd": 372.18
   },
   {
     "start": 604.98,
     "end": 607.98,
     "text": "“In which case they would certainly plough you for the Little-go.",
     "translation": "“Trong trường hợp ấy chắc chắn họ sẽ đánh trượt ông trong kỳ thi nhập học đại học mất.",
-    "para": 43
+    "para": 43,
+    "viStart": 372.32,
+    "viEnd": 375.24
   },
   {
     "start": 608.4,
     "end": 610.82,
     "text": "The German scholars have improved Greek so much.”",
     "translation": "Các học giả người Đức đã cải biên tiếng Hy Lạp đi nhiều quá rồi.”",
-    "para": 43
+    "para": 43,
+    "viStart": 375.38,
+    "viEnd": 377.74
   },
   {
     "start": 611.88,
     "end": 614.72,
     "text": "“Then there is the future,” said the Very Young Man.",
     "translation": "“Rồi còn tương lai nữa chứ,” Chàng trai trẻ nói.",
-    "para": 44
+    "para": 44,
+    "viStart": 377.88,
+    "viEnd": 379.72
   },
   {
     "start": 615.22,
     "end": 615.94,
     "text": "“Just think!",
     "translation": "“Thử nghĩ mà xem!",
-    "para": 44
+    "para": 44,
+    "viStart": 379.86,
+    "viEnd": 380.66
   },
   {
     "start": 616.34,
     "end": 621.06,
     "text": "One might invest all one’s money, leave it to accumulate at interest, and hurry on ahead!”",
     "translation": "Người ta có thể đem toàn bộ tiền bạc đi đầu tư, để nó sinh sôi nảy nở lãi mẹ đẻ lãi con, rồi vút thẳng về phía trước!”",
-    "para": 44
+    "para": 44,
+    "viStart": 380.8,
+    "viEnd": 385.56
   },
   {
     "start": 622.06,
     "end": 626.98,
     "text": "“To discover a society,” said I, “erected on a strictly communistic basis.”",
     "translation": "“Để rồi khám phá ra một xã hội,” tôi chen vào, “được xây dựng trên nền tảng công hữu tuyệt đối.”",
-    "para": 45
+    "para": 45,
+    "viStart": 385.7,
+    "viEnd": 389.34
   },
   {
     "start": 626.98,
     "end": 630.06,
     "text": "“Of all the wild extravagant theories!”",
     "translation": "“Trong tất cả những thuyết hoang đường ngông cuồng nhất!”",
-    "para": 46
+    "para": 46,
+    "viStart": 389.48,
+    "viEnd": 391.16
   },
   {
     "start": 630.06,
     "end": 631.08,
     "text": "began the Psychologist.",
     "translation": "Nhà Tâm lý học bắt đầu.",
-    "para": 46
+    "para": 46,
+    "viStart": 391.3,
+    "viEnd": 392.34
   },
   {
     "start": 632.1,
     "end": 637.12,
     "text": "“Yes, so it seemed to me, and so I never talked of it until—”",
     "translation": "“Phải, với tôi nó cũng từng có vẻ như thế, nên tôi chưa bao giờ nhắc tới nó cho đến khi—”",
-    "para": 47
+    "para": 47,
+    "viStart": 392.48,
+    "viEnd": 396.0
   },
   {
     "start": 637.12,
     "end": 639.18,
     "text": "“Experimental verification!”",
     "translation": "“Bằng chứng thực nghiệm!”",
-    "para": 48
+    "para": 48,
+    "viStart": 396.14,
+    "viEnd": 397.02
   },
   {
     "start": 639.18,
     "end": 642.66,
     "text": "cried I. “You are going to verify that?”",
     "translation": "tôi kêu lên. “Ông định kiểm chứng điều đó sao?”",
-    "para": 48
+    "para": 48,
+    "viStart": 397.16,
+    "viEnd": 399.08
   },
   {
     "start": 643.18,
     "end": 644.34,
     "text": "“The experiment!”",
     "translation": "“Thí nghiệm nào!”",
-    "para": 49
+    "para": 49,
+    "viStart": 399.22,
+    "viEnd": 399.9
   },
   {
     "start": 644.66,
     "end": 646.7,
     "text": "cried Filby, who was getting brain-weary.",
     "translation": "Filby kêu lên, lúc này đã bắt đầu mỏi đầu.",
-    "para": 49
+    "para": 49,
+    "viStart": 400.04,
+    "viEnd": 401.92
   },
   {
     "start": 647.32,
     "end": 652.46,
     "text": "“Let’s see your experiment anyhow,” said the Psychologist, “though it’s all humbug, you know.”",
     "translation": "“Dù sao cũng cứ cho chúng tôi xem thí nghiệm của ông đi,” Nhà Tâm lý học nói, “dẫu ông biết đấy, toàn là chuyện bịp bợm cả thôi.”",
-    "para": 50
+    "para": 50,
+    "viStart": 402.06,
+    "viEnd": 407.02
   },
   {
     "start": 653.44,
     "end": 655.64,
     "text": "The Time Traveller smiled round at us.",
     "translation": "Nhà Du Hành Thời Gian mỉm cười nhìn quanh chúng tôi.",
-    "para": 51
+    "para": 51,
+    "viStart": 407.16,
+    "viEnd": 409.08
   },
   {
     "start": 655.94,
     "end": 666.16,
     "text": "Then, still smiling faintly, and with his hands deep in his trousers pockets, he walked slowly out of the room, and we heard his slippers shuffling down the long passage to his laboratory.",
     "translation": "Đoạn, vẫn giữ nụ cười thoáng nhẹ trên môi, hai tay đút sâu vào túi quần, ông chậm rãi bước ra khỏi phòng, và chúng tôi nghe thấy tiếng đôi dép lê của ông kéo lệt xệt dọc theo hành lang dài dẫn tới phòng thí nghiệm.",
-    "para": 51
+    "para": 51,
+    "viStart": 409.22,
+    "viEnd": 417.58
   },
   {
     "start": 667.42,
     "end": 669.26,
     "text": "The Psychologist looked at us.",
     "translation": "Nhà Tâm lý học nhìn chúng tôi.",
-    "para": 52
+    "para": 52,
+    "viStart": 417.72,
+    "viEnd": 418.96
   },
   {
     "start": 669.6,
     "end": 670.78,
     "text": "“I wonder what he’s got?”",
     "translation": "“Không biết anh ta có trò gì nhỉ?”",
-    "para": 52
+    "para": 52,
+    "viStart": 419.1,
+    "viEnd": 420.34
   },
   {
     "start": 671.26,
     "end": 683.76,
     "text": "“Some sleight-of-hand trick or other,” said the Medical Man, and Filby tried to tell us about a conjuror he had seen at Burslem, but before he had finished his preface the Time Traveller came back, and Filby’s anecdote collapsed.",
     "translation": "“Vài ba mánh khóe ảo thuật nào đó thôi,” Bác sĩ nói, và Filby định kể cho chúng tôi nghe về một nhà ảo thuật ông từng gặp ở Burslem, nhưng ông còn chưa kịp dứt lời mào đầu thì Nhà Du Hành Thời Gian đã quay trở lại, khiến câu chuyện của Filby đành bỏ dở.",
-    "para": 53
+    "para": 53,
+    "viStart": 420.48,
+    "viEnd": 430.62
   }
 ]
