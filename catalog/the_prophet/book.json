@@ -329,7 +329,9 @@
       "sentenceCount": 31,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_25_gibran_64kb.mp3",
       "durationMs": 180000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/25_On_Beauty.vi.mp3",
+      "durationMsVi": 100728
     },
     {
       "index": 26,
@@ -340,7 +342,9 @@
       "sentenceCount": 25,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_26_gibran_64kb.mp3",
       "durationMs": 152000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/26_On_Religion.vi.mp3",
+      "durationMsVi": 88728
     },
     {
       "index": 27,
@@ -351,7 +355,9 @@
       "sentenceCount": 19,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_27_gibran_64kb.mp3",
       "durationMs": 137000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/27_On_Death.vi.mp3",
+      "durationMsVi": 64512
     },
     {
       "index": 28,
