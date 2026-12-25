@@ -95,7 +95,9 @@
       "sentenceCount": 148,
       "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_07_wells_64kb.mp3",
       "durationMs": 881023,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_time_machine/07_A_Sudden_Shock.vi.mp3",
+      "durationMsVi": 566208
     },
     {
       "index": 8,
