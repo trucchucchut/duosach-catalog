@@ -1,0 +1,989 @@
+[
+  {
+    "start": 0.76,
+    "end": 1.64,
+    "text": "Chapter X: When Night Came",
+    "translation": "Chương X: Khi màn đêm buông xuống",
+    "para": 0
+  },
+  {
+    "start": 13.78,
+    "end": 15.16,
+    "text": "When Night Came",
+    "translation": "Khi màn đêm buông xuống",
+    "para": 1
+  },
+  {
+    "start": 16.82,
+    "end": 19.98,
+    "text": "“Now, indeed, I seemed in a worse case than before.",
+    "translation": "Bấy giờ, quả thực tình cảnh của tôi dường như còn tệ hại hơn trước nữa.",
+    "para": 2
+  },
+  {
+    "start": 21.6,
+    "end": 31.82,
+    "text": "Hitherto, except during my night’s anguish at the loss of the Time Machine, I had felt a sustaining hope of ultimate escape, but that hope was staggered by these new discoveries.",
+    "translation": "Từ trước đến nay, ngoại trừ đêm đau đớn vì mất Cỗ Máy Thời Gian, trong lòng tôi vẫn nuôi dưỡng một niềm hy vọng rằng cuối cùng mình sẽ thoát ra được, nhưng niềm hy vọng ấy đã lung lay dữ dội trước những phát hiện mới này.",
+    "para": 2
+  },
+  {
+    "start": 33.28,
+    "end": 50.78,
+    "text": "Hitherto I had merely thought myself impeded by the childish simplicity of the little people, and by some unknown forces which I had only to understand to overcome; but there was an altogether new element in the sickening quality of the Morlocks—a something inhuman and malign.",
+    "translation": "Trước kia tôi chỉ nghĩ mình bị cản trở bởi sự ngây ngô trẻ con của những con người nhỏ bé ấy, cùng vài thế lực vô danh mà tôi chỉ cần thấu hiểu là sẽ chế ngự được; nhưng ở bản chất kinh tởm của loài Morlock lại có một yếu tố hoàn toàn mới — một thứ gì đó phi nhân tính và đầy ác ý.",
+    "para": 2
+  },
+  {
+    "start": 51.92,
+    "end": 53.68,
+    "text": "Instinctively I loathed them.",
+    "translation": "Theo bản năng, tôi ghê tởm chúng.",
+    "para": 2
+  },
+  {
+    "start": 53.68,
+    "end": 61.42,
+    "text": "Before, I had felt as a man might feel who had fallen into a pit: my concern was with the pit and how to get out of it.",
+    "translation": "Trước đây, tôi cảm thấy như một người rơi xuống hố sâu: mối bận tâm của tôi chỉ là cái hố và cách trèo ra khỏi nó.",
+    "para": 2
+  },
+  {
+    "start": 61.9,
+    "end": 67.04,
+    "text": "Now I felt like a beast in a trap, whose enemy would come upon him soon.",
+    "translation": "Giờ đây, tôi thấy mình như con thú sa bẫy, biết kẻ thù sắp sửa ập đến trên đầu.",
+    "para": 2
+  },
+  {
+    "start": 68.52,
+    "end": 71.08,
+    "text": "“The enemy I dreaded may surprise you.",
+    "translation": "Kẻ thù mà tôi khiếp sợ có lẽ sẽ khiến các anh bất ngờ.",
+    "para": 3
+  },
+  {
+    "start": 71.4,
+    "end": 73.54,
+    "text": "It was the darkness of the new moon.",
+    "translation": "Đó chính là bóng tối của đêm không trăng.",
+    "para": 3
+  },
+  {
+    "start": 75.22,
+    "end": 80.8,
+    "text": "Weena had put this into my head by some at first incomprehensible remarks about the Dark Nights.",
+    "translation": "Weena đã gieo ý nghĩ này vào đầu tôi qua vài lời nói ban đầu khó hiểu về những Đêm Tối.",
+    "para": 3
+  },
+  {
+    "start": 81.72,
+    "end": 86.78,
+    "text": "It was not now such a very difficult problem to guess what the coming Dark Nights might mean.",
+    "translation": "Giờ đây không còn khó để đoán xem những Đêm Tối sắp tới mang ý nghĩa gì nữa.",
+    "para": 3
+  },
+  {
+    "start": 87.44,
+    "end": 91.82,
+    "text": "The moon was on the wane: each night there was a longer interval of darkness.",
+    "translation": "Mặt trăng đang khuyết dần: mỗi đêm, khoảng thời gian chìm trong bóng tối lại kéo dài thêm.",
+    "para": 3
+  },
+  {
+    "start": 92.9,
+    "end": 99.7,
+    "text": "And I now understood to some slight degree at least the reason of the fear of the little Upperworld people for the dark.",
+    "translation": "Và lúc này ít ra tôi cũng hiểu phần nào lý do vì sao những cư dân nhỏ bé của Thế giới Trên mặt đất lại khiếp sợ bóng tối đến thế.",
+    "para": 3
+  },
+  {
+    "start": 100.78,
+    "end": 105.76,
+    "text": "I wondered vaguely what foul villainy it might be that the Morlocks did under the new moon.",
+    "translation": "Tôi mơ hồ tự hỏi không biết loài Morlock sẽ làm những chuyện tàn ác bẩn thỉu gì dưới đêm trăng non.",
+    "para": 3
+  },
+  {
+    "start": 106.62,
+    "end": 110.06,
+    "text": "I felt pretty sure now that my second hypothesis was all wrong.",
+    "translation": "Giờ thì tôi gần như chắc chắn giả thuyết thứ hai của mình đã sai hoàn toàn.",
+    "para": 3
+  },
+  {
+    "start": 111.28,
+    "end": 120.1,
+    "text": "The Upperworld people might once have been the favoured aristocracy, and the Morlocks their mechanical servants: but that had long since passed away.",
+    "translation": "Cư dân Thế giới Trên mặt đất xưa kia có thể từng là tầng lớp quý tộc được ưu ái, còn loài Morlock là đám gia nhân vận hành máy móc của họ: nhưng thời thế ấy đã qua từ lâu lắm rồi.",
+    "para": 3
+  },
+  {
+    "start": 121.04,
+    "end": 130.58,
+    "text": "The two species that had resulted from the evolution of man were sliding down towards, or had already arrived at, an altogether new relationship.",
+    "translation": "Hai giống loài sinh ra từ quá trình tiến hóa của nhân loại đang trượt dần tới, hoặc đã đi tới, một mối quan hệ hoàn toàn mới.",
+    "para": 3
+  },
+  {
+    "start": 131.96,
+    "end": 137.42,
+    "text": "The Eloi, like the Carlovignan kings, had decayed to a mere beautiful futility.",
+    "translation": "Người Eloi, chẳng khác nào các vị vua triều Carolingian, đã suy thoái thành một sự vô dụng xinh đẹp thuần túy.",
+    "para": 3
+  },
+  {
+    "start": 138.0,
+    "end": 147.88,
+    "text": "They still possessed the earth on sufferance: since the Morlocks, subterranean for innumerable generations, had come at last to find the daylit surface intolerable.",
+    "translation": "Họ vẫn chiếm giữ mặt đất chẳng qua là nhờ sự dung thứ: bởi loài Morlock, sau vô số thế hệ sống dưới lòng đất, cuối cùng đã không còn chịu nổi ánh nắng ban ngày trên mặt đất nữa.",
+    "para": 3
+  },
+  {
+    "start": 149.38,
+    "end": 157.04,
+    "text": "And the Morlocks made their garments, I inferred, and maintained them in their habitual needs, perhaps through the survival of an old habit of service.",
+    "translation": "Và tôi suy đoán rằng loài Morlock may mặc cho họ, đáp ứng những nhu cầu thường nhật của họ, có lẽ chỉ do tàn dư của một thói quen phục dịch cổ xưa.",
+    "para": 3
+  },
+  {
+    "start": 157.82,
+    "end": 168.16,
+    "text": "They did it as a standing horse paws with his foot, or as a man enjoys killing animals in sport: because ancient and departed necessities had impressed it on the organism.",
+    "translation": "Chúng làm vậy cũng giống như con ngựa đứng yên vẫn cứ giậm chân cào đất, hay con người thích thú săn giết thú rừng làm trò tiêu khiển: bởi những nhu cầu cổ xưa đã mất đi từ lâu vẫn còn khắc sâu dấu ấn trong cơ thể sinh học.",
+    "para": 3
+  },
+  {
+    "start": 169.3,
+    "end": 172.54,
+    "text": "But, clearly, the old order was already in part reversed.",
+    "translation": "Nhưng rõ ràng là trật tự cũ đã bị đảo ngược một phần rồi.",
+    "para": 3
+  },
+  {
+    "start": 173.3,
+    "end": 175.7,
+    "text": "The Nemesis of the delicate ones was creeping on apace.",
+    "translation": "Quả báo dành cho những sinh linh yếu ớt kia đang lặng lẽ tiến đến rất nhanh.",
+    "para": 3
+  },
+  {
+    "start": 177.16,
+    "end": 184.2,
+    "text": "Ages ago, thousands of generations ago, man had thrust his brother man out of the ease and the sunshine.",
+    "translation": "Từ thuở xa xưa, hàng nghìn thế hệ trước, con người đã đẩy đồng loại của mình ra khỏi cuộc sống an nhàn và ánh nắng mặt trời.",
+    "para": 3
+  },
+  {
+    "start": 184.98,
+    "end": 188.32,
+    "text": "And now that brother was coming back—changed!",
+    "translation": "Và giờ đây người anh em ấy đang quay trở lại — đã hoàn toàn biến đổi!",
+    "para": 3
+  },
+  {
+    "start": 189.32,
+    "end": 192.2,
+    "text": "Already the Eloi had begun to learn one old lesson anew.",
+    "translation": "Người Eloi đã bắt đầu phải học lại một bài học cũ kỹ.",
+    "para": 3
+  },
+  {
+    "start": 193.66,
+    "end": 196.06,
+    "text": "They were becoming reacquainted with Fear.",
+    "translation": "Họ đang làm quen trở lại với Nỗi Sợ Hãi.",
+    "para": 3
+  },
+  {
+    "start": 197.46,
+    "end": 202.6,
+    "text": "And suddenly there came into my head the memory of the meat I had seen in the Underworld.",
+    "translation": "Và bất chợt trong đầu tôi thoáng hiện lên ký ức về tảng thịt tôi đã trông thấy dưới Thế giới Ngầm.",
+    "para": 3
+  },
+  {
+    "start": 203.66,
+    "end": 212.82,
+    "text": "It seemed odd how it floated into my mind: not stirred up as it were by the current of my meditations, but coming in almost like a question from outside.",
+    "translation": "Thật kỳ lạ là nó trôi nổi vào tâm trí tôi không phải do dòng suy tưởng của tôi khuấy động lên, mà gần giống như một câu hỏi vọng vào từ bên ngoài.",
+    "para": 3
+  },
+  {
+    "start": 213.9,
+    "end": 216.1,
+    "text": "I tried to recall the form of it.",
+    "translation": "Tôi cố hình dung lại hình dáng của nó.",
+    "para": 3
+  },
+  {
+    "start": 216.4,
+    "end": 221.7,
+    "text": "I had a vague sense of something familiar, but I could not tell what it was at the time.",
+    "translation": "Tôi có cảm giác mơ hồ về một thứ gì đó quen thuộc, nhưng lúc ấy vẫn chưa thể gọi tên ra được.",
+    "para": 3
+  },
+  {
+    "start": 222.68,
+    "end": 229.58,
+    "text": "“Still, however helpless the little people in the presence of their mysterious Fear, I was differently constituted.",
+    "translation": "Dẫu vậy, cho dù những con người nhỏ bé kia bất lực đến đâu trước Nỗi Sợ Hãi bí ẩn của họ, bản chất của tôi vẫn khác họ.",
+    "para": 4
+  },
+  {
+    "start": 230.38,
+    "end": 238.58,
+    "text": "I came out of this age of ours, this ripe prime of the human race, when Fear does not paralyse and mystery has lost its terrors.",
+    "translation": "Tôi đến từ thời đại của chúng ta, thời kỳ sung mãn chín muồi của nhân loại, nơi Nỗi Sợ không làm con người tê liệt và những điều bí ẩn không còn gieo rắc kinh hoàng.",
+    "para": 4
+  },
+  {
+    "start": 239.46,
+    "end": 241.22,
+    "text": "I at least would defend myself.",
+    "translation": "Ít nhất thì tôi cũng sẽ tự vệ.",
+    "para": 4
+  },
+  {
+    "start": 242.2,
+    "end": 247.56,
+    "text": "Without further delay I determined to make myself arms and a fastness where I might sleep.",
+    "translation": "Không chần chừ thêm nữa, tôi quyết tâm chế tạo vũ khí cho mình và tìm một pháo đài an toàn để ngủ nghỉ.",
+    "para": 4
+  },
+  {
+    "start": 248.34,
+    "end": 257.38,
+    "text": "With that refuge as a base, I could face this strange world with some of that confidence I had lost in realising to what creatures night by night I lay exposed.",
+    "translation": "Có nơi trú ẩn đó làm căn cứ, tôi có thể đối mặt với thế giới kỳ lạ này bằng phần nào sự tự tin đã đánh mất khi nhận ra đêm nào mình cũng phơi mình trước những sinh vật đáng sợ đến nhường nào.",
+    "para": 4
+  },
+  {
+    "start": 258.18,
+    "end": 262.14,
+    "text": "I felt I could never sleep again until my bed was secure from them.",
+    "translation": "Tôi cảm thấy mình sẽ không bao giờ ngủ yên được nữa cho đến khi chỗ ngủ của mình được bảo vệ an toàn khỏi chúng.",
+    "para": 4
+  },
+  {
+    "start": 262.64,
+    "end": 266.92,
+    "text": "I shuddered with horror to think how they must already have examined me.",
+    "translation": "Tôi rùng mình kinh hãi khi nghĩ xem chắc hẳn chúng đã từng săm soi tôi ra sao.",
+    "para": 4
+  },
+  {
+    "start": 268.04,
+    "end": 274.84,
+    "text": "“I wandered during the afternoon along the valley of the Thames, but found nothing that commended itself to my mind as inaccessible.",
+    "translation": "Suốt buổi chiều, tôi lang thang dọc thung lũng sông Thames, nhưng chẳng tìm thấy nơi nào khiến tôi tin rằng chúng không thể tiếp cận.",
+    "para": 5
+  },
+  {
+    "start": 275.76,
+    "end": 284.16,
+    "text": "All the buildings and trees seemed easily practicable to such dexterous climbers as the Morlocks, to judge by their wells, must be.",
+    "translation": "Mọi tòa nhà và cây cối dường như đều dễ dàng bị chinh phục bởi những kẻ leo trèo điêu luyện như loài Morlock — cứ xét theo những cái giếng của chúng thì đủ biết.",
+    "para": 5
+  },
+  {
+    "start": 284.88,
+    "end": 297.38,
+    "text": "Then the tall pinnacles of the Palace of Green Porcelain and the polished gleam of its walls came back to my memory; and in the evening, taking Weena like a child upon my shoulder, I went up the hills towards the south-west.",
+    "translation": "Rồi những ngọn tháp cao vút của Cung điện Sứ Xanh và ánh sáng bóng loáng trên những bức tường của nó chợt hiện về trong ký ức tôi; thế là vào buổi chiều tối, đặt Weena lên vai như bế một đứa trẻ, tôi băng qua những ngọn đồi hướng về phía tây nam.",
+    "para": 5
+  },
+  {
+    "start": 298.36,
+    "end": 303.72,
+    "text": "The distance, I had reckoned, was seven or eight miles, but it must have been nearer eighteen.",
+    "translation": "Tôi ước chừng quãng đường chỉ độ bảy tám dặm, nhưng thực tế chắc phải gần mười tám dặm.",
+    "para": 5
+  },
+  {
+    "start": 304.66,
+    "end": 309.8,
+    "text": "I had first seen the place on a moist afternoon when distances are deceptively diminished.",
+    "translation": "Lần đầu tôi trông thấy nơi ấy là vào một buổi chiều ẩm ướt, khi khoảng cách bị đánh lừa trông gần hơn hẳn.",
+    "para": 5
+  },
+  {
+    "start": 310.48,
+    "end": 320.4,
+    "text": "In addition, the heel of one of my shoes was loose, and a nail was working through the sole—they were comfortable old shoes I wore about indoors—so that I was lame.",
+    "translation": "Thêm vào đó, gót một chiếc giày của tôi bị bong ra, một chiếc đinh đâm xuyên qua đế — đó là đôi giày cũ êm ái tôi vốn đi trong nhà — khiến tôi bước đi khập khiễng.",
+    "para": 5
+  },
+  {
+    "start": 321.26,
+    "end": 328.6,
+    "text": "And it was already long past sunset when I came in sight of the palace, silhouetted black against the pale yellow of the sky.",
+    "translation": "Và mặt trời đã lặn từ rất lâu khi tôi trông thấy tòa cung điện hiện lên như một bóng đen sừng sững trên nền trời vàng nhạt.",
+    "para": 5
+  },
+  {
+    "start": 329.98,
+    "end": 343.08,
+    "text": "“Weena had been hugely delighted when I began to carry her, but after a while she desired me to let her down, and ran along by the side of me, occasionally darting off on either hand to pick flowers to stick in my pockets.",
+    "translation": "Weena ban đầu vô cùng thích thú khi tôi cõng em, nhưng một lúc sau em đòi xuống, chạy lon ton bên cạnh tôi, thỉnh thoảng lại chạy tạt sang hai bên hái hoa nhét vào túi áo tôi.",
+    "para": 6
+  },
+  {
+    "start": 344.06,
+    "end": 352.2,
+    "text": "My pockets had always puzzled Weena, but at the last she had concluded that they were an eccentric kind of vases for floral decoration.",
+    "translation": "Những chiếc túi áo của tôi luôn khiến Weena tò mò khó hiểu, nhưng cuối cùng em đi đến kết luận rằng chúng là một kiểu bình cắm hoa kỳ dị để trang trí.",
+    "para": 6
+  },
+  {
+    "start": 353.0,
+    "end": 355.4,
+    "text": "At least she utilised them for that purpose.",
+    "translation": "Ít ra thì em cũng sử dụng chúng cho mục đích ấy.",
+    "para": 6
+  },
+  {
+    "start": 355.4,
+    "end": 357.7,
+    "text": "And that reminds me!",
+    "translation": "À, nhắc mới nhớ!",
+    "para": 6
+  },
+  {
+    "start": 358.1,
+    "end": 360.44,
+    "text": "In changing my jacket I found…”",
+    "translation": "Lúc thay áo khoác tôi đã tìm thấy…”",
+    "para": 6
+  },
+  {
+    "start": 361.42,
+    "end": 371.3,
+    "text": "The Time Traveller paused, put his hand into his pocket, and silently placed two withered flowers, not unlike very large white mallows, upon the little table.",
+    "translation": "Nhà Du Hành Thời Gian ngừng lời, thọc tay vào túi áo, rồi lặng lẽ đặt lên chiếc bàn nhỏ hai bông hoa khô héo, trông giống như những bông hoa cẩm quỳ trắng rất lớn.",
+    "para": 7
+  },
+  {
+    "start": 372.2,
+    "end": 374.24,
+    "text": "Then he resumed his narrative.",
+    "translation": "Rồi ông tiếp tục câu chuyện của mình.",
+    "para": 7
+  },
+  {
+    "start": 375.88,
+    "end": 384.48,
+    "text": "“As the hush of evening crept over the world and we proceeded over the hill crest towards Wimbledon, Weena grew tired and wanted to return to the house of grey stone.",
+    "translation": "Khi sự tĩnh mịch của buổi chiều tà lan khắp thế gian và chúng tôi băng qua đỉnh đồi hướng về phía Wimbledon, Weena bắt đầu thấm mệt và muốn quay về ngôi nhà bằng đá xám.",
+    "para": 8
+  },
+  {
+    "start": 386.2,
+    "end": 395.76,
+    "text": "But I pointed out the distant pinnacles of the Palace of Green Porcelain to her, and contrived to make her understand that we were seeking a refuge there from her Fear.",
+    "translation": "Nhưng tôi chỉ cho em thấy những ngọn tháp xa xa của Cung điện Sứ Xanh, và cố làm cho em hiểu rằng chúng tôi đang tìm đến đó để lánh khỏi Nỗi Sợ của em.",
+    "para": 8
+  },
+  {
+    "start": 397.0,
+    "end": 400.56,
+    "text": "You know that great pause that comes upon things before the dusk?",
+    "translation": "Các anh có biết cái khoảng lặng lớn lao bao trùm lên vạn vật ngay trước lúc chạng vạng không?",
+    "para": 8
+  },
+  {
+    "start": 401.34,
+    "end": 403.24,
+    "text": "Even the breeze stops in the trees.",
+    "translation": "Ngay cả làn gió trong tán cây cũng ngừng thổi.",
+    "para": 8
+  },
+  {
+    "start": 404.08,
+    "end": 407.98,
+    "text": "To me there is always an air of expectation about that evening stillness.",
+    "translation": "Đối với tôi, trong sự tĩnh lặng buổi chiều hôm ấy luôn phảng phất một bầu không khí như đang chờ đợi điều gì.",
+    "para": 8
+  },
+  {
+    "start": 408.94,
+    "end": 414.72,
+    "text": "The sky was clear, remote, and empty save for a few horizontal bars far down in the sunset.",
+    "translation": "Bầu trời trong vắt, xa xăm và trống trải, ngoại trừ vài vệt mây ngang thấp thoáng tận chân trời hoàng hôn.",
+    "para": 8
+  },
+  {
+    "start": 415.88,
+    "end": 419.58,
+    "text": "Well, that night the expectation took the colour of my fears.",
+    "translation": "Vâng, đêm hôm ấy, sự chờ đợi đó nhuốm đậm màu sắc nỗi khiếp sợ của tôi.",
+    "para": 8
+  },
+  {
+    "start": 420.36,
+    "end": 425.14,
+    "text": "In that darkling calm my senses seemed preternaturally sharpened.",
+    "translation": "Trong sự tĩnh mịch chìm dần vào bóng tối ấy, mọi giác quan của tôi dường như sắc bén một cách siêu nhiên.",
+    "para": 8
+  },
+  {
+    "start": 425.68,
+    "end": 436.36,
+    "text": "I fancied I could even feel the hollowness of the ground beneath my feet: could, indeed, almost see through it the Morlocks on their ant-hill going hither and thither and waiting for the dark.",
+    "translation": "Tôi ngỡ như mình thậm chí còn cảm nhận được sự rỗng tuếch của mặt đất dưới chân: gần như có thể nhìn xuyên xuống dưới để thấy loài Morlock đang bò lổm ngổm qua lại trong tổ kiến của chúng, chờ đợi màn đêm buông xuống.",
+    "para": 8
+  },
+  {
+    "start": 437.24,
+    "end": 444.04,
+    "text": "In my excitement I fancied that they would receive my invasion of their burrows as a declaration of war.",
+    "translation": "Trong cơn kích động, tôi tưởng tượng rằng chúng sẽ coi việc tôi xâm nhập hang ổ của chúng là một lời tuyên chiến.",
+    "para": 8
+  },
+  {
+    "start": 444.96,
+    "end": 447.08,
+    "text": "And why had they taken my Time Machine?",
+    "translation": "Và tại sao chúng lại lấy đi Cỗ Máy Thời Gian của tôi?",
+    "para": 8
+  },
+  {
+    "start": 448.68,
+    "end": 452.76,
+    "text": "“So we went on in the quiet, and the twilight deepened into night.",
+    "translation": "Cứ thế chúng tôi lặng lẽ bước đi, và ánh hoàng hôn dần chìm vào màn đêm.",
+    "para": 9
+  },
+  {
+    "start": 453.42,
+    "end": 458.42,
+    "text": "The clear blue of the distance faded, and one star after another came out.",
+    "translation": "Sắc xanh trong trẻo phía xa nhạt dần, rồi hết vì sao này đến vì sao khác hiện ra.",
+    "para": 9
+  },
+  {
+    "start": 458.86,
+    "end": 461.44,
+    "text": "The ground grew dim and the trees black.",
+    "translation": "Mặt đất mờ tối đi và hàng cây hóa thành một màu đen kịt.",
+    "para": 9
+  },
+  {
+    "start": 462.58,
+    "end": 464.92,
+    "text": "Weena’s fears and her fatigue grew upon her.",
+    "translation": "Nỗi sợ hãi và cơn mệt mỏi càng đè nặng lên Weena.",
+    "para": 9
+  },
+  {
+    "start": 465.18,
+    "end": 468.4,
+    "text": "I took her in my arms and talked to her and caressed her.",
+    "translation": "Tôi bế em vào lòng, dịu dàng trò chuyện và vỗ về em.",
+    "para": 9
+  },
+  {
+    "start": 468.72,
+    "end": 476.42,
+    "text": "Then, as the darkness grew deeper, she put her arms round my neck, and, closing her eyes, tightly pressed her face against my shoulder.",
+    "translation": "Rồi khi bóng tối càng thêm dày đặc, em vòng tay ôm lấy cổ tôi, nhắm nghiền mắt, áp chặt gương mặt vào vai tôi.",
+    "para": 9
+  },
+  {
+    "start": 477.78,
+    "end": 484.5,
+    "text": "So we went down a long slope into a valley, and there in the dimness I almost walked into a little river.",
+    "translation": "Cứ thế chúng tôi đi xuống một con dốc dài vào thung lũng, và trong bóng tối lờ mờ tôi suýt nữa bước thẳng xuống một con sông nhỏ.",
+    "para": 9
+  },
+  {
+    "start": 484.5,
+    "end": 494.16,
+    "text": "This I waded, and went up the opposite side of the valley, past a number of sleeping houses, and by a statue—a Faun, or some such figure, minus the head.",
+    "translation": "Tôi lội qua sông, trèo lên sườn bên kia thung lũng, đi ngang qua một số ngôi nhà đang say ngủ, và một bức tượng — tượng thần Faun hay một nhân vật nào đó tương tự, nhưng đã mất đầu.",
+    "para": 9
+  },
+  {
+    "start": 494.96,
+    "end": 495.82,
+    "text": "Here too were acacias.",
+    "translation": "Nơi đây cũng mọc đầy cây keo.",
+    "para": 9
+  },
+  {
+    "start": 497.36,
+    "end": 505.5,
+    "text": "So far I had seen nothing of the Morlocks, but it was yet early in the night, and the darker hours before the old moon rose were still to come.",
+    "translation": "Cho đến lúc này tôi vẫn chưa thấy bóng dáng nào của loài Morlock, nhưng đêm mới chỉ bắt đầu, và những giờ khắc tối tăm nhất trước khi vầng trăng già ló dạng vẫn còn ở phía trước.",
+    "para": 9
+  },
+  {
+    "start": 507.14,
+    "end": 512.66,
+    "text": "“From the brow of the next hill I saw a thick wood spreading wide and black before me.",
+    "translation": "Từ đỉnh ngọn đồi tiếp theo, tôi thấy một khu rừng rậm trải dài rộng lớn và đen ngòm trước mặt.",
+    "para": 10
+  },
+  {
+    "start": 512.66,
+    "end": 514.54,
+    "text": "I hesitated at this.",
+    "translation": "Tôi chùn bước trước cảnh tượng đó.",
+    "para": 10
+  },
+  {
+    "start": 514.96,
+    "end": 517.74,
+    "text": "I could see no end to it, either to the right or the left.",
+    "translation": "Tôi chẳng thấy điểm kết thúc của nó ở đâu, cả bên phải lẫn bên trái.",
+    "para": 10
+  },
+  {
+    "start": 518.6,
+    "end": 526.72,
+    "text": "Feeling tired—my feet, in particular, were very sore—I carefully lowered Weena from my shoulder as I halted, and sat down upon the turf.",
+    "translation": "Cảm thấy mệt mỏi — đặc biệt là đôi chân tôi đau nhức vô cùng — tôi dừng lại, cẩn thận đặt Weena từ vai xuống rồi ngồi bệt lên thảm cỏ.",
+    "para": 10
+  },
+  {
+    "start": 527.5,
+    "end": 532.28,
+    "text": "I could no longer see the Palace of Green Porcelain, and I was in doubt of my direction.",
+    "translation": "Tôi không còn nhìn thấy Cung điện Sứ Xanh nữa, và bắt đầu nghi ngờ về phương hướng của mình.",
+    "para": 10
+  },
+  {
+    "start": 533.16,
+    "end": 536.94,
+    "text": "I looked into the thickness of the wood and thought of what it might hide.",
+    "translation": "Tôi nhìn sâu vào tầng cây dày đặc của khu rừng và nghĩ xem nó có thể đang che giấu thứ gì.",
+    "para": 10
+  },
+  {
+    "start": 537.52,
+    "end": 541.13,
+    "text": "Under that dense tangle of branches one would be out of sight of the stars.",
+    "translation": "Dưới vòm cành lá đan xen chằng chịt ấy, người ta sẽ chẳng thể nào nhìn thấy cả các vì sao.",
+    "para": 10
+  },
+  {
+    "start": 541.79,
+    "end": 552.11,
+    "text": "Even were there no other lurking danger—a danger I did not care to let my imagination loose upon—there would still be all the roots to stumble over and the tree-boles to strike against.",
+    "translation": "Ngay cả khi không có mối hiểm nguy nào khác rình rập — một mối hiểm nguy mà tôi chẳng dám thả lỏng trí tưởng tượng để nghĩ tới — thì vẫn còn vô số rễ cây dễ vấp ngã và thân cây dễ va phải.",
+    "para": 10
+  },
+  {
+    "start": 553.21,
+    "end": 561.97,
+    "text": "I was very tired, too, after the excitements of the day; so I decided that I would not face it, but would pass the night upon the open hill.",
+    "translation": "Hơn nữa tôi cũng đã quá kiệt sức sau bao chuyện căng thẳng trong ngày; thế nên tôi quyết định sẽ không mạo hiểm băng qua khu rừng mà sẽ nghỉ qua đêm ngay trên ngọn đồi trống trải này.",
+    "para": 10
+  },
+  {
+    "start": 564.11,
+    "end": 566.11,
+    "text": "“Weena, I was glad to find, was fast asleep.",
+    "translation": "Tôi mừng rỡ nhận thấy Weena đã ngủ say.",
+    "para": 11
+  },
+  {
+    "start": 566.93,
+    "end": 571.09,
+    "text": "I carefully wrapped her in my jacket, and sat down beside her to wait for the moonrise.",
+    "translation": "Tôi cẩn thận đắp chiếc áo khoác của mình cho em, rồi ngồi xuống bên cạnh chờ trăng lên.",
+    "para": 11
+  },
+  {
+    "start": 572.15,
+    "end": 579.31,
+    "text": "The hillside was quiet and deserted, but from the black of the wood there came now and then a stir of living things.",
+    "translation": "Sườn đồi vắng lặng và hoang vu, nhưng từ bóng đen của khu rừng thỉnh thoảng lại vọng ra tiếng động khẽ khàng của những sinh vật sống.",
+    "para": 11
+  },
+  {
+    "start": 580.05,
+    "end": 583.37,
+    "text": "Above me shone the stars, for the night was very clear.",
+    "translation": "Trên đầu tôi các vì sao sáng rực, bởi đêm nay trời rất quang đãng.",
+    "para": 11
+  },
+  {
+    "start": 583.93,
+    "end": 586.75,
+    "text": "I felt a certain sense of friendly comfort in their twinkling.",
+    "translation": "Tôi cảm thấy một niềm an ủi thân thiện trong ánh sáng lấp lánh của chúng.",
+    "para": 11
+  },
+  {
+    "start": 587.53,
+    "end": 598.61,
+    "text": "All the old constellations had gone from the sky, however: that slow movement which is imperceptible in a hundred human lifetimes, had long since rearranged them in unfamiliar groupings.",
+    "translation": "Thế nhưng tất cả các chòm sao xưa cũ đều đã biến mất khỏi bầu trời: sự dịch chuyển chậm chạp không thể nhận ra trong một trăm đời người ấy từ lâu đã sắp xếp lại chúng thành những cụm sao hoàn toàn xa lạ.",
+    "para": 11
+  },
+  {
+    "start": 599.51,
+    "end": 604.71,
+    "text": "But the Milky Way, it seemed to me, was still the same tattered streamer of star-dust as of yore.",
+    "translation": "Chỉ có Dải Ngân Hà, theo cảm nhận của tôi, dường như vẫn là dải bụi sao xơ xác như thuở nào.",
+    "para": 11
+  },
+  {
+    "start": 606.69,
+    "end": 614.19,
+    "text": "Southward (as I judged it) was a very bright red star that was new to me; it was even more splendid than our own green Sirius.",
+    "translation": "Về phía nam (theo phán đoán của tôi) có một ngôi sao màu đỏ rực rất sáng mà tôi chưa từng biết; nó thậm chí còn lộng lẫy hơn cả ngôi sao Sirius ánh xanh của chúng ta.",
+    "para": 11
+  },
+  {
+    "start": 615.63,
+    "end": 622.91,
+    "text": "And amid all these scintillating points of light one bright planet shone kindly and steadily like the face of an old friend.",
+    "translation": "Và giữa muôn vàn đốm sáng lung linh ấy, một hành tinh rạng rỡ tỏa sáng dịu hiền và vững chãi như gương mặt của một người bạn cũ.",
+    "para": 11
+  },
+  {
+    "start": 624.35,
+    "end": 630.55,
+    "text": "“Looking at these stars suddenly dwarfed my own troubles and all the gravities of terrestrial life.",
+    "translation": "Ngắm nhìn những vì sao ấy, bỗng dưng mọi nỗi phiền muộn của bản thân tôi cùng hết thảy những hệ trọng của đời sống trần thế đều trở nên nhỏ bé đi hẳn.",
+    "para": 12
+  },
+  {
+    "start": 631.15,
+    "end": 639.51,
+    "text": "I thought of their unfathomable distance, and the slow inevitable drift of their movements out of the unknown past into the unknown future.",
+    "translation": "Tôi nghĩ đến khoảng cách sâu thẳm khôn lường của chúng, và sự trôi dạt chậm rãi không thể cưỡng lại trong chuyển động của chúng từ quá khứ vô định vào tương lai vô định.",
+    "para": 12
+  },
+  {
+    "start": 640.53,
+    "end": 644.55,
+    "text": "I thought of the great precessional cycle that the pole of the earth describes.",
+    "translation": "Tôi nghĩ đến chu kỳ tiến động vĩ đại mà trục địa cực của Trái Đất vạch ra.",
+    "para": 12
+  },
+  {
+    "start": 645.13,
+    "end": 650.83,
+    "text": "Only forty times had that silent revolution occurred during all the years that I had traversed.",
+    "translation": "Suốt ngần ấy năm tháng tôi đã vượt qua, vòng xoay thầm lặng kia mới chỉ diễn ra vẻn vẹn bốn mươi lần.",
+    "para": 12
+  },
+  {
+    "start": 650.83,
+    "end": 666.65,
+    "text": "And during these few revolutions all the activity, all the traditions, the complex organisations, the nations, languages, literatures, aspirations, even the mere memory of Man as I knew him, had been swept out of existence.",
+    "translation": "Vậy mà chỉ trong vài vòng xoay ấy, mọi hoạt động, mọi truyền thống, những tổ chức phức tạp, các quốc gia, ngôn ngữ, văn chương, khát vọng, thậm chí cả ký ức đơn thuần về Con Người như tôi từng biết, đều đã bị quét sạch khỏi sự tồn tại.",
+    "para": 12
+  },
+  {
+    "start": 667.49,
+    "end": 674.65,
+    "text": "Instead were these frail creatures who had forgotten their high ancestry, and the white Things of which I went in terror.",
+    "translation": "Thay vào đó là những sinh linh mong manh đã lãng quên nguồn cội cao quý của mình, cùng những Sinh Vật trắng bệch khiến tôi khiếp đảm.",
+    "para": 12
+  },
+  {
+    "start": 675.67,
+    "end": 687.47,
+    "text": "Then I thought of the Great Fear that was between the two species, and for the first time, with a sudden shiver, came the clear knowledge of what the meat I had seen might be.",
+    "translation": "Rồi tôi nghĩ đến Nỗi Sợ Vĩ Đại tồn tại giữa hai giống loài, và lần đầu tiên, với một cơn rùng mình đột ngột, sự thật rõ ràng về tảng thịt tôi từng thấy chợt lóe lên trong đầu tôi.",
+    "para": 12
+  },
+  {
+    "start": 688.33,
+    "end": 689.61,
+    "text": "Yet it was too horrible!",
+    "translation": "Nhưng điều đó quá đỗi kinh khủng!",
+    "para": 12
+  },
+  {
+    "start": 690.41,
+    "end": 697.87,
+    "text": "I looked at little Weena sleeping beside me, her face white and starlike under the stars, and forthwith dismissed the thought.",
+    "translation": "Tôi nhìn xuống cô bé Weena đang say ngủ bên cạnh, gương mặt em trắng ngần tựa ánh sao dưới bầu trời đầy sao, và lập tức xua đuổi ý nghĩ đó đi.",
+    "para": 12
+  },
+  {
+    "start": 699.11,
+    "end": 709.47,
+    "text": "“Through that long night I held my mind off the Morlocks as well as I could, and whiled away the time by trying to fancy I could find signs of the old constellations in the new confusion.",
+    "translation": "Suốt đêm dài đằng đẵng ấy, tôi cố hết sức gạt loài Morlock ra khỏi tâm trí, và giết thời gian bằng cách tự huyễn hoặc rằng mình có thể tìm ra dấu vết của các chòm sao cũ giữa mớ hỗn độn mới mẻ trên bầu trời.",
+    "para": 13
+  },
+  {
+    "start": 710.09,
+    "end": 714.57,
+    "text": "The sky kept very clear, except for a hazy cloud or so.",
+    "translation": "Bầu trời vẫn rất quang đãng, chỉ lác đác một vài đám mây mờ.",
+    "para": 13
+  },
+  {
+    "start": 714.61,
+    "end": 716.21,
+    "text": "No doubt I dozed at times.",
+    "translation": "Chắc hẳn có lúc tôi đã thiếp đi.",
+    "para": 13
+  },
+  {
+    "start": 716.79,
+    "end": 727.47,
+    "text": "Then, as my vigil wore on, came a faintness in the eastward sky, like the reflection of some colourless fire, and the old moon rose, thin and peaked and white.",
+    "translation": "Rồi khi canh gác dần về sáng, phía chân trời đông chợt ửng lên một vệt sáng nhợt nhạt như ánh phản chiếu của một ngọn lửa không màu, và vầng trăng già nhô lên, mảnh mai, nhọn hoắt và trắng bệch.",
+    "para": 13
+  },
+  {
+    "start": 728.33,
+    "end": 736.03,
+    "text": "And close behind, and overtaking it, and overflowing it, the dawn came, pale at first, and then growing pink and warm.",
+    "translation": "Và bám sát ngay sau đó, vượt lên rồi tràn ngập cả vầng trăng, bình minh đã tới, ban đầu còn nhợt nhạt, rồi dần chuyển sang sắc hồng ấm áp.",
+    "para": 13
+  },
+  {
+    "start": 736.95,
+    "end": 738.81,
+    "text": "No Morlocks had approached us.",
+    "translation": "Không có con Morlock nào lại gần chúng tôi cả.",
+    "para": 13
+  },
+  {
+    "start": 738.93,
+    "end": 741.23,
+    "text": "Indeed, I had seen none upon the hill that night.",
+    "translation": "Thực ra, suốt đêm hôm ấy tôi chẳng thấy bóng dáng con nào trên đồi.",
+    "para": 13
+  },
+  {
+    "start": 741.63,
+    "end": 746.33,
+    "text": "And in the confidence of renewed day it almost seemed to me that my fear had been unreasonable.",
+    "translation": "Và trong niềm tự tin của ngày mới trở lại, tôi gần như cảm thấy nỗi sợ hãi của mình thật vô lý.",
+    "para": 13
+  },
+  {
+    "start": 747.39,
+    "end": 756.87,
+    "text": "I stood up and found my foot with the loose heel swollen at the ankle and painful under the heel; so I sat down again, took off my shoes, and flung them away.",
+    "translation": "Tôi đứng dậy và thấy bàn chân mang chiếc giày bung gót bị sưng tấy ở mắt cá và đau nhói dưới gót; thế nên tôi lại ngồi xuống, tháo đôi giày ra rồi ném phăng chúng đi.",
+    "para": 13
+  },
+  {
+    "start": 758.31,
+    "end": 764.13,
+    "text": "“I awakened Weena, and we went down into the wood, now green and pleasant instead of black and forbidding.",
+    "translation": "Tôi đánh thức Weena dậy, và chúng tôi đi xuống khu rừng, giờ đây xanh tươi êm dịu chứ không còn đen tối đáng sợ nữa.",
+    "para": 14
+  },
+  {
+    "start": 764.13,
+    "end": 767.63,
+    "text": "We found some fruit wherewith to break our fast.",
+    "translation": "Chúng tôi tìm được ít hoa quả để lót dạ bữa sáng.",
+    "para": 14
+  },
+  {
+    "start": 768.19,
+    "end": 774.87,
+    "text": "We soon met others of the dainty ones, laughing and dancing in the sunlight as though there was no such thing in nature as the night.",
+    "translation": "Chẳng mấy chốc chúng tôi gặp những con người thanh tú khác đang cười đùa nhảy múa dưới ánh nắng mặt trời, như thể trong tự nhiên chẳng hề tồn tại thứ gọi là màn đêm.",
+    "para": 14
+  },
+  {
+    "start": 775.75,
+    "end": 778.87,
+    "text": "And then I thought once more of the meat that I had seen.",
+    "translation": "Và rồi tôi lại nghĩ đến tảng thịt mà mình đã trông thấy.",
+    "para": 14
+  },
+  {
+    "start": 779.85,
+    "end": 788.11,
+    "text": "I felt assured now of what it was, and from the bottom of my heart I pitied this last feeble rill from the great flood of humanity.",
+    "translation": "Giờ đây tôi đã chắc chắn nó là thứ gì, và từ tận đáy lòng mình tôi thấy xót thương cho dòng suối yếu ớt cuối cùng này của cơn đại hồng thủy nhân loại.",
+    "para": 14
+  },
+  {
+    "start": 789.07,
+    "end": 794.71,
+    "text": "Clearly, at some time in the Long-Ago of human decay the Morlocks’ food had run short.",
+    "translation": "Rõ ràng là vào một thời điểm nào đó trong Thuở Xa Xưa khi nhân loại suy tàn, nguồn thức ăn của loài Morlock đã cạn kiệt.",
+    "para": 14
+  },
+  {
+    "start": 795.53,
+    "end": 798.03,
+    "text": "Possibly they had lived on rats and such-like vermin.",
+    "translation": "Có thể chúng đã từng sống nhờ chuột bọ và những loài sâu bọ tương tự.",
+    "para": 14
+  },
+  {
+    "start": 798.77,
+    "end": 805.27,
+    "text": "Even now man is far less discriminating and exclusive in his food than he was—far less than any monkey.",
+    "translation": "Ngay cả bây giờ, con người vốn đã ít kén chọn và cầu kỳ trong chuyện ăn uống hơn trước rất nhiều — ít hơn hẳn bất kỳ loài khỉ nào.",
+    "para": 14
+  },
+  {
+    "start": 806.29,
+    "end": 809.71,
+    "text": "His prejudice against human flesh is no deep-seated instinct.",
+    "translation": "Thành kiến của con người đối với thịt đồng loại chẳng phải là một bản năng ăn sâu bén rễ gì.",
+    "para": 14
+  },
+  {
+    "start": 810.51,
+    "end": 813.01,
+    "text": "And so these inhuman sons of men——!",
+    "translation": "Và thế là những đứa con phi nhân tính của loài người ấy…!",
+    "para": 14
+  },
+  {
+    "start": 813.01,
+    "end": 816.73,
+    "text": "I tried to look at the thing in a scientific spirit.",
+    "translation": "Tôi cố nhìn nhận sự việc trên tinh thần khoa học.",
+    "para": 14
+  },
+  {
+    "start": 817.15,
+    "end": 823.19,
+    "text": "After all, they were less human and more remote than our cannibal ancestors of three or four thousand years ago.",
+    "translation": "Xét cho cùng, chúng còn ít tính người và xa cách hơn cả tổ tiên ăn thịt người của chúng ta ba bốn nghìn năm trước.",
+    "para": 14
+  },
+  {
+    "start": 823.69,
+    "end": 828.09,
+    "text": "And the intelligence that would have made this state of things a torment had gone.",
+    "translation": "Và trí tuệ — thứ có thể biến tình cảnh này thành nỗi thống khổ — thì đã tiêu tan rồi.",
+    "para": 14
+  },
+  {
+    "start": 829.09,
+    "end": 830.79,
+    "text": "Why should I trouble myself?",
+    "translation": "Tại sao tôi phải tự dằn vặt mình cơ chứ?",
+    "para": 14
+  },
+  {
+    "start": 831.67,
+    "end": 839.07,
+    "text": "These Eloi were mere fatted cattle, which the ant-like Morlocks preserved and preyed upon—probably saw to the breeding of.",
+    "translation": "Những người Eloi này chẳng qua chỉ là đàn gia súc vỗ béo, được loài Morlock giống như loài kiến kia nuôi dưỡng và săn bắt làm mồi — thậm chí có lẽ chúng còn lo cả việc nhân giống nữa.",
+    "para": 14
+  },
+  {
+    "start": 839.67,
+    "end": 842.55,
+    "text": "And there was Weena dancing at my side!",
+    "translation": "Thế mà Weena đang nhảy chân sáo ngay bên cạnh tôi kia!",
+    "para": 14
+  },
+  {
+    "start": 844.01,
+    "end": 851.87,
+    "text": "“Then I tried to preserve myself from the horror that was coming upon me, by regarding it as a rigorous punishment of human selfishness.",
+    "translation": "Rồi tôi cố tự bảo vệ mình khỏi nỗi kinh hoàng đang ập đến bằng cách xem đó như một hình phạt khắc nghiệt dành cho tính ích kỷ của con người.",
+    "para": 15
+  },
+  {
+    "start": 852.65,
+    "end": 865.13,
+    "text": "Man had been content to live in ease and delight upon the labours of his fellow-man, had taken Necessity as his watchword and excuse, and in the fullness of time Necessity had come home to him.",
+    "translation": "Con người từng thỏa mãn sống trong nhung lụa và lạc thú trên mồ hôi lao động của đồng loại, lấy hai chữ Tất Yếu làm khẩu hiệu và lý do biện minh, và rồi khi thời khắc chín muồi, chính sự Tất Yếu ấy đã quay trở lại giáng xuống đầu họ.",
+    "para": 15
+  },
+  {
+    "start": 865.67,
+    "end": 870.15,
+    "text": "I even tried a Carlyle-like scorn of this wretched aristocracy in decay.",
+    "translation": "Tôi thậm chí đã thử mang tâm thế khinh miệt kiểu Carlyle đối với tầng lớp quý tộc thảm hại đang mục ruỗng này.",
+    "para": 15
+  },
+  {
+    "start": 870.87,
+    "end": 873.37,
+    "text": "But this attitude of mind was impossible.",
+    "translation": "Nhưng giữ được thái độ tinh thần ấy là điều không thể.",
+    "para": 15
+  },
+  {
+    "start": 874.13,
+    "end": 886.09,
+    "text": "However great their intellectual degradation, the Eloi had kept too much of the human form not to claim my sympathy, and to make me perforce a sharer in their degradation and their Fear.",
+    "translation": "Dẫu trí tuệ của họ có suy đồi đến mức nào, người Eloi vẫn giữ lại quá nhiều dáng hình con người để không khỏi khơi dậy lòng trắc ẩn trong tôi, và buộc tôi phải chia sẻ nỗi suy tàn cũng như Nỗi Sợ của họ.",
+    "para": 15
+  },
+  {
+    "start": 887.11,
+    "end": 892.07,
+    "text": "“I had at that time very vague ideas as to the course I should pursue.",
+    "translation": "Lúc bấy giờ tôi chỉ có những ý niệm hết sức mơ hồ về kế hoạch mình cần theo đuổi.",
+    "para": 16
+  },
+  {
+    "start": 892.63,
+    "end": 899.69,
+    "text": "My first was to secure some safe place of refuge, and to make myself such arms of metal or stone as I could contrive.",
+    "translation": "Việc đầu tiên của tôi là tìm một nơi trú ẩn an toàn, và tự chế lấy một thứ vũ khí nào đó bằng kim loại hoặc đá trong khả năng của mình.",
+    "para": 16
+  },
+  {
+    "start": 900.75,
+    "end": 902.43,
+    "text": "That necessity was immediate.",
+    "translation": "Nhu cầu đó là cấp bách ngay lập tức.",
+    "para": 16
+  },
+  {
+    "start": 903.45,
+    "end": 912.75,
+    "text": "In the next place, I hoped to procure some means of fire, so that I should have the weapon of a torch at hand, for nothing, I knew, would be more efficient against these Morlocks.",
+    "translation": "Kế đến, tôi hy vọng kiếm được một phương tiện tạo lửa, để luôn có sẵn một ngọn đuốc làm vũ khí trong tay, bởi tôi biết không gì hữu hiệu hơn thế để chống lại loài Morlock này.",
+    "para": 16
+  },
+  {
+    "start": 913.85,
+    "end": 919.27,
+    "text": "Then I wanted to arrange some contrivance to break open the doors of bronze under the White Sphinx.",
+    "translation": "Sau đó, tôi muốn chuẩn bị một dụng cụ nào đó để phá tung cánh cửa bằng đồng dưới bệ tượng Nhân Sư Trắng.",
+    "para": 16
+  },
+  {
+    "start": 919.87,
+    "end": 921.29,
+    "text": "I had in mind a battering ram.",
+    "translation": "Tôi đã nghĩ đến một cây gỗ phá thành.",
+    "para": 16
+  },
+  {
+    "start": 921.81,
+    "end": 928.97,
+    "text": "I had a persuasion that if I could enter those doors and carry a blaze of light before me I should discover the Time Machine and escape.",
+    "translation": "Tôi có niềm tin rằng nếu vào được bên trong cánh cửa ấy với một ngọn lửa sáng rực cầm phía trước, tôi sẽ tìm thấy Cỗ Máy Thời Gian và trốn thoát.",
+    "para": 16
+  },
+  {
+    "start": 930.27,
+    "end": 933.97,
+    "text": "I could not imagine the Morlocks were strong enough to move it far away.",
+    "translation": "Tôi không thể tưởng tượng nổi loài Morlock lại đủ sức khiêng nó đi quá xa.",
+    "para": 16
+  },
+  {
+    "start": 935.25,
+    "end": 937.93,
+    "text": "Weena I had resolved to bring with me to our own time.",
+    "translation": "Tôi đã quyết tâm sẽ đưa Weena cùng trở về thời đại của chúng ta.",
+    "para": 16
+  },
+  {
+    "start": 938.39,
+    "end": 946.19,
+    "text": "And turning such schemes over in my mind I pursued our way towards the building which my fancy had chosen as our dwelling.",
+    "translation": "Và vừa xoay xở những dự tính ấy trong đầu, tôi vừa tiếp tục dẫn đường hướng tới tòa kiến trúc mà trí tưởng tượng của tôi đã chọn làm nơi cư ngụ cho cả hai.",
+    "para": 16
+  }
+]

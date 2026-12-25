@@ -1,0 +1,199 @@
+{
+  "id": "the_time_machine",
+  "titleEn": "The Time Machine",
+  "titleVi": "Cỗ Máy Thời Gian",
+  "author": "H. G. Wells",
+  "year": 1895,
+  "category": "Science Fiction",
+  "level": "B2",
+  "source": "Project Gutenberg #35 (Public Domain)",
+  "chapters": [
+    {
+      "index": 1,
+      "slug": "01_Introduction",
+      "titleEn": "Chapter I: Introduction",
+      "titleVi": "Chương I: Giới thiệu",
+      "syncFile": "01_Introduction.sync.json",
+      "sentenceCount": 128,
+      "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_01_wells_64kb.mp3",
+      "durationMs": 692160,
+      "whisperAligned": true
+    },
+    {
+      "index": 2,
+      "slug": "02_The_Machine",
+      "titleEn": "Chapter II: The Machine",
+      "titleVi": "Chương II: Cỗ máy",
+      "syncFile": "02_The_Machine.sync.json",
+      "sentenceCount": 101,
+      "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_02_wells_64kb.mp3",
+      "durationMs": 526640,
+      "whisperAligned": true
+    },
+    {
+      "index": 3,
+      "slug": "03_The_Time_Traveller_Returns",
+      "titleEn": "Chapter III: The Time Traveller Returns",
+      "titleVi": "Chương III: Nhà Du Hành Thời Gian trở về",
+      "syncFile": "03_The_Time_Traveller_Returns.sync.json",
+      "sentenceCount": 163,
+      "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_03_wells_64kb.mp3",
+      "durationMs": 761522,
+      "whisperAligned": true
+    },
+    {
+      "index": 4,
+      "slug": "04_Time_Travelling",
+      "titleEn": "Chapter IV: Time Travelling",
+      "titleVi": "Chương IV: Du hành thời gian",
+      "syncFile": "04_Time_Travelling.sync.json",
+      "sentenceCount": 118,
+      "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_04_wells_64kb.mp3",
+      "durationMs": 802818,
+      "whisperAligned": true
+    },
+    {
+      "index": 5,
+      "slug": "05_In_the_Golden_Age",
+      "titleEn": "Chapter V: In the Golden Age",
+      "titleVi": "Chương V: Trong Thời đại Hoàng kim",
+      "syncFile": "05_In_the_Golden_Age.sync.json",
+      "sentenceCount": 81,
+      "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_05_wells_64kb.mp3",
+      "durationMs": 645944,
+      "whisperAligned": true
+    },
+    {
+      "index": 6,
+      "slug": "06_The_Sunset_of_Mankind",
+      "titleEn": "Chapter VI: The Sunset of Mankind",
+      "titleVi": "Chương VI: Hoàng hôn của Nhân loại",
+      "syncFile": "06_The_Sunset_of_Mankind.sync.json",
+      "sentenceCount": 107,
+      "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_06_wells_64kb.mp3",
+      "durationMs": 881000,
+      "whisperAligned": true
+    },
+    {
+      "index": 7,
+      "slug": "07_A_Sudden_Shock",
+      "titleEn": "Chapter VII: A Sudden Shock",
+      "titleVi": "Chương VII: Cú sốc bất ngờ",
+      "syncFile": "07_A_Sudden_Shock.sync.json",
+      "sentenceCount": 148,
+      "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_07_wells_64kb.mp3",
+      "durationMs": 881023,
+      "whisperAligned": true
+    },
+    {
+      "index": 8,
+      "slug": "08_Explanation",
+      "titleEn": "Chapter VIII: Explanation",
+      "titleVi": "Chương VIII: Lời giải thích",
+      "syncFile": "08_Explanation.sync.json",
+      "sentenceCount": 221,
+      "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_08_wells_64kb.mp3",
+      "durationMs": 1566975,
+      "whisperAligned": true
+    },
+    {
+      "index": 9,
+      "slug": "09_The_Morlocks",
+      "titleEn": "Chapter IX: The Morlocks",
+      "titleVi": "Chương IX: Loài Morlock",
+      "syncFile": "09_The_Morlocks.sync.json",
+      "sentenceCount": 113,
+      "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_09_wells_64kb.mp3",
+      "durationMs": 786808,
+      "whisperAligned": true
+    },
+    {
+      "index": 10,
+      "slug": "10_When_Night_Came",
+      "titleEn": "Chapter X: When Night Came",
+      "titleVi": "Chương X: Khi màn đêm buông xuống",
+      "syncFile": "10_When_Night_Came.sync.json",
+      "sentenceCount": 141,
+      "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_10_wells_64kb.mp3",
+      "durationMs": 954387,
+      "whisperAligned": true
+    },
+    {
+      "index": 11,
+      "slug": "11_The_Palace_of_Green_Porcelain",
+      "titleEn": "Chapter XI: The Palace of Green Porcelain",
+      "titleVi": "Chương XI: Cung điện Sứ Xanh",
+      "syncFile": "11_The_Palace_of_Green_Porcelain.sync.json",
+      "sentenceCount": 135,
+      "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_11_wells_64kb.mp3",
+      "durationMs": 926418,
+      "whisperAligned": true
+    },
+    {
+      "index": 12,
+      "slug": "12_In_the_Darkness",
+      "titleEn": "Chapter XII: In the Darkness",
+      "titleVi": "Chương XII: Trong bóng tối",
+      "syncFile": "12_In_the_Darkness.sync.json",
+      "sentenceCount": 155,
+      "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_12_wells_64kb.mp3",
+      "durationMs": 940954,
+      "whisperAligned": true
+    },
+    {
+      "index": 13,
+      "slug": "13_The_Trap_of_the_White_Sphinx",
+      "titleEn": "Chapter XIII: The Trap of the White Sphinx",
+      "titleVi": "Chương XIII: Cái bẫy của Nhân Sư Trắng",
+      "syncFile": "13_The_Trap_of_the_White_Sphinx.sync.json",
+      "sentenceCount": 75,
+      "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_13_wells_64kb.mp3",
+      "durationMs": 434132,
+      "whisperAligned": true
+    },
+    {
+      "index": 14,
+      "slug": "14_The_Further_Vision",
+      "titleEn": "Chapter XIV: The Further Vision",
+      "titleVi": "Chương XIV: Viễn cảnh xa hơn",
+      "syncFile": "14_The_Further_Vision.sync.json",
+      "sentenceCount": 98,
+      "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_14_wells_64kb.mp3",
+      "durationMs": 734494,
+      "whisperAligned": true
+    },
+    {
+      "index": 15,
+      "slug": "15_The_Time_Travellers_Return",
+      "titleEn": "Chapter XV: The Time Traveller's Return",
+      "titleVi": "Chương XV: Sự trở về của Nhà Du Hành Thời Gian",
+      "syncFile": "15_The_Time_Travellers_Return.sync.json",
+      "sentenceCount": 39,
+      "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_15_wells_64kb.mp3",
+      "durationMs": 208120,
+      "whisperAligned": true
+    },
+    {
+      "index": 16,
+      "slug": "16_After_the_Story",
+      "titleEn": "Chapter XVI: After the Story",
+      "titleVi": "Chương XVI: Sau câu chuyện",
+      "syncFile": "16_After_the_Story.sync.json",
+      "sentenceCount": 128,
+      "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_16_wells_64kb.mp3",
+      "durationMs": 528985,
+      "whisperAligned": true
+    },
+    {
+      "index": 17,
+      "slug": "17_Epilogue",
+      "titleEn": "Epilogue",
+      "titleVi": "Lời bạt",
+      "syncFile": "17_Epilogue.sync.json",
+      "sentenceCount": 12,
+      "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_17_wells_64kb.mp3",
+      "durationMs": 137381,
+      "whisperAligned": true
+    }
+  ]
+}
