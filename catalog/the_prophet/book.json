@@ -368,7 +368,9 @@
       "sentenceCount": 162,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_28_gibran_64kb.mp3",
       "durationMs": 826000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/28_The_Farewell.vi.mp3",
+      "durationMsVi": 549768
     }
   ],
   "librivoxId": 17033,
