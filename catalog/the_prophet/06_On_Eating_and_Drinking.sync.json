@@ -4,132 +4,170 @@
     "end": 13.54,
     "text": "On Eating and Drinking",
     "translation": "Về Ăn và Uống",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 0.72
   },
   {
     "start": 14.26,
     "end": 19.74,
     "text": "Then an old man, a keeper of an inn, said, Speak to us of Eating and Drinking.",
     "translation": "Bấy giờ một ông lão chủ quán trọ thưa: Xin hãy nói với chúng tôi về Ăn và Uống.",
-    "para": 1
+    "para": 1,
+    "viStart": 0.895,
+    "viEnd": 4.055
   },
   {
     "start": 20.66,
     "end": 21.88,
     "text": "And he said:",
     "translation": "Và người đáp rằng:",
-    "para": 1
+    "para": 1,
+    "viStart": 4.23,
+    "viEnd": 4.99
   },
   {
     "start": 22.66,
     "end": 28.8,
     "text": "Would that you could live on the fragrance of the earth, and like an air plant be sustained by the light.",
     "translation": "Ước gì các bạn có thể sống bằng hương thơm của đất trời, và như loài cây khí sinh, được nuôi dưỡng bằng ánh sáng.",
-    "para": 1
+    "para": 1,
+    "viStart": 5.165,
+    "viEnd": 9.405
   },
   {
     "start": 29.64,
     "end": 36.62,
     "text": "But since you must kill to eat, and rob the newly born of its mother’s milk to quench your thirst, let it then be an act of worship,",
     "translation": "Nhưng vì các bạn buộc phải giết chóc để ăn, và tước đoạt dòng sữa mẹ của loài vật mới sinh để giải cơn khát, thì hãy biến điều ấy thành một nghi lễ phụng thờ,",
-    "para": 1
+    "para": 1,
+    "viStart": 9.58,
+    "viEnd": 15.46
   },
   {
     "start": 37.04,
     "end": 46.92,
     "text": "And let your board stand an altar on which the pure and the innocent of forest and plain are sacrificed for that which is purer and still more innocent in man.",
     "translation": "Và hãy để bàn ăn của các bạn trở thành một bàn thờ, nơi những sinh linh thuần khiết và vô tội của rừng xanh đồng nội được hiến tế cho phần còn thuần khiết và vô tội hơn nữa trong con người.",
-    "para": 1
+    "para": 1,
+    "viStart": 15.635,
+    "viEnd": 22.355
   },
   {
     "start": 47.74,
     "end": 50.32,
     "text": "When you kill a beast say to him in your heart,",
     "translation": "Khi các bạn giết một con thú, hãy thầm nhủ với nó trong lòng:",
-    "para": 2
+    "para": 2,
+    "viStart": 22.53,
+    "viEnd": 24.73
   },
   {
     "start": 51.06,
     "end": 56.94,
     "text": "“By the same power that slays you, I too am slain; and I too shall be consumed.",
     "translation": "\"Bởi chính quyền năng đang sát hại ngươi, ta đây cũng sẽ bị sát hại; và ta rồi cũng sẽ bị tiêu hóa.",
-    "para": 2
+    "para": 2,
+    "viStart": 24.905,
+    "viEnd": 28.985
   },
   {
     "start": 57.58,
     "end": 62.76,
     "text": "For the law that delivered you into my hand shall deliver me into a mightier hand.",
     "translation": "Bởi quy luật đã trao ngươi vào tay ta rồi sẽ trao ta vào một bàn tay quyền uy hơn.",
-    "para": 2
+    "para": 2,
+    "viStart": 29.16,
+    "viEnd": 32.36
   },
   {
     "start": 63.68,
     "end": 68.32,
     "text": "Your blood and my blood is naught but the sap that feeds the tree of heaven.”",
     "translation": "Máu của ngươi và máu của ta chẳng qua chỉ là dòng nhựa nuôi dưỡng cây thiên đàng.\"",
-    "para": 2
+    "para": 2,
+    "viStart": 32.535,
+    "viEnd": 35.495
   },
   {
     "start": 69.76,
     "end": 73.98,
     "text": "And when you crush an apple with your teeth, say to it in your heart,",
     "translation": "Và khi các bạn cắn vỡ một trái táo bằng hàm răng mình, hãy thầm nhủ với nó trong lòng:",
-    "para": 3
+    "para": 3,
+    "viStart": 35.67,
+    "viEnd": 38.95
   },
   {
     "start": 74.66,
     "end": 77.08,
     "text": "“Your seeds shall live in my body,",
     "translation": "\"Hạt giống của ngươi sẽ sống trong thân xác ta,",
-    "para": 3
+    "para": 3,
+    "viStart": 39.125,
+    "viEnd": 40.925
   },
   {
     "start": 77.58,
     "end": 80.5,
     "text": "And the buds of your tomorrow shall blossom in my heart,",
     "translation": "Và những mầm nụ của ngày mai nơi ngươi sẽ nở hoa trong trái tim ta,",
-    "para": 3
+    "para": 3,
+    "viStart": 41.1,
+    "viEnd": 43.78
   },
   {
     "start": 80.88,
     "end": 86.6,
     "text": "And your fragrance shall be my breath, And together we shall rejoice through all the seasons.”",
     "translation": "Hương thơm của ngươi sẽ là hơi thở của ta, và chúng ta sẽ cùng nhau hân hoan đi qua suốt bốn mùa.\"",
-    "para": 3
+    "para": 3,
+    "viStart": 43.955,
+    "viEnd": 47.715
   },
   {
     "start": 87.72,
     "end": 92.76,
     "text": "And in the autumn, when you gather the grapes of your vineyards for the winepress, say in your heart,",
     "translation": "Và khi thu về, lúc các bạn hái nho trong vườn đem vào máy ép, hãy thầm nhủ trong lòng:",
-    "para": 4
+    "para": 4,
+    "viStart": 47.89,
+    "viEnd": 51.33
   },
   {
     "start": 93.62,
     "end": 97.82,
     "text": "“I too am a vineyard, and my fruit shall be gathered for the winepress,",
     "translation": "\"Ta đây cũng là một vườn nho, và trái ngọt của ta rồi cũng sẽ được thu hái cho máy ép rượu,",
-    "para": 5
+    "para": 5,
+    "viStart": 51.505,
+    "viEnd": 55.065
   },
   {
     "start": 98.48,
     "end": 101.72,
     "text": "And like new wine I shall be kept in eternal vessels.”",
     "translation": "Và như thứ rượu mới, ta sẽ được cất giữ trong những chiếc bình vĩnh cửu.\"",
-    "para": 5
+    "para": 5,
+    "viStart": 55.24,
+    "viEnd": 57.8
   },
   {
     "start": 103.78,
     "end": 108.22,
     "text": "And in winter, when you draw the wine, let there be in your heart a song for each cup;",
     "translation": "Và khi đông sang, lúc các bạn rót rượu ra, hãy để trong tim ngân lên một khúc ca cho mỗi chén rượu;",
-    "para": 6
+    "para": 6,
+    "viStart": 57.975,
+    "viEnd": 61.975
   },
   {
     "start": 108.54,
     "end": 115.0,
     "text": "And let there be in the song a remembrance for the autumn days, and for the vineyard, and for the winepress.",
     "translation": "Và hãy để trong khúc ca ấy vang vọng niềm tưởng nhớ những ngày thu, nhớ vườn nho, và nhớ chiếc máy ép rượu.",
-    "para": 6
+    "para": 6,
+    "viStart": 62.15,
+    "viEnd": 65.79
   }
 ]
