@@ -30,7 +30,9 @@
       "sentenceCount": 221,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_02_doyle_64kb.mp3",
       "durationMs": 1416000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_study_in_scarlet/02_Part1_Ch2_The_Science_of_Deduction.vi.mp3",
+      "durationMsVi": 826656
     },
     {
       "index": 3,
