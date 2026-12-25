@@ -16,7 +16,8 @@
       "syncFile": "01_Introductory.sync.json",
       "sentenceCount": 145,
       "audioUrl": "https://archive.org/download/on_liberty_librivox/on_liberty_1_mill_64kb.mp3",
-      "durationMs": 2690000
+      "durationMs": 2690000,
+      "whisperAligned": true
     },
     {
       "index": 2,
@@ -26,7 +27,8 @@
       "syncFile": "02a_Liberty_of_Thought_pt1.sync.json",
       "sentenceCount": 203,
       "audioUrl": "https://archive.org/download/on_liberty_librivox/on_liberty_2a_mill_64kb.mp3",
-      "durationMs": 3152000
+      "durationMs": 3152000,
+      "whisperAligned": true
     },
     {
       "index": 3,
@@ -36,7 +38,8 @@
       "syncFile": "02b_Liberty_of_Thought_pt2.sync.json",
       "sentenceCount": 235,
       "audioUrl": "https://archive.org/download/on_liberty_librivox/on_liberty_2b_mill_64kb.mp3",
-      "durationMs": 3640000
+      "durationMs": 3640000,
+      "whisperAligned": true
     },
     {
       "index": 4,
@@ -46,7 +49,8 @@
       "syncFile": "03_Of_Individuality.sync.json",
       "sentenceCount": 245,
       "audioUrl": "https://archive.org/download/on_liberty_librivox/on_liberty_3_mill_64kb.mp3",
-      "durationMs": 2941000
+      "durationMs": 2941000,
+      "whisperAligned": true
     },
     {
       "index": 5,
@@ -56,7 +60,8 @@
       "syncFile": "04_Limits_to_Authority_of_Society.sync.json",
       "sentenceCount": 202,
       "audioUrl": "https://archive.org/download/on_liberty_librivox/on_liberty_4_mill_64kb.mp3",
-      "durationMs": 3018000
+      "durationMs": 3018000,
+      "whisperAligned": true
     },
     {
       "index": 6,
@@ -66,9 +71,11 @@
       "syncFile": "05_Applications.sync.json",
       "sentenceCount": 220,
       "audioUrl": "https://archive.org/download/on_liberty_librivox/on_liberty_5_mill_64kb.mp3",
-      "durationMs": 3873000
+      "durationMs": 3873000,
+      "whisperAligned": true
     }
   ],
   "librivoxId": 304,
-  "totalTime": "5:21:54"
+  "totalTime": "5:21:54",
+  "whisperAligned": true
 }

@@ -16,7 +16,8 @@
       "syncFile": "01_Part1_Ch1_Mr_Sherlock_Holmes.sync.json",
       "sentenceCount": 184,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_01_doyle_64kb.mp3",
-      "durationMs": 1095000
+      "durationMs": 1095000,
+      "whisperAligned": true
     },
     {
       "index": 2,
@@ -26,7 +27,8 @@
       "syncFile": "02_Part1_Ch2_The_Science_of_Deduction.sync.json",
       "sentenceCount": 221,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_02_doyle_64kb.mp3",
-      "durationMs": 1416000
+      "durationMs": 1416000,
+      "whisperAligned": true
     },
     {
       "index": 3,
@@ -36,7 +38,8 @@
       "syncFile": "03_Part1_Ch3_The_Lauriston_Gardens_Mystery.sync.json",
       "sentenceCount": 262,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_03_doyle_64kb.mp3",
-      "durationMs": 1588000
+      "durationMs": 1588000,
+      "whisperAligned": true
     },
     {
       "index": 4,
@@ -46,7 +49,8 @@
       "syncFile": "04_Part1_Ch4_What_John_Rance_Had_to_Tell.sync.json",
       "sentenceCount": 175,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_04_doyle_64kb.mp3",
-      "durationMs": 909000
+      "durationMs": 909000,
+      "whisperAligned": true
     },
     {
       "index": 5,
@@ -56,7 +60,8 @@
       "syncFile": "05_Part1_Ch5_Our_Advertisement_Brings_a_Visitor.sync.json",
       "sentenceCount": 182,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_05_doyle_64kb.mp3",
-      "durationMs": 836000
+      "durationMs": 836000,
+      "whisperAligned": true
     },
     {
       "index": 6,
@@ -66,7 +71,8 @@
       "syncFile": "06_Part1_Ch6_Tobias_Gregson_Shows_What_He_Can_Do.sync.json",
       "sentenceCount": 241,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_06_doyle_64kb.mp3",
-      "durationMs": 1144000
+      "durationMs": 1144000,
+      "whisperAligned": true
     },
     {
       "index": 7,
@@ -76,7 +82,8 @@
       "syncFile": "07_Part1_Ch7_Light_in_the_Darkness.sync.json",
       "sentenceCount": 198,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_07_doyle_64kb.mp3",
-      "durationMs": 1098000
+      "durationMs": 1098000,
+      "whisperAligned": true
     },
     {
       "index": 8,
@@ -86,7 +93,8 @@
       "syncFile": "08_Part2_Ch1_On_the_Great_Alkali_Plain.sync.json",
       "sentenceCount": 215,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_08_doyle_64kb.mp3",
-      "durationMs": 1423000
+      "durationMs": 1423000,
+      "whisperAligned": true
     },
     {
       "index": 9,
@@ -96,7 +104,8 @@
       "syncFile": "09_Part2_Ch2_The_Flower_of_Utah.sync.json",
       "sentenceCount": 126,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_09_doyle_64kb.mp3",
-      "durationMs": 998000
+      "durationMs": 998000,
+      "whisperAligned": true
     },
     {
       "index": 10,
@@ -106,7 +115,8 @@
       "syncFile": "10_Part2_Ch3_John_Ferrier_Talks_with_the_Prophet.sync.json",
       "sentenceCount": 109,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_10_doyle_64kb.mp3",
-      "durationMs": 590000
+      "durationMs": 590000,
+      "whisperAligned": true
     },
     {
       "index": 11,
@@ -116,7 +126,8 @@
       "syncFile": "11_Part2_Ch4_A_Flight_for_Life.sync.json",
       "sentenceCount": 195,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_11_doyle_64kb.mp3",
-      "durationMs": 1322000
+      "durationMs": 1322000,
+      "whisperAligned": true
     },
     {
       "index": 12,
@@ -126,7 +137,8 @@
       "syncFile": "12_Part2_Ch5_The_Avenging_Angels.sync.json",
       "sentenceCount": 166,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_12_doyle_64kb.mp3",
-      "durationMs": 1334000
+      "durationMs": 1334000,
+      "whisperAligned": true
     },
     {
       "index": 13,
@@ -136,7 +148,8 @@
       "syncFile": "13_Part2_Ch6_Reminiscences_of_John_Watson.sync.json",
       "sentenceCount": 238,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_13_doyle_64kb.mp3",
-      "durationMs": 1091000
+      "durationMs": 1091000,
+      "whisperAligned": true
     },
     {
       "index": 14,
@@ -146,9 +159,11 @@
       "syncFile": "14_Part2_Ch7_The_Conclusion.sync.json",
       "sentenceCount": 118,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_14_doyle_64kb.mp3",
-      "durationMs": 572000
+      "durationMs": 572000,
+      "whisperAligned": true
     }
   ],
   "librivoxId": 1172,
-  "totalTime": "4:16:56"
+  "totalTime": "4:16:56",
+  "whisperAligned": true
 }
