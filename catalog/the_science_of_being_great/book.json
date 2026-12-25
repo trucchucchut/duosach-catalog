@@ -69,7 +69,9 @@
       "sentenceCount": 31,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_05_wattles_64kb.mp3",
       "durationMs": 277864,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/05_Preparation.vi.mp3",
+      "durationMsVi": 168240
     },
     {
       "index": 6,
@@ -185,7 +187,9 @@
       "sentenceCount": 59,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_15_wattles_64kb.mp3",
       "durationMs": 431282,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/15_Action_Abroad.vi.mp3",
+      "durationMsVi": 300648
     },
     {
       "index": 16,
