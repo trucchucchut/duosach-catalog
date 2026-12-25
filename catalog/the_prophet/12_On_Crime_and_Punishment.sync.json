@@ -4,356 +4,458 @@
     "end": 10.86,
     "text": "On Crime and Punishment",
     "translation": "Về Tội Ác và Trừng Phạt",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.08
   },
   {
     "start": 12.78,
     "end": 18.62,
     "text": "Then one of the judges of the city stood forth and said, Speak to us of Crime and Punishment.",
     "translation": "Bấy giờ một vị thẩm phán của thành phố bước ra và nói: Hãy nói cho chúng tôi nghe về Tội Ác và Trừng Phạt.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.255,
+    "viEnd": 5.375
   },
   {
     "start": 19.64,
     "end": 21.3,
     "text": "And he answered, saying:",
     "translation": "Và người đáp lại rằng:",
-    "para": 1
+    "para": 1,
+    "viStart": 5.55,
+    "viEnd": 6.43
   },
   {
     "start": 22.42,
     "end": 25.58,
     "text": "It is when your spirit goes wandering upon the wind,",
     "translation": "Chính khi linh hồn các bạn phiêu dạt theo ngọn gió,",
-    "para": 1
+    "para": 1,
+    "viStart": 6.605,
+    "viEnd": 8.405
   },
   {
     "start": 25.58,
     "end": 30.42,
     "text": "That you, alone and unguarded, commit a wrong unto others and therefore unto yourself.",
     "translation": "Thì các bạn, cô độc và không phòng vệ, mới gây ra điều sai trái với người khác và do đó với chính bản thân mình.",
-    "para": 1
+    "para": 1,
+    "viStart": 8.58,
+    "viEnd": 12.9
   },
   {
     "start": 31.66,
     "end": 36.72,
     "text": "And for that wrong committed must you knock and wait a while unheeded at the gate of the blessed.",
     "translation": "Và vì điều sai trái đã gây ra ấy, các bạn phải gõ cửa và chờ đợi một hồi lâu không lời hồi đáp trước cánh cổng của những kẻ được chúc phúc.",
-    "para": 2
+    "para": 2,
+    "viStart": 13.075,
+    "viEnd": 18.675
   },
   {
     "start": 37.34,
     "end": 39.38,
     "text": "Like the ocean is your god-self;",
     "translation": "Bản thể thần linh trong các bạn tựa như đại dương;",
-    "para": 2
+    "para": 2,
+    "viStart": 18.85,
+    "viEnd": 20.57
   },
   {
     "start": 39.84,
     "end": 41.92,
     "text": "It remains for ever undefiled.",
     "translation": "Nó mãi mãi tinh khôi chẳng hề vẩn đục.",
-    "para": 2
+    "para": 2,
+    "viStart": 20.745,
+    "viEnd": 22.265
   },
   {
     "start": 42.46,
     "end": 44.62,
     "text": "And like the ether it lifts but the winged.",
     "translation": "Và như tầng không khí thanh cao, nó chỉ nâng đỡ những gì có cánh.",
-    "para": 2
+    "para": 2,
+    "viStart": 22.44,
+    "viEnd": 25.08
   },
   {
     "start": 46.06,
     "end": 48.42,
     "text": "Even like the sun is your god-self;",
     "translation": "Bản thể thần linh trong các bạn còn tựa như vầng thái dương;",
-    "para": 3
+    "para": 3,
+    "viStart": 25.255,
+    "viEnd": 27.335
   },
   {
     "start": 48.86,
     "end": 53.16,
     "text": "It knows not the ways of the mole nor seeks it the holes of the serpent.",
     "translation": "Nó chẳng biết đến lối đi của loài chuột chũi, cũng không tìm kiếm hang ổ của loài rắn độc.",
-    "para": 3
+    "para": 3,
+    "viStart": 27.51,
+    "viEnd": 31.03
   },
   {
     "start": 53.76,
     "end": 57.26,
     "text": "But your god-self dwells not alone in your being.",
     "translation": "Nhưng bản thể thần linh không ngự trị một mình trong con người các bạn.",
-    "para": 3
+    "para": 3,
+    "viStart": 31.205,
+    "viEnd": 33.685
   },
   {
     "start": 57.92,
     "end": 59.9,
     "text": "Much in you is still man, and much in you is not yet man,",
     "translation": "Nhiều phần trong các bạn vẫn còn là con người, và nhiều phần trong các bạn còn chưa thành người,",
-    "para": 3
+    "para": 3,
+    "viStart": 33.86,
+    "viEnd": 37.02
   },
   {
     "start": 59.9,
     "end": 65.22,
     "text": "But a shapeless pigmy that walks asleep in the mist searching for its own awakening.",
     "translation": "Mà chỉ là một kẻ lùn vô định hình mộng du trong sương mù, đi tìm sự thức tỉnh của chính mình.",
-    "para": 3
+    "para": 3,
+    "viStart": 37.195,
+    "viEnd": 40.635
   },
   {
     "start": 66.06,
     "end": 68.84,
     "text": "And of the man in you would I now speak.",
     "translation": "Và giờ đây tôi muốn nói về phần con người ấy trong các bạn.",
-    "para": 4
+    "para": 4,
+    "viStart": 40.81,
+    "viEnd": 43.13
   },
   {
     "start": 69.28,
     "end": 75.94,
     "text": "For it is he and not your god-self nor the pigmy in the mist, that knows crime and the punishment of crime.",
     "translation": "Bởi chính phần ấy — chứ không phải bản thể thần linh hay kẻ lùn trong sương mù — mới biết đến tội ác và sự trừng phạt tội ác.",
-    "para": 4
+    "para": 4,
+    "viStart": 43.305,
+    "viEnd": 48.185
   },
   {
     "start": 77.38,
     "end": 86.74,
     "text": "Oftentimes have I heard you speak of one who commits a wrong as though he were not one of you, but a stranger unto you and an intruder upon your world.",
     "translation": "Đã nhiều lần tôi nghe các bạn nhắc đến một kẻ phạm lỗi lầm như thể y không thuộc về các bạn, mà là một người xa lạ và kẻ xâm nhập vào thế giới của các bạn.",
-    "para": 5
+    "para": 5,
+    "viStart": 48.36,
+    "viEnd": 54.16
   },
   {
     "start": 87.62,
     "end": 93.58,
     "text": "But I say that even as the holy and the righteous cannot rise beyond the highest which is in each one of you,",
     "translation": "Nhưng tôi nói cùng các bạn rằng, cũng như bậc thánh thiện và người công chính không thể vươn cao hơn điều cao quý nhất vốn có trong mỗi người các bạn,",
-    "para": 5
+    "para": 5,
+    "viStart": 54.335,
+    "viEnd": 59.575
   },
   {
     "start": 93.96,
     "end": 99.16,
     "text": "So the wicked and the weak cannot fall lower than the lowest which is in you also.",
     "translation": "Thì kẻ gian ác và người yếu đuối cũng không thể sa ngã thấp hơn điều thấp hèn nhất vốn cũng nằm trong các bạn.",
-    "para": 5
+    "para": 5,
+    "viStart": 59.75,
+    "viEnd": 64.11
   },
   {
     "start": 100.48,
     "end": 105.18,
     "text": "And as a single leaf turns not yellow but with the silent knowledge of the whole tree,",
     "translation": "Và như một chiếc lá đơn độc chẳng thể úa vàng nếu không có sự thầm hiểu của cả thân cây,",
-    "para": 6
+    "para": 6,
+    "viStart": 64.285,
+    "viEnd": 68.165
   },
   {
     "start": 105.58,
     "end": 110.04,
     "text": "So the wrong-doer cannot do wrong without the hidden will of you all.",
     "translation": "Thì kẻ làm điều sai trái cũng chẳng thể phạm tội nếu không có ý chí ẩn giấu của tất cả các bạn.",
-    "para": 6
+    "para": 6,
+    "viStart": 68.34,
+    "viEnd": 72.18
   },
   {
     "start": 110.76,
     "end": 114.76,
     "text": "Like a procession you walk together towards your god-self.",
     "translation": "Như một đoàn hành hương, các bạn cùng nhau bước tới bản thể thần linh của mình.",
-    "para": 6
+    "para": 6,
+    "viStart": 72.355,
+    "viEnd": 75.155
   },
   {
     "start": 115.9,
     "end": 117.58,
     "text": "You are the way and the wayfarers.",
     "translation": "Các bạn vừa là con đường, vừa là những người lữ hành.",
-    "para": 6
+    "para": 6,
+    "viStart": 75.33,
+    "viEnd": 77.41
   },
   {
     "start": 119.16,
     "end": 125.1,
     "text": "And when one of you falls down he falls for those behind him, a caution against the stumbling stone.",
     "translation": "Và khi một người trong các bạn vấp ngã, người ấy ngã xuống cho những kẻ đi sau, như một lời cảnh báo trước hòn đá cản đường.",
-    "para": 7
+    "para": 7,
+    "viStart": 77.585,
+    "viEnd": 82.385
   },
   {
     "start": 126.02,
     "end": 133.1,
     "text": "Ay, and he falls for those ahead of him, who though faster and surer of foot, yet removed not the stumbling stone.",
     "translation": "Phải, và người ấy cũng ngã xuống cho những kẻ đi trước, những người tuy nhanh chân và vững bước hơn nhưng đã chẳng chịu dọn bỏ hòn đá ấy.",
-    "para": 7
+    "para": 7,
+    "viStart": 82.56,
+    "viEnd": 87.84
   },
   {
     "start": 133.9,
     "end": 137.34,
     "text": "And this also, though the word lie heavy upon your hearts:",
     "translation": "Và điều này nữa, dẫu lời nói có đè nặng lên trái tim các bạn:",
-    "para": 7
+    "para": 7,
+    "viStart": 88.015,
+    "viEnd": 90.575
   },
   {
     "start": 138.06,
     "end": 141.88,
     "text": "The murdered is not unaccountable for his own murder,",
     "translation": "Kẻ bị sát hại không hoàn toàn vô can trong cái chết của chính mình,",
-    "para": 7
+    "para": 7,
+    "viStart": 90.75,
+    "viEnd": 93.23
   },
   {
     "start": 141.88,
     "end": 145.22,
     "text": "And the robbed is not blameless in being robbed.",
     "translation": "Và kẻ bị cướp bóc cũng chẳng hoàn toàn vô tội khi bị cướp.",
-    "para": 7
+    "para": 7,
+    "viStart": 93.405,
+    "viEnd": 95.685
   },
   {
     "start": 146.18,
     "end": 148.78,
     "text": "The righteous is not innocent of the deeds of the wicked,",
     "translation": "Người công chính không vô can trước hành động của kẻ gian ác,",
-    "para": 8
+    "para": 8,
+    "viStart": 95.86,
+    "viEnd": 97.86
   },
   {
     "start": 148.78,
     "end": 152.5,
     "text": "And the white-handed is not clean in the doings of the felon.",
     "translation": "Và kẻ đôi tay trắng sạch cũng chẳng trong sạch trước việc làm của tên tội phạm.",
-    "para": 8
+    "para": 8,
+    "viStart": 98.035,
+    "viEnd": 100.835
   },
   {
     "start": 154.72,
     "end": 157.28,
     "text": "Yea, the guilty is oftentimes the victim of the injured,",
     "translation": "Phải, kẻ có tội lắm khi lại là nạn nhân của người bị hại,",
-    "para": 9
+    "para": 9,
+    "viStart": 101.01,
+    "viEnd": 103.57
   },
   {
     "start": 158.38,
     "end": 163.94,
     "text": "And still more often the condemned is the burden bearer for the guiltless and unblamed.",
     "translation": "Và thường xuyên hơn nữa, kẻ bị kết án lại là người gánh vác tội lỗi thay cho những kẻ vô tội và không bị chê trách.",
-    "para": 9
+    "para": 9,
+    "viStart": 103.745,
+    "viEnd": 108.185
   },
   {
     "start": 165.24,
     "end": 169.78,
     "text": "You cannot separate the just from the unjust and the good from the wicked;",
     "translation": "Các bạn không thể tách rời người công minh khỏi kẻ bất nghĩa, hay người thiện khỏi kẻ ác;",
-    "para": 10
+    "para": 10,
+    "viStart": 108.36,
+    "viEnd": 111.36
   },
   {
     "start": 169.78,
     "end": 176.34,
     "text": "For they stand together before the face of the sun even as the black thread and the white are woven together.",
     "translation": "Bởi họ cùng đứng trước ánh mặt trời, như sợi chỉ đen và sợi chỉ trắng được dệt quyện vào nhau.",
-    "para": 10
+    "para": 10,
+    "viStart": 111.535,
+    "viEnd": 115.215
   },
   {
     "start": 177.18,
     "end": 183.98,
     "text": "And when the black thread breaks, the weaver shall look into the whole cloth, and he shall examine the loom also.",
     "translation": "Và khi sợi chỉ đen đứt lìa, người thợ dệt phải nhìn vào toàn bộ tấm vải, và cũng phải xem xét cả khung cửi nữa.",
-    "para": 10
+    "para": 10,
+    "viStart": 115.39,
+    "viEnd": 119.67
   },
   {
     "start": 185.06,
     "end": 188.38,
     "text": "If any of you would bring to judgment the unfaithful wife,",
     "translation": "Nếu ai trong các bạn muốn đưa người vợ không chung thủy ra phán xét,",
-    "para": 10
+    "para": 10,
+    "viStart": 119.845,
+    "viEnd": 122.245
   },
   {
     "start": 188.92,
     "end": 193.92,
     "text": "Let him also weigh the heart of her husband in scales, and measure his soul with measurements.",
     "translation": "Thì hãy đặt cả trái tim người chồng lên bàn cân, và đo lường linh hồn anh ta bằng thước đo.",
-    "para": 10
+    "para": 10,
+    "viStart": 122.42,
+    "viEnd": 125.74
   },
   {
     "start": 194.98,
     "end": 199.48,
     "text": "And let him who would lash the offender look unto the spirit of the offended.",
     "translation": "Và kẻ nào muốn quất roi lên người phạm lỗi, hãy nhìn vào tâm hồn của kẻ bị xúc phạm.",
-    "para": 11
+    "para": 11,
+    "viStart": 125.915,
+    "viEnd": 129.275
   },
   {
     "start": 200.36,
     "end": 207.58,
     "text": "And if any of you would punish in the name of righteousness and lay the ax unto the evil tree, let him see to its roots;",
     "translation": "Và nếu ai trong các bạn muốn nhân danh công lý mà trừng phạt, vung rìu đốn hạ cái cây độc ác, hãy nhìn xuống bộ rễ của nó;",
-    "para": 11
+    "para": 11,
+    "viStart": 129.45,
+    "viEnd": 134.45
   },
   {
     "start": 207.58,
     "end": 216.94,
     "text": "And verily he will find the roots of the good and the bad, the fruitful and the fruitless, all entwined together in the silent heart of the earth.",
     "translation": "Và quả thật người ấy sẽ thấy rễ của cây thiện và cây ác, cây sai quả và cây cằn cỗi, tất cả đều quấn quýt vào nhau trong trái tim tĩnh lặng của lòng đất.",
-    "para": 11
+    "para": 11,
+    "viStart": 134.625,
+    "viEnd": 140.465
   },
   {
     "start": 217.8,
     "end": 220.18,
     "text": "And you judges who would be just,",
     "translation": "Và hỡi các vị thẩm phán muốn sống công minh,",
-    "para": 11
+    "para": 11,
+    "viStart": 140.64,
+    "viEnd": 142.32
   },
   {
     "start": 220.18,
     "end": 226.44,
     "text": "What judgment pronounce you upon him who though honest in the flesh yet is a thief in spirit?",
     "translation": "Các vị sẽ tuyên bản án nào cho kẻ tuy lương thiện trong thể xác nhưng lại là tên trộm trong tâm hồn?",
-    "para": 11
+    "para": 11,
+    "viStart": 142.495,
+    "viEnd": 146.215
   },
   {
     "start": 227.16,
     "end": 233.34,
     "text": "What penalty lay you upon him who slays in the flesh yet is himself slain in the spirit?",
     "translation": "Các vị sẽ giáng hình phạt nào lên kẻ sát hại trong thể xác nhưng chính y lại bị giết chết trong linh hồn?",
-    "para": 11
+    "para": 11,
+    "viStart": 146.39,
+    "viEnd": 150.27
   },
   {
     "start": 234.5,
     "end": 239.5,
     "text": "And how prosecute you him who in action is a deceiver and an oppressor,",
     "translation": "Và các vị sẽ truy tố ra sao kẻ trong hành động là gian dối và áp bức,",
-    "para": 12
+    "para": 12,
+    "viStart": 150.445,
+    "viEnd": 153.405
   },
   {
     "start": 239.54,
     "end": 241.96,
     "text": "Yet who also is aggrieved and outraged?",
     "translation": "Nhưng bản thân cũng đang bị tổn thương và phẫn uất?",
-    "para": 12
+    "para": 12,
+    "viStart": 153.58,
+    "viEnd": 155.3
   },
   {
     "start": 243.06,
     "end": 248.22,
     "text": "And how shall you punish those whose remorse is already greater than their misdeeds?",
     "translation": "Và các vị sẽ trừng phạt thế nào những kẻ mà nỗi ăn năn đã lớn hơn cả lầm lỗi của họ?",
-    "para": 12
+    "para": 12,
+    "viStart": 155.475,
+    "viEnd": 159.115
   },
   {
     "start": 249.34,
     "end": 254.54,
     "text": "Is not remorse the justice which is administered by that very law which you would fain serve?",
     "translation": "Chẳng phải nỗi ăn năn chính là công lý được thực thi bởi chính thứ luật pháp mà các vị hằng muốn phụng sự hay sao?",
-    "para": 12
+    "para": 12,
+    "viStart": 159.29,
+    "viEnd": 163.61
   },
   {
     "start": 255.62,
     "end": 260.16,
     "text": "Yet you cannot lay remorse upon the innocent nor lift it from the heart of the guilty.",
     "translation": "Thế nhưng các vị không thể đặt nỗi ăn năn lên người vô tội, cũng chẳng thể cất nó khỏi trái tim kẻ có tội.",
-    "para": 13
+    "para": 13,
+    "viStart": 163.785,
+    "viEnd": 167.785
   },
   {
     "start": 262.1,
     "end": 266.46,
     "text": "Unbidden shall it call in the night, that men may wake and gaze upon themselves.",
     "translation": "Chẳng cần ai mời gọi, nó sẽ cất tiếng gọi giữa màn đêm, để con người thức giấc và nhìn thấu chính mình.",
-    "para": 14
+    "para": 14,
+    "viStart": 167.96,
+    "viEnd": 171.8
   },
   {
     "start": 266.46,
     "end": 273.48,
     "text": "And you who would understand justice, how shall you unless you look upon all deeds in the fullness of light?",
     "translation": "Và hỡi những ai muốn thấu hiểu công lý, làm sao các bạn có thể hiểu nếu không nhìn mọi hành vi trong ánh sáng tròn đầy?",
-    "para": 14
+    "para": 14,
+    "viStart": 171.975,
+    "viEnd": 176.535
   },
   {
     "start": 274.58,
     "end": 291.22,
     "text": "Only then shall you know that the erect and the fallen are but one man standing in twilight between the night of his pigmy-self and the day of his god-self, And that the corner-stone of the temple is not higher than the lowest stone in its foundation.",
     "translation": "Chỉ khi ấy các bạn mới nhận ra rằng người đứng thẳng và kẻ gục ngã cũng chỉ là một con người đứng giữa hoàng hôn, giữa màn đêm của bản thể thấp bé và ban ngày của bản thể thần linh, và rằng viên đá góc của ngôi đền chẳng hề cao hơn viên đá thấp nhất nằm nơi nền móng.",
-    "para": 14
+    "para": 14,
+    "viStart": 176.71,
+    "viEnd": 186.63
   }
 ]
