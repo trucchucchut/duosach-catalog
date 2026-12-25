@@ -4,153 +4,197 @@
     "end": 11.98,
     "text": "On Freedom",
     "translation": "Về Tự Do",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 0.6
   },
   {
     "start": 13.66,
     "end": 16.26,
     "text": "And an orator said, Speak to us of Freedom.",
     "translation": "Và một nhà hùng biện nói: Hãy nói cho chúng tôi nghe về Tự Do.",
-    "para": 1
+    "para": 1,
+    "viStart": 0.775,
+    "viEnd": 3.335
   },
   {
     "start": 17.38,
     "end": 18.8,
     "text": "And he answered:",
     "translation": "Và người đáp:",
-    "para": 1
+    "para": 1,
+    "viStart": 3.51,
+    "viEnd": 4.11
   },
   {
     "start": 19.34,
     "end": 25.78,
     "text": "At the city gate and by your fireside I have seen you prostrate yourself and worship your own freedom,",
     "translation": "Nơi cổng thành và bên bếp lửa nhà các bạn, tôi đã thấy các bạn phủ phục và tôn thờ chính tự do của mình,",
-    "para": 1
+    "para": 1,
+    "viStart": 4.285,
+    "viEnd": 8.445
   },
   {
     "start": 26.06,
     "end": 30.88,
     "text": "Even as slaves humble themselves before a tyrant and praise him though he slays them.",
     "translation": "Cũng như những kẻ nô lệ hạ mình trước tên bạo chúa và ca tụng hắn dẫu hắn giết hại họ.",
-    "para": 1
+    "para": 1,
+    "viStart": 8.62,
+    "viEnd": 11.9
   },
   {
     "start": 32.54,
     "end": 40.5,
     "text": "Ay, in the grove of the temple and in the shadow of the citadel I have seen the freest among you wear their freedom as a yoke and a handcuff.",
     "translation": "Phải, trong khu rừng bên đền thờ và dưới bóng thành trì, tôi đã thấy những người tự do nhất trong các bạn mang tự do như một chiếc ách và còng tay.",
-    "para": 2
+    "para": 2,
+    "viStart": 12.075,
+    "viEnd": 17.915
   },
   {
     "start": 40.5,
     "end": 51.92,
     "text": "And my heart bled within me; for you can only be free when even the desire of seeking freedom becomes a harness to you, and when you cease to speak of freedom as a goal and a fulfilment.",
     "translation": "Và trái tim tôi rỉ máu trong lồng ngực; bởi các bạn chỉ có thể thực sự tự do khi ngay cả khao khát tìm kiếm tự do cũng trở thành sợi dây cương trói buộc các bạn, và khi các bạn ngừng nói về tự do như một mục đích và sự viên mãn.",
-    "para": 2
+    "para": 2,
+    "viStart": 18.09,
+    "viEnd": 27.17
   },
   {
     "start": 53.68,
     "end": 60.08,
     "text": "You shall be free indeed when your days are not without a care nor your nights without a want and a grief,",
     "translation": "Các bạn sẽ thực sự tự do không phải khi những ngày của các bạn chẳng còn âu lo hay những đêm chẳng còn thiếu thốn và sầu đau,",
-    "para": 3
+    "para": 3,
+    "viStart": 27.345,
+    "viEnd": 32.345
   },
   {
     "start": 60.9,
     "end": 67.3,
     "text": "But rather when these things girdle your life and yet you rise above them naked and unbound.",
     "translation": "Mà là khi tất cả những điều ấy bao vây đời các bạn, vậy mà các bạn vẫn vươn lên trên chúng, trần trụi và không gì ràng buộc.",
-    "para": 3
+    "para": 3,
+    "viStart": 32.52,
+    "viEnd": 37.28
   },
   {
     "start": 67.92,
     "end": 77.04,
     "text": "And how shall you rise beyond your days and nights unless you break the chains which you at the dawn of your understanding have fastened around your noon hour?",
     "translation": "Và làm sao các bạn có thể vươn lên vượt khỏi ngày và đêm của mình nếu không phá vỡ những xiềng xích mà thuở bình minh của nhận thức các bạn đã tự buộc quanh giờ chính ngọ của mình?",
-    "para": 3
+    "para": 3,
+    "viStart": 37.455,
+    "viEnd": 43.775
   },
   {
     "start": 77.88,
     "end": 86.0,
     "text": "In truth that which you call freedom is the strongest of these chains, though its links glitter in the sun and dazzle your eyes.",
     "translation": "Kỳ thực, điều các bạn gọi là tự do chính là sợi xiềng xích bền chặt nhất trong tất cả những xiềng xích ấy, dẫu những mắt xích của nó lấp lánh dưới nắng và làm lóa mắt các bạn.",
-    "para": 3
+    "para": 3,
+    "viStart": 43.95,
+    "viEnd": 50.67
   },
   {
     "start": 86.86,
     "end": 91.58,
     "text": "And what is it but fragments of your own self you would discard that you may become free?",
     "translation": "Và thứ các bạn muốn vứt bỏ để được tự do ấy là gì, nếu không phải là những mảnh vỡ của chính bản thân các bạn?",
-    "para": 4
+    "para": 4,
+    "viStart": 50.845,
+    "viEnd": 55.005
   },
   {
     "start": 92.7,
     "end": 99.74,
     "text": "If it is an unjust law you would abolish, that law was written with your own hand upon your own forehead.",
     "translation": "Nếu đó là một đạo luật bất công mà các bạn muốn bãi bỏ, thì đạo luật ấy đã được viết bằng chính bàn tay các bạn lên vầng trán của chính các bạn.",
-    "para": 4
+    "para": 4,
+    "viStart": 55.18,
+    "viEnd": 60.66
   },
   {
     "start": 100.98,
     "end": 108.86,
     "text": "You cannot erase it by burning your law books nor by washing the foreheads of your judges, though you pour the sea upon them.",
     "translation": "Các bạn không thể xóa bỏ nó bằng cách đốt sách luật hay rửa trán các vị thẩm phán, dẫu các bạn có đổ cả biển khơi lên đó.",
-    "para": 5
+    "para": 5,
+    "viStart": 60.835,
+    "viEnd": 65.595
   },
   {
     "start": 109.78,
     "end": 116.12,
     "text": "And if it is a despot you would dethrone, see first that his throne erected within you is destroyed.",
     "translation": "Và nếu đó là một tên bạo chúa mà các bạn muốn lật đổ, trước hết hãy bảo đảm rằng ngai vàng của hắn dựng lên trong lòng các bạn đã bị phá hủy.",
-    "para": 5
+    "para": 5,
+    "viStart": 65.77,
+    "viEnd": 71.57
   },
   {
     "start": 116.9,
     "end": 124.36,
     "text": "For how can a tyrant rule the free and the proud, but for a tyranny in their own freedom and a shame in their own pride?",
     "translation": "Bởi làm sao một tên bạo chúa có thể cai trị những người tự do và kiêu hãnh, nếu không phải vì có một sự bạo ngược ngay trong tự do của họ và một nỗi hổ thẹn ngay trong niềm kiêu hãnh của họ?",
-    "para": 5
+    "para": 5,
+    "viStart": 71.745,
+    "viEnd": 79.065
   },
   {
     "start": 125.7,
     "end": 133.12,
     "text": "And if it is a care you would cast off, that cart has been chosen by you rather than imposed upon you.",
     "translation": "Và nếu đó là một nỗi âu lo mà các bạn muốn trút bỏ, thì gánh nặng âu lo ấy vốn do chính các bạn chọn lấy chứ chẳng phải bị ai áp đặt lên mình.",
-    "para": 6
+    "para": 6,
+    "viStart": 79.24,
+    "viEnd": 84.72
   },
   {
     "start": 133.62,
     "end": 140.66,
     "text": "And if it is a fear you would dispel, the seat of that fear is in your heart and not in the hand of the feared.",
     "translation": "Và nếu đó là một nỗi sợ hãi mà các bạn muốn xua tan, thì chỗ ngự của nỗi sợ ấy nằm trong trái tim các bạn chứ không nằm trong bàn tay của kẻ bị khiếp sợ.",
-    "para": 6
+    "para": 6,
+    "viStart": 84.895,
+    "viEnd": 90.935
   },
   {
     "start": 141.4,
     "end": 153.06,
     "text": "Verily all things move within your being in constant half embrace, the desired and the dreaded, the repugnant and the cherished, the pursued and that which you would escape.",
     "translation": "Quả thật, vạn vật vận động trong bản thể các bạn trong vòng tay ôm hờ bất tận: điều khao khát và điều kinh hãi, điều ghê tởm và điều trân quý, điều đuổi theo và điều muốn trốn chạy.",
-    "para": 6
+    "para": 6,
+    "viStart": 91.11,
+    "viEnd": 97.79
   },
   {
     "start": 154.26,
     "end": 158.6,
     "text": "These things move within you as lights and shadows in pairs that cling.",
     "translation": "Những điều ấy chuyển động trong các bạn như ánh sáng và bóng tối từng đôi quấn quýt lấy nhau.",
-    "para": 7
+    "para": 7,
+    "viStart": 97.965,
+    "viEnd": 101.445
   },
   {
     "start": 159.18,
     "end": 165.08,
     "text": "And when the shadow fades and is no more, the light that lingers becomes a shadow to another light.",
     "translation": "Và khi bóng tối phai nhạt rồi tan biến, ánh sáng còn lưu lại sẽ trở thành bóng tối cho một ánh sáng khác.",
-    "para": 7
+    "para": 7,
+    "viStart": 101.62,
+    "viEnd": 105.74
   },
   {
     "start": 165.08,
     "end": 173.4,
     "text": "And thus your freedom when it loses its fetters becomes itself the fetter of a greater freedom.",
     "translation": "Và cứ thế, tự do của các bạn khi trút bỏ được xiềng xích của nó, lại tự trở thành xiềng xích của một tự do lớn lao hơn.",
-    "para": 7
+    "para": 7,
+    "viStart": 105.915,
+    "viEnd": 110.675
   }
 ]
