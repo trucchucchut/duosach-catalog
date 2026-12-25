@@ -121,7 +121,9 @@
       "sentenceCount": 126,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_09_doyle_64kb.mp3",
       "durationMs": 998000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_study_in_scarlet/09_Part2_Ch2_The_Flower_of_Utah.vi.mp3",
+      "durationMsVi": 593496
     },
     {
       "index": 10,
@@ -132,7 +134,9 @@
       "sentenceCount": 109,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_10_doyle_64kb.mp3",
       "durationMs": 590000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_study_in_scarlet/10_Part2_Ch3_John_Ferrier_Talks_with_the_Prophet.vi.mp3",
+      "durationMsVi": 438360
     },
     {
       "index": 11,
