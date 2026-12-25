@@ -1,0 +1,390 @@
+{
+  "id": "dat_minh_trong_cuoc",
+  "titleVi": "Đặt Mình Trong Cuộc — Chính Phủ Trung Quốc và Phát Triển Kinh Tế",
+  "author": "Lan Tiểu Hoan",
+  "narrator": "Đức Trí (VieNeu-TTS v3 Turbo · 1.75x)",
+  "trackCount": 54,
+  "totalDurationMs": 25753704,
+  "tracks": [
+    {
+      "index": 1,
+      "filename": "Chuong01_Phan01.mp3",
+      "sizeBytes": 6189963,
+      "durationMs": 515784,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong01_Phan01.mp3"
+    },
+    {
+      "index": 2,
+      "filename": "Chuong01_Phan02.mp3",
+      "sizeBytes": 5597237,
+      "durationMs": 466392,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong01_Phan02.mp3"
+    },
+    {
+      "index": 3,
+      "filename": "Chuong01_Phan03.mp3",
+      "sizeBytes": 6451168,
+      "durationMs": 537552,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong01_Phan03.mp3"
+    },
+    {
+      "index": 4,
+      "filename": "Chuong01_Phan04.mp3",
+      "sizeBytes": 5601247,
+      "durationMs": 466728,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong01_Phan04.mp3"
+    },
+    {
+      "index": 5,
+      "filename": "Chuong01_Phan05.mp3",
+      "sizeBytes": 4754531,
+      "durationMs": 396168,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong01_Phan05.mp3"
+    },
+    {
+      "index": 6,
+      "filename": "Chuong01_Phan06.mp3",
+      "sizeBytes": 4969378,
+      "durationMs": 414072,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong01_Phan06.mp3"
+    },
+    {
+      "index": 7,
+      "filename": "Chuong01_Phan07.mp3",
+      "sizeBytes": 7138639,
+      "durationMs": 594840,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong01_Phan07.mp3"
+    },
+    {
+      "index": 8,
+      "filename": "Chuong02_Phan01.mp3",
+      "sizeBytes": 6961501,
+      "durationMs": 580080,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong02_Phan01.mp3"
+    },
+    {
+      "index": 9,
+      "filename": "Chuong02_Phan02.mp3",
+      "sizeBytes": 6504754,
+      "durationMs": 542016,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong02_Phan02.mp3"
+    },
+    {
+      "index": 10,
+      "filename": "Chuong02_Phan03.mp3",
+      "sizeBytes": 6360992,
+      "durationMs": 530040,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong02_Phan03.mp3"
+    },
+    {
+      "index": 11,
+      "filename": "Chuong02_Phan04.mp3",
+      "sizeBytes": 5985198,
+      "durationMs": 498720,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong02_Phan04.mp3"
+    },
+    {
+      "index": 12,
+      "filename": "Chuong02_Phan05.mp3",
+      "sizeBytes": 6183916,
+      "durationMs": 515280,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong02_Phan05.mp3"
+    },
+    {
+      "index": 13,
+      "filename": "Chuong02_Phan06.mp3",
+      "sizeBytes": 4274447,
+      "durationMs": 356160,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong02_Phan06.mp3"
+    },
+    {
+      "index": 14,
+      "filename": "Chuong03_Phan01.mp3",
+      "sizeBytes": 6369957,
+      "durationMs": 530784,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong03_Phan01.mp3"
+    },
+    {
+      "index": 15,
+      "filename": "Chuong03_Phan02.mp3",
+      "sizeBytes": 6442825,
+      "durationMs": 536856,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong03_Phan02.mp3"
+    },
+    {
+      "index": 16,
+      "filename": "Chuong03_Phan03.mp3",
+      "sizeBytes": 5818700,
+      "durationMs": 484848,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong03_Phan03.mp3"
+    },
+    {
+      "index": 17,
+      "filename": "Chuong03_Phan04.mp3",
+      "sizeBytes": 5212161,
+      "durationMs": 434304,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong03_Phan04.mp3"
+    },
+    {
+      "index": 18,
+      "filename": "Chuong03_Phan05.mp3",
+      "sizeBytes": 5952364,
+      "durationMs": 495984,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong03_Phan05.mp3"
+    },
+    {
+      "index": 19,
+      "filename": "Chuong03_Phan06.mp3",
+      "sizeBytes": 6996323,
+      "durationMs": 582984,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong03_Phan06.mp3"
+    },
+    {
+      "index": 20,
+      "filename": "Chuong04_Phan01.mp3",
+      "sizeBytes": 6976201,
+      "durationMs": 581304,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong04_Phan01.mp3"
+    },
+    {
+      "index": 21,
+      "filename": "Chuong04_Phan02.mp3",
+      "sizeBytes": 6517998,
+      "durationMs": 543120,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong04_Phan02.mp3"
+    },
+    {
+      "index": 22,
+      "filename": "Chuong04_Phan03.mp3",
+      "sizeBytes": 5920916,
+      "durationMs": 493368,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong04_Phan03.mp3"
+    },
+    {
+      "index": 23,
+      "filename": "Chuong04_Phan04.mp3",
+      "sizeBytes": 6596023,
+      "durationMs": 549624,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong04_Phan04.mp3"
+    },
+    {
+      "index": 24,
+      "filename": "Chuong04_Phan05.mp3",
+      "sizeBytes": 6483380,
+      "durationMs": 540240,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong04_Phan05.mp3"
+    },
+    {
+      "index": 25,
+      "filename": "Chuong04_Phan06.mp3",
+      "sizeBytes": 6177295,
+      "durationMs": 514728,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong04_Phan06.mp3"
+    },
+    {
+      "index": 26,
+      "filename": "Chuong04_Phan07.mp3",
+      "sizeBytes": 5932195,
+      "durationMs": 494304,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong04_Phan07.mp3"
+    },
+    {
+      "index": 27,
+      "filename": "Chuong04_Phan08.mp3",
+      "sizeBytes": 6464438,
+      "durationMs": 538656,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong04_Phan08.mp3"
+    },
+    {
+      "index": 28,
+      "filename": "Chuong04_Phan09.mp3",
+      "sizeBytes": 4617171,
+      "durationMs": 384720,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong04_Phan09.mp3"
+    },
+    {
+      "index": 29,
+      "filename": "Chuong05_Phan01.mp3",
+      "sizeBytes": 4263492,
+      "durationMs": 355248,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong05_Phan01.mp3"
+    },
+    {
+      "index": 30,
+      "filename": "Chuong05_Phan02.mp3",
+      "sizeBytes": 6429542,
+      "durationMs": 535752,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong05_Phan02.mp3"
+    },
+    {
+      "index": 31,
+      "filename": "Chuong05_Phan03.mp3",
+      "sizeBytes": 5408610,
+      "durationMs": 450672,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong05_Phan03.mp3"
+    },
+    {
+      "index": 32,
+      "filename": "Chuong05_Phan04.mp3",
+      "sizeBytes": 5188018,
+      "durationMs": 432288,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong05_Phan04.mp3"
+    },
+    {
+      "index": 33,
+      "filename": "Chuong05_Phan05.mp3",
+      "sizeBytes": 6108149,
+      "durationMs": 508968,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong05_Phan05.mp3"
+    },
+    {
+      "index": 34,
+      "filename": "Chuong05_Phan06.mp3",
+      "sizeBytes": 6665440,
+      "durationMs": 555408,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong05_Phan06.mp3"
+    },
+    {
+      "index": 35,
+      "filename": "Chuong05_Phan07.mp3",
+      "sizeBytes": 2341932,
+      "durationMs": 195120,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong05_Phan07.mp3"
+    },
+    {
+      "index": 36,
+      "filename": "Chuong06_Phan01.mp3",
+      "sizeBytes": 6406493,
+      "durationMs": 533832,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong06_Phan01.mp3"
+    },
+    {
+      "index": 37,
+      "filename": "Chuong06_Phan02.mp3",
+      "sizeBytes": 5010590,
+      "durationMs": 417504,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong06_Phan02.mp3"
+    },
+    {
+      "index": 38,
+      "filename": "Chuong06_Phan03.mp3",
+      "sizeBytes": 6170659,
+      "durationMs": 514176,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong06_Phan03.mp3"
+    },
+    {
+      "index": 39,
+      "filename": "Chuong06_Phan04.mp3",
+      "sizeBytes": 6873069,
+      "durationMs": 572712,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong06_Phan04.mp3"
+    },
+    {
+      "index": 40,
+      "filename": "Chuong06_Phan05.mp3",
+      "sizeBytes": 5111060,
+      "durationMs": 425880,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong06_Phan05.mp3"
+    },
+    {
+      "index": 41,
+      "filename": "Chuong06_Phan06.mp3",
+      "sizeBytes": 5416066,
+      "durationMs": 451296,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong06_Phan06.mp3"
+    },
+    {
+      "index": 42,
+      "filename": "Chuong06_Phan07.mp3",
+      "sizeBytes": 5638402,
+      "durationMs": 469824,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong06_Phan07.mp3"
+    },
+    {
+      "index": 43,
+      "filename": "Chuong07_Phan01.mp3",
+      "sizeBytes": 6532379,
+      "durationMs": 544320,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong07_Phan01.mp3"
+    },
+    {
+      "index": 44,
+      "filename": "Chuong07_Phan02.mp3",
+      "sizeBytes": 6433587,
+      "durationMs": 536088,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong07_Phan02.mp3"
+    },
+    {
+      "index": 45,
+      "filename": "Chuong07_Phan03.mp3",
+      "sizeBytes": 4938312,
+      "durationMs": 411480,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong07_Phan03.mp3"
+    },
+    {
+      "index": 46,
+      "filename": "Chuong07_Phan04.mp3",
+      "sizeBytes": 6926064,
+      "durationMs": 577128,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong07_Phan04.mp3"
+    },
+    {
+      "index": 47,
+      "filename": "Chuong07_Phan05.mp3",
+      "sizeBytes": 5867678,
+      "durationMs": 488928,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong07_Phan05.mp3"
+    },
+    {
+      "index": 48,
+      "filename": "Chuong07_Phan06.mp3",
+      "sizeBytes": 1905612,
+      "durationMs": 158760,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong07_Phan06.mp3"
+    },
+    {
+      "index": 49,
+      "filename": "Chuong08_Phan01.mp3",
+      "sizeBytes": 5978274,
+      "durationMs": 498144,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong08_Phan01.mp3"
+    },
+    {
+      "index": 50,
+      "filename": "Chuong08_Phan02.mp3",
+      "sizeBytes": 4396589,
+      "durationMs": 366336,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong08_Phan02.mp3"
+    },
+    {
+      "index": 51,
+      "filename": "Chuong08_Phan03.mp3",
+      "sizeBytes": 6673794,
+      "durationMs": 556104,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong08_Phan03.mp3"
+    },
+    {
+      "index": 52,
+      "filename": "Chuong08_Phan04.mp3",
+      "sizeBytes": 6054304,
+      "durationMs": 504480,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong08_Phan04.mp3"
+    },
+    {
+      "index": 53,
+      "filename": "Chuong08_Phan05.mp3",
+      "sizeBytes": 5060364,
+      "durationMs": 421656,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong08_Phan05.mp3"
+    },
+    {
+      "index": 54,
+      "filename": "Chuong08_Phan06.mp3",
+      "sizeBytes": 1823819,
+      "durationMs": 151944,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc/Chuong08_Phan06.mp3"
+    }
+  ],
+  "r2Bucket": "chuc",
+  "baseUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/dat_minh_trong_cuoc"
+}
