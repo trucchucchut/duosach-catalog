@@ -184,7 +184,9 @@
       "sentenceCount": 98,
       "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_14_wells_64kb.mp3",
       "durationMs": 734494,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_time_machine/14_The_Further_Vision.vi.mp3",
+      "durationMsVi": 441192
     },
     {
       "index": 15,
@@ -195,7 +197,9 @@
       "sentenceCount": 39,
       "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_15_wells_64kb.mp3",
       "durationMs": 208120,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_time_machine/15_The_Time_Travellers_Return.vi.mp3",
+      "durationMsVi": 122976
     },
     {
       "index": 16,

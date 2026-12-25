@@ -4,272 +4,350 @@
     "end": 3.06,
     "text": "Chapter XV: The Time Traveller's Return",
     "translation": "Chương XV: Sự trở về của Nhà Du Hành Thời Gian",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 2.04
   },
   {
     "start": 15.0,
     "end": 16.72,
     "text": "The Time Traveller’s Return",
     "translation": "Sự trở về của Nhà Du Hành Thời Gian",
-    "para": 1
+    "para": 1,
+    "viStart": 2.18,
+    "viEnd": 3.66
   },
   {
     "start": 17.84,
     "end": 19.42,
     "text": "“So I came back.",
     "translation": "“Thế là tôi đã trở về.",
-    "para": 2
+    "para": 2,
+    "viStart": 3.8,
+    "viEnd": 4.88
   },
   {
     "start": 20.14,
     "end": 23.4,
     "text": "For a long time I must have been insensible upon the machine.",
     "translation": "Chắc hẳn trong một khoảng thời gian dài, tôi đã bất tỉnh ngay trên cỗ máy.",
-    "para": 2
+    "para": 2,
+    "viStart": 5.02,
+    "viEnd": 7.58
   },
   {
     "start": 24.02,
     "end": 29.86,
     "text": "The blinking succession of the days and nights was resumed, the sun got golden again, the sky blue.",
     "translation": "Chuỗi ngày đêm chớp nháy liên hồi lại tiếp diễn, mặt trời ánh lên sắc vàng trở lại, và bầu trời xanh trong.",
-    "para": 2
+    "para": 2,
+    "viStart": 7.72,
+    "viEnd": 11.88
   },
   {
     "start": 31.2,
     "end": 33.1,
     "text": "I breathed with greater freedom.",
     "translation": "Tôi hít thở khoan khoái hơn nhiều.",
-    "para": 2
+    "para": 2,
+    "viStart": 12.02,
+    "viEnd": 13.22
   },
   {
     "start": 33.72,
     "end": 36.76,
     "text": "The fluctuating contours of the land ebbed and flowed.",
     "translation": "Những đường nét uốn lượn của mặt đất cứ nhấp nhô lên xuống không ngừng.",
-    "para": 2
+    "para": 2,
+    "viStart": 13.36,
+    "viEnd": 15.6
   },
   {
     "start": 37.16,
     "end": 39.64,
     "text": "The hands spun backward upon the dials.",
     "translation": "Những chiếc kim trên mặt đồng hồ quay ngược vùn vụt.",
-    "para": 2
+    "para": 2,
+    "viStart": 15.74,
+    "viEnd": 17.38
   },
   {
     "start": 40.12,
     "end": 45.68,
     "text": "At last I saw again the dim shadows of houses, the evidences of decadent humanity.",
     "translation": "Cuối cùng, tôi lại trông thấy những bóng nhà mờ ảo, dấu tích của một nhân loại suy tàn.",
-    "para": 2
+    "para": 2,
+    "viStart": 17.52,
+    "viEnd": 20.72
   },
   {
     "start": 46.5,
     "end": 49.46,
     "text": "These, too, changed and passed, and others came.",
     "translation": "Rồi chúng cũng đổi thay, lướt qua, nhường chỗ cho những công trình khác hiện lên.",
-    "para": 2
+    "para": 2,
+    "viStart": 20.86,
+    "viEnd": 23.94
   },
   {
     "start": 50.08,
     "end": 54.88,
     "text": "Presently, when the million dial was at zero, I slackened speed.",
     "translation": "Chẳng bao lâu sau, khi đồng hồ chỉ hàng triệu năm trở về số không, tôi liền giảm tốc độ.",
-    "para": 2
+    "para": 2,
+    "viStart": 24.08,
+    "viEnd": 27.4
   },
   {
     "start": 55.72,
     "end": 66.02,
     "text": "I began to recognise our own pretty and familiar architecture, the thousands hand ran back to the starting-point, the night and day flapped slower and slower.",
     "translation": "Tôi bắt đầu nhận ra lối kiến trúc xinh xắn quen thuộc của thời đại chúng ta, chiếc kim hàng nghìn năm quay ngược về vạch xuất phát, còn ngày và đêm thì chập chờn chậm dần, chậm dần.",
-    "para": 2
+    "para": 2,
+    "viStart": 27.54,
+    "viEnd": 35.06
   },
   {
     "start": 66.92,
     "end": 69.8,
     "text": "Then the old walls of the laboratory came round me.",
     "translation": "Rồi những bức tường cũ kỹ của phòng thí nghiệm hiện ra vây quanh lấy tôi.",
-    "para": 2
+    "para": 2,
+    "viStart": 35.2,
+    "viEnd": 37.76
   },
   {
     "start": 70.0,
     "end": 73.2,
     "text": "Very gently, now, I slowed the mechanism down.",
     "translation": "Lúc này, tôi hết sức nhẹ nhàng hãm chậm bộ máy lại.",
-    "para": 2
+    "para": 2,
+    "viStart": 37.9,
+    "viEnd": 40.18
   },
   {
     "start": 74.22,
     "end": 77.06,
     "text": "“I saw one little thing that seemed odd to me.",
     "translation": "“Tôi bắt gặp một chi tiết nhỏ khiến mình thấy rất lạ.",
-    "para": 3
+    "para": 3,
+    "viStart": 40.32,
+    "viEnd": 42.24
   },
   {
     "start": 77.3,
     "end": 86.62,
     "text": "I think I have told you that when I set out, before my velocity became very high, Mrs. Watchett had walked across the room, travelling, as it seemed to me, like a rocket.",
     "translation": "Tôi nghĩ mình đã kể với các anh rằng khi tôi khởi hành, trước lúc vận tốc lên quá cao, Bà Watchett đã bước ngang qua phòng, và trong mắt tôi, bà ấy lao đi cứ như một quả tên lửa.",
-    "para": 3
+    "para": 3,
+    "viStart": 42.38,
+    "viEnd": 49.06
   },
   {
     "start": 87.7,
     "end": 92.34,
     "text": "As I returned, I passed again across that minute when she traversed the laboratory.",
     "translation": "Lúc trở về, tôi lại đi ngang qua đúng khoảnh khắc bà ấy băng qua phòng thí nghiệm.",
-    "para": 3
+    "para": 3,
+    "viStart": 49.2,
+    "viEnd": 52.2
   },
   {
     "start": 93.0,
     "end": 97.98,
     "text": "But now her every motion appeared to be the exact inversion of her previous ones.",
     "translation": "Nhưng lần này, mọi cử động của bà đều đảo ngược hoàn toàn so với trước.",
-    "para": 3
+    "para": 3,
+    "viStart": 52.34,
+    "viEnd": 55.02
   },
   {
     "start": 98.56,
     "end": 108.2,
     "text": "The door at the lower end opened, and she glided quietly up the laboratory, back foremost, and disappeared behind the door by which she had previously entered.",
     "translation": "Cánh cửa ở cuối phòng mở ra, bà lướt êm ru giật lùi dọc theo phòng thí nghiệm, quay lưng về phía trước, rồi biến mất sau cánh cửa mà trước đó bà từng bước vào.",
-    "para": 3
+    "para": 3,
+    "viStart": 55.16,
+    "viEnd": 61.0
   },
   {
     "start": 108.94,
     "end": 113.46,
     "text": "Just before that I seemed to see Hillyer for a moment; but he passed like a flash.",
     "translation": "Ngay trước đó, tôi dường như thoáng thấy Hillyer trong giây lát; nhưng anh ta vụt qua nhanh như chớp.",
-    "para": 3
+    "para": 3,
+    "viStart": 61.14,
+    "viEnd": 64.58
   },
   {
     "start": 114.58,
     "end": 123.34,
     "text": "“Then I stopped the machine, and saw about me again the old familiar laboratory, my tools, my appliances just as I had left them.",
     "translation": "“Rồi tôi dừng cỗ máy lại, và thấy quanh mình một lần nữa là phòng thí nghiệm cũ thân quen, với đồ nghề và dụng cụ vẫn y nguyên như lúc tôi rời đi.",
-    "para": 4
+    "para": 4,
+    "viStart": 64.72,
+    "viEnd": 70.16
   },
   {
     "start": 124.16,
     "end": 128.06,
     "text": "I got off the thing very shakily, and sat down upon my bench.",
     "translation": "Tôi bước xuống khỏi cỗ máy với đôi chân run rẩy, rồi ngồi phịch xuống chiếc ghế dài.",
-    "para": 4
+    "para": 4,
+    "viStart": 70.3,
+    "viEnd": 73.26
   },
   {
     "start": 128.78,
     "end": 130.78,
     "text": "For several minutes I trembled violently.",
     "translation": "Suốt mấy phút liền, toàn thân tôi run lên bần bật.",
-    "para": 4
+    "para": 4,
+    "viStart": 73.4,
+    "viEnd": 75.36
   },
   {
     "start": 131.58,
     "end": 132.62,
     "text": "Then I became calmer.",
     "translation": "Rồi tôi dần trấn tĩnh lại.",
-    "para": 4
+    "para": 4,
+    "viStart": 75.5,
+    "viEnd": 76.66
   },
   {
     "start": 134.3,
     "end": 137.88,
     "text": "Around me was my old workshop again, exactly as it had been.",
     "translation": "Xung quanh tôi lại là căn xưởng cũ, chẳng khác gì trước đây.",
-    "para": 4
+    "para": 4,
+    "viStart": 76.8,
+    "viEnd": 79.16
   },
   {
     "start": 138.4,
     "end": 141.58,
     "text": "I might have slept there, and the whole thing have been a dream.",
     "translation": "Cứ như thể tôi chỉ vừa chợp mắt tại đó, và tất cả mọi chuyện chỉ là một giấc mơ.",
-    "para": 4
+    "para": 4,
+    "viStart": 79.3,
+    "viEnd": 82.5
   },
   {
     "start": 142.26,
     "end": 144.08,
     "text": "“And yet, not exactly!",
     "translation": "“Ấy thế nhưng, không hẳn vậy!",
-    "para": 5
+    "para": 5,
+    "viStart": 82.64,
+    "viEnd": 83.8
   },
   {
     "start": 144.78,
     "end": 148.1,
     "text": "The thing had started from the south-east corner of the laboratory.",
     "translation": "Cỗ máy vốn xuất phát từ góc đông nam của phòng thí nghiệm.",
-    "para": 5
+    "para": 5,
+    "viStart": 83.94,
+    "viEnd": 86.06
   },
   {
     "start": 148.92,
     "end": 153.34,
     "text": "It had come to rest again in the north-west, against the wall where you saw it.",
     "translation": "Thế mà nó lại dừng hẳn ở góc tây bắc, sát bức tường nơi các anh vừa trông thấy.",
-    "para": 5
+    "para": 5,
+    "viStart": 86.2,
+    "viEnd": 89.28
   },
   {
     "start": 154.2,
     "end": 162.44,
     "text": "That gives you the exact distance from my little lawn to the pedestal of the White Sphinx, into which the Morlocks had carried my machine.",
     "translation": "Khoảng cách ấy khớp chính xác với quãng đường từ bãi cỏ nhỏ nhà tôi tới chiếc bệ của tượng Nhân Sư Trắng, nơi loài Morlock đã khiêng cỗ máy của tôi vào giấu.",
-    "para": 5
+    "para": 5,
+    "viStart": 89.42,
+    "viEnd": 95.38
   },
   {
     "start": 163.7,
     "end": 165.82,
     "text": "“For a time my brain went stagnant.",
     "translation": "“Trong một lúc, đầu óc tôi đờ đẫn hẳn đi.",
-    "para": 6
+    "para": 6,
+    "viStart": 95.52,
+    "viEnd": 97.04
   },
   {
     "start": 166.58,
     "end": 172.82,
     "text": "Presently I got up and came through the passage here, limping, because my heel was still painful, and feeling sorely begrimed.",
     "translation": "Chẳng mấy chốc tôi đứng dậy, tập tễnh đi qua hành lang tới đây vì gót chân vẫn còn đau nhức, còn người ngợm thì lấm lem bụi bẩn đến khó chịu.",
-    "para": 6
+    "para": 6,
+    "viStart": 97.18,
+    "viEnd": 102.54
   },
   {
     "start": 174.24,
     "end": 177.44,
     "text": "I saw the Pall Mall Gazette on the table by the door.",
     "translation": "Tôi trông thấy tờ Pall Mall Gazette đặt trên chiếc bàn cạnh cửa.",
-    "para": 6
+    "para": 6,
+    "viStart": 102.68,
+    "viEnd": 105.36
   },
   {
     "start": 178.04,
     "end": 183.48,
     "text": "I found the date was indeed today, and looking at the timepiece, saw the hour was almost eight o’clock.",
     "translation": "Tôi nhận ra ngày tháng trên báo quả thực là hôm nay, và liếc nhìn đồng hồ thì thấy đã gần tám giờ tối.",
-    "para": 6
+    "para": 6,
+    "viStart": 105.5,
+    "viEnd": 109.42
   },
   {
     "start": 184.18,
     "end": 187.68,
     "text": "I heard your voices and the clatter of plates.",
     "translation": "Tôi nghe thấy tiếng các anh trò chuyện cùng tiếng bát đĩa lách cách.",
-    "para": 6
+    "para": 6,
+    "viStart": 109.56,
+    "viEnd": 111.72
   },
   {
     "start": 187.68,
     "end": 189.9,
     "text": "I hesitated—I felt so sick and weak.",
     "translation": "Tôi chần chừ, bởi trong người thấy nôn nao và kiệt sức quá.",
-    "para": 6
+    "para": 6,
+    "viStart": 111.86,
+    "viEnd": 114.1
   },
   {
     "start": 190.56,
     "end": 194.82,
     "text": "Then I sniffed good wholesome meat, and opened the door on you.",
     "translation": "Thế rồi tôi ngửi thấy mùi thịt nướng thơm lừng, bổ dưỡng, bèn đẩy cửa bước vào với các anh.",
-    "para": 6
+    "para": 6,
+    "viStart": 114.24,
+    "viEnd": 117.44
   },
   {
     "start": 194.96,
     "end": 195.96,
     "text": "You know the rest.",
     "translation": "Phần còn lại thì các anh đã biết rồi đấy.",
-    "para": 6
+    "para": 6,
+    "viStart": 117.58,
+    "viEnd": 119.14
   },
   {
     "start": 196.4,
     "end": 201.8,
     "text": "I washed, and dined, and now I am telling you the story.",
     "translation": "Tôi đã tắm rửa, ăn tối, và giờ đây đang ngồi kể lại câu chuyện này cho các anh nghe.",
-    "para": 6
+    "para": 6,
+    "viStart": 119.28,
+    "viEnd": 122.8
   }
 ]
