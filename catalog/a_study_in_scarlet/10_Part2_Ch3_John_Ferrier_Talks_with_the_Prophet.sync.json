@@ -4,762 +4,980 @@
     "end": 23.6,
     "text": "Part II, Ch. 3: John Ferrier Talks with the Prophet",
     "translation": "Phần II, Chương 3: John Ferrier trò chuyện với Nhà Tiên tri",
-    "para": 0
+    "para": 0,
+    "viStart": 0.023,
+    "viEnd": 2.502
   },
   {
     "start": 24.44,
     "end": 28.54,
     "text": "Three weeks had passed since Jefferson Hope and his comrades had departed from Salt Lake City.",
     "translation": "Ba tuần đã trôi qua kể từ ngày Jefferson Hope cùng các bạn đồng hành rời khỏi Salt Lake City.",
-    "para": 1
+    "para": 1,
+    "viStart": 2.762,
+    "viEnd": 6.124
   },
   {
     "start": 28.54,
     "end": 35.16,
     "text": "John Ferrier’s heart was sore within him when he thought of the young man’s return, and of the impending loss of his adopted child.",
     "translation": "Lòng John Ferrier đau nhói mỗi khi nghĩ tới ngày chàng trai trẻ trở về, và viễn cảnh sắp phải rời xa đứa con gái nuôi của mình.",
-    "para": 1
+    "para": 1,
+    "viStart": 6.384,
+    "viEnd": 11.395
   },
   {
     "start": 35.66,
     "end": 40.06,
     "text": "Yet her bright and happy face reconciled him to the arrangement more than any argument could have done.",
     "translation": "Thế nhưng gương mặt rạng rỡ hạnh phúc của cô đã khiến ông nguôi ngoai trước sự sắp đặt ấy hơn bất kỳ lý lẽ nào.",
-    "para": 1
+    "para": 1,
+    "viStart": 11.655,
+    "viEnd": 15.575
   },
   {
     "start": 40.6,
     "end": 46.88,
     "text": "He had always determined, deep down in his resolute heart, that nothing would ever induce him to allow his daughter to wed a Mormon.",
     "translation": "Tận sâu trong trái tim kiên định của mình, ông luôn quyết tâm rằng chẳng có gì trên đời có thể khiến ông đồng ý để con gái lấy một người Mormon.",
-    "para": 1
+    "para": 1,
+    "viStart": 15.835,
+    "viEnd": 21.241
   },
   {
     "start": 47.8,
     "end": 51.8,
     "text": "Such a marriage he regarded as no marriage at all, but as a shame and a disgrace.",
     "translation": "Cuộc hôn nhân như thế, ông chẳng coi là hôn nhân chút nào, mà là một nỗi nhục nhã và ô danh.",
-    "para": 2
+    "para": 2,
+    "viStart": 21.501,
+    "viEnd": 25.271
   },
   {
     "start": 52.42,
     "end": 56.5,
     "text": "Whatever he might think of the Mormon doctrines, upon that one point he was inflexible.",
     "translation": "Dù ông nghĩ thế nào về giáo lý Mormon đi nữa, riêng về điểm này ông tuyệt đối không nhân nhượng.",
-    "para": 2
+    "para": 2,
+    "viStart": 25.531,
+    "viEnd": 28.978
   },
   {
     "start": 56.5,
     "end": 64.66,
     "text": "He had to seal his mouth on the subject, however, for to express an unorthodox opinion was a dangerous matter in those days in the Land of the Saints.",
     "translation": "Tuy nhiên, ông buộc phải ngậm miệng về chuyện đó, bởi phát ngôn một quan điểm dị giáo là việc vô cùng nguy hiểm vào thời bấy giờ tại Miền đất của các Thánh Hữu.",
-    "para": 2
+    "para": 2,
+    "viStart": 29.238,
+    "viEnd": 34.927
   },
   {
     "start": 65.92,
     "end": 78.62,
     "text": "Yes, a dangerous matter—so dangerous that even the most saintly dared only whisper their religious opinions with bated breath, lest something which fell from their lips might be misconstrued, and bring down a swift retribution upon them.",
     "translation": "Phải, một việc nguy hiểm — nguy hiểm đến mức ngay cả những kẻ mộ đạo nhất cũng chỉ dám thì thầm quan điểm tôn giáo của mình trong hơi thở dè chừng, kẻo lỡ một lời thốt ra bị diễn giải sai lệch mà kéo theo sự trừng phạt tức thì giáng xuống đầu họ.",
-    "para": 3
+    "para": 3,
+    "viStart": 35.187,
+    "viEnd": 44.545
   },
   {
     "start": 78.86,
     "end": 85.2,
     "text": "The victims of persecution had now turned persecutors on their own account, and persecutors of the most terrible description.",
     "translation": "Những nạn nhân của sự đàn áp giờ đây lại biến thành kẻ đi đàn áp theo cách riêng của mình, và là thứ đàn áp khủng khiếp nhất.",
-    "para": 3
+    "para": 3,
+    "viStart": 44.805,
+    "viEnd": 49.494
   },
   {
     "start": 85.2,
     "end": 96.34,
     "text": "Not the Inquisition of Seville, nor the German Vehmgericht, nor the Secret Societies of Italy, were ever able to put a more formidable machinery in motion than that which cast a cloud over the State of Utah.",
     "translation": "Chẳng Tòa án Dị giáo Seville, chẳng tòa án bí mật Vehmgericht của Đức, cũng chẳng các Hội kín ở Ý nào từng vận hành một bộ máy đáng sợ hơn thứ đang phủ bóng đen xuống bang Utah.",
-    "para": 3
+    "para": 3,
+    "viStart": 49.754,
+    "viEnd": 56.836
   },
   {
     "start": 97.32,
     "end": 102.04,
     "text": "Its invisibility, and the mystery which was attached to it, made this organization doubly terrible.",
     "translation": "Tính vô hình cùng màn bí ẩn bao trùm quanh nó càng khiến tổ chức này trở nên đáng sợ gấp bội.",
-    "para": 3
+    "para": 3,
+    "viStart": 57.096,
+    "viEnd": 60.464
   },
   {
     "start": 102.86,
     "end": 106.66,
     "text": "It appeared to be omniscient and omnipotent, and yet was neither seen nor heard.",
     "translation": "Nó dường như toàn tri và toàn năng, vậy mà lại chẳng ai nhìn thấy hay nghe thấy.",
-    "para": 4
+    "para": 4,
+    "viStart": 60.724,
+    "viEnd": 63.759
   },
   {
     "start": 107.34,
     "end": 112.52,
     "text": "The man who held out against the Church vanished away, and none knew whither he had gone or what had befallen him.",
     "translation": "Kẻ nào chống đối Giáo hội liền biến mất không dấu vết, chẳng ai biết y đã đi đâu hay chuyện gì đã giáng xuống đầu y.",
-    "para": 4
+    "para": 4,
+    "viStart": 64.019,
+    "viEnd": 68.345
   },
   {
     "start": 112.8,
     "end": 118.96,
     "text": "His wife and his children awaited him at home, but no father ever returned to tell them how he had fared at the hands of his secret judges.",
     "translation": "Vợ con y ở nhà mỏi mòn chờ đợi, nhưng chẳng người cha nào từng trở về để kể lại mình đã chịu cảnh ngộ gì dưới tay những vị quan tòa bí mật ấy.",
-    "para": 4
+    "para": 4,
+    "viStart": 68.605,
+    "viEnd": 73.852
   },
   {
     "start": 119.76,
     "end": 128.18,
     "text": "A rash word or a hasty act was followed by annihilation, and yet none knew what the nature might be of this terrible power which was suspended over them.",
     "translation": "Một lời nói hớ hênh hay một hành động nóng vội liền bị đáp trả bằng sự hủy diệt, vậy mà chẳng ai hay biết bản chất thực sự của thứ quyền lực khủng khiếp đang treo lơ lửng trên đầu họ là gì.",
-    "para": 4
+    "para": 4,
+    "viStart": 74.112,
+    "viEnd": 81.156
   },
   {
     "start": 128.44,
     "end": 135.06,
     "text": "No wonder that men went about in fear and trembling, and that even in the heart of the wilderness they dared not whisper the doubts which oppressed them.",
     "translation": "Chẳng có gì lạ khi người ta đi lại trong nỗi sợ hãi run rẩy, và ngay cả giữa chốn hoang vu hẻo lánh cũng chẳng dám thì thầm những mối nghi ngờ đang đè nặng lòng mình.",
-    "para": 4
+    "para": 4,
+    "viStart": 81.416,
+    "viEnd": 87.538
   },
   {
     "start": 135.54,
     "end": 144.8,
     "text": "At first this vague and terrible power was exercised only upon the recalcitrants who, having embraced the Mormon faith, wished afterwards to pervert or to abandon it.",
     "translation": "Ban đầu, thứ quyền lực mơ hồ và đáng sợ này chỉ nhắm vào những kẻ bất tuân, những người từng theo đức tin Mormon nhưng sau đó lại muốn làm lệch lạc hoặc từ bỏ nó.",
-    "para": 4
+    "para": 4,
+    "viStart": 87.798,
+    "viEnd": 93.881
   },
   {
     "start": 145.6,
     "end": 146.74,
     "text": "Soon, however, it took a wider range.",
     "translation": "Thế nhưng chẳng bao lâu sau, nó vươn vòi rộng hơn.",
-    "para": 5
+    "para": 5,
+    "viStart": 94.141,
+    "viEnd": 95.911
   },
   {
     "start": 147.26,
     "end": 153.9,
     "text": "The supply of adult women was running short, and polygamy without a female population on which to draw was a barren doctrine indeed.",
     "translation": "Số lượng phụ nữ trưởng thành ngày càng khan hiếm, mà chế độ đa thê nếu thiếu nguồn phụ nữ thì quả thực chỉ là một giáo lý suông.",
-    "para": 5
+    "para": 5,
+    "viStart": 96.171,
+    "viEnd": 100.812
   },
   {
     "start": 154.44,
     "end": 161.76,
     "text": "Strange rumours began to be bandied about—rumours of murdered immigrants and rifled camps in regions where Indians had never been seen.",
     "translation": "Những lời đồn đại kỳ quái bắt đầu lan truyền — tin đồn về các đoàn di dân bị sát hại và những khu trại bị cướp phá sạch trơn ở những vùng chưa từng có bóng dáng người da đỏ.",
-    "para": 5
+    "para": 5,
+    "viStart": 101.072,
+    "viEnd": 107.357
   },
   {
     "start": 162.28,
     "end": 170.24,
     "text": "Fresh women appeared in the harems of the Elders—women who pined and wept, and bore upon their faces the traces of an unextinguishable horror.",
     "translation": "Những người đàn bà mới xuất hiện trong hậu cung của các Trưởng lão — những người đàn bà héo mòn, khóc lóc, mang trên gương mặt dấu hằn của một nỗi kinh hoàng không sao dập tắt nổi.",
-    "para": 5
+    "para": 5,
+    "viStart": 107.617,
+    "viEnd": 113.78
   },
   {
     "start": 170.74,
     "end": 177.56,
     "text": "Belated wanderers upon the mountains spoke of gangs of armed men, masked, stealthy, and noiseless, who flitted by them in the darkness.",
     "translation": "Những lữ khách đi muộn trên núi kể lại rằng họ thấy từng toán đàn ông có vũ trang, đeo mặt nạ, lén lút và không một tiếng động, lướt qua bên mình trong bóng tối.",
-    "para": 5
+    "para": 5,
+    "viStart": 114.04,
+    "viEnd": 120.045
   },
   {
     "start": 178.12,
     "end": 185.96,
     "text": "These tales and rumours took substance and shape, and were corroborated and re-corroborated, until they resolved themselves into a definite name.",
     "translation": "Những câu chuyện và lời đồn ấy dần mang hình hài rõ nét, hết lần này đến lần khác được kiểm chứng, cho tới khi chúng kết tinh thành một cái tên cụ thể.",
-    "para": 5
+    "para": 5,
+    "viStart": 120.305,
+    "viEnd": 125.824
   },
   {
     "start": 186.48,
     "end": 194.56,
     "text": "To this day, in the lonely ranches of the West, the name of the Danite Band, or the Avenging Angels, is a sinister and an ill-omened one.",
     "translation": "Cho đến tận ngày nay, tại những trang trại cô quạnh miền Viễn Tây, cái tên Băng Danite, hay các Thiên thần Báo oán, vẫn là một cái tên đầy ám ảnh và điềm gở.",
-    "para": 6
+    "para": 6,
+    "viStart": 126.084,
+    "viEnd": 132.055
   },
   {
     "start": 194.56,
     "end": 203.08,
     "text": "Fuller knowledge of the organization which produced such terrible results served to increase rather than to lessen the horror which it inspired in the minds of men.",
     "translation": "Hiểu rõ hơn về tổ chức gây ra những tội ác kinh hoàng ấy chỉ càng làm tăng thêm chứ chẳng hề giảm bớt nỗi khiếp sợ mà nó gieo rắc trong tâm trí con người.",
-    "para": 6
+    "para": 6,
+    "viStart": 132.315,
+    "viEnd": 138.271
   },
   {
     "start": 203.56,
     "end": 205.6,
     "text": "None knew who belonged to this ruthless society.",
     "translation": "Không ai biết những kẻ nào thuộc về hội kín tàn nhẫn này.",
-    "para": 6
+    "para": 6,
+    "viStart": 138.531,
+    "viEnd": 140.662
   },
   {
     "start": 206.26,
     "end": 212.24,
     "text": "The names of the participators in the deeds of blood and violence done under the name of religion were kept profoundly secret.",
     "translation": "Danh tính của những kẻ tham gia vào các vụ đổ máu và bạo lực nhân danh tôn giáo được giữ bí mật tuyệt đối.",
-    "para": 6
+    "para": 6,
+    "viStart": 140.922,
+    "viEnd": 144.804
   },
   {
     "start": 212.84,
     "end": 222.74,
     "text": "The very friend to whom you communicated your misgivings as to the Prophet and his mission, might be one of those who would come forth at night with fire and sword to exact a terrible reparation.",
     "translation": "Chính người bạn mà bạn vừa trút bầu tâm sự về nỗi hoài nghi dành cho Nhà Tiên tri và sứ mệnh của ông ta, rất có thể chính là một trong những kẻ sẽ kéo tới lúc nửa đêm với lửa và gươm để đòi một món nợ máu khủng khiếp.",
-    "para": 6
+    "para": 6,
+    "viStart": 145.064,
+    "viEnd": 153.032
   },
   {
     "start": 223.52,
     "end": 228.36,
     "text": "Hence every man feared his neighbour, and none spoke of the things which were nearest his heart.",
     "translation": "Vì thế, ai nấy đều dè chừng láng giềng mình, và chẳng một ai dám nói ra những điều sâu kín nhất trong lòng.",
-    "para": 7
+    "para": 7,
+    "viStart": 153.292,
+    "viEnd": 157.489
   },
   {
     "start": 229.2,
     "end": 239.92,
     "text": "One fine morning, John Ferrier was about to set out to his wheatfields, when he heard the click of the latch, and, looking through the window, saw a stout, sandy-haired, middle-aged man coming up the pathway.",
     "translation": "Một buổi sáng đẹp trời, John Ferrier đang chuẩn bị ra cánh đồng lúa mì thì nghe tiếng lách cách của chốt cổng, và khi nhìn qua cửa sổ, ông thấy một người đàn ông trung niên vạm vỡ, tóc vàng cát đang bước dọc lối đi.",
-    "para": 7
+    "para": 7,
+    "viStart": 157.749,
+    "viEnd": 165.958
   },
   {
     "start": 240.8,
     "end": 244.84,
     "text": "His heart leapt to his mouth, for this was none other than the great Brigham Young himself.",
     "translation": "Tim ông như nhảy vọt lên tận cổ họng, bởi người đó không ai khác chính là Brigham Young vĩ đại.",
-    "para": 7
+    "para": 7,
+    "viStart": 166.218,
+    "viEnd": 170.139
   },
   {
     "start": 245.48,
     "end": 251.8,
     "text": "Full of trepidation—for he knew that such a visit boded him little good—Ferrier ran to the door to greet the Mormon chief.",
     "translation": "Lòng đầy thấp thỏm — vì ông thừa biết một chuyến viếng thăm như thế chẳng báo hiệu điều gì tốt lành — Ferrier vội chạy ra cửa nghênh đón vị thủ lĩnh Mormon.",
-    "para": 7
+    "para": 7,
+    "viStart": 170.399,
+    "viEnd": 175.804
   },
   {
     "start": 252.36,
     "end": 257.9,
     "text": "The latter, however, received his salutations coldly, and followed him with a stern face into the sitting-room.",
     "translation": "Thế nhưng vị khách lại đáp lễ ông một cách lạnh nhạt, rồi với vẻ mặt nghiêm nghị bước theo ông vào phòng khách.",
-    "para": 7
+    "para": 7,
+    "viStart": 176.064,
+    "viEnd": 179.833
   },
   {
     "start": 258.64,
     "end": 267.12,
     "text": "“Brother Ferrier,” he said, taking a seat, and eyeing the farmer keenly from under his light-coloured eyelashes, “the true believers have been good friends to you.",
     "translation": "“Hiền đệ Ferrier,” ông ta nói, ngồi xuống ghế và đưa ánh mắt sắc lẻm từ dưới hàng mi nhạt màu nhìn chằm chằm vào lão nông, “những tín đồ chân chính đã là những người bạn tốt của anh.",
-    "para": 8
+    "para": 8,
+    "viStart": 180.093,
+    "viEnd": 186.89
   },
   {
     "start": 267.32,
     "end": 276.64,
     "text": "We picked you up when you were starving in the desert, we shared our food with you, led you safe to the Chosen Valley, gave you a goodly share of land, and allowed you to wax rich under our protection.",
     "translation": "Chúng tôi đã nhặt anh lên khi anh đang chết đói giữa sa mạc, chia sẻ lương thực cho anh, dẫn anh bình an tới Thung lũng Được Chọn, ban cho anh một khoảnh đất tốt lành và để anh làm giàu dưới sự che chở của chúng tôi.",
-    "para": 8
+    "para": 8,
+    "viStart": 187.15,
+    "viEnd": 195.082
   },
   {
     "start": 276.84,
     "end": 277.58,
     "text": "Is not this so?”",
     "translation": "Chẳng phải vậy sao?”",
-    "para": 8
+    "para": 8,
+    "viStart": 195.342,
+    "viEnd": 196.194
   },
   {
     "start": 278.46,
     "end": 280.5,
     "text": "“It is so,” answered John Ferrier.",
     "translation": "“Đúng là như vậy,” John Ferrier đáp.",
-    "para": 9
+    "para": 9,
+    "viStart": 196.454,
+    "viEnd": 197.845
   },
   {
     "start": 281.64,
     "end": 289.16,
     "text": "“In return for all this we asked but one condition: that was, that you should embrace the true faith, and conform in every way to its usages.",
     "translation": "“Đổi lại tất cả những điều ấy, chúng tôi chỉ đặt ra duy nhất một điều kiện: đó là anh phải tiếp nhận đức tin chân chính và tuân theo mọi tập tục của nó.",
-    "para": 10
+    "para": 10,
+    "viStart": 198.105,
+    "viEnd": 203.621
   },
   {
     "start": 289.76,
     "end": 293.78,
     "text": "This you promised to do, and this, if common report says truly, you have neglected.”",
     "translation": "Điều này anh đã hứa sẽ làm, và điều này, nếu lời đồn đại là thật, anh đã xao nhãng.”",
-    "para": 10
+    "para": 10,
+    "viStart": 203.881,
+    "viEnd": 207.369
   },
   {
     "start": 294.82,
     "end": 298.2,
     "text": "“And how have I neglected it?” asked Ferrier, throwing out his hands in expostulation.",
     "translation": "“Tôi đã xao nhãng ở chỗ nào chứ?” Ferrier hỏi, dang hai tay ra vẻ phân trần.",
-    "para": 11
+    "para": 11,
+    "viStart": 207.629,
+    "viEnd": 210.907
   },
   {
     "start": 299.4,
     "end": 301.08,
     "text": "“Have I not given to the common fund?",
     "translation": "“Tôi chẳng đã đóng góp vào quỹ chung sao?",
-    "para": 12
+    "para": 12,
+    "viStart": 211.167,
+    "viEnd": 212.769
   },
   {
     "start": 301.14,
     "end": 302.7,
     "text": "Have I not attended at the Temple?",
     "translation": "Tôi chẳng đã đi lễ ở Đền thờ sao?",
-    "para": 12
+    "para": 12,
+    "viStart": 213.029,
+    "viEnd": 214.518
   },
   {
     "start": 302.82,
     "end": 303.66,
     "text": "Have I not——?”",
     "translation": "Tôi chẳng đã——?”",
-    "para": 12
+    "para": 12,
+    "viStart": 214.778,
+    "viEnd": 215.426
   },
   {
     "start": 303.66,
     "end": 307.5,
     "text": "“Where are your wives?” asked Young, looking round him.",
     "translation": "“Các bà vợ của anh đâu?” Young hỏi, đưa mắt nhìn quanh.",
-    "para": 12
+    "para": 12,
+    "viStart": 215.686,
+    "viEnd": 217.804
   },
   {
     "start": 307.96,
     "end": 309.52,
     "text": "“Call them in, that I may greet them.”",
     "translation": "“Hãy gọi họ ra đây để ta chào hỏi.”",
-    "para": 12
+    "para": 12,
+    "viStart": 218.064,
+    "viEnd": 219.666
   },
   {
     "start": 310.38,
     "end": 312.72,
     "text": "“It is true that I have not married,” Ferrier answered.",
     "translation": "“Đúng là tôi chưa lấy vợ,” Ferrier trả lời.",
-    "para": 13
+    "para": 13,
+    "viStart": 219.926,
+    "viEnd": 221.736
   },
   {
     "start": 313.12,
     "end": 316.58,
     "text": "“But women were few, and there were many who had better claims than I.",
     "translation": "“Nhưng phụ nữ thì ít, mà lại có nhiều người xứng đáng hơn tôi.",
-    "para": 13
+    "para": 13,
+    "viStart": 221.996,
+    "viEnd": 224.158
   },
   {
     "start": 316.9,
     "end": 319.94,
     "text": "I was not a lonely man: I had my daughter to attend to my wants.”",
     "translation": "Tôi không phải kẻ cô đơn: tôi có con gái chăm lo mọi bề cho mình.”",
-    "para": 13
+    "para": 13,
+    "viStart": 224.418,
+    "viEnd": 227.145
   },
   {
     "start": 321.24,
     "end": 324.36,
     "text": "“It is of that daughter that I would speak to you,” said the leader of the Mormons.",
     "translation": "“Chính về cô con gái ấy mà ta muốn nói chuyện với anh,” vị thủ lĩnh người Mormon nói.",
-    "para": 14
+    "para": 14,
+    "viStart": 227.405,
+    "viEnd": 230.725
   },
   {
     "start": 325.36,
     "end": 330.28,
     "text": "“She has grown to be the flower of Utah, and has found favour in the eyes of many who are high in the land.”",
     "translation": "“Nó đã lớn lên thành đóa hoa xứ Utah, và lọt vào mắt xanh của nhiều bậc quyền quý trong vùng này.”",
-    "para": 15
+    "para": 15,
+    "viStart": 230.985,
+    "viEnd": 234.622
   },
   {
     "start": 331.38,
     "end": 333.02,
     "text": "John Ferrier groaned internally.",
     "translation": "John Ferrier rên thầm trong bụng.",
-    "para": 15
+    "para": 15,
+    "viStart": 234.882,
+    "viEnd": 236.241
   },
   {
     "start": 334.02,
     "end": 339.82,
     "text": "“There are stories of her which I would fain disbelieve—stories that she is sealed to some Gentile.",
     "translation": "“Có những lời đồn về nó mà ta rất muốn không tin — lời đồn rằng nó đã đính ước với một kẻ Ngoại đạo.",
-    "para": 16
+    "para": 16,
+    "viStart": 236.501,
+    "viEnd": 240.624
   },
   {
     "start": 340.34,
     "end": 342.44,
     "text": "This must be the gossip of idle tongues.",
     "translation": "Hẳn đây chỉ là chuyện tầm phào của những cái lưỡi rỗi hơi.",
-    "para": 16
+    "para": 16,
+    "viStart": 240.884,
+    "viEnd": 242.998
   },
   {
     "start": 343.02,
     "end": 346.14,
     "text": "What is the thirteenth rule in the code of the sainted Joseph Smith?",
     "translation": "Điều luật thứ mười ba trong bộ quy tắc của thánh Joseph Smith viết gì?",
-    "para": 16
+    "para": 16,
+    "viStart": 243.258,
+    "viEnd": 245.651
   },
   {
     "start": 346.98,
     "end": 359.44,
     "text": "‘Let every maiden of the true faith marry one of the elect; for if she wed a Gentile, she commits a grievous sin.’ This being so, it is impossible that you, who profess the holy creed, should suffer your daughter to violate it.”",
     "translation": "‘Mỗi thiếu nữ của đức tin chân chính hãy kết hôn với một người trong số những kẻ được chọn; bởi nếu nàng lấy một kẻ Ngoại đạo, nàng phạm phải trọng tội.’ Đã như vậy, thì không thể nào một người tuyên xưng tín điều thiêng liêng như anh lại dung túng cho con gái mình vi phạm nó.”",
-    "para": 16
+    "para": 16,
+    "viStart": 245.911,
+    "viEnd": 255.876
   },
   {
     "start": 360.06,
     "end": 363.9,
     "text": "John Ferrier made no answer, but he played nervously with his riding-whip.",
     "translation": "John Ferrier không đáp, chỉ bồn chồn vân vê chiếc roi ngựa trên tay.",
-    "para": 16
+    "para": 16,
+    "viStart": 256.136,
+    "viEnd": 258.694
   },
   {
     "start": 364.82,
     "end": 370.98,
     "text": "“Upon this one point your whole faith shall be tested—so it has been decided in the Sacred Council of Four.",
     "translation": "“Chính ở điểm này, toàn bộ đức tin của anh sẽ được đem ra thử thách — Hội đồng Thiêng liêng gồm Bốn vị đã quyết định như thế.",
-    "para": 17
+    "para": 17,
+    "viStart": 258.954,
+    "viEnd": 263.836
   },
   {
     "start": 371.42,
     "end": 376.34,
     "text": "The girl is young, and we would not have her wed grey hairs, neither would we deprive her of all choice.",
     "translation": "Cô bé còn trẻ, chúng tôi không muốn nó phải lấy người tóc bạc, cũng chẳng muốn tước đi mọi quyền lựa chọn của nó.",
-    "para": 17
+    "para": 17,
+    "viStart": 264.096,
+    "viEnd": 268.503
   },
   {
     "start": 376.92,
     "end": 390.0,
     "text": "We Elders have many heifers, but our children must also be provided.",
     "translation": "Các Trưởng lão chúng ta có nhiều ‘bò cái tơ’ rồi, nhưng con cái chúng ta cũng cần được lo liệu.",
-    "para": 17
+    "para": 17,
+    "viStart": 268.763,
+    "viEnd": 272.086
   },
   {
     "start": 390.62,
     "end": 396.06,
     "text": "Stangerson has a son, and Drebber has a son, and either of them would gladly welcome your daughter to their house.",
     "translation": "Stangerson có một cậu con trai, Drebber cũng có một cậu con trai, và bất kỳ ai trong hai đứa đều sẵn lòng đón con gái anh về làm dâu.",
-    "para": 17
+    "para": 17,
+    "viStart": 272.346,
+    "viEnd": 277.755
   },
   {
     "start": 396.06,
     "end": 396.58,
     "text": "Let her choose between them.",
     "translation": "Cứ để nó chọn một trong hai đứa.",
-    "para": 17
+    "para": 17,
+    "viStart": 278.015,
+    "viEnd": 279.29
   },
   {
     "start": 396.58,
     "end": 398.42,
     "text": "They are young and rich, and of the true faith.",
     "translation": "Chúng đều trẻ trung, giàu có và cùng chung đức tin chân chính.",
-    "para": 17
+    "para": 17,
+    "viStart": 279.55,
+    "viEnd": 281.828
   },
   {
     "start": 398.92,
     "end": 400.12,
     "text": "What say you to that?”",
     "translation": "Anh thấy thế nào về chuyện đó?”",
-    "para": 18
+    "para": 18,
+    "viStart": 282.088,
+    "viEnd": 283.259
   },
   {
     "start": 400.12,
     "end": 400.95,
     "text": "Heber C.",
     "translation": "Heber C.",
-    "para": 18
+    "para": 18,
+    "viStart": 283.519,
+    "viEnd": 284.165
   },
   {
     "start": 400.95,
     "end": 401.78,
     "text": "Kemball, in one of his sermons, alludes to his hundred wives under this endearing epithet.",
     "translation": "Kemball, trong một bài thuyết giáo của mình, đã gọi hàng trăm bà vợ của ông ta bằng cái danh xưng âu yếm này.",
-    "para": 18
+    "para": 18,
+    "viStart": 284.425,
+    "viEnd": 288.59
   },
   {
     "start": 401.78,
     "end": 404.34,
     "text": "Ferrier remained silent for some little time with his brows knitted.",
     "translation": "Ferrier im lặng một hồi lâu, đôi lông mày chau lại.",
-    "para": 18
+    "para": 18,
+    "viStart": 288.85,
+    "viEnd": 290.938
   },
   {
     "start": 405.34,
     "end": 406.32,
     "text": "“You will give us time,” he said at last.",
     "translation": "“Xin ngài cho chúng tôi thời gian,” cuối cùng ông nói.",
-    "para": 19
+    "para": 19,
+    "viStart": 291.198,
+    "viEnd": 293.152
   },
   {
     "start": 406.8,
     "end": 409.4,
     "text": "“My daughter is very young—she is scarce of an age to marry.”",
     "translation": "“Con gái tôi còn rất nhỏ — cháu mới chỉ vừa chớm đến tuổi cập kê.”",
-    "para": 19
+    "para": 19,
+    "viStart": 293.412,
+    "viEnd": 296.083
   },
   {
     "start": 410.42,
     "end": 413.44,
     "text": "“She shall have a month to choose,” said Young, rising from his seat.",
     "translation": "“Nó sẽ có một tháng để lựa chọn,” Young nói, đứng dậy khỏi ghế.",
-    "para": 20
+    "para": 20,
+    "viStart": 296.343,
+    "viEnd": 298.976
   },
   {
     "start": 413.46,
     "end": 415.48,
     "text": "“At the end of that time she shall give her answer.”",
     "translation": "“Hết hạn đó, nó phải đưa ra câu trả lời.”",
-    "para": 20
+    "para": 20,
+    "viStart": 299.236,
+    "viEnd": 301.046
   },
   {
     "start": 416.48,
     "end": 420.16,
     "text": "He was passing through the door, when he turned, with flushed face and flashing eyes.",
     "translation": "Ông ta đang bước qua ngưỡng cửa thì chợt quay phắt lại, mặt đỏ bừng, đôi mắt long lên sòng sọc.",
-    "para": 20
+    "para": 20,
+    "viStart": 301.306,
+    "viEnd": 305.038
   },
   {
     "start": 420.48,
     "end": 429.78,
     "text": "“It were better for you, John Ferrier,” he thundered, “that you and she were now lying blanched skeletons upon the Sierra Blanco, than that you should put your weak wills against the orders of the Holy Four!”",
     "translation": "“Tốt hơn cho anh, John Ferrier ạ,” ông ta gầm lên như sấm, “nếu bây giờ anh và nó đang nằm phơi xương trắng trên đỉnh Sierra Blanco, còn hơn là anh dám đem cái ý chí yếu ớt của mình ra chống lại mệnh lệnh của Bộ Tứ Thiêng liêng!”",
-    "para": 20
+    "para": 20,
+    "viStart": 305.298,
+    "viEnd": 314.017
   },
   {
     "start": 430.7,
     "end": 436.62,
     "text": "With a threatening gesture of his hand, he turned from the door, and Ferrier heard his heavy step scrunching along the shingly path.",
     "translation": "Giơ tay ra hiệu đe dọa, ông ta quay lưng bước khỏi cửa, và Ferrier nghe tiếng bước chân nặng nề của ông ta nghiến lạo xạo trên lối đi rải sỏi.",
-    "para": 21
+    "para": 21,
+    "viStart": 314.277,
+    "viEnd": 319.755
   },
   {
     "start": 437.3,
     "end": 447.08,
     "text": "He was still sitting with his elbows upon his knees, considering how he should broach the matter to his daughter when a soft hand was laid upon his, and looking up, he saw her standing beside him.",
     "translation": "Ông vẫn đang ngồi chống khuỷu tay lên đầu gối, suy tính xem nên mở lời thế nào với con gái, thì một bàn tay mềm mại đặt lên tay ông; ngước nhìn lên, ông thấy cô đang đứng ngay bên cạnh.",
-    "para": 21
+    "para": 21,
+    "viStart": 320.015,
+    "viEnd": 327.25
   },
   {
     "start": 447.7,
     "end": 451.24,
     "text": "One glance at her pale, frightened face showed him that she had heard what had passed.",
     "translation": "Chỉ thoáng nhìn gương mặt tái nhợt, hoảng hốt của cô, ông biết ngay cô đã nghe hết những gì vừa xảy ra.",
-    "para": 21
+    "para": 21,
+    "viStart": 327.51,
+    "viEnd": 331.148
   },
   {
     "start": 452.1,
     "end": 454.7,
     "text": "“I could not help it,” she said, in answer to his look.",
     "translation": "“Con không cố ý đâu,” cô nói, đáp lại ánh mắt của cha.",
-    "para": 22
+    "para": 22,
+    "viStart": 331.408,
+    "viEnd": 333.767
   },
   {
     "start": 455.0,
     "end": 456.38,
     "text": "“His voice rang through the house.",
     "translation": "“Giọng ông ta vang khắp cả nhà.",
-    "para": 22
+    "para": 22,
+    "viStart": 334.027,
+    "viEnd": 335.148
   },
   {
     "start": 456.46,
     "end": 458.74,
     "text": "Oh, father, father, what shall we do?”",
     "translation": "Ôi, cha ơi, cha ơi, chúng ta biết phải làm sao bây giờ?”",
-    "para": 22
+    "para": 22,
+    "viStart": 335.408,
+    "viEnd": 337.723
   },
   {
     "start": 459.48,
     "end": 465.78,
     "text": "“Don’t you scare yourself,” he answered, drawing her to him, and passing his broad, rough hand caressingly over her chestnut hair.",
     "translation": "“Đừng tự dọa mình thế con,” ông đáp, kéo cô lại gần rồi đưa bàn tay to lớn thô ráp vuốt ve mái tóc màu hạt dẻ của cô.",
-    "para": 22
+    "para": 22,
+    "viStart": 337.983,
+    "viEnd": 342.507
   },
   {
     "start": 466.34,
     "end": 467.78,
     "text": "“We’ll fix it up somehow or another.",
     "translation": "“Rồi ta sẽ thu xếp ổn thỏa bằng cách này hay cách khác thôi.",
-    "para": 22
+    "para": 22,
+    "viStart": 342.767,
+    "viEnd": 345.262
   },
   {
     "start": 468.2,
     "end": 472.0,
     "text": "You don’t find your fancy kind o’ lessening for this chap, do you?”",
     "translation": "Con không thấy tình cảm của mình với cậu chàng kia vơi đi chút nào đấy chứ?”",
-    "para": 22
+    "para": 22,
+    "viStart": 345.522,
+    "viEnd": 348.295
   },
   {
     "start": 472.58,
     "end": 474.9,
     "text": "A sob and a squeeze of his hand was her only answer.",
     "translation": "Một tiếng nấc và cái xiết tay là câu trả lời duy nhất của cô.",
-    "para": 23
+    "para": 23,
+    "viStart": 348.555,
+    "viEnd": 350.907
   },
   {
     "start": 476.2,
     "end": 477.14,
     "text": "“No; of course not.",
     "translation": "“Không; dĩ nhiên là không rồi.",
-    "para": 24
+    "para": 24,
+    "viStart": 351.167,
+    "viEnd": 352.416
   },
   {
     "start": 477.14,
     "end": 479.06,
     "text": "I shouldn’t care to hear you say you did.",
     "translation": "Cha cũng chẳng muốn nghe con nói thế đâu.",
-    "para": 24
+    "para": 24,
+    "viStart": 352.676,
+    "viEnd": 354.203
   },
   {
     "start": 479.28,
     "end": 484.62,
     "text": "He’s a likely lad, and he’s a Christian, which is more than these folk here, in spite o’ all their praying and preaching.",
     "translation": "Cậu ấy là một chàng trai kháu khỉnh, lại là một tín đồ Cơ Đốc, hơn đứt cái đám người ở đây bất chấp mọi lời cầu kinh thuyết giáo của họ.",
-    "para": 24
+    "para": 24,
+    "viStart": 354.463,
+    "viEnd": 359.66
   },
   {
     "start": 485.16,
     "end": 489.72,
     "text": "There’s a party starting for Nevada to-morrow, and I’ll manage to send him a message letting him know the hole we are in.",
     "translation": "Ngày mai có một đoàn người khởi hành đi Nevada, cha sẽ tìm cách gửi tin báo cho cậu ấy biết cái cảnh khốn đốn mà chúng ta đang vướng phải.",
-    "para": 24
+    "para": 24,
+    "viStart": 359.92,
+    "viEnd": 365.604
   },
   {
     "start": 491.24,
     "end": 495.04,
     "text": "If I know anything o’ that young man, he’ll be back here with a speed that would whip electro-telegraphs.”",
     "translation": "Nếu cha hiểu chút nào về chàng trai ấy, thì cậu ấy sẽ phóng về đây với tốc độ chấp cả điện báo.”",
-    "para": 25
+    "para": 25,
+    "viStart": 365.864,
+    "viEnd": 369.596
   },
   {
     "start": 496.8,
     "end": 499.76,
     "text": "Lucy laughed through her tears at her father’s description.",
     "translation": "Lucy bật cười qua làn nước mắt trước cách ví von của cha.",
-    "para": 26
+    "para": 26,
+    "viStart": 369.856,
+    "viEnd": 371.989
   },
   {
     "start": 500.52,
     "end": 502.66,
     "text": "“When he comes, he will advise us for the best.",
     "translation": "“Khi anh ấy về, anh ấy sẽ chỉ cho chúng ta cách tốt nhất.",
-    "para": 26
+    "para": 26,
+    "viStart": 372.249,
+    "viEnd": 374.536
   },
   {
     "start": 502.9,
     "end": 504.7,
     "text": "But it is for you that I am frightened, dear.",
     "translation": "Nhưng con chỉ lo cho cha thôi, cha ạ.",
-    "para": 26
+    "para": 26,
+    "viStart": 374.796,
+    "viEnd": 376.434
   },
   {
     "start": 505.82,
     "end": 511.44,
     "text": "One hears—one hears such dreadful stories about those who oppose the Prophet: something terrible always happens to them.”",
     "translation": "Người ta nghe — người ta nghe biết bao chuyện rùng rợn về những kẻ chống lại Nhà Tiên tri: bao giờ cũng có tai họa khủng khiếp giáng xuống đầu họ.”",
-    "para": 26
+    "para": 26,
+    "viStart": 376.694,
+    "viEnd": 381.819
   },
   {
     "start": 512.14,
     "end": 514.34,
     "text": "“But we haven’t opposed him yet,” her father answered.",
     "translation": "“Nhưng chúng ta đã chống lại ông ta đâu,” cha cô đáp.",
-    "para": 26
+    "para": 26,
+    "viStart": 382.079,
+    "viEnd": 383.955
   },
   {
     "start": 515.0,
     "end": 517.3,
     "text": "“It will be time to look out for squalls when we do.",
     "translation": "“Bao giờ chống lại rồi hãy hay chuyện bão táp.",
-    "para": 26
+    "para": 26,
+    "viStart": 384.215,
+    "viEnd": 386.065
   },
   {
     "start": 517.54,
     "end": 522.2,
     "text": "We have a clear month before us; at the end of that, I guess we had best shin out of Utah.”",
     "translation": "Chúng ta còn nguyên một tháng trước mắt; đến cuối tháng, cha nghĩ tốt nhất là ta chuồn khỏi Utah thôi.”",
-    "para": 26
+    "para": 26,
+    "viStart": 386.325,
+    "viEnd": 390.055
   },
   {
     "start": 522.94,
     "end": 523.72,
     "text": "“Leave Utah!”",
     "translation": "“Rời khỏi Utah ư!”",
-    "para": 27
+    "para": 27,
+    "viStart": 390.315,
+    "viEnd": 391.225
   },
   {
     "start": 524.54,
     "end": 526.34,
     "text": "“That’s about the size of it.”",
     "translation": "“Đại khái là vậy đấy.”",
-    "para": 27
+    "para": 27,
+    "viStart": 391.485,
+    "viEnd": 392.414
   },
   {
     "start": 526.6,
     "end": 527.44,
     "text": "“But the farm?”",
     "translation": "“Thế còn trang trại thì sao ạ?”",
-    "para": 27
+    "para": 27,
+    "viStart": 392.674,
+    "viEnd": 393.921
   },
   {
     "start": 528.2,
     "end": 531.0,
     "text": "“We will raise as much as we can in money, and let the rest go.",
     "translation": "“Ta sẽ gom góp quy ra tiền mặt được bao nhiêu hay bấy nhiêu, còn lại thì bỏ hết.",
-    "para": 27
+    "para": 27,
+    "viStart": 394.181,
+    "viEnd": 397.459
   },
   {
     "start": 531.36,
     "end": 534.4,
     "text": "To tell the truth, Lucy, it isn’t the first time I have thought of doing it.",
     "translation": "Thú thật với con, Lucy ạ, đây chẳng phải lần đầu cha nghĩ tới chuyện đó đâu.",
-    "para": 27
+    "para": 27,
+    "viStart": 397.719,
+    "viEnd": 400.752
   },
   {
     "start": 534.74,
     "end": 537.82,
     "text": "I don’t care about knuckling under to any man, as these folk do to their darned prophet.",
     "translation": "Cha chẳng ưa gì cái cảnh phải khom lưng cúi đầu trước bất kỳ ai, như cái cách đám người ở đây phục tùng lão tiên tri chết tiệt của họ.",
-    "para": 27
+    "para": 27,
+    "viStart": 401.012,
+    "viEnd": 405.889
   },
   {
     "start": 538.98,
     "end": 541.58,
     "text": "I’m a free-born American, and it’s all new to me.",
     "translation": "Cha sinh ra là một người Mỹ tự do, mấy thứ này xa lạ với cha lắm.",
-    "para": 28
+    "para": 28,
+    "viStart": 406.149,
+    "viEnd": 408.955
   },
   {
     "start": 541.76,
     "end": 543.06,
     "text": "Guess I’m too old to learn.",
     "translation": "Chắc cha già quá rồi không học nổi nữa.",
-    "para": 28
+    "para": 28,
+    "viStart": 409.215,
+    "viEnd": 410.737
   },
   {
     "start": 543.3,
     "end": 549.74,
     "text": "If he comes browsing about this farm, he might chance to run up against a charge of buckshot travelling in the opposite direction.”",
     "translation": "Nếu lão ta còn mò tới lảng vảng quanh trang trại này, khéo lại hứng trọn một phát đạn ghém bay ngược chiều vào mặt ấy chứ.”",
-    "para": 28
+    "para": 28,
+    "viStart": 410.997,
+    "viEnd": 415.079
   },
   {
     "start": 550.84,
     "end": 552.88,
     "text": "“But they won’t let us leave,” his daughter objected.",
     "translation": "“Nhưng họ sẽ không để chúng ta đi đâu,” con gái ông phản đối.",
-    "para": 29
+    "para": 29,
+    "viStart": 415.339,
+    "viEnd": 417.65
   },
   {
     "start": 553.54,
     "end": 555.9,
     "text": "“Wait till Jefferson comes, and we’ll soon manage that.",
     "translation": "“Cứ đợi Jefferson về đã, rồi ta sẽ sớm lo liệu được thôi.",
-    "para": 29
+    "para": 29,
+    "viStart": 417.91,
+    "viEnd": 420.317
   },
   {
     "start": 556.2,
     "end": 562.36,
     "text": "In the meantime, don’t you fret yourself, my dearie, and don’t get your eyes swelled up, else he’ll be walking into me when he sees you.",
     "translation": "Trong lúc này, đừng có buồn phiền làm gì, con gái cưng của cha, cũng đừng khóc sưng mắt lên kẻo cậu ấy về thấy lại quay ra trách móc cha đấy.",
-    "para": 29
+    "para": 29,
+    "viStart": 420.577,
+    "viEnd": 425.816
   },
   {
     "start": 562.8,
     "end": 565.6,
     "text": "There’s nothing to be afeared about, and there’s no danger at all.”",
     "translation": "Chẳng có gì phải sợ cả, cũng chẳng có chút nguy hiểm nào đâu.”",
-    "para": 29
+    "para": 29,
+    "viStart": 426.076,
+    "viEnd": 428.354
   },
   {
     "start": 566.5,
     "end": 580.02,
     "text": "John Ferrier uttered these consoling remarks in a very confident tone, but she could not help observing that he paid unusual care to the fastening of the doors that night, and that he carefully cleaned and loaded the rusty old shotgun which hung upon the wall of his bedroom.",
     "translation": "John Ferrier nói những lời an ủi ấy bằng giọng điệu hết sức tự tin, nhưng cô không thể không nhận thấy tối hôm đó ông đã cẩn thận cài then cửa kỹ lưỡng khác thường, và tỉ mỉ lau chùi rồi nạp đạn cho khẩu súng săn cũ gỉ treo trên tường phòng ngủ của mình.",
-    "para": 30
+    "para": 30,
+    "viStart": 428.614,
+    "viEnd": 438.099
   }
 ]
