@@ -4,132 +4,170 @@
     "end": 11.38,
     "text": "On Marriage",
     "translation": "Về Hôn Nhân",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 0.68
   },
   {
     "start": 12.84,
     "end": 17.32,
     "text": "Then Almitra spoke again and said, And what of Marriage master?",
     "translation": "Rồi Almitra lại lên tiếng và thưa: Còn Hôn Nhân thì sao, thưa bậc thầy?",
-    "para": 1
+    "para": 1,
+    "viStart": 0.855,
+    "viEnd": 3.815
   },
   {
     "start": 18.72,
     "end": 20.06,
     "text": "And he answered saying:",
     "translation": "Và người đáp lời rằng:",
-    "para": 2
+    "para": 2,
+    "viStart": 3.99,
+    "viEnd": 4.95
   },
   {
     "start": 20.06,
     "end": 24.9,
     "text": "You were born together, and together you shall be forevermore.",
     "translation": "Các bạn được sinh ra cùng nhau, và bên nhau mãi mãi về sau.",
-    "para": 2
+    "para": 2,
+    "viStart": 5.125,
+    "viEnd": 7.485
   },
   {
     "start": 26.16,
     "end": 29.64,
     "text": "You shall be together when the white wings of death scatter your days.",
     "translation": "Các bạn sẽ ở bên nhau ngay cả khi đôi cánh trắng của thần chết làm tan tác những ngày tháng của các bạn.",
-    "para": 3
+    "para": 3,
+    "viStart": 7.66,
+    "viEnd": 11.58
   },
   {
     "start": 31.48,
     "end": 34.9,
     "text": "Aye, you shall be together even in the silent memory of God.",
     "translation": "Phải, các bạn sẽ ở bên nhau ngay cả trong miền ký ức lặng thầm của Thượng Đế.",
-    "para": 4
+    "para": 4,
+    "viStart": 11.755,
+    "viEnd": 14.835
   },
   {
     "start": 35.98,
     "end": 38.8,
     "text": "But let there be spaces in your togetherness,",
     "translation": "Nhưng hãy để có những khoảng trống trong sự gắn bó của hai người,",
-    "para": 4
+    "para": 4,
+    "viStart": 15.01,
+    "viEnd": 17.25
   },
   {
     "start": 39.38,
     "end": 42.64,
     "text": "And let the winds of the heavens dance between you.",
     "translation": "Và hãy để những ngọn gió của bầu trời nhảy múa giữa hai bạn.",
-    "para": 4
+    "para": 4,
+    "viStart": 17.425,
+    "viEnd": 19.705
   },
   {
     "start": 43.12,
     "end": 46.24,
     "text": "Love one another, but make not a bond of love:",
     "translation": "Hãy yêu thương nhau, nhưng đừng biến tình yêu thành sợi dây trói buộc:",
-    "para": 4
+    "para": 4,
+    "viStart": 19.88,
+    "viEnd": 22.2
   },
   {
     "start": 46.24,
     "end": 50.68,
     "text": "Let it rather be a moving sea between the shores of your souls.",
     "translation": "Hãy để tình yêu là một vùng biển dạt dào sóng vỗ giữa đôi bờ tâm hồn của hai bạn.",
-    "para": 4
+    "para": 4,
+    "viStart": 22.375,
+    "viEnd": 25.495
   },
   {
     "start": 51.96,
     "end": 55.62,
     "text": "Fill each other’s cup but drink not from one cup.",
     "translation": "Hãy rót đầy chén cho nhau nhưng đừng uống chung một chén.",
-    "para": 5
+    "para": 5,
+    "viStart": 25.67,
+    "viEnd": 27.67
   },
   {
     "start": 56.76,
     "end": 60.46,
     "text": "Give one another of your bread but eat not from the same loaf.",
     "translation": "Hãy trao cho nhau phần bánh của mình nhưng đừng ăn chung một ổ bánh.",
-    "para": 5
+    "para": 5,
+    "viStart": 27.845,
+    "viEnd": 30.365
   },
   {
     "start": 61.52,
     "end": 65.42,
     "text": "Sing and dance together and be joyous, but let each one of you be alone,",
     "translation": "Hãy cùng nhau ca hát, nhảy múa và vui sướng, nhưng hãy để mỗi người được đứng riêng một mình,",
-    "para": 5
+    "para": 5,
+    "viStart": 30.54,
+    "viEnd": 33.94
   },
   {
     "start": 65.84,
     "end": 70.46,
     "text": "Even as the strings of a lute are alone though they quiver with the same music.",
     "translation": "Cũng như những dây đàn tỳ bà vốn đứng riêng rẽ dù cùng rung lên một bản nhạc.",
-    "para": 5
+    "para": 5,
+    "viStart": 34.115,
+    "viEnd": 37.035
   },
   {
     "start": 71.88,
     "end": 74.64,
     "text": "Give your hearts, but not into each other’s keeping.",
     "translation": "Hãy trao nhau trái tim, nhưng đừng trao vào tay người kia cất giữ.",
-    "para": 6
+    "para": 6,
+    "viStart": 37.21,
+    "viEnd": 39.65
   },
   {
     "start": 74.64,
     "end": 77.86,
     "text": "For only the hand of Life can contain your hearts.",
     "translation": "Bởi chỉ có bàn tay của Sự Sống mới có thể ôm trọn trái tim của các bạn.",
-    "para": 6
+    "para": 6,
+    "viStart": 39.825,
+    "viEnd": 42.945
   },
   {
     "start": 78.82,
     "end": 81.92,
     "text": "And stand together yet not too near together:",
     "translation": "Và hãy đứng bên nhau, nhưng đừng quá sát gần nhau:",
-    "para": 6
+    "para": 6,
+    "viStart": 43.12,
+    "viEnd": 45.04
   },
   {
     "start": 82.54,
     "end": 84.62,
     "text": "For the pillars of the temple stand apart,",
     "translation": "Bởi những hàng cột của ngôi đền đều đứng tách biệt,",
-    "para": 6
+    "para": 6,
+    "viStart": 45.215,
+    "viEnd": 46.855
   },
   {
     "start": 85.18,
     "end": 88.6,
     "text": "And the oak tree and the cypress grow not in each other’s shadow.",
     "translation": "Và cây sồi cùng cây bách chẳng bao giờ lớn lên dưới bóng râm của nhau.",
-    "para": 6
+    "para": 6,
+    "viStart": 47.03,
+    "viEnd": 49.63
   }
 ]
