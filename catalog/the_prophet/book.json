@@ -16,7 +16,8 @@
       "syncFile": "01_The_Coming_of_the_Ship.sync.json",
       "sentenceCount": 79,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_01_gibran_64kb.mp3",
-      "durationMs": 484000
+      "durationMs": 484000,
+      "whisperAligned": true
     },
     {
       "index": 2,
@@ -26,7 +27,8 @@
       "syncFile": "02_On_Love.sync.json",
       "sentenceCount": 39,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_02_gibran_64kb.mp3",
-      "durationMs": 207000
+      "durationMs": 207000,
+      "whisperAligned": true
     },
     {
       "index": 3,
@@ -36,7 +38,8 @@
       "syncFile": "03_On_Marriage.sync.json",
       "sentenceCount": 19,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_03_gibran_64kb.mp3",
-      "durationMs": 97000
+      "durationMs": 97000,
+      "whisperAligned": true
     },
     {
       "index": 4,
@@ -46,7 +49,8 @@
       "syncFile": "04_On_Children.sync.json",
       "sentenceCount": 17,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_04_gibran_64kb.mp3",
-      "durationMs": 90000
+      "durationMs": 90000,
+      "whisperAligned": true
     },
     {
       "index": 5,
@@ -56,7 +60,8 @@
       "syncFile": "05_On_Giving.sync.json",
       "sentenceCount": 34,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_05_gibran_64kb.mp3",
-      "durationMs": 223000
+      "durationMs": 223000,
+      "whisperAligned": true
     },
     {
       "index": 6,
@@ -66,7 +71,8 @@
       "syncFile": "06_On_Eating_and_Drinking.sync.json",
       "sentenceCount": 19,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_06_gibran_64kb.mp3",
-      "durationMs": 123000
+      "durationMs": 123000,
+      "whisperAligned": true
     },
     {
       "index": 7,
@@ -76,7 +82,8 @@
       "syncFile": "07_On_Work.sync.json",
       "sentenceCount": 33,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_07_gibran_64kb.mp3",
-      "durationMs": 231000
+      "durationMs": 231000,
+      "whisperAligned": true
     },
     {
       "index": 8,
@@ -86,7 +93,8 @@
       "syncFile": "08_On_Joy_and_Sorrow.sync.json",
       "sentenceCount": 17,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_08_gibran_64kb.mp3",
-      "durationMs": 118000
+      "durationMs": 118000,
+      "whisperAligned": true
     },
     {
       "index": 9,
@@ -96,7 +104,8 @@
       "syncFile": "09_On_Houses.sync.json",
       "sentenceCount": 33,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_09_gibran_64kb.mp3",
-      "durationMs": 223000
+      "durationMs": 223000,
+      "whisperAligned": true
     },
     {
       "index": 10,
@@ -106,7 +115,8 @@
       "syncFile": "10_On_Clothes.sync.json",
       "sentenceCount": 14,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_10_gibran_64kb.mp3",
-      "durationMs": 88000
+      "durationMs": 88000,
+      "whisperAligned": true
     },
     {
       "index": 11,
@@ -116,7 +126,8 @@
       "syncFile": "11_On_Buying_and_Selling.sync.json",
       "sentenceCount": 16,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_11_gibran_64kb.mp3",
-      "durationMs": 118000
+      "durationMs": 118000,
+      "whisperAligned": true
     },
     {
       "index": 12,
@@ -126,7 +137,8 @@
       "syncFile": "12_On_Crime_and_Punishment.sync.json",
       "sentenceCount": 51,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_12_gibran_64kb.mp3",
-      "durationMs": 301000
+      "durationMs": 301000,
+      "whisperAligned": true
     },
     {
       "index": 13,
@@ -136,7 +148,8 @@
       "syncFile": "13_On_Laws.sync.json",
       "sentenceCount": 25,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_13_gibran_64kb.mp3",
-      "durationMs": 157000
+      "durationMs": 157000,
+      "whisperAligned": true
     },
     {
       "index": 14,
@@ -146,7 +159,8 @@
       "syncFile": "14_On_Freedom.sync.json",
       "sentenceCount": 22,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_14_gibran_64kb.mp3",
-      "durationMs": 183000
+      "durationMs": 183000,
+      "whisperAligned": true
     },
     {
       "index": 15,
@@ -156,7 +170,8 @@
       "syncFile": "15_On_Reason_and_Passion.sync.json",
       "sentenceCount": 16,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_15_gibran_64kb.mp3",
-      "durationMs": 150000
+      "durationMs": 150000,
+      "whisperAligned": true
     },
     {
       "index": 16,
@@ -166,7 +181,8 @@
       "syncFile": "16_On_Pain.sync.json",
       "sentenceCount": 11,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_16_gibran_64kb.mp3",
-      "durationMs": 89000
+      "durationMs": 89000,
+      "whisperAligned": true
     },
     {
       "index": 17,
@@ -176,7 +192,8 @@
       "syncFile": "17_On_Self_Knowledge.sync.json",
       "sentenceCount": 19,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_17_gibran_64kb.mp3",
-      "durationMs": 99000
+      "durationMs": 99000,
+      "whisperAligned": true
     },
     {
       "index": 18,
@@ -186,7 +203,8 @@
       "syncFile": "18_On_Teaching.sync.json",
       "sentenceCount": 11,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_18_gibran_64kb.mp3",
-      "durationMs": 93000
+      "durationMs": 93000,
+      "whisperAligned": true
     },
     {
       "index": 19,
@@ -196,7 +214,8 @@
       "syncFile": "19_On_Friendship.sync.json",
       "sentenceCount": 21,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_19_gibran_64kb.mp3",
-      "durationMs": 125000
+      "durationMs": 125000,
+      "whisperAligned": true
     },
     {
       "index": 20,
@@ -206,7 +225,8 @@
       "syncFile": "20_On_Talking.sync.json",
       "sentenceCount": 16,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_20_gibran_64kb.mp3",
-      "durationMs": 100000
+      "durationMs": 100000,
+      "whisperAligned": true
     },
     {
       "index": 21,
@@ -216,7 +236,8 @@
       "syncFile": "21_On_Time.sync.json",
       "sentenceCount": 14,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_21_gibran_64kb.mp3",
-      "durationMs": 104000
+      "durationMs": 104000,
+      "whisperAligned": true
     },
     {
       "index": 22,
@@ -226,7 +247,8 @@
       "syncFile": "22_On_Good_and_Evil.sync.json",
       "sentenceCount": 30,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_22_gibran_64kb.mp3",
-      "durationMs": 179000
+      "durationMs": 179000,
+      "whisperAligned": true
     },
     {
       "index": 23,
@@ -236,7 +258,8 @@
       "syncFile": "23_On_Prayer.sync.json",
       "sentenceCount": 23,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_23_gibran_64kb.mp3",
-      "durationMs": 153000
+      "durationMs": 153000,
+      "whisperAligned": true
     },
     {
       "index": 24,
@@ -246,7 +269,8 @@
       "syncFile": "24_On_Pleasure.sync.json",
       "sentenceCount": 43,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_24_gibran_64kb.mp3",
-      "durationMs": 220000
+      "durationMs": 220000,
+      "whisperAligned": true
     },
     {
       "index": 25,
@@ -256,7 +280,8 @@
       "syncFile": "25_On_Beauty.sync.json",
       "sentenceCount": 31,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_25_gibran_64kb.mp3",
-      "durationMs": 180000
+      "durationMs": 180000,
+      "whisperAligned": true
     },
     {
       "index": 26,
@@ -266,7 +291,8 @@
       "syncFile": "26_On_Religion.sync.json",
       "sentenceCount": 25,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_26_gibran_64kb.mp3",
-      "durationMs": 152000
+      "durationMs": 152000,
+      "whisperAligned": true
     },
     {
       "index": 27,
@@ -276,7 +302,8 @@
       "syncFile": "27_On_Death.sync.json",
       "sentenceCount": 19,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_27_gibran_64kb.mp3",
-      "durationMs": 137000
+      "durationMs": 137000,
+      "whisperAligned": true
     },
     {
       "index": 28,
@@ -286,7 +313,8 @@
       "syncFile": "28_The_Farewell.sync.json",
       "sentenceCount": 162,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_28_gibran_64kb.mp3",
-      "durationMs": 826000
+      "durationMs": 826000,
+      "whisperAligned": true
     }
   ],
   "librivoxId": 17033,

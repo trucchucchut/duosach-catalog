@@ -16,7 +16,8 @@
       "syncFile": "01_Foreword.sync.json",
       "sentenceCount": 10,
       "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_0_allen_64kb.mp3",
-      "durationMs": 68000
+      "durationMs": 68000,
+      "whisperAligned": true
     },
     {
       "index": 2,
@@ -26,7 +27,8 @@
       "syncFile": "02_Thought_and_Character.sync.json",
       "sentenceCount": 22,
       "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_1_allen_64kb.mp3",
-      "durationMs": 311000
+      "durationMs": 311000,
+      "whisperAligned": true
     },
     {
       "index": 3,
@@ -36,7 +38,8 @@
       "syncFile": "03_Effect_of_Thought_on_Circumstances.sync.json",
       "sentenceCount": 91,
       "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_2_allen_64kb.mp3",
-      "durationMs": 1153000
+      "durationMs": 1153000,
+      "whisperAligned": true
     },
     {
       "index": 4,
@@ -46,7 +49,8 @@
       "syncFile": "04_Effect_of_Thought_on_Health_and_the_Body.sync.json",
       "sentenceCount": 37,
       "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_3_allen_64kb.mp3",
-      "durationMs": 270000
+      "durationMs": 270000,
+      "whisperAligned": true
     },
     {
       "index": 5,
@@ -56,7 +60,8 @@
       "syncFile": "05_Thought_and_Purpose.sync.json",
       "sentenceCount": 27,
       "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_4_allen_64kb.mp3",
-      "durationMs": 303000
+      "durationMs": 303000,
+      "whisperAligned": true
     },
     {
       "index": 6,
@@ -66,7 +71,8 @@
       "syncFile": "06_The_Thought_Factor_in_Achievement.sync.json",
       "sentenceCount": 38,
       "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_5_allen_64kb.mp3",
-      "durationMs": 407000
+      "durationMs": 407000,
+      "whisperAligned": true
     },
     {
       "index": 7,
@@ -76,7 +82,8 @@
       "syncFile": "07_Visions_and_Ideals.sync.json",
       "sentenceCount": 47,
       "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_6_allen_64kb.mp3",
-      "durationMs": 495000
+      "durationMs": 495000,
+      "whisperAligned": true
     },
     {
       "index": 8,
@@ -86,7 +93,8 @@
       "syncFile": "08_Serenity.sync.json",
       "sentenceCount": 24,
       "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_7_allen_64kb.mp3",
-      "durationMs": 240000
+      "durationMs": 240000,
+      "whisperAligned": true
     }
   ],
   "librivoxId": 1968,
