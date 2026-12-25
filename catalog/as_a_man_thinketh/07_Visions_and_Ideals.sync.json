@@ -4,328 +4,422 @@
     "end": 23.58,
     "text": "Visions and Ideals",
     "translation": "Tầm Nhìn Và Lý Tưởng",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.1
   },
   {
     "start": 24.67,
     "end": 27.14,
     "text": "THE dreamers are the saviours of the world.",
     "translation": "Những kẻ mộng mơ chính là những vị cứu tinh của thế giới.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.34,
+    "viEnd": 3.62
   },
   {
     "start": 27.68,
     "end": 39.42,
     "text": "As the visible world is sustained by the invisible, so men, through all their trials and sins and sordid vocations, are nourished by the beautiful visions of their solitary dreamers.",
     "translation": "Cũng như thế giới hữu hình được nâng đỡ bởi thế giới vô hình, con người — xuyên qua bao thử thách, lỗi lầm và những công việc trần tục tầm thường — vẫn luôn được nuôi dưỡng bởi những tầm nhìn tuyệt đẹp của những kẻ mộng mơ cô độc.",
-    "para": 1
+    "para": 1,
+    "viStart": 3.86,
+    "viEnd": 12.64
   },
   {
     "start": 40.3,
     "end": 52.68,
     "text": "Humanity cannot forget its dreamers; it cannot let their ideals fade and die; it lives in them; it knows them as the realities which it shall one day see and know.",
     "translation": "Nhân loại không thể quên những kẻ mộng mơ của mình; nhân loại không thể để lý tưởng của họ phai tàn và lụi tắt; nhân loại sống trong những lý tưởng ấy và nhận biết chúng như những thực tại mà một ngày kia mình sẽ tận mắt chứng kiến và thấu tỏ.",
-    "para": 1
+    "para": 1,
+    "viStart": 12.88,
+    "viEnd": 22.67
   },
   {
     "start": 54.08,
     "end": 62.68,
     "text": "Composer, sculptor, painter, poet, prophet, sage, these are the makers of the after-world, the architects of heaven.",
     "translation": "Nhà soạn nhạc, nhà điêu khắc, họa sĩ, thi sĩ, nhà tiên tri, bậc hiền triết — họ chính là những người kiến tạo thế giới mai sau, là những kiến trúc sư của thiên đường.",
-    "para": 2
+    "para": 2,
+    "viStart": 22.91,
+    "viEnd": 30.0
   },
   {
     "start": 63.6,
     "end": 69.86,
     "text": "The world is beautiful because they have lived; without them, labouring humanity would perish.",
     "translation": "Thế giới này tươi đẹp bởi họ đã từng sống; không có họ, nhân loại nhọc nhằn ắt sẽ lụi tàn.",
-    "para": 2
+    "para": 2,
+    "viStart": 30.24,
+    "viEnd": 34.26
   },
   {
     "start": 71.36,
     "end": 78.04,
     "text": "He who cherishes a beautiful vision, a lofty ideal in his heart, will one day realize it.",
     "translation": "Người nào ấp ủ một tầm nhìn tươi đẹp, một lý tưởng cao cả trong trái tim, một ngày nào đó sẽ biến nó thành hiện thực.",
-    "para": 3
+    "para": 3,
+    "viStart": 34.5,
+    "viEnd": 39.35
   },
   {
     "start": 78.58,
     "end": 98.4,
     "text": "Columbus cherished a vision of another world, and he discovered it; Copernicus fostered the vision of a multiplicity of worlds and a wider universe, and he revealed it; Buddha beheld the vision of a spiritual world of stainless beauty and perfect peace, and he entered into it.",
     "translation": "Columbus ấp ủ tầm nhìn về một thế giới khác, và ông đã khám phá ra nó; Copernicus nuôi dưỡng tầm nhìn về vô số thế giới và một vũ trụ rộng lớn hơn, và ông đã hé lộ nó; Đức Phật chiêm nghiệm tầm nhìn về một thế giới tâm linh mang vẻ đẹp không tì vết và sự an lạc viên mãn, và Ngài đã bước vào cõi ấy.",
-    "para": 3
+    "para": 3,
+    "viStart": 39.59,
+    "viEnd": 52.99
   },
   {
     "start": 98.78,
     "end": 122.16,
     "text": "Cherish your visions; cherish your ideals; cherish the music that stirs in your heart, the beauty that forms in your mind, the loveliness that drapes your purest thoughts, for out of them will grow all delightful conditions, all, heavenly environment; of these, if you but remain true to them, your world will at last be built.",
     "translation": "Hãy trân quý những tầm nhìn của bạn; hãy trân quý những lý tưởng của bạn; hãy trân quý giai điệu đang ngân rung trong trái tim, vẻ đẹp đang hình thành trong tâm trí, và nét diễm lệ bao phủ lấy những tư tưởng thuần khiết nhất của bạn, bởi từ đó sẽ nảy nở mọi điều kiện tốt đẹp, mọi hoàn cảnh tựa thiên đường; chính từ những điều ấy, nếu bạn luôn giữ vững lòng trung thành với chúng, thế giới của bạn rốt cuộc sẽ được dựng xây nên.",
-    "para": 3
+    "para": 3,
+    "viStart": 53.23,
+    "viEnd": 70.58
   },
   {
     "start": 124.94,
     "end": 128.94,
     "text": "To desire is to obtain; to aspire is to, achieve.",
     "translation": "Khao khát là sẽ đạt được; ấp ủ hoài bão là sẽ thành công.",
-    "para": 4
+    "para": 4,
+    "viStart": 70.82,
+    "viEnd": 73.61
   },
   {
     "start": 130.66,
     "end": 138.66,
     "text": "Shall man's basest desires receive the fullest measure of gratification, and his purest aspirations starve for lack of sustenance?",
     "translation": "Lẽ nào những dục vọng thấp hèn nhất của con người lại được thỏa mãn trọn vẹn, trong khi những khát vọng thuần khiết nhất của họ lại phải khô héo vì thiếu nguồn nuôi dưỡng hay sao?",
-    "para": 5
+    "para": 5,
+    "viStart": 73.85,
+    "viEnd": 80.98
   },
   {
     "start": 140.02,
     "end": 146.0,
     "text": "Such is not the Law: such a condition of things can never obtain: \"ask and receive.\"",
     "translation": "Quy luật không phải như vậy: một nghịch lý như thế không bao giờ có thể tồn tại: \"hãy xin thì sẽ được\".",
-    "para": 6
+    "para": 6,
+    "viStart": 81.22,
+    "viEnd": 85.52
   },
   {
     "start": 147.22,
     "end": 150.94,
     "text": "Dream lofty dreams, and as you dream, so shall you become.",
     "translation": "Hãy mơ những giấc mơ cao đẹp, và bạn mơ thế nào, bạn sẽ trở thành người như thế ấy.",
-    "para": 7
+    "para": 7,
+    "viStart": 85.76,
+    "viEnd": 89.46
   },
   {
     "start": 151.74,
     "end": 157.6,
     "text": "Your Vision is the promise of what you shall one day be; your Ideal is the prophecy of what you shall at last unveil.",
     "translation": "Tầm nhìn của bạn là lời hứa hẹn về con người mà một ngày nào đó bạn sẽ trở thành; Lý tưởng của bạn là lời tiên tri về điều mà cuối cùng bạn sẽ hiển lộ.",
-    "para": 7
+    "para": 7,
+    "viStart": 89.7,
+    "viEnd": 96.38
   },
   {
     "start": 159.36,
     "end": 163.0,
     "text": "The greatest achievement was at first and for a time a dream.",
     "translation": "Thành tựu vĩ đại nhất thoạt đầu và trong một thời gian dài cũng chỉ là một giấc mơ.",
-    "para": 8
+    "para": 8,
+    "viStart": 96.62,
+    "viEnd": 100.05
   },
   {
     "start": 163.68,
     "end": 171.6,
     "text": "The oak sleeps in the acorn; the bird waits in the egg; and in the highest vision of the soul a waking angel stirs.",
     "translation": "Cây sồi say ngủ trong hạt sồi; cánh chim chờ đợi trong vỏ trứng; và trong tầm nhìn cao đẹp nhất của tâm hồn, một thiên thần đang cựa mình thức giấc.",
-    "para": 8
+    "para": 8,
+    "viStart": 100.29,
+    "viEnd": 106.46
   },
   {
     "start": 172.86,
     "end": 174.94,
     "text": "Dreams are the seedlings of realities.",
     "translation": "Những giấc mơ chính là hạt giống của thực tại.",
-    "para": 9
+    "para": 9,
+    "viStart": 106.7,
+    "viEnd": 108.57
   },
   {
     "start": 176.46,
     "end": 184.26,
     "text": "Your circumstances may be uncongenial, but they shall not long remain so if you but perceive an Ideal and strive to reach it.",
     "translation": "Hoàn cảnh của bạn có thể chưa thuận lợi, nhưng nó sẽ chẳng duy trì mãi như vậy nếu bạn nhận ra một Lý tưởng và không ngừng nỗ lực vươn tới nó.",
-    "para": 10
+    "para": 10,
+    "viStart": 108.81,
+    "viEnd": 114.48
   },
   {
     "start": 185.44,
     "end": 188.96,
     "text": "You cannot travel within and stand still without.",
     "translation": "Bạn không thể tiến bước ở bên trong mà lại đứng yên ở bên ngoài.",
-    "para": 11
+    "para": 11,
+    "viStart": 114.72,
+    "viEnd": 117.37
   },
   {
     "start": 189.94,
     "end": 200.16,
     "text": "Here is a youth hard pressed by poverty and labour; confined long hours in an unhealthy workshop; unschooled, and lacking all the arts of refinement.",
     "translation": "Kia là một chàng thanh niên bị bủa vây bởi nghèo đói và lao động cực nhọc; bị giam hãm nhiều giờ liền trong một công xưởng tù túng, độc hại; không được học hành, và thiếu thốn mọi nét tinh tế của văn hóa.",
-    "para": 11
+    "para": 11,
+    "viStart": 117.61,
+    "viEnd": 126.07
   },
   {
     "start": 201.28,
     "end": 207.9,
     "text": "But he dreams of better things; he thinks of intelligence, of refinement, of grace and beauty.",
     "translation": "Nhưng anh mơ về những điều tốt đẹp hơn; anh suy nghĩ về trí tuệ, về sự tao nhã, về nét thanh lịch và cái đẹp.",
-    "para": 11
+    "para": 11,
+    "viStart": 126.31,
+    "viEnd": 130.88
   },
   {
     "start": 209.3,
     "end": 231.72,
     "text": "He conceives of, mentally builds up, an ideal condition of life; the vision of a wider liberty and a larger scope takes possession of him; unrest urges him to action, and he utilizes all his spare time and means, small though they are, to the development of his latent powers and resources.",
     "translation": "Anh hình dung và âm thầm dựng xây trong tâm trí một cuộc sống lý tưởng; tầm nhìn về sự tự do rộng mở hơn và một chân trời lớn lao hơn chiếm trọn lòng anh; nỗi khắc khoải thôi thúc anh hành động, và anh tận dụng từng chút thời gian rảnh rỗi cùng mọi phương tiện ít ỏi mình có để phát triển những năng lực và nguồn lực tiềm ẩn bên trong.",
-    "para": 12
+    "para": 12,
+    "viStart": 131.12,
+    "viEnd": 144.8
   },
   {
     "start": 232.94,
     "end": 237.74,
     "text": "Very soon so altered has his mind become that the workshop can no longer hold him.",
     "translation": "Chẳng bao lâu sau, tâm trí anh đã biến đổi sâu sắc đến mức công xưởng ấy không còn có thể giam chân anh được nữa.",
-    "para": 13
+    "para": 13,
+    "viStart": 145.04,
+    "viEnd": 149.98
   },
   {
     "start": 238.06,
     "end": 252.38,
     "text": "It has become so out of harmony with his mentality that it falls out of his life as a garment is cast aside, and, with the growth of opportunities, which fit the scope of his expanding powers, he passes out of it forever.",
     "translation": "Nó trở nên lạc lõng với tầm vóc tinh thần của anh đến nỗi tự rơi rụng khỏi cuộc đời anh như một tấm áo cũ bị cởi bỏ, và cùng với sự xuất hiện của những cơ hội tương xứng với năng lực ngày càng mở rộng, anh bước ra khỏi nơi ấy mãi mãi.",
-    "para": 13
+    "para": 13,
+    "viStart": 150.22,
+    "viEnd": 160.38
   },
   {
     "start": 253.4,
     "end": 257.1,
     "text": "Years later we see this youth as a full-grown man.",
     "translation": "Nhiều năm sau, chúng ta gặp lại chàng thanh niên ấy nay đã trở thành một người đàn ông trưởng thành.",
-    "para": 13
+    "para": 13,
+    "viStart": 160.62,
+    "viEnd": 164.32
   },
   {
     "start": 257.72,
     "end": 264.38,
     "text": "We find him a master of certain forces of the mind, which he wields with worldwide influence and almost unequalled power.",
     "translation": "Ta thấy anh đã trở thành bậc thầy làm chủ những nguồn lực nhất định của tâm trí, vận dụng chúng với tầm ảnh hưởng khắp thế giới và một sức mạnh gần như vô song.",
-    "para": 13
+    "para": 13,
+    "viStart": 164.56,
+    "viEnd": 170.96
   },
   {
     "start": 265.4,
     "end": 283.62,
     "text": "In his hands he holds the cords of gigantic responsibilities; he speaks, and lo, lives are changed; men and women hang upon his words and remould their characters, and, sunlike, he becomes the fixed and luminous centre round which innumerable destinies revolve.",
     "translation": "Trong tay anh nắm giữ những trọng trách lớn lao; anh cất lời, và kìa, bao cuộc đời được đổi thay; đàn ông và phụ nữ say sưa lắng nghe từng lời nói của anh để uốn nắn lại nhân cách của chính mình, và tựa như mặt trời, anh trở thành trung tâm vững chãi, rực sáng mà vô số số phận xoay quanh.",
-    "para": 14
+    "para": 14,
+    "viStart": 171.2,
+    "viEnd": 184.24
   },
   {
     "start": 284.78,
     "end": 286.78,
     "text": "He has realized the Vision of his youth.",
     "translation": "Anh đã biến Tầm nhìn của tuổi trẻ thành hiện thực.",
-    "para": 15
+    "para": 15,
+    "viStart": 184.48,
+    "viEnd": 186.49
   },
   {
     "start": 287.32,
     "end": 289.28,
     "text": "He has become one with his Ideal.",
     "translation": "Anh đã hòa làm một với Lý tưởng của mình.",
-    "para": 15
+    "para": 15,
+    "viStart": 186.73,
+    "viEnd": 188.29
   },
   {
     "start": 290.5,
     "end": 304.52,
     "text": "And you, too, youthful reader, will realize the Vision (not the idle wish) of your heart, be it base or beautiful, or a mixture of both, for you will always gravitate toward that which you, secretly, most love.",
     "translation": "Và bạn cũng vậy, hỡi độc giả trẻ tuổi, bạn sẽ hiện thực hóa Tầm nhìn — chứ không phải những ước muốn viển vông — trong trái tim mình, dù nó tầm thường hay cao đẹp, hay là sự pha trộn của cả hai, bởi bạn sẽ luôn bị hút về phía điều mà trong sâu thẳm bạn yêu thích nhất.",
-    "para": 16
+    "para": 16,
+    "viStart": 188.53,
+    "viEnd": 199.87
   },
   {
     "start": 305.42,
     "end": 312.88,
     "text": "Into your hands will be placed the exact results of your own thoughts; you will receive that which you earn; no more, no less.",
     "translation": "Vào tận tay bạn sẽ được trao lại chính xác kết quả từ những suy nghĩ của riêng bạn; bạn sẽ nhận được đúng những gì mình xứng đáng, không hơn, không kém.",
-    "para": 16
+    "para": 16,
+    "viStart": 200.11,
+    "viEnd": 206.42
   },
   {
     "start": 313.7,
     "end": 321.68,
     "text": "Whatever your present environment may be, you will fall, remain, or rise with your thoughts, your Vision, your Ideal.",
     "translation": "Dù hoàn cảnh hiện tại của bạn ra sao, bạn sẽ sa sút, dậm chân tại chỗ, hay vươn cao cùng với những tư tưởng, Tầm nhìn và Lý tưởng của chính mình.",
-    "para": 16
+    "para": 16,
+    "viStart": 206.66,
+    "viEnd": 212.61
   },
   {
     "start": 322.8,
     "end": 350.2,
     "text": "You will become as small as your controlling desire; as great as your dominant aspiration: in the beautiful words of Stanton Kirkham Davis, \"You may be keeping accounts, and presently you shall walk out of the door that for so long has seemed to you the barrier of your ideals, and shall find yourself before an audience — the pen still behind your ear, the ink stains on your fingers and then and there shall pour out the torrent of your inspiration.",
     "translation": "Bạn sẽ trở nên nhỏ bé đúng bằng ham muốn đang chế ngự bạn, và vĩ đại đúng bằng khát vọng chủ đạo trong lòng bạn; như lời văn tuyệt đẹp của Stanton Kirkham Davis: \"Bạn có thể đang làm công việc ghi chép sổ sách, và rồi chẳng mấy chốc bạn sẽ bước qua cánh cửa vốn bấy lâu nay tưởng như là rào cản ngăn cách lý tưởng của mình, để thấy bản thân đang đứng trước hàng ngàn thính giả — cây bút vẫn còn gài sau tai, vết mực vẫn còn vương trên ngón tay — và ngay tại nơi ấy, dòng thác cảm hứng trong bạn sẽ tuôn trào.",
-    "para": 16
+    "para": 16,
+    "viStart": 212.85,
+    "viEnd": 233.58
   },
   {
     "start": 351.08,
     "end": 367.56,
     "text": "You may be driving sheep, and you shall wander to the city-bucolic and open-mouthed; shall wander under the intrepid guidance of the spirit into the studio of the master, and after a time he shall say, 'I have nothing more to teach you.'",
     "translation": "Bạn có thể đang lùa đàn cừu, rồi một ngày sẽ lạc bước lên thành phố với vẻ chất phác ngơ ngác; sẽ bước đi dưới sự dẫn dắt quả cảm của tâm hồn vào tận xưởng vẽ của bậc đại sư, để rồi sau một thời gian, người thầy ấy sẽ nói với bạn: 'Ta không còn gì để dạy con nữa.'",
-    "para": 17
+    "para": 17,
+    "viStart": 233.82,
+    "viEnd": 245.35
   },
   {
     "start": 367.7,
     "end": 373.36,
     "text": "And now you have become the master, who did so recently dream of great things while driving sheep.",
     "translation": "Và giờ đây, bạn đã trở thành bậc đại sư — chính con người mới ngày nào còn mơ về những điều vĩ đại khi đang lùa đàn cừu.",
-    "para": 17
+    "para": 17,
+    "viStart": 245.59,
+    "viEnd": 250.85
   },
   {
     "start": 374.54,
     "end": 379.88,
     "text": "You shall lay down the saw and the plane to take upon yourself the regeneration of the world.\"",
     "translation": "Bạn sẽ đặt chiếc cưa và cái bào xuống để gánh vác sứ mệnh tái sinh thế giới.\"",
-    "para": 18
+    "para": 18,
+    "viStart": 251.09,
+    "viEnd": 254.56
   },
   {
     "start": 380.92,
     "end": 390.7,
     "text": "The thoughtless, the ignorant, and the indolent, seeing only the apparent effects of things and not the things themselves, talk of luck, of fortune, and chance.",
     "translation": "Những kẻ nông cạn, vô minh và lười biếng, vì chỉ nhìn thấy bề nổi kết quả của sự việc chứ không thấy bản chất của chúng, nên thường nói về vận may, số đỏ và sự tình cờ.",
-    "para": 18
+    "para": 18,
+    "viStart": 254.8,
+    "viEnd": 262.11
   },
   {
     "start": 391.68,
     "end": 395.26,
     "text": "Seeing a man grow rich, they say, \"How lucky he is!\"",
     "translation": "Thấy một người trở nên giàu có, họ liền bảo: \"Anh ta thật may mắn làm sao!\"",
-    "para": 18
+    "para": 18,
+    "viStart": 262.35,
+    "viEnd": 265.6
   },
   {
     "start": 396.04,
     "end": 401.24,
     "text": "Observing another become intellectual, they exclaim, \"How highly favoured he is!\"",
     "translation": "Quan sát một người khác trở nên uyên bác, họ lại thốt lên: \"Người ấy thật được trời ưu ái quá!\"",
-    "para": 18
+    "para": 18,
+    "viStart": 265.84,
+    "viEnd": 269.82
   },
   {
     "start": 401.82,
     "end": 409.16,
     "text": "And noting the saintly character and wide influence of another, they remark, \"How chance aids him at every turn!\"",
     "translation": "Và khi nhận thấy nhân cách thánh thiện cùng sức ảnh hưởng rộng lớn của một người khác nữa, họ nhận xét: \"Sự tình cờ mới khéo nâng đỡ ông ta ở mọi ngã rẽ làm sao!\"",
-    "para": 18
+    "para": 18,
+    "viStart": 270.06,
+    "viEnd": 277.1
   },
   {
     "start": 410.16,
     "end": 432.26,
     "text": "They do not see the trials and failures and struggles which these men have voluntarily encountered in order to gain their experience; have no knowledge of the sacrifices they have made, of the undaunted efforts they have put forth, of the faith they have exercised, that they might overcome the apparently insurmountable, and realize the Vision of their heart.",
     "translation": "Họ không hề thấy những thử thách, thất bại và cuộc đấu tranh gian khổ mà những con người ấy đã tự nguyện dấn thân để tích lũy kinh nghiệm; họ chẳng hay biết gì về những hy sinh mà họ đã chấp nhận, những nỗ lực không chùn bước mà họ đã dốc ra, hay niềm tin vững chắc mà họ đã nuôi dưỡng để vượt qua những trở ngại tưởng chừng không thể vượt qua và hiện thực hóa Tầm nhìn trong trái tim mình.",
-    "para": 19
+    "para": 19,
+    "viStart": 277.34,
+    "viEnd": 293.53
   },
   {
     "start": 433.02,
     "end": 438.66,
     "text": "They do not know the darkness and the heartaches; they only see the light and joy, and call it \"luck\".",
     "translation": "Họ không biết đến những đêm đen và nỗi đau thắt lòng; họ chỉ thấy ánh sáng và niềm vui, rồi gọi đó là \"vận may\".",
-    "para": 19
+    "para": 19,
+    "viStart": 293.77,
+    "viEnd": 298.43
   },
   {
     "start": 439.48,
     "end": 450.88,
     "text": "They do not see the long and arduous journey, but only behold the pleasant goal, and call it \"good fortune,\" do not understand the process, but only perceive the result, and call it chance.",
     "translation": "Họ không thấy chặng đường dài đầy chông gai, mà chỉ chiêm ngưỡng đích đến ngọt ngào rồi gọi đó là \"phúc phần\"; họ không hiểu quá trình, mà chỉ nhìn vào kết quả rồi gọi đó là sự tình cờ.",
-    "para": 19
+    "para": 19,
+    "viStart": 298.67,
+    "viEnd": 306.31
   },
   {
     "start": 452.2,
     "end": 460.66,
     "text": "In all human affairs there are efforts, and there are results, and the strength of the effort is the measure of the result.",
     "translation": "Trong mọi công việc của con người đều có nỗ lực và có kết quả, và sức mạnh của nỗ lực chính là thước đo của kết quả.",
-    "para": 20
+    "para": 20,
+    "viStart": 306.55,
+    "viEnd": 311.44
   },
   {
     "start": 461.36,
     "end": 462.88,
     "text": "Chance is not.",
     "translation": "Sự tình cờ không hề tồn tại.",
-    "para": 20
+    "para": 20,
+    "viStart": 311.68,
+    "viEnd": 312.96
   },
   {
     "start": 463.08,
     "end": 475.06,
     "text": "Gifts, powers, material, intellectual, and spiritual possessions are the fruits of effort; they are thoughts completed, objects accomplished, visions realized.",
     "translation": "Tài năng, sức mạnh, cùng những tài sản vật chất, trí tuệ và tinh thần đều là hoa trái của nỗ lực; chúng là những tư tưởng đã viên thành, những mục tiêu đã hoàn tất, những tầm nhìn đã trở thành hiện thực.",
-    "para": 20
+    "para": 20,
+    "viStart": 313.2,
+    "viEnd": 321.47
   },
   {
     "start": 476.5,
     "end": 485.66,
     "text": "The Vision that you glorify in your mind, the Ideal that you enthrone in your heart — this you will build your life by, this you will become.",
     "translation": "Tầm nhìn mà bạn tôn vinh trong tâm trí, Lý tưởng mà bạn đặt lên ngôi cao trong trái tim — bạn sẽ dùng chính chúng để dựng xây cuộc đời mình, và bạn sẽ trở thành chính chúng.",
-    "para": 21
+    "para": 21,
+    "viStart": 321.71,
+    "viEnd": 328.85
   }
 ]
