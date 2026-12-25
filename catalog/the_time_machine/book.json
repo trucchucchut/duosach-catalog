@@ -108,7 +108,9 @@
       "sentenceCount": 221,
       "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_08_wells_64kb.mp3",
       "durationMs": 1566975,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_time_machine/08_Explanation.vi.mp3",
+      "durationMsVi": 1008864
     },
     {
       "index": 9,
