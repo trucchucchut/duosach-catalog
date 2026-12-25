@@ -19,7 +19,7 @@
       "durationMs": 68000,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/as_a_man_thinketh/01_Foreword.vi.mp3",
-      "durationMsVi": 33936
+      "durationMsVi": 25104
     },
     {
       "index": 2,
@@ -32,7 +32,7 @@
       "durationMs": 311000,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/as_a_man_thinketh/02_Thought_and_Character.vi.mp3",
-      "durationMsVi": 197352
+      "durationMsVi": 141696
     },
     {
       "index": 3,
@@ -45,7 +45,7 @@
       "durationMs": 1153000,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/as_a_man_thinketh/03_Effect_of_Thought_on_Circumstances.vi.mp3",
-      "durationMsVi": 801840
+      "durationMsVi": 570864
     },
     {
       "index": 4,
@@ -58,7 +58,7 @@
       "durationMs": 270000,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/as_a_man_thinketh/04_Effect_of_Thought_on_Health_and_the_Body.vi.mp3",
-      "durationMsVi": 191184
+      "durationMsVi": 138672
     },
     {
       "index": 5,
@@ -71,7 +71,7 @@
       "durationMs": 303000,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/as_a_man_thinketh/05_Thought_and_Purpose.vi.mp3",
-      "durationMsVi": 193032
+      "durationMsVi": 137040
     },
     {
       "index": 6,
@@ -84,7 +84,7 @@
       "durationMs": 407000,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/as_a_man_thinketh/06_The_Thought_Factor_in_Achievement.vi.mp3",
-      "durationMsVi": 258528
+      "durationMsVi": 185136
     },
     {
       "index": 7,
@@ -97,7 +97,7 @@
       "durationMs": 495000,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/as_a_man_thinketh/07_Visions_and_Ideals.vi.mp3",
-      "durationMsVi": 329112
+      "durationMsVi": 235440
     },
     {
       "index": 8,
@@ -110,11 +110,12 @@
       "durationMs": 240000,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/as_a_man_thinketh/08_Serenity.vi.mp3",
-      "durationMsVi": 152736
+      "durationMsVi": 107784
     }
   ],
   "librivoxId": 1968,
   "totalTime": "0:54:07",
   "whisperAligned": true,
-  "coverFile": "cover.jpg"
+  "coverFile": "cover.jpg",
+  "narratorVi": "Adam (VieNeu-TTS v3 Turbo · 1.75x)"
 }
