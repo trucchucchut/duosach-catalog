@@ -3,150 +3,175 @@
     "start": 10.12,
     "end": 10.96,
     "text": "On Religion",
-    "translation": "Bàn về Tôn giáo"
+    "translation": "Bàn về Tôn giáo",
+    "para": 0
   },
   {
     "start": 12.7,
     "end": 16.36,
     "text": "And an old priest said, Speak to us of Religion.",
-    "translation": "Và một vị tư tế già lên tiếng: Xin hãy nói với chúng tôi về Tôn giáo."
+    "translation": "Và một vị tư tế già lên tiếng: Xin hãy nói với chúng tôi về Tôn giáo.",
+    "para": 1
   },
   {
     "start": 17.54,
     "end": 18.54,
     "text": "And he said:",
-    "translation": "Và người nói:"
+    "translation": "Và người nói:",
+    "para": 2
   },
   {
     "start": 19.82,
     "end": 22.12,
     "text": "Have I spoken this day of aught else?",
-    "translation": "Hôm nay ta đã từng nói về điều gì khác ngoài tôn giáo sao?"
+    "translation": "Hôm nay ta đã từng nói về điều gì khác ngoài tôn giáo sao?",
+    "para": 3
   },
   {
     "start": 22.92,
     "end": 26.38,
     "text": "Is not religion all deeds and all reflection,",
-    "translation": "Chẳng phải tôn giáo là mọi hành động và mọi chiêm nghiệm,"
+    "translation": "Chẳng phải tôn giáo là mọi hành động và mọi chiêm nghiệm,",
+    "para": 3
   },
   {
     "start": 26.68,
     "end": 36.56,
     "text": "And that which is neither deed nor reflection, but a wonder and a surprise ever springing in the soul, even while the hands hew the stone or tend the loom?",
-    "translation": "Và là điều chẳng phải hành động cũng chẳng phải chiêm nghiệm, mà là niềm kinh ngạc và sự diệu kỳ luôn tuôn trào trong tâm hồn, ngay cả khi đôi tay đang đẽo đá hay dệt vải đó sao?"
+    "translation": "Và là điều chẳng phải hành động cũng chẳng phải chiêm nghiệm, mà là niềm kinh ngạc và sự diệu kỳ luôn tuôn trào trong tâm hồn, ngay cả khi đôi tay đang đẽo đá hay dệt vải đó sao?",
+    "para": 3
   },
   {
     "start": 37.64,
     "end": 41.6,
     "text": "Who can separate his faith from his actions, or his belief from his occupations?",
-    "translation": "Ai có thể tách rời đức tin khỏi hành động, hay tín ngưỡng khỏi công việc mưu sinh của mình?"
+    "translation": "Ai có thể tách rời đức tin khỏi hành động, hay tín ngưỡng khỏi công việc mưu sinh của mình?",
+    "para": 3
   },
   {
     "start": 42.74,
     "end": 51.24,
     "text": "Who can spread his hours before him, saying, “This for God and this for myself; This for my soul, and this other for my body?”",
-    "translation": "Ai có thể trải những giờ khắc ra trước mặt rồi bảo: “Giờ này dành cho Thượng Đế, giờ này dành cho bản thân ta; giờ này cho linh hồn ta, còn giờ kia cho thân xác ta?”"
+    "translation": "Ai có thể trải những giờ khắc ra trước mặt rồi bảo: “Giờ này dành cho Thượng Đế, giờ này dành cho bản thân ta; giờ này cho linh hồn ta, còn giờ kia cho thân xác ta?”",
+    "para": 4
   },
   {
     "start": 52.34,
     "end": 57.22,
     "text": "All your hours are wings that beat through space from self to self.",
-    "translation": "Mọi giờ khắc của các ngươi đều là những đôi cánh vỗ nhịp xuyên qua không gian, từ bản ngã này sang bản ngã khác."
+    "translation": "Mọi giờ khắc của các ngươi đều là những đôi cánh vỗ nhịp xuyên qua không gian, từ bản ngã này sang bản ngã khác.",
+    "para": 4
   },
   {
     "start": 57.98,
     "end": 61.42,
     "text": "He who wears his morality but as his best garment were better naked.",
-    "translation": "Kẻ nào chỉ khoác đạo đức lên người như bộ y phục đẹp nhất thì thà trần truồng còn hơn."
+    "translation": "Kẻ nào chỉ khoác đạo đức lên người như bộ y phục đẹp nhất thì thà trần truồng còn hơn.",
+    "para": 4
   },
   {
     "start": 62.18,
     "end": 65.8,
     "text": "The wind and the sun will tear no holes in his skin.",
-    "translation": "Gió và nắng sẽ chẳng thể nào xé rách làn da của y."
+    "translation": "Gió và nắng sẽ chẳng thể nào xé rách làn da của y.",
+    "para": 4
   },
   {
     "start": 66.64,
     "end": 71.54,
     "text": "And he who defines his conduct by ethics imprisons his song-bird in a cage.",
-    "translation": "Và kẻ nào đóng khung hành vi của mình trong những quy tắc luân lý thì đang giam cầm con chim sơn ca của mình trong lồng."
+    "translation": "Và kẻ nào đóng khung hành vi của mình trong những quy tắc luân lý thì đang giam cầm con chim sơn ca của mình trong lồng.",
+    "para": 5
   },
   {
     "start": 72.3,
     "end": 75.6,
     "text": "The freest song comes not through bars and wires.",
-    "translation": "Khúc hát tự do nhất không bao giờ vang lên từ sau chấn song và dây sắt."
+    "translation": "Khúc hát tự do nhất không bao giờ vang lên từ sau chấn song và dây sắt.",
+    "para": 5
   },
   {
     "start": 76.64,
     "end": 87.22,
     "text": "And he to whom worshipping is a window, to open but also to shut, has not yet visited the house of his soul whose windows are from dawn to dawn.",
-    "translation": "Và kẻ nào coi sự thờ phụng như một khung cửa sổ, lúc mở ra lúc đóng lại, thì vẫn chưa từng bước vào ngôi nhà của tâm hồn mình, nơi những khung cửa mở rộng từ bình minh này sang bình minh khác."
+    "translation": "Và kẻ nào coi sự thờ phụng như một khung cửa sổ, lúc mở ra lúc đóng lại, thì vẫn chưa từng bước vào ngôi nhà của tâm hồn mình, nơi những khung cửa mở rộng từ bình minh này sang bình minh khác.",
+    "para": 5
   },
   {
     "start": 88.84,
     "end": 91.3,
     "text": "Your daily life is your temple and your religion.",
-    "translation": "Cuộc sống thường nhật chính là ngôi đền và là tôn giáo của các ngươi."
+    "translation": "Cuộc sống thường nhật chính là ngôi đền và là tôn giáo của các ngươi.",
+    "para": 6
   },
   {
     "start": 92.12,
     "end": 95.16,
     "text": "Whenever you enter into it take with you your all.",
-    "translation": "Mỗi khi bước vào đó, hãy mang theo tất cả con người mình."
+    "translation": "Mỗi khi bước vào đó, hãy mang theo tất cả con người mình.",
+    "para": 6
   },
   {
     "start": 95.8,
     "end": 98.32,
     "text": "Take the plough and the forge and the mallet and the lute,",
-    "translation": "Hãy mang theo chiếc cày, lò rèn, chiếc vồ và cây đàn luýt,"
+    "translation": "Hãy mang theo chiếc cày, lò rèn, chiếc vồ và cây đàn luýt,",
+    "para": 6
   },
   {
     "start": 99.06,
     "end": 102.08,
     "text": "The things you have fashioned in necessity or for delight.",
-    "translation": "Những vật dụng các ngươi đã tạo ra vì nhu cầu hay vì niềm vui sướng."
+    "translation": "Những vật dụng các ngươi đã tạo ra vì nhu cầu hay vì niềm vui sướng.",
+    "para": 6
   },
   {
     "start": 103.64,
     "end": 108.6,
     "text": "For in revery you cannot rise above your achievements nor fall lower than your failures.",
-    "translation": "Bởi trong mơ tưởng, các ngươi không thể bay cao hơn những thành tựu của mình, cũng không thể rơi thấp hơn những thất bại của mình."
+    "translation": "Bởi trong mơ tưởng, các ngươi không thể bay cao hơn những thành tựu của mình, cũng không thể rơi thấp hơn những thất bại của mình.",
+    "para": 7
   },
   {
     "start": 109.9,
     "end": 112.06,
     "text": "And take with you all men:",
-    "translation": "Và hãy mang theo tất cả nhân loại:"
+    "translation": "Và hãy mang theo tất cả nhân loại:",
+    "para": 8
   },
   {
     "start": 112.52,
     "end": 118.7,
     "text": "For in adoration you cannot fly higher than their hopes nor humble yourself lower than their despair.",
-    "translation": "Bởi trong lòng sùng kính, các ngươi không thể bay cao hơn niềm hy vọng của họ, cũng không thể hạ mình thấp hơn nỗi tuyệt vọng của họ."
+    "translation": "Bởi trong lòng sùng kính, các ngươi không thể bay cao hơn niềm hy vọng của họ, cũng không thể hạ mình thấp hơn nỗi tuyệt vọng của họ.",
+    "para": 8
   },
   {
     "start": 119.8,
     "end": 124.12,
     "text": "And if you would know God be not therefore a solver of riddles.",
-    "translation": "Và nếu các ngươi muốn thấu hiểu Thượng Đế, chớ nên làm kẻ giải đố."
+    "translation": "Và nếu các ngươi muốn thấu hiểu Thượng Đế, chớ nên làm kẻ giải đố.",
+    "para": 8
   },
   {
     "start": 125.02,
     "end": 128.54,
     "text": "Rather look about you and you shall see Him playing with your children.",
-    "translation": "Thay vào đó, hãy nhìn quanh mình, các ngươi sẽ thấy Ngài đang vui đùa cùng con trẻ của các ngươi."
+    "translation": "Thay vào đó, hãy nhìn quanh mình, các ngươi sẽ thấy Ngài đang vui đùa cùng con trẻ của các ngươi.",
+    "para": 8
   },
   {
     "start": 129.18,
     "end": 137.22,
     "text": "And look into space; you shall see Him walking in the cloud, outstretching His arms in the lightning and descending in rain.",
-    "translation": "Và hãy ngước nhìn lên khoảng không; các ngươi sẽ thấy Ngài dạo bước trên mây, dang rộng cánh tay trong tia chớp và giáng xuống trong cơn mưa."
+    "translation": "Và hãy ngước nhìn lên khoảng không; các ngươi sẽ thấy Ngài dạo bước trên mây, dang rộng cánh tay trong tia chớp và giáng xuống trong cơn mưa.",
+    "para": 8
   },
   {
     "start": 138.0,
     "end": 143.4,
     "text": "You shall see Him smiling in flowers, then rising and waving His hands in trees.",
-    "translation": "Các ngươi sẽ thấy Ngài mỉm cười trong những đóa hoa, rồi đứng dậy và vẫy tay trong những tán cây."
+    "translation": "Các ngươi sẽ thấy Ngài mỉm cười trong những đóa hoa, rồi đứng dậy và vẫy tay trong những tán cây.",
+    "para": 9
   }
 ]

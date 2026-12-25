@@ -3,150 +3,175 @@
     "start": 9.82,
     "end": 11.84,
     "text": "On Laws",
-    "translation": "Về Luật Pháp"
+    "translation": "Về Luật Pháp",
+    "para": 0
   },
   {
     "start": 13.76,
     "end": 17.12,
     "text": "Then a lawyer said, But what of our Laws, master?",
-    "translation": "Bấy giờ một luật sư lên tiếng: Thưa bậc thầy, còn luật pháp của chúng tôi thì sao?"
+    "translation": "Bấy giờ một luật sư lên tiếng: Thưa bậc thầy, còn luật pháp của chúng tôi thì sao?",
+    "para": 1
   },
   {
     "start": 18.04,
     "end": 19.7,
     "text": "And he answered:",
-    "translation": "Và người đáp:"
+    "translation": "Và người đáp:",
+    "para": 1
   },
   {
     "start": 20.88,
     "end": 22.82,
     "text": "You delight in laying down laws,",
-    "translation": "Các bạn thích thú đặt ra luật lệ,"
+    "translation": "Các bạn thích thú đặt ra luật lệ,",
+    "para": 2
   },
   {
     "start": 23.22,
     "end": 25.52,
     "text": "Yet you delight more in breaking them.",
-    "translation": "Nhưng các bạn lại thích thú phá vỡ chúng hơn nữa."
+    "translation": "Nhưng các bạn lại thích thú phá vỡ chúng hơn nữa.",
+    "para": 2
   },
   {
     "start": 25.94,
     "end": 32.22,
     "text": "Like children playing by the ocean who build sand-towers with constancy and then destroy them with laughter.",
-    "translation": "Như lũ trẻ chơi đùa bên bờ đại dương, kiên trì xây những tòa tháp cát rồi lại cười vang phá đổ chúng đi."
+    "translation": "Như lũ trẻ chơi đùa bên bờ đại dương, kiên trì xây những tòa tháp cát rồi lại cười vang phá đổ chúng đi.",
+    "para": 2
   },
   {
     "start": 33.0,
     "end": 37.46,
     "text": "But while you build your sand-towers the ocean brings more sand to the shore,",
-    "translation": "Nhưng trong khi các bạn xây những tòa tháp cát ấy, đại dương lại mang thêm cát vào bờ,"
+    "translation": "Nhưng trong khi các bạn xây những tòa tháp cát ấy, đại dương lại mang thêm cát vào bờ,",
+    "para": 2
   },
   {
     "start": 38.24,
     "end": 41.6,
     "text": "And when you destroy them the ocean laughs with you.",
-    "translation": "Và khi các bạn phá đổ chúng, đại dương cùng cười vang với các bạn."
+    "translation": "Và khi các bạn phá đổ chúng, đại dương cùng cười vang với các bạn.",
+    "para": 3
   },
   {
     "start": 42.0,
     "end": 44.84,
     "text": "Verily the ocean laughs always with the innocent.",
-    "translation": "Quả thật, đại dương luôn cười cùng những tâm hồn ngây thơ."
+    "translation": "Quả thật, đại dương luôn cười cùng những tâm hồn ngây thơ.",
+    "para": 3
   },
   {
     "start": 45.94,
     "end": 50.9,
     "text": "But what of those to whom life is not an ocean, and man-made laws are not sand-towers,",
-    "translation": "Nhưng còn những kẻ mà với họ cuộc đời không phải là đại dương, và luật lệ do con người đặt ra chẳng phải những tòa tháp cát,"
+    "translation": "Nhưng còn những kẻ mà với họ cuộc đời không phải là đại dương, và luật lệ do con người đặt ra chẳng phải những tòa tháp cát,",
+    "para": 3
   },
   {
     "start": 50.9,
     "end": 57.64,
     "text": "But to whom life is a rock, and the law a chisel with which they would carve it in their own likeness?",
-    "translation": "Mà với họ cuộc đời là tảng đá, và luật pháp là chiếc đục để họ tạc đẽo nó theo hình hài của chính mình thì sao?"
+    "translation": "Mà với họ cuộc đời là tảng đá, và luật pháp là chiếc đục để họ tạc đẽo nó theo hình hài của chính mình thì sao?",
+    "para": 3
   },
   {
     "start": 58.72,
     "end": 60.56,
     "text": "What of the cripple who hates dancers?",
-    "translation": "Còn kẻ què quặt mang lòng căm ghét những người nhảy múa thì sao?"
+    "translation": "Còn kẻ què quặt mang lòng căm ghét những người nhảy múa thì sao?",
+    "para": 4
   },
   {
     "start": 61.8,
     "end": 67.14,
     "text": "What of the ox who loves his yoke and deems the elk and deer of the forest stray and vagrant things?",
-    "translation": "Còn con bò yêu chiếc ách trên cổ mình và coi hươu nai trong rừng là những sinh vật lang thang vô định thì sao?"
+    "translation": "Còn con bò yêu chiếc ách trên cổ mình và coi hươu nai trong rừng là những sinh vật lang thang vô định thì sao?",
+    "para": 5
   },
   {
     "start": 68.64,
     "end": 73.9,
     "text": "What of the old serpent who cannot shed his skin, and calls all others naked and shameless?",
-    "translation": "Còn con rắn già không thể lột xác, bèn gọi mọi loài khác là trần truồng và vô liêm sỉ thì sao?"
+    "translation": "Còn con rắn già không thể lột xác, bèn gọi mọi loài khác là trần truồng và vô liêm sỉ thì sao?",
+    "para": 6
   },
   {
     "start": 74.54,
     "end": 84.36,
     "text": "And of him who comes early to the wedding-feast, and when over-fed and tired goes his way saying that all feasts are violation and all feasters lawbreakers?",
-    "translation": "Và còn kẻ đến sớm dự tiệc cưới, để rồi khi ăn uống quá độ và mệt mỏi liền bỏ đi, rêu rao rằng mọi bữa tiệc đều là phạm pháp và mọi thực khách đều là kẻ vi phạm luật lệ thì sao?"
+    "translation": "Và còn kẻ đến sớm dự tiệc cưới, để rồi khi ăn uống quá độ và mệt mỏi liền bỏ đi, rêu rao rằng mọi bữa tiệc đều là phạm pháp và mọi thực khách đều là kẻ vi phạm luật lệ thì sao?",
+    "para": 6
   },
   {
     "start": 86.4,
     "end": 91.74,
     "text": "What shall I say of these save that they too stand in the sunlight, but with their backs to the sun?",
-    "translation": "Tôi biết nói gì về những kẻ ấy, ngoài việc họ cũng đứng trong ánh mặt trời, nhưng lại quay lưng về phía mặt trời?"
+    "translation": "Tôi biết nói gì về những kẻ ấy, ngoài việc họ cũng đứng trong ánh mặt trời, nhưng lại quay lưng về phía mặt trời?",
+    "para": 7
   },
   {
     "start": 92.7,
     "end": 95.72,
     "text": "They see only their shadows, and their shadows are their laws.",
-    "translation": "Họ chỉ nhìn thấy cái bóng của mình, và cái bóng ấy chính là luật pháp của họ."
+    "translation": "Họ chỉ nhìn thấy cái bóng của mình, và cái bóng ấy chính là luật pháp của họ.",
+    "para": 7
   },
   {
     "start": 96.78,
     "end": 99.86,
     "text": "And what is the sun to them but a caster of shadows?",
-    "translation": "Và với họ, mặt trời là gì ngoài thứ tạo ra bóng tối?"
+    "translation": "Và với họ, mặt trời là gì ngoài thứ tạo ra bóng tối?",
+    "para": 7
   },
   {
     "start": 100.74,
     "end": 105.76,
     "text": "And what is it to acknowledge the laws but to stoop down and trace their shadows upon the earth?",
-    "translation": "Và thừa nhận luật pháp là gì ngoài việc cúi gập người xuống và đồ lại cái bóng của họ trên mặt đất?"
+    "translation": "Và thừa nhận luật pháp là gì ngoài việc cúi gập người xuống và đồ lại cái bóng của họ trên mặt đất?",
+    "para": 7
   },
   {
     "start": 106.38,
     "end": 112.5,
     "text": "But you who walk facing the sun, what images drawn on the earth can hold you?",
-    "translation": "Nhưng hỡi các bạn, những người bước đi hướng mặt về phía mặt trời, hình ảnh nào vẽ trên mặt đất có thể trói buộc được các bạn?"
+    "translation": "Nhưng hỡi các bạn, những người bước đi hướng mặt về phía mặt trời, hình ảnh nào vẽ trên mặt đất có thể trói buộc được các bạn?",
+    "para": 7
   },
   {
     "start": 113.16,
     "end": 117.5,
     "text": "You who travel with the wind, what weather-vane shall direct your course?",
-    "translation": "Hỡi những người đồng hành cùng ngọn gió, chiếc chong chóng gió nào có thể chỉ lối cho hành trình của các bạn?"
+    "translation": "Hỡi những người đồng hành cùng ngọn gió, chiếc chong chóng gió nào có thể chỉ lối cho hành trình của các bạn?",
+    "para": 7
   },
   {
     "start": 118.6,
     "end": 123.4,
     "text": "What man’s law shall bind you if you break your yoke but upon no man’s prison door?",
-    "translation": "Luật lệ nào của con người có thể ràng buộc các bạn nếu các bạn bẻ gãy chiếc ách của mình mà không đập lên cánh cửa ngục tù của ai?"
+    "translation": "Luật lệ nào của con người có thể ràng buộc các bạn nếu các bạn bẻ gãy chiếc ách của mình mà không đập lên cánh cửa ngục tù của ai?",
+    "para": 8
   },
   {
     "start": 125.06,
     "end": 130.18,
     "text": "What laws shall you fear if you dance but stumble against no man’s iron chains?",
-    "translation": "Các bạn phải sợ luật lệ nào nếu các bạn nhảy múa mà không vấp phải xiềng xích sắt của bất kỳ ai?"
+    "translation": "Các bạn phải sợ luật lệ nào nếu các bạn nhảy múa mà không vấp phải xiềng xích sắt của bất kỳ ai?",
+    "para": 9
   },
   {
     "start": 131.04,
     "end": 137.92,
     "text": "And who is he that shall bring you to judgment if you tear off your garment yet leave it in no man’s path?",
-    "translation": "Và ai sẽ là kẻ đưa các bạn ra xét xử nếu các bạn xé bỏ xiêm y của mình mà không vứt nó chắn lối đi của ai?"
+    "translation": "Và ai sẽ là kẻ đưa các bạn ra xét xử nếu các bạn xé bỏ xiêm y của mình mà không vứt nó chắn lối đi của ai?",
+    "para": 9
   },
   {
     "start": 139.22,
     "end": 148.0,
     "text": "People of Orphalese, you can muffle the drum, and you can loosen the strings of the lyre, but who shall command the skylark not to sing?",
-    "translation": "Hỡi người dân Orphalese, các bạn có thể bịt tiếng trống, và có thể nới lỏng dây đàn lia, nhưng ai có thể ra lệnh cho chim sơn ca ngừng hót?"
+    "translation": "Hỡi người dân Orphalese, các bạn có thể bịt tiếng trống, và có thể nới lỏng dây đàn lia, nhưng ai có thể ra lệnh cho chim sơn ca ngừng hót?",
+    "para": 10
   }
 ]

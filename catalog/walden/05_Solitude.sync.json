@@ -3,774 +3,903 @@
     "start": 21.3,
     "end": 21.92,
     "text": "Solitude",
-    "translation": "Cô Độc"
+    "translation": "Cô Độc",
+    "para": 0
   },
   {
     "start": 23.44,
     "end": 32.02,
     "text": "This is a delicious evening, when the whole body is one sense, and imbibes delight through every pore.",
-    "translation": "Đây là một buổi chiều tuyệt diệu, khi toàn thân hóa thành một giác quan duy nhất, uống trọn niềm hân hoan qua từng lỗ chân lông."
+    "translation": "Đây là một buổi chiều tuyệt diệu, khi toàn thân hóa thành một giác quan duy nhất, uống trọn niềm hân hoan qua từng lỗ chân lông.",
+    "para": 1
   },
   {
     "start": 34.3,
     "end": 42.02,
     "text": "I go and come with a strange liberty in Nature, a part of herself.",
-    "translation": "Tôi đi và đến với một thứ tự do kỳ lạ giữa Thiên nhiên, như một phần của chính nàng."
+    "translation": "Tôi đi và đến với một thứ tự do kỳ lạ giữa Thiên nhiên, như một phần của chính nàng.",
+    "para": 2
   },
   {
     "start": 43.14,
     "end": 59.98,
     "text": "As I walk along the stony shore of the pond in my shirt sleeves, though it is cool as well as cloudy and windy, and I see nothing special to attract me, all the elements are unusually congenial to me.",
-    "translation": "Khi tôi rảo bước dọc theo bờ đá của mặt hồ trong chiếc áo sơ mi không khoác ngoài, dẫu trời mát lạnh lại nhiều mây và lộng gió, và tôi chẳng thấy gì đặc biệt để thu hút mình, song mọi yếu tố của đất trời đều hòa hợp lạ thường với tôi."
+    "translation": "Khi tôi rảo bước dọc theo bờ đá của mặt hồ trong chiếc áo sơ mi không khoác ngoài, dẫu trời mát lạnh lại nhiều mây và lộng gió, và tôi chẳng thấy gì đặc biệt để thu hút mình, song mọi yếu tố của đất trời đều hòa hợp lạ thường với tôi.",
+    "para": 2
   },
   {
     "start": 60.64,
     "end": 70.12,
     "text": "The bullfrogs trump to usher in the night, and the note of the whippoorwill is borne on the rippling wind from over the water.",
-    "translation": "Lũ ếch ương rống lên đón màn đêm buông xuống, và tiếng chim đớp muỗi đêm theo làn gió gợn sóng vọng từ bên kia mặt nước tới."
+    "translation": "Lũ ếch ương rống lên đón màn đêm buông xuống, và tiếng chim đớp muỗi đêm theo làn gió gợn sóng vọng từ bên kia mặt nước tới.",
+    "para": 2
   },
   {
     "start": 71.74,
     "end": 86.14,
     "text": "Sympathy with the fluttering alder and poplar leaves almost takes away my breath; yet, like the lake, my serenity is rippled but not ruffled.",
-    "translation": "Sự đồng cảm với những chiếc lá trăn và lá dương đang rung rinh gần như làm tôi nghẹt thở; tuy vậy, cũng như mặt hồ kia, nỗi thanh thản trong tôi chỉ khẽ gợn sóng chứ không hề xao động."
+    "translation": "Sự đồng cảm với những chiếc lá trăn và lá dương đang rung rinh gần như làm tôi nghẹt thở; tuy vậy, cũng như mặt hồ kia, nỗi thanh thản trong tôi chỉ khẽ gợn sóng chứ không hề xao động.",
+    "para": 3
   },
   {
     "start": 87.54,
     "end": 98.82,
     "text": "These small waves raised by the evening wind are as remote from storm as the smooth reflecting surface.",
-    "translation": "Những con sóng nhỏ do gió chiều khuấy lên cũng xa lạ với bão tố chẳng khác nào mặt nước phẳng lặng soi bóng."
+    "translation": "Những con sóng nhỏ do gió chiều khuấy lên cũng xa lạ với bão tố chẳng khác nào mặt nước phẳng lặng soi bóng.",
+    "para": 4
   },
   {
     "start": 100.62,
     "end": 116.36,
     "text": "Though it is now dark, the wind still blows and roars in the wood, the waves still dash, and some creatures lull the rest with their notes.",
-    "translation": "Dù trời nay đã tối mịt, gió vẫn thổi và gào rít trong rừng, sóng vẫn vỗ bờ, và vài sinh vật vẫn cất tiếng ru ngủ những loài khác."
+    "translation": "Dù trời nay đã tối mịt, gió vẫn thổi và gào rít trong rừng, sóng vẫn vỗ bờ, và vài sinh vật vẫn cất tiếng ru ngủ những loài khác.",
+    "para": 5
   },
   {
     "start": 117.64,
     "end": 120.68,
     "text": "The repose is never complete.",
-    "translation": "Sự yên nghỉ chẳng bao giờ trọn vẹn."
+    "translation": "Sự yên nghỉ chẳng bao giờ trọn vẹn.",
+    "para": 6
   },
   {
     "start": 122.18,
     "end": 137.24,
     "text": "The wildest animals do not repose, but seek their prey now; the fox, and skunk, and rabbit, now roam the fields and woods without fear.",
-    "translation": "Những loài thú hoang dã nhất không hề nghỉ ngơi, mà lúc này đang đi săn mồi; cáo, chồn hôi và thỏ giờ đây lang thang khắp đồng nội và rừng sâu mà không chút sợ hãi."
+    "translation": "Những loài thú hoang dã nhất không hề nghỉ ngơi, mà lúc này đang đi săn mồi; cáo, chồn hôi và thỏ giờ đây lang thang khắp đồng nội và rừng sâu mà không chút sợ hãi.",
+    "para": 7
   },
   {
     "start": 138.54,
     "end": 145.38,
     "text": "They are Nature’s watchmen,—links which connect the days of animated life.",
-    "translation": "Chúng là những người lính canh của Thiên nhiên — những mắt xích nối liền những ngày tháng của sự sống sinh động."
+    "translation": "Chúng là những người lính canh của Thiên nhiên — những mắt xích nối liền những ngày tháng của sự sống sinh động.",
+    "para": 8
   },
   {
     "start": 147.22,
     "end": 161.74,
     "text": "When I return to my house I find that visitors have been there and left their cards, either a bunch of flowers, or a wreath of evergreen, or a name in pencil on a yellow walnut leaf or a chip.",
-    "translation": "Khi trở về nhà, tôi thấy đã có khách ghé qua và để lại danh thiếp, hoặc là một bó hoa, hoặc một vòng lá thường xanh, hay một cái tên viết bằng bút chì trên chiếc lá óc chó vàng hay một mảnh gỗ bào."
+    "translation": "Khi trở về nhà, tôi thấy đã có khách ghé qua và để lại danh thiếp, hoặc là một bó hoa, hoặc một vòng lá thường xanh, hay một cái tên viết bằng bút chì trên chiếc lá óc chó vàng hay một mảnh gỗ bào.",
+    "para": 9
   },
   {
     "start": 162.72,
     "end": 174.06,
     "text": "They who come rarely to the woods take some little piece of the forest into their hands to play with by the way, which they leave, either intentionally or accidentally.",
-    "translation": "Những người hiếm khi vào rừng thường tiện tay ngắt lấy một mẩu nhỏ của khu rừng để nghịch trên đường đi, rồi bỏ lại đó, dù vô tình hay hữu ý."
+    "translation": "Những người hiếm khi vào rừng thường tiện tay ngắt lấy một mẩu nhỏ của khu rừng để nghịch trên đường đi, rồi bỏ lại đó, dù vô tình hay hữu ý.",
+    "para": 9
   },
   {
     "start": 176.14,
     "end": 181.84,
     "text": "One has peeled a willow wand, woven it into a ring, and dropped it on my table.",
-    "translation": "Một người nào đó đã tước vỏ một cành liễu, tết thành chiếc nhẫn và đặt lên bàn tôi."
+    "translation": "Một người nào đó đã tước vỏ một cành liễu, tết thành chiếc nhẫn và đặt lên bàn tôi.",
+    "para": 10
   },
   {
     "start": 183.58,
     "end": 214.2,
     "text": "I could always tell if visitors had called in my absence, either by the bended twigs or grass, or the print of their shoes, and generally of what sex or age or quality they were by some slight trace left, as a flower dropped, or a bunch of grass plucked and thrown away, even as far off as the railroad, half a mile distant, or by the lingering odor of a cigar or pipe.",
-    "translation": "Tôi luôn có thể biết liệu có khách ghé thăm lúc mình vắng nhà hay không, nhờ những cành cây hay ngọn cỏ bị bẻ cong, hoặc dấu giày in lại, và thường đoán được cả giới tính, tuổi tác hay tính cách của họ qua vài dấu vết mong manh còn sót lại, như một bông hoa đánh rơi, hay một nắm cỏ bị nhổ lên rồi vứt đi tận ngoài đường sắt cách đó nửa dặm, hoặc qua mùi xì gà hay tẩu thuốc còn vương vấn."
+    "translation": "Tôi luôn có thể biết liệu có khách ghé thăm lúc mình vắng nhà hay không, nhờ những cành cây hay ngọn cỏ bị bẻ cong, hoặc dấu giày in lại, và thường đoán được cả giới tính, tuổi tác hay tính cách của họ qua vài dấu vết mong manh còn sót lại, như một bông hoa đánh rơi, hay một nắm cỏ bị nhổ lên rồi vứt đi tận ngoài đường sắt cách đó nửa dặm, hoặc qua mùi xì gà hay tẩu thuốc còn vương vấn.",
+    "para": 11
   },
   {
     "start": 215.24,
     "end": 224.18,
     "text": "Nay, I was frequently notified of the passage of a traveller along the highway sixty rods off by the scent of his pipe.",
-    "translation": "Thậm chí, tôi thường nhận biết được có người lữ hành đi qua con đường cái cách sáu mươi gậy nhờ mùi thuốc tẩu của ông ta."
+    "translation": "Thậm chí, tôi thường nhận biết được có người lữ hành đi qua con đường cái cách sáu mươi gậy nhờ mùi thuốc tẩu của ông ta.",
+    "para": 11
   },
   {
     "start": 226.06,
     "end": 230.18,
     "text": "There is commonly sufficient space about us.",
-    "translation": "Thường thì quanh chúng ta vẫn có đủ khoảng không."
+    "translation": "Thường thì quanh chúng ta vẫn có đủ khoảng không.",
+    "para": 12
   },
   {
     "start": 231.08,
     "end": 234.52,
     "text": "Our horizon is never quite at our elbows.",
-    "translation": "Đường chân trời của ta chẳng bao giờ ép sát ngay khuỷu tay."
+    "translation": "Đường chân trời của ta chẳng bao giờ ép sát ngay khuỷu tay.",
+    "para": 12
   },
   {
     "start": 235.56,
     "end": 251.32,
     "text": "The thick wood is not just at our door, nor the pond, but somewhat is always clearing, familiar and worn by us, appropriated and fenced in some way, and reclaimed from Nature.",
-    "translation": "Rừng rậm không nằm sát ngay bậc cửa, mặt hồ cũng vậy, mà bao giờ cũng có một khoảng đất quang đãng, quen thuộc và mòn dấu chân ta, được ta chiếm hữu và rào chắn theo cách nào đó, giành lại từ tay Thiên nhiên."
+    "translation": "Rừng rậm không nằm sát ngay bậc cửa, mặt hồ cũng vậy, mà bao giờ cũng có một khoảng đất quang đãng, quen thuộc và mòn dấu chân ta, được ta chiếm hữu và rào chắn theo cách nào đó, giành lại từ tay Thiên nhiên.",
+    "para": 12
   },
   {
     "start": 252.78,
     "end": 265.72,
     "text": "For what reason have I this vast range and circuit, some square miles of unfrequented forest, for my privacy, abandoned to me by men?",
-    "translation": "Vì lẽ gì mà tôi lại có được khoảng không gian mênh mông và rộng lớn này, mấy dặm vuông rừng hoang vắng ít người lui tới, làm chốn riêng tư cho mình, được loài người bỏ lại cho riêng tôi?"
+    "translation": "Vì lẽ gì mà tôi lại có được khoảng không gian mênh mông và rộng lớn này, mấy dặm vuông rừng hoang vắng ít người lui tới, làm chốn riêng tư cho mình, được loài người bỏ lại cho riêng tôi?",
+    "para": 13
   },
   {
     "start": 267.06,
     "end": 276.52,
     "text": "My nearest neighbor is a mile distant, and no house is visible from any place but the hill-tops within half a mile of my own.",
-    "translation": "Người hàng xóm gần nhất của tôi ở cách một dặm, và trong vòng nửa dặm quanh nhà tôi chẳng thể trông thấy ngôi nhà nào khác trừ khi đứng trên đỉnh đồi."
+    "translation": "Người hàng xóm gần nhất của tôi ở cách một dặm, và trong vòng nửa dặm quanh nhà tôi chẳng thể trông thấy ngôi nhà nào khác trừ khi đứng trên đỉnh đồi.",
+    "para": 14
   },
   {
     "start": 277.66,
     "end": 293.76,
     "text": "I have my horizon bounded by woods all to myself; a distant view of the railroad where it touches the pond on the one hand, and of the fence which skirts the woodland road on the other.",
-    "translation": "Tôi có cả đường chân trời bao bọc bởi rừng cây thuộc về riêng mình; một bên xa xa thoáng thấy tuyến đường sắt nơi nó chạm mép hồ, bên kia là hàng rào chạy dọc con đường xuyên rừng."
+    "translation": "Tôi có cả đường chân trời bao bọc bởi rừng cây thuộc về riêng mình; một bên xa xa thoáng thấy tuyến đường sắt nơi nó chạm mép hồ, bên kia là hàng rào chạy dọc con đường xuyên rừng.",
+    "para": 14
   },
   {
     "start": 295.2,
     "end": 302.84,
     "text": "But for the most part it is as solitary where I live as on the prairies.",
-    "translation": "Nhưng phần lớn thời gian, nơi tôi sống cũng cô tịch chẳng kém gì giữa thảo nguyên bao la."
+    "translation": "Nhưng phần lớn thời gian, nơi tôi sống cũng cô tịch chẳng kém gì giữa thảo nguyên bao la.",
+    "para": 15
   },
   {
     "start": 303.82,
     "end": 309.2,
     "text": "It is as much Asia or Africa as New England.",
-    "translation": "Nơi đây mang vẻ Á châu hay Phi châu chẳng kém gì vùng New England."
+    "translation": "Nơi đây mang vẻ Á châu hay Phi châu chẳng kém gì vùng New England.",
+    "para": 15
   },
   {
     "start": 310.36,
     "end": 320.84,
     "text": "I have, as it were, my own sun and moon and stars, and a little world all to myself.",
-    "translation": "Tôi dường như có mặt trời, mặt trăng và những vì sao của riêng mình, cùng một thế giới nhỏ bé chỉ thuộc về riêng tôi."
+    "translation": "Tôi dường như có mặt trời, mặt trăng và những vì sao của riêng mình, cùng một thế giới nhỏ bé chỉ thuộc về riêng tôi.",
+    "para": 16
   },
   {
     "start": 322.16,
     "end": 367.7,
     "text": "At night there was never a traveller passed my house, or knocked at my door, more than if I were the first or last man; unless it were in the spring, when at long intervals some came from the village to fish for pouts,—they plainly fished much more in the Walden Pond of their own natures, and baited their hooks with darkness,—but they soon retreated, usually with light baskets, and left “the world to darkness and to me,” and the black kernel of the night was never profaned by any human neighborhood.",
-    "translation": "Vào ban đêm, chưa từng có người lữ hành nào đi ngang qua nhà tôi hay gõ cửa, cứ như thể tôi là con người đầu tiên hoặc cuối cùng trên thế gian; trừ phi vào mùa xuân, đôi khi rất thưa thớt mới có vài người từ làng ra câu cá trê — rõ ràng họ đang buông câu sâu hơn nhiều trong chính hồ Walden nơi tâm tính họ, và móc mồi bằng bóng tối — nhưng họ sớm rút lui, thường với chiếc giỏ nhẹ tênh, để lại \"thế gian cho bóng tối và cho riêng tôi\", và hạt nhân đen thẫm của màn đêm chẳng bao giờ bị vẩn đục bởi bất kỳ sự gần gũi nào của con người."
+    "translation": "Vào ban đêm, chưa từng có người lữ hành nào đi ngang qua nhà tôi hay gõ cửa, cứ như thể tôi là con người đầu tiên hoặc cuối cùng trên thế gian; trừ phi vào mùa xuân, đôi khi rất thưa thớt mới có vài người từ làng ra câu cá trê — rõ ràng họ đang buông câu sâu hơn nhiều trong chính hồ Walden nơi tâm tính họ, và móc mồi bằng bóng tối — nhưng họ sớm rút lui, thường với chiếc giỏ nhẹ tênh, để lại \"thế gian cho bóng tối và cho riêng tôi\", và hạt nhân đen thẫm của màn đêm chẳng bao giờ bị vẩn đục bởi bất kỳ sự gần gũi nào của con người.",
+    "para": 17
   },
   {
     "start": 369.48,
     "end": 379.22,
     "text": "I believe that men are generally still a little afraid of the dark, though the witches are all hung, and Christianity and candles have been introduced.",
-    "translation": "Tôi tin rằng con người nói chung vẫn còn hơi sợ bóng tối, dẫu phù thủy đã bị treo cổ hết, và Cơ Đốc giáo cùng những ngọn nến đã được du nhập."
+    "translation": "Tôi tin rằng con người nói chung vẫn còn hơi sợ bóng tối, dẫu phù thủy đã bị treo cổ hết, và Cơ Đốc giáo cùng những ngọn nến đã được du nhập.",
+    "para": 18
   },
   {
     "start": 380.76,
     "end": 400.14,
     "text": "Yet I experienced sometimes that the most sweet and tender, the most innocent and encouraging society may be found in any natural object, even for the poor misanthrope and most melancholy man.",
-    "translation": "Thế nhưng đôi khi tôi nhận ra rằng mối giao hảo ngọt ngào và dịu dàng nhất, trong sáng và khích lệ nhất có thể tìm thấy nơi bất kỳ vật thể tự nhiên nào, ngay cả đối với kẻ chán đời tội nghiệp và u sầu nhất."
+    "translation": "Thế nhưng đôi khi tôi nhận ra rằng mối giao hảo ngọt ngào và dịu dàng nhất, trong sáng và khích lệ nhất có thể tìm thấy nơi bất kỳ vật thể tự nhiên nào, ngay cả đối với kẻ chán đời tội nghiệp và u sầu nhất.",
+    "para": 19
   },
   {
     "start": 401.16,
     "end": 409.64,
     "text": "There can be no very black melancholy to him who lives in the midst of Nature and has his senses still.",
-    "translation": "Chẳng thể có nỗi u sầu đen tối nào đối với người sống giữa lòng Thiên nhiên và vẫn còn giữ vẹn nguyên các giác quan của mình."
+    "translation": "Chẳng thể có nỗi u sầu đen tối nào đối với người sống giữa lòng Thiên nhiên và vẫn còn giữ vẹn nguyên các giác quan của mình.",
+    "para": 19
   },
   {
     "start": 410.86,
     "end": 419.82,
     "text": "There was never yet such a storm but it was Æolian music to a healthy and innocent ear.",
-    "translation": "Chưa từng có cơn bão nào mà lại không phải là bản nhạc đàn gió Æolian đối với một đôi tai khỏe khoắn và hồn nhiên."
+    "translation": "Chưa từng có cơn bão nào mà lại không phải là bản nhạc đàn gió Æolian đối với một đôi tai khỏe khoắn và hồn nhiên.",
+    "para": 20
   },
   {
     "start": 421.08,
     "end": 426.14,
     "text": "Nothing can rightly compel a simple and brave man to a vulgar sadness.",
-    "translation": "Chẳng điều gì có quyền ép buộc một con người giản dị và dũng cảm phải chìm vào nỗi buồn tầm thường."
+    "translation": "Chẳng điều gì có quyền ép buộc một con người giản dị và dũng cảm phải chìm vào nỗi buồn tầm thường.",
+    "para": 21
   },
   {
     "start": 427.66,
     "end": 437.3,
     "text": "While I enjoy the friendship of the seasons I trust that nothing can make life a burden to me.",
-    "translation": "Khi tôi còn được hưởng tình bằng hữu của bốn mùa, tôi tin rằng chẳng có gì có thể khiến cuộc đời trở thành gánh nặng đối với mình."
+    "translation": "Khi tôi còn được hưởng tình bằng hữu của bốn mùa, tôi tin rằng chẳng có gì có thể khiến cuộc đời trở thành gánh nặng đối với mình.",
+    "para": 22
   },
   {
     "start": 438.32,
     "end": 450.32,
     "text": "The gentle rain which waters my beans and keeps me in the house to-day is not drear and melancholy, but good for me too.",
-    "translation": "Cơn mưa dịu dàng tưới mát luống đậu của tôi và giữ tôi ở trong nhà hôm nay chẳng hề ảm đạm hay sầu muộn, mà cũng thật tốt lành cho chính tôi."
+    "translation": "Cơn mưa dịu dàng tưới mát luống đậu của tôi và giữ tôi ở trong nhà hôm nay chẳng hề ảm đạm hay sầu muộn, mà cũng thật tốt lành cho chính tôi.",
+    "para": 22
   },
   {
     "start": 451.04,
     "end": 456.54,
     "text": "Though it prevents my hoeing them, it is of far more worth than my hoeing.",
-    "translation": "Dù nó ngăn không cho tôi ra cuốc đất, nhưng nó còn đáng giá hơn việc cuốc đất của tôi gấp bội."
+    "translation": "Dù nó ngăn không cho tôi ra cuốc đất, nhưng nó còn đáng giá hơn việc cuốc đất của tôi gấp bội.",
+    "para": 22
   },
   {
     "start": 457.16,
     "end": 474.76,
     "text": "If it should continue so long as to cause the seeds to rot in the ground and destroy the potatoes in the low lands, it would still be good for the grass on the uplands, and, being good for the grass, it would be good for me.",
-    "translation": "Nếu cơn mưa cứ kéo dài đến mức làm hạt giống thối rữa trong lòng đất và hủy hoại những luống khoai tây ở vùng trũng, nó vẫn tốt cho cỏ trên vùng đất cao, mà đã tốt cho cỏ thì cũng là tốt cho tôi."
+    "translation": "Nếu cơn mưa cứ kéo dài đến mức làm hạt giống thối rữa trong lòng đất và hủy hoại những luống khoai tây ở vùng trũng, nó vẫn tốt cho cỏ trên vùng đất cao, mà đã tốt cho cỏ thì cũng là tốt cho tôi.",
+    "para": 22
   },
   {
     "start": 476.2,
     "end": 499.86,
     "text": "Sometimes, when I compare myself with other men, it seems as if I were more favored by the gods than they, beyond any deserts that I am conscious of; as if I had a warrant and surety at their hands which my fellows have not, and were especially guided and guarded.",
-    "translation": "Đôi khi, lúc tự so sánh mình với những người khác, tôi có cảm giác như thể mình được các vị thần ưu ái hơn họ, vượt xa bất kỳ công đức nào mà tôi tự ý thức được; như thể tôi có trong tay một tờ bảo chứng và sự che chở của họ mà đồng loại tôi không có, và được dẫn dắt, giữ gìn một cách đặc biệt."
+    "translation": "Đôi khi, lúc tự so sánh mình với những người khác, tôi có cảm giác như thể mình được các vị thần ưu ái hơn họ, vượt xa bất kỳ công đức nào mà tôi tự ý thức được; như thể tôi có trong tay một tờ bảo chứng và sự che chở của họ mà đồng loại tôi không có, và được dẫn dắt, giữ gìn một cách đặc biệt.",
+    "para": 23
   },
   {
     "start": 501.08,
     "end": 508.04,
     "text": "I do not flatter myself, but if it be possible they flatter me.",
-    "translation": "Tôi không tự tâng bốc mình, nhưng nếu có thể thì chính các vị thần đang ưu ái tâng bốc tôi."
+    "translation": "Tôi không tự tâng bốc mình, nhưng nếu có thể thì chính các vị thần đang ưu ái tâng bốc tôi.",
+    "para": 24
   },
   {
     "start": 508.04,
     "end": 533.32,
     "text": "I have never felt lonesome, or in the least oppressed by a sense of solitude, but once, and that was a few weeks after I came to the woods, when, for an hour, I doubted if the near neighborhood of man was not essential to a serene and healthy life.",
-    "translation": "Tôi chưa bao giờ cảm thấy cô đơn, hay dù chỉ một chút nặng nề bởi cảm giác cô độc, ngoại trừ đúng một lần, đó là vài tuần sau khi tôi vào rừng, khi trong suốt một giờ đồng hồ tôi tự hỏi liệu việc sống gần gũi đồng loại có phải là điều thiết yếu cho một cuộc sống thanh thản và lành mạnh hay không."
+    "translation": "Tôi chưa bao giờ cảm thấy cô đơn, hay dù chỉ một chút nặng nề bởi cảm giác cô độc, ngoại trừ đúng một lần, đó là vài tuần sau khi tôi vào rừng, khi trong suốt một giờ đồng hồ tôi tự hỏi liệu việc sống gần gũi đồng loại có phải là điều thiết yếu cho một cuộc sống thanh thản và lành mạnh hay không.",
+    "para": 24
   },
   {
     "start": 533.32,
     "end": 539.14,
     "text": "To be alone was something unpleasant.",
-    "translation": "Ở một mình lúc ấy mang lại cảm giác hơi khó chịu."
+    "translation": "Ở một mình lúc ấy mang lại cảm giác hơi khó chịu.",
+    "para": 24
   },
   {
     "start": 540.82,
     "end": 551.94,
     "text": "But I was at the same time conscious of a slight insanity in my mood, and seemed to foresee my recovery.",
-    "translation": "Nhưng đồng thời tôi cũng ý thức được một chút bất ổn thoáng qua trong tâm trạng mình, và dường như thấy trước mình sẽ sớm bình phục."
+    "translation": "Nhưng đồng thời tôi cũng ý thức được một chút bất ổn thoáng qua trong tâm trạng mình, và dường như thấy trước mình sẽ sớm bình phục.",
+    "para": 25
   },
   {
     "start": 553.56,
     "end": 597.8,
     "text": "In the midst of a gentle rain while these thoughts prevailed, I was suddenly sensible of such sweet and beneficent society in Nature, in the very pattering of the drops, and in every sound and sight around my house, an infinite and unaccountable friendliness all at once like an atmosphere sustaining me, as made the fancied advantages of human neighborhood insignificant, and I have never thought of them since.",
-    "translation": "Giữa một cơn mưa dịu nhẹ trong khi những ý nghĩ ấy đang chiếm ngự, tôi chợt cảm nhận được một mối bầu bạn ngọt ngào và nhân từ xiết bao trong Thiên nhiên, ngay trong tiếng hạt mưa rơi lách tách, trong từng âm thanh và cảnh vật quanh ngôi nhà của tôi, một sự thân thiện vô biên và khó lý giải bỗng ùa đến như bầu khí quyển nâng đỡ tôi, khiến những lợi ích tưởng tượng của việc sống gần con người trở nên nhỏ nhoi, và từ đó tôi không bao giờ nghĩ đến chúng nữa."
+    "translation": "Giữa một cơn mưa dịu nhẹ trong khi những ý nghĩ ấy đang chiếm ngự, tôi chợt cảm nhận được một mối bầu bạn ngọt ngào và nhân từ xiết bao trong Thiên nhiên, ngay trong tiếng hạt mưa rơi lách tách, trong từng âm thanh và cảnh vật quanh ngôi nhà của tôi, một sự thân thiện vô biên và khó lý giải bỗng ùa đến như bầu khí quyển nâng đỡ tôi, khiến những lợi ích tưởng tượng của việc sống gần con người trở nên nhỏ nhoi, và từ đó tôi không bao giờ nghĩ đến chúng nữa.",
+    "para": 26
   },
   {
     "start": 599.24,
     "end": 608.3,
     "text": "Every little pine needle expanded and swelled with sympathy and befriended me.",
-    "translation": "Từng chiếc lá thông nhỏ xíu căng tràn niềm đồng cảm và kết bạn với tôi."
+    "translation": "Từng chiếc lá thông nhỏ xíu căng tràn niềm đồng cảm và kết bạn với tôi.",
+    "para": 27
   },
   {
     "start": 609.16,
     "end": 632.98,
     "text": "I was so distinctly made aware of the presence of something kindred to me, even in scenes which we are accustomed to call wild and dreary, and also that the nearest of blood to me and humanest was not a person nor a villager, that I thought no place could ever be strange to me again.—",
-    "translation": "Tôi cảm nhận rõ rệt sự hiện diện của một điều gì đó máu mủ thân thuộc với mình, ngay cả trong những khung cảnh mà ta vẫn quen gọi là hoang vu và ảm đạm, và rằng điều gần gũi máu thịt nhất, nhân hậu nhất đối với tôi không phải là một con người hay một người dân làng, đến mức tôi nghĩ chẳng nơi nào trên đời có thể còn xa lạ với mình nữa. —"
+    "translation": "Tôi cảm nhận rõ rệt sự hiện diện của một điều gì đó máu mủ thân thuộc với mình, ngay cả trong những khung cảnh mà ta vẫn quen gọi là hoang vu và ảm đạm, và rằng điều gần gũi máu thịt nhất, nhân hậu nhất đối với tôi không phải là một con người hay một người dân làng, đến mức tôi nghĩ chẳng nơi nào trên đời có thể còn xa lạ với mình nữa. —",
+    "para": 27
   },
   {
     "start": 635.32,
     "end": 643.98,
     "text": "“Mourning untimely consumes the sad; Few are their days in the land of the living, Beautiful daughter of Toscar.”",
-    "translation": "\"Nỗi sầu muộn sớm mòn hao kẻ u buồn; Ngày tháng họ thật ngắn ngủi nơi cõi người sống, Hỡi nàng con gái xinh đẹp của Toscar.\""
+    "translation": "\"Nỗi sầu muộn sớm mòn hao kẻ u buồn; Ngày tháng họ thật ngắn ngủi nơi cõi người sống, Hỡi nàng con gái xinh đẹp của Toscar.\"",
+    "para": 28
   },
   {
     "start": 647.6,
     "end": 671.02,
     "text": "Some of my pleasantest hours were during the long rain storms in the spring or fall, which confined me to the house for the afternoon as well as the forenoon, soothed by their ceaseless roar and pelting; when an early twilight ushered in a long evening in which many thoughts had time to take root and unfold themselves.",
-    "translation": "Một vài trong những giờ phút dễ chịu nhất của tôi là vào những trận mưa bão kéo dài suốt mùa xuân hay mùa thu, giam tôi trong nhà cả buổi chiều lẫn buổi sáng, được xoa dịu bởi tiếng gầm réo và tiếng mưa quất không ngớt; khi hoàng hôn buông xuống sớm mở ra một buổi tối dài để bao suy tư có đủ thời gian bén rễ và nảy nở."
+    "translation": "Một vài trong những giờ phút dễ chịu nhất của tôi là vào những trận mưa bão kéo dài suốt mùa xuân hay mùa thu, giam tôi trong nhà cả buổi chiều lẫn buổi sáng, được xoa dịu bởi tiếng gầm réo và tiếng mưa quất không ngớt; khi hoàng hôn buông xuống sớm mở ra một buổi tối dài để bao suy tư có đủ thời gian bén rễ và nảy nở.",
+    "para": 29
   },
   {
     "start": 672.1,
     "end": 696.8,
     "text": "In those driving north-east rains which tried the village houses so, when the maids stood ready with mop and pail in front entries to keep the deluge out, I sat behind my door in my little house, which was all entry, and thoroughly enjoyed its protection.",
-    "translation": "Trong những trận mưa gió đông bắc tạt mạnh từng thử thách biết bao ngôi nhà ngoài làng, khi các cô hầu gái phải đứng chực sẵn với cây lau nhà và xô nước ở tiền sảnh để ngăn nước tràn vào, tôi ngồi sau cánh cửa trong ngôi nhà nhỏ của mình — nơi mà cả căn nhà chỉ là một gian tiền sảnh — và tận hưởng trọn vẹn sự che chở của nó."
+    "translation": "Trong những trận mưa gió đông bắc tạt mạnh từng thử thách biết bao ngôi nhà ngoài làng, khi các cô hầu gái phải đứng chực sẵn với cây lau nhà và xô nước ở tiền sảnh để ngăn nước tràn vào, tôi ngồi sau cánh cửa trong ngôi nhà nhỏ của mình — nơi mà cả căn nhà chỉ là một gian tiền sảnh — và tận hưởng trọn vẹn sự che chở của nó.",
+    "para": 29
   },
   {
     "start": 697.76,
     "end": 719.36,
     "text": "In one heavy thunder shower the lightning struck a large pitch-pine across the pond, making a very conspicuous and perfectly regular spiral groove from top to bottom, an inch or more deep, and four or five inches wide, as you would groove a walking-stick.",
-    "translation": "Trong một cơn mưa dông lớn, sét đã đánh trúng một cây thông nhựa cao lớn bên kia hồ, khắc nên một đường rãnh xoắn ốc rất rõ nét và đều đặn hoàn hảo từ ngọn xuống gốc, sâu hơn một tấc Anh và rộng bốn năm tấc, hệt như cách người ta chạm rãnh lên một chiếc gậy chống."
+    "translation": "Trong một cơn mưa dông lớn, sét đã đánh trúng một cây thông nhựa cao lớn bên kia hồ, khắc nên một đường rãnh xoắn ốc rất rõ nét và đều đặn hoàn hảo từ ngọn xuống gốc, sâu hơn một tấc Anh và rộng bốn năm tấc, hệt như cách người ta chạm rãnh lên một chiếc gậy chống.",
+    "para": 29
   },
   {
     "start": 720.4,
     "end": 739.68,
     "text": "I passed it again the other day, and was struck with awe on looking up and beholding that mark, now more distinct than ever, where a terrific and resistless bolt came down out of the harmless sky eight years ago.",
-    "translation": "Hôm nọ tôi lại đi ngang qua đó, và sững sờ kính sợ khi ngước nhìn dấu tích ấy, nay còn rõ rệt hơn bao giờ hết, nơi một tia sét khủng khiếp không gì cản nổi đã giáng xuống từ bầu trời vô hại tám năm về trước."
+    "translation": "Hôm nọ tôi lại đi ngang qua đó, và sững sờ kính sợ khi ngước nhìn dấu tích ấy, nay còn rõ rệt hơn bao giờ hết, nơi một tia sét khủng khiếp không gì cản nổi đã giáng xuống từ bầu trời vô hại tám năm về trước.",
+    "para": 29
   },
   {
     "start": 740.74,
     "end": 752.22,
     "text": "Men frequently say to me, “I should think you would feel lonesome down there, and want to be nearer to folks, rainy and snowy days and nights especially.”",
-    "translation": "Người ta thường nói với tôi: \"Tôi cứ nghĩ sống tuốt dưới đó chắc anh thấy cô đơn lắm, và hẳn muốn ở gần mọi người hơn, nhất là vào những ngày đêm mưa tuyết.\""
+    "translation": "Người ta thường nói với tôi: \"Tôi cứ nghĩ sống tuốt dưới đó chắc anh thấy cô đơn lắm, và hẳn muốn ở gần mọi người hơn, nhất là vào những ngày đêm mưa tuyết.\"",
+    "para": 30
   },
   {
     "start": 754.3,
     "end": 765.98,
     "text": "I am tempted to reply to such,—This whole earth which we inhabit is but a point in space.",
-    "translation": "Tôi chỉ muốn đáp lại những người như thế rằng: Cả trái đất này mà chúng ta đang cư ngụ chẳng qua cũng chỉ là một chấm nhỏ trong không gian."
+    "translation": "Tôi chỉ muốn đáp lại những người như thế rằng: Cả trái đất này mà chúng ta đang cư ngụ chẳng qua cũng chỉ là một chấm nhỏ trong không gian.",
+    "para": 31
   },
   {
     "start": 766.98,
     "end": 782.54,
     "text": "How far apart, think you, dwell the two most distant inhabitants of yonder star, the breadth of whose disk cannot be appreciated by our instruments?",
-    "translation": "Theo anh thì hai cư dân ở xa nhau nhất trên vì sao đằng kia — nơi mà ngay cả bề rộng đĩa sáng của nó các dụng cụ của ta cũng không đo đếm nổi — sống cách nhau bao xa?"
+    "translation": "Theo anh thì hai cư dân ở xa nhau nhất trên vì sao đằng kia — nơi mà ngay cả bề rộng đĩa sáng của nó các dụng cụ của ta cũng không đo đếm nổi — sống cách nhau bao xa?",
+    "para": 31
   },
   {
     "start": 783.98,
     "end": 790.54,
     "text": "Why should I feel lonely? is not our planet in the Milky Way?",
-    "translation": "Tại sao tôi phải cảm thấy cô đơn chứ? Chẳng phải hành tinh của chúng ta nằm ngay trong Dải Ngân Hà sao?"
+    "translation": "Tại sao tôi phải cảm thấy cô đơn chứ? Chẳng phải hành tinh của chúng ta nằm ngay trong Dải Ngân Hà sao?",
+    "para": 32
   },
   {
     "start": 790.54,
     "end": 797.34,
     "text": "This which you put seems to me not to be the most important question.",
-    "translation": "Câu hỏi anh vừa đặt ra, theo tôi, không phải là câu hỏi quan trọng nhất."
+    "translation": "Câu hỏi anh vừa đặt ra, theo tôi, không phải là câu hỏi quan trọng nhất.",
+    "para": 32
   },
   {
     "start": 798.98,
     "end": 808.48,
     "text": "What sort of space is that which separates a man from his fellows and makes him solitary?",
-    "translation": "Thứ không gian nào mới thực sự ngăn cách con người với đồng loại và khiến anh ta trở nên cô độc?"
+    "translation": "Thứ không gian nào mới thực sự ngăn cách con người với đồng loại và khiến anh ta trở nên cô độc?",
+    "para": 33
   },
   {
     "start": 810.32,
     "end": 817.92,
     "text": "I have found that no exertion of the legs can bring two minds much nearer to one another.",
-    "translation": "Tôi nhận ra rằng chẳng có sự gắng sức nào của đôi chân có thể đưa hai tâm trí lại gần nhau hơn là bao."
+    "translation": "Tôi nhận ra rằng chẳng có sự gắng sức nào của đôi chân có thể đưa hai tâm trí lại gần nhau hơn là bao.",
+    "para": 34
   },
   {
     "start": 817.92,
     "end": 823.4,
     "text": "What do we want most to dwell near to?",
-    "translation": "Điều chúng ta mong muốn được sống gần kề nhất là gì?"
+    "translation": "Điều chúng ta mong muốn được sống gần kề nhất là gì?",
+    "para": 34
   },
   {
     "start": 824.14,
     "end": 857.08,
     "text": "Not to many men surely, the depot, the post-office, the bar-room, the meeting-house, the school-house, the grocery, Beacon Hill, or the Five Points, where men most congregate, but to the perennial source of our life, whence in all our experience we have found that to issue, as the willow stands near the water and sends out its roots in that direction.",
-    "translation": "Chắc chắn không phải gần nhiều người, không phải gần nhà ga, bưu điện, quán rượu, nhà thờ, trường học, tiệm tạp hóa, đồi Beacon hay khu Five Points nơi người ta tụ tập đông đúc nhất, mà là gần nguồn cội vĩnh cửu của sự sống chúng ta, nơi mà qua mọi trải nghiệm ta thấy sự sống ấy tuôn trào, giống như cây liễu đứng bên bờ nước và vươn rễ về phía dòng chảy."
+    "translation": "Chắc chắn không phải gần nhiều người, không phải gần nhà ga, bưu điện, quán rượu, nhà thờ, trường học, tiệm tạp hóa, đồi Beacon hay khu Five Points nơi người ta tụ tập đông đúc nhất, mà là gần nguồn cội vĩnh cửu của sự sống chúng ta, nơi mà qua mọi trải nghiệm ta thấy sự sống ấy tuôn trào, giống như cây liễu đứng bên bờ nước và vươn rễ về phía dòng chảy.",
+    "para": 34
   },
   {
     "start": 857.74,
     "end": 868.84,
     "text": "This will vary with different natures, but this is the place where a wise man will dig his cellar....",
-    "translation": "Điều này sẽ khác nhau tùy theo từng bản tính, nhưng đó chính là nơi một người khôn ngoan sẽ đào hầm dựng nhà...."
+    "translation": "Điều này sẽ khác nhau tùy theo từng bản tính, nhưng đó chính là nơi một người khôn ngoan sẽ đào hầm dựng nhà....",
+    "para": 34
   },
   {
     "start": 870.38,
     "end": 892.54,
     "text": "I one evening overtook one of my townsmen, who has accumulated what is called “a handsome property,”—though I never got a fair view of it,—on the Walden road, driving a pair of cattle to market, who inquired of me how I could bring my mind to give up so many of the comforts of life.",
-    "translation": "Một buổi tối nọ, trên con đường Walden, tôi đuổi kịp một người đồng hương đã tích lũy được cái gọi là \"một cơ ngơi kha khá\" — dẫu tôi chưa từng có dịp ngắm nhìn cho rõ — đang lùa một cặp gia súc ra chợ; ông ta hỏi tôi làm sao tôi có thể đành lòng từ bỏ biết bao tiện nghi của cuộc sống như vậy."
+    "translation": "Một buổi tối nọ, trên con đường Walden, tôi đuổi kịp một người đồng hương đã tích lũy được cái gọi là \"một cơ ngơi kha khá\" — dẫu tôi chưa từng có dịp ngắm nhìn cho rõ — đang lùa một cặp gia súc ra chợ; ông ta hỏi tôi làm sao tôi có thể đành lòng từ bỏ biết bao tiện nghi của cuộc sống như vậy.",
+    "para": 35
   },
   {
     "start": 893.76,
     "end": 901.56,
     "text": "I answered that I was very sure I liked it passably well; I was not joking.",
-    "translation": "Tôi đáp rằng tôi rất chắc mình thấy thế là khá ổn; tôi không hề nói đùa."
+    "translation": "Tôi đáp rằng tôi rất chắc mình thấy thế là khá ổn; tôi không hề nói đùa.",
+    "para": 36
   },
   {
     "start": 902.7,
     "end": 916.1,
     "text": "And so I went home to my bed, and left him to pick his way through the darkness and the mud to Brighton,—or Bright-town,—which place he would reach some time in the morning.",
-    "translation": "Và thế là tôi về nhà đi ngủ, để mặc ông ta dò dẫm qua bóng tối và bùn lầy tới Brighton — hay Phố Sáng — nơi mà mãi tới sáng hôm sau ông ta mới đặt chân tới."
+    "translation": "Và thế là tôi về nhà đi ngủ, để mặc ông ta dò dẫm qua bóng tối và bùn lầy tới Brighton — hay Phố Sáng — nơi mà mãi tới sáng hôm sau ông ta mới đặt chân tới.",
+    "para": 36
   },
   {
     "start": 917.28,
     "end": 928.18,
     "text": "Any prospect of awakening or coming to life to a dead man makes indifferent all times and places.",
-    "translation": "Bất kỳ viễn cảnh nào về sự thức tỉnh hay hồi sinh đối với một người đã chết đều khiến mọi thời khắc và chốn nơi trở nên không còn quan trọng."
+    "translation": "Bất kỳ viễn cảnh nào về sự thức tỉnh hay hồi sinh đối với một người đã chết đều khiến mọi thời khắc và chốn nơi trở nên không còn quan trọng.",
+    "para": 37
   },
   {
     "start": 929.28,
     "end": 940.08,
     "text": "The place where that may occur is always the same, and indescribably pleasant to all our senses.",
-    "translation": "Nơi điều ấy có thể xảy ra thì lúc nào cũng như nhau, và dễ chịu khôn tả đối với mọi giác quan của chúng ta."
+    "translation": "Nơi điều ấy có thể xảy ra thì lúc nào cũng như nhau, và dễ chịu khôn tả đối với mọi giác quan của chúng ta.",
+    "para": 37
   },
   {
     "start": 940.08,
     "end": 949.06,
     "text": "For the most part we allow only outlying and transient circumstances to make our occasions.",
-    "translation": "Phần lớn thời gian, ta chỉ để cho những hoàn cảnh bên ngoài và phù du tạo nên cơ duyên cho mình."
+    "translation": "Phần lớn thời gian, ta chỉ để cho những hoàn cảnh bên ngoài và phù du tạo nên cơ duyên cho mình.",
+    "para": 37
   },
   {
     "start": 950.62,
     "end": 955.78,
     "text": "They are, in fact, the cause of our distraction.",
-    "translation": "Thực ra, chính chúng là nguyên nhân khiến ta xao nhãng."
+    "translation": "Thực ra, chính chúng là nguyên nhân khiến ta xao nhãng.",
+    "para": 38
   },
   {
     "start": 957.14,
     "end": 966.14,
     "text": "Nearest to all things is that power which fashions their being.",
-    "translation": "Gần gũi nhất với vạn vật chính là sức mạnh đang nhào nặn nên sự tồn tại của chúng."
+    "translation": "Gần gũi nhất với vạn vật chính là sức mạnh đang nhào nặn nên sự tồn tại của chúng.",
+    "para": 39
   },
   {
     "start": 966.14,
     "end": 974.2,
     "text": "Next to us the grandest laws are continually being executed.",
-    "translation": "Ngay bên cạnh ta, những quy luật vĩ đại nhất đang không ngừng được thực thi."
+    "translation": "Ngay bên cạnh ta, những quy luật vĩ đại nhất đang không ngừng được thực thi.",
+    "para": 39
   },
   {
     "start": 975.72,
     "end": 992.22,
     "text": "Next to us is not the workman whom we have hired, with whom we love so well to talk, but the workman whose work we are.",
-    "translation": "Người ở kề bên ta không phải là anh thợ ta thuê về và thích chuyện trò cùng, mà là Người Thợ đã tạo tác nên chính chúng ta."
+    "translation": "Người ở kề bên ta không phải là anh thợ ta thuê về và thích chuyện trò cùng, mà là Người Thợ đã tạo tác nên chính chúng ta.",
+    "para": 40
   },
   {
     "start": 993.24,
     "end": 1005.12,
     "text": "“How vast and profound is the influence of the subtile powers of Heaven and of Earth!”",
-    "translation": "\"Sức ảnh hưởng của những năng lực tinh vi của Trời và Đất thật bao la và sâu thẳm biết bao!\""
+    "translation": "\"Sức ảnh hưởng của những năng lực tinh vi của Trời và Đất thật bao la và sâu thẳm biết bao!\"",
+    "para": 41
   },
   {
     "start": 1006.44,
     "end": 1021.8,
     "text": "“We seek to perceive them, and we do not see them; we seek to hear them, and we do not hear them; identified with the substance of things, they cannot be separated from them.”",
-    "translation": "\"Ta tìm cách trông thấy chúng mà chẳng thấy; ta cố lắng nghe chúng mà chẳng nghe; hòa làm một với bản thể của vạn vật, chúng không thể tách rời khỏi vạn vật.\""
+    "translation": "\"Ta tìm cách trông thấy chúng mà chẳng thấy; ta cố lắng nghe chúng mà chẳng nghe; hòa làm một với bản thể của vạn vật, chúng không thể tách rời khỏi vạn vật.\"",
+    "para": 42
   },
   {
     "start": 1023.08,
     "end": 1037.98,
     "text": "“They cause that in all the universe men purify and sanctify their hearts, and clothe themselves in their holiday garments to offer sacrifices and oblations to their ancestors.",
-    "translation": "\"Chúng khiến khắp vũ trụ này con người phải thanh lọc và giữ tâm hồn trong sạch, khoác lên mình y phục ngày lễ để dâng lễ tế tự lên tổ tiên."
+    "translation": "\"Chúng khiến khắp vũ trụ này con người phải thanh lọc và giữ tâm hồn trong sạch, khoác lên mình y phục ngày lễ để dâng lễ tế tự lên tổ tiên.",
+    "para": 43
   },
   {
     "start": 1037.98,
     "end": 1044.68,
     "text": "It is an ocean of subtile intelligences.",
-    "translation": "Đó là một đại dương của những trí tuệ tinh vi."
+    "translation": "Đó là một đại dương của những trí tuệ tinh vi.",
+    "para": 43
   },
   {
     "start": 1046.14,
     "end": 1057.4,
     "text": "They are every where, above us, on our left, on our right; they environ us on all sides.”",
-    "translation": "Chúng hiện diện khắp nơi, ở trên ta, bên trái ta, bên phải ta; chúng bao bọc quanh ta từ mọi phía.\""
+    "translation": "Chúng hiện diện khắp nơi, ở trên ta, bên trái ta, bên phải ta; chúng bao bọc quanh ta từ mọi phía.\"",
+    "para": 44
   },
   {
     "start": 1059.2,
     "end": 1066.26,
     "text": "We are the subjects of an experiment which is not a little interesting to me.",
-    "translation": "Chúng ta là đối tượng của một cuộc thí nghiệm mà với tôi không hề kém phần thú vị."
+    "translation": "Chúng ta là đối tượng của một cuộc thí nghiệm mà với tôi không hề kém phần thú vị.",
+    "para": 45
   },
   {
     "start": 1066.26,
     "end": 1080.26,
     "text": "Can we not do without the society of our gossips a little while under these circumstances,—have our own thoughts to cheer us?",
-    "translation": "Chẳng lẽ trong hoàn cảnh ấy ta không thể tạm rời xa đám bạn ngồi lê đôi mách một lúc, để có những suy tư của riêng mình làm khuây khỏa hay sao?"
+    "translation": "Chẳng lẽ trong hoàn cảnh ấy ta không thể tạm rời xa đám bạn ngồi lê đôi mách một lúc, để có những suy tư của riêng mình làm khuây khỏa hay sao?",
+    "para": 45
   },
   {
     "start": 1080.26,
     "end": 1090.24,
     "text": "Confucius says truly, “Virtue does not remain as an abandoned orphan; it must of necessity have neighbors.”",
-    "translation": "Khổng Tử đã nói thật chí lý: \"Đức không cô độc; ắt có láng giềng.\""
+    "translation": "Khổng Tử đã nói thật chí lý: \"Đức không cô độc; ắt có láng giềng.\"",
+    "para": 45
   },
   {
     "start": 1091.84,
     "end": 1098.9,
     "text": "With thinking we may be beside ourselves in a sane sense.",
-    "translation": "Nhờ suy tư, ta có thể bước ra khỏi chính mình theo một nghĩa hoàn toàn tỉnh táo."
+    "translation": "Nhờ suy tư, ta có thể bước ra khỏi chính mình theo một nghĩa hoàn toàn tỉnh táo.",
+    "para": 46
   },
   {
     "start": 1100.56,
     "end": 1114.74,
     "text": "By a conscious effort of the mind we can stand aloof from actions and their consequences; and all things, good and bad, go by us like a torrent.",
-    "translation": "Bằng một nỗ lực có ý thức của tâm trí, ta có thể đứng tách biệt khỏi các hành động và hệ quả của chúng; và mọi sự việc, tốt cũng như xấu, đều trôi qua bên ta như một dòng thác lũ."
+    "translation": "Bằng một nỗ lực có ý thức của tâm trí, ta có thể đứng tách biệt khỏi các hành động và hệ quả của chúng; và mọi sự việc, tốt cũng như xấu, đều trôi qua bên ta như một dòng thác lũ.",
+    "para": 47
   },
   {
     "start": 1114.74,
     "end": 1119.64,
     "text": "We are not wholly involved in Nature.",
-    "translation": "Ta không hoàn toàn bị cuốn chìm trong Thiên nhiên."
+    "translation": "Ta không hoàn toàn bị cuốn chìm trong Thiên nhiên.",
+    "para": 47
   },
   {
     "start": 1120.96,
     "end": 1130.68,
     "text": "I may be either the drift-wood in the stream, or Indra in the sky looking down on it.",
-    "translation": "Tôi có thể vừa là khúc gỗ trôi trên dòng nước, vừa là thần Indra trên bầu trời nhìn xuống nó."
+    "translation": "Tôi có thể vừa là khúc gỗ trôi trên dòng nước, vừa là thần Indra trên bầu trời nhìn xuống nó.",
+    "para": 48
   },
   {
     "start": 1131.72,
     "end": 1142.6,
     "text": "I may be affected by a theatrical exhibition; on the other hand, I may not be affected by an actual event which appears to concern me much more.",
-    "translation": "Tôi có thể xúc động trước một vở diễn trên sân khấu; mặt khác, tôi lại có thể không hề lay động trước một biến cố có thật dường như liên quan mật thiết đến mình hơn nhiều."
+    "translation": "Tôi có thể xúc động trước một vở diễn trên sân khấu; mặt khác, tôi lại có thể không hề lay động trước một biến cố có thật dường như liên quan mật thiết đến mình hơn nhiều.",
+    "para": 48
   },
   {
     "start": 1142.6,
     "end": 1164.98,
     "text": "I only know myself as a human entity; the scene, so to speak, of thoughts and affections; and am sensible of a certain doubleness by which I can stand as remote from myself as from another.",
-    "translation": "Tôi chỉ biết đến bản thân mình như một thực thể con người; nói cách khác, là sân khấu của những ý nghĩ và tình cảm; và tôi ý thức được một tính song trùng nào đó giúp tôi có thể đứng xa bản thân mình chẳng khác nào đứng xa một người khác."
+    "translation": "Tôi chỉ biết đến bản thân mình như một thực thể con người; nói cách khác, là sân khấu của những ý nghĩ và tình cảm; và tôi ý thức được một tính song trùng nào đó giúp tôi có thể đứng xa bản thân mình chẳng khác nào đứng xa một người khác.",
+    "para": 48
   },
   {
     "start": 1166.16,
     "end": 1195.04,
     "text": "However intense my experience, I am conscious of the presence and criticism of a part of me, which, as it were, is not a part of me, but spectator, sharing no experience, but taking note of it; and that is no more I than it is you.",
-    "translation": "Dù trải nghiệm của tôi có mãnh liệt đến đâu, tôi vẫn ý thức được sự hiện diện và cái nhìn phê phán của một phần trong tôi — phần ấy dường như không thuộc về tôi, mà là một khán giả, không dự phần vào trải nghiệm nào mà chỉ lặng lẽ ghi nhận; và phần ấy chẳng phải là tôi hơn là bạn."
+    "translation": "Dù trải nghiệm của tôi có mãnh liệt đến đâu, tôi vẫn ý thức được sự hiện diện và cái nhìn phê phán của một phần trong tôi — phần ấy dường như không thuộc về tôi, mà là một khán giả, không dự phần vào trải nghiệm nào mà chỉ lặng lẽ ghi nhận; và phần ấy chẳng phải là tôi hơn là bạn.",
+    "para": 49
   },
   {
     "start": 1196.52,
     "end": 1206.34,
     "text": "When the play, it may be the tragedy, of life is over, the spectator goes his way.",
-    "translation": "Khi vở kịch — có thể là bi kịch — của cuộc đời hạ màn, người khán giả ấy lại cất bước đi."
+    "translation": "Khi vở kịch — có thể là bi kịch — của cuộc đời hạ màn, người khán giả ấy lại cất bước đi.",
+    "para": 50
   },
   {
     "start": 1207.56,
     "end": 1215.96,
     "text": "It was a kind of fiction, a work of the imagination only, so far as he was concerned.",
-    "translation": "Với ông ta, đó chẳng qua chỉ là một thứ hư cấu, một tác phẩm của trí tưởng tượng mà thôi."
+    "translation": "Với ông ta, đó chẳng qua chỉ là một thứ hư cấu, một tác phẩm của trí tưởng tượng mà thôi.",
+    "para": 51
   },
   {
     "start": 1215.96,
     "end": 1224.7,
     "text": "This doubleness may easily make us poor neighbors and friends sometimes.",
-    "translation": "Tính song trùng này đôi khi dễ khiến chúng ta trở thành những người hàng xóm và người bạn tồi."
+    "translation": "Tính song trùng này đôi khi dễ khiến chúng ta trở thành những người hàng xóm và người bạn tồi.",
+    "para": 51
   },
   {
     "start": 1226.42,
     "end": 1230.64,
     "text": "I find it wholesome to be alone the greater part of the time.",
-    "translation": "Tôi thấy ở một mình phần lớn thời gian là điều thật lành mạnh."
+    "translation": "Tôi thấy ở một mình phần lớn thời gian là điều thật lành mạnh.",
+    "para": 52
   },
   {
     "start": 1231.32,
     "end": 1236.0,
     "text": "To be in company, even with the best, is soon wearisome and dissipating.",
-    "translation": "Sống chung với người khác, ngay cả với những người tốt đẹp nhất, cũng chẳng mấy chốc trở nên mệt mỏi và làm phân tán tinh thần."
+    "translation": "Sống chung với người khác, ngay cả với những người tốt đẹp nhất, cũng chẳng mấy chốc trở nên mệt mỏi và làm phân tán tinh thần.",
+    "para": 52
   },
   {
     "start": 1240.06,
     "end": 1242.66,
     "text": "I love to be alone.",
-    "translation": "Tôi yêu việc ở một mình."
+    "translation": "Tôi yêu việc ở một mình.",
+    "para": 53
   },
   {
     "start": 1242.66,
     "end": 1250.42,
     "text": "I never found the companion that was so companionable as solitude.",
-    "translation": "Tôi chưa từng tìm thấy người bạn đồng hành nào dễ bầu bạn hơn nỗi cô độc."
+    "translation": "Tôi chưa từng tìm thấy người bạn đồng hành nào dễ bầu bạn hơn nỗi cô độc.",
+    "para": 53
   },
   {
     "start": 1252.5,
     "end": 1261.46,
     "text": "We are for the most part more lonely when we go abroad among men than when we stay in our chambers.",
-    "translation": "Phần lớn thời gian, ta cảm thấy cô đơn hơn khi bước ra ngoài giữa đám đông nhân loại so với khi ở yên trong căn phòng của mình."
+    "translation": "Phần lớn thời gian, ta cảm thấy cô đơn hơn khi bước ra ngoài giữa đám đông nhân loại so với khi ở yên trong căn phòng của mình.",
+    "para": 54
   },
   {
     "start": 1263.8,
     "end": 1272.08,
     "text": "A man thinking or working is always alone, let him be where he will.",
-    "translation": "Một con người đang suy tư hay đang làm việc thì bao giờ cũng ở một mình, bất kể anh ta đang đứng ở đâu."
+    "translation": "Một con người đang suy tư hay đang làm việc thì bao giờ cũng ở một mình, bất kể anh ta đang đứng ở đâu.",
+    "para": 55
   },
   {
     "start": 1273.14,
     "end": 1279.98,
     "text": "Solitude is not measured by the miles of space that intervene between a man and his fellows.",
-    "translation": "Nỗi cô độc không được đo bằng số dặm không gian ngăn cách một con người với đồng loại."
+    "translation": "Nỗi cô độc không được đo bằng số dặm không gian ngăn cách một con người với đồng loại.",
+    "para": 55
   },
   {
     "start": 1281.78,
     "end": 1293.6,
     "text": "The really diligent student in one of the crowded hives of Cambridge College is as solitary as a dervish in the desert.",
-    "translation": "Người sinh viên thực sự miệt mài trong một trong những tổ ong đông đúc ở Đại học Cambridge cũng cô độc chẳng kém gì một tu sĩ khổ hạnh giữa sa mạc."
+    "translation": "Người sinh viên thực sự miệt mài trong một trong những tổ ong đông đúc ở Đại học Cambridge cũng cô độc chẳng kém gì một tu sĩ khổ hạnh giữa sa mạc.",
+    "para": 56
   },
   {
     "start": 1295.18,
     "end": 1371.14,
     "text": "The farmer can work alone in the field or the woods all day, hoeing or chopping, and not feel lonesome, because he is employed; but when he comes home at night he cannot sit down in a room alone, at the mercy of his thoughts, but must be where he can “see the folks,” and recreate, and as he thinks remunerate himself for his day’s solitude; and hence he wonders how the student can sit alone in the house all night and most of the day without ennui and “the blues;” but he does not realize that the student, though in the house, is still at work in his field, and chopping in his woods, as the farmer in his, and in turn seeks the same recreation and society that the latter does, though it may be a more condensed form of it.",
-    "translation": "Người nông dân có thể làm việc một mình ngoài đồng hay trong rừng suốt cả ngày, cuốc đất hay đốn củi, mà không thấy cô đơn, bởi ông ta bận rộn; nhưng khi tối về nhà, ông không thể ngồi một mình trong phòng, phó mặc cho những suy nghĩ của mình, mà phải đến nơi có thể \"gặp gỡ mọi người\", để giải khuây và như ông nghĩ là bù đắp cho một ngày cô độc của mình; bởi thế ông lấy làm lạ sao người học trò có thể ngồi một mình trong nhà suốt đêm và gần trọn cả ngày mà không thấy chán nản hay \"buồn rầu\"; nhưng ông không nhận ra rằng người học trò ấy, dù ở trong nhà, vẫn đang cày cuốc trên cánh đồng của mình và đốn củi trong khu rừng của mình, hệt như người nông dân kia, và đến lượt mình cũng tìm kiếm sự giải khuây và giao tiếp y hệt người nông dân, dẫu có thể dưới một hình thức cô đọng hơn."
+    "translation": "Người nông dân có thể làm việc một mình ngoài đồng hay trong rừng suốt cả ngày, cuốc đất hay đốn củi, mà không thấy cô đơn, bởi ông ta bận rộn; nhưng khi tối về nhà, ông không thể ngồi một mình trong phòng, phó mặc cho những suy nghĩ của mình, mà phải đến nơi có thể \"gặp gỡ mọi người\", để giải khuây và như ông nghĩ là bù đắp cho một ngày cô độc của mình; bởi thế ông lấy làm lạ sao người học trò có thể ngồi một mình trong nhà suốt đêm và gần trọn cả ngày mà không thấy chán nản hay \"buồn rầu\"; nhưng ông không nhận ra rằng người học trò ấy, dù ở trong nhà, vẫn đang cày cuốc trên cánh đồng của mình và đốn củi trong khu rừng của mình, hệt như người nông dân kia, và đến lượt mình cũng tìm kiếm sự giải khuây và giao tiếp y hệt người nông dân, dẫu có thể dưới một hình thức cô đọng hơn.",
+    "para": 57
   },
   {
     "start": 1371.14,
     "end": 1375.0,
     "text": "Society is commonly too cheap.",
-    "translation": "Sự giao du xã hội thường quá rẻ mạt."
+    "translation": "Sự giao du xã hội thường quá rẻ mạt.",
+    "para": 57
   },
   {
     "start": 1376.6,
     "end": 1382.7,
     "text": "We meet at very short intervals, not having had time to acquire any new value for each other.",
-    "translation": "Ta gặp nhau quá đỗi thường xuyên, chưa kịp có đủ thời gian để tích lũy thêm giá trị mới mẻ nào dành cho nhau."
+    "translation": "Ta gặp nhau quá đỗi thường xuyên, chưa kịp có đủ thời gian để tích lũy thêm giá trị mới mẻ nào dành cho nhau.",
+    "para": 58
   },
   {
     "start": 1383.42,
     "end": 1391.06,
     "text": "We meet at meals three times a day, and give each other a new taste of that old musty cheese that we are.",
-    "translation": "Ta gặp nhau vào bữa ăn ngày ba lần, và lại trao cho nhau một miếng mới của tảng phô mai cũ mốc chính là bản thân ta."
+    "translation": "Ta gặp nhau vào bữa ăn ngày ba lần, và lại trao cho nhau một miếng mới của tảng phô mai cũ mốc chính là bản thân ta.",
+    "para": 58
   },
   {
     "start": 1391.84,
     "end": 1406.02,
     "text": "We have had to agree on a certain set of rules, called etiquette and politeness, to make this frequent meeting tolerable and that we need not come to open war.",
-    "translation": "Ta đã phải thống nhất một bộ quy tắc gọi là lễ nghi và phép lịch sự để làm cho những cuộc gặp gỡ dày đặc này trở nên chịu đựng nổi và khỏi dẫn tới chiến tranh công khai."
+    "translation": "Ta đã phải thống nhất một bộ quy tắc gọi là lễ nghi và phép lịch sự để làm cho những cuộc gặp gỡ dày đặc này trở nên chịu đựng nổi và khỏi dẫn tới chiến tranh công khai.",
+    "para": 58
   },
   {
     "start": 1407.1,
     "end": 1425.78,
     "text": "We meet at the post-office, and at the sociable, and about the fireside every night; we live thick and are in each other’s way, and stumble over one another, and I think that we thus lose some respect for one another.",
-    "translation": "Ta gặp nhau ở bưu điện, ở buổi họp mặt, và quanh lò sưởi mỗi tối; ta sống chen chúc, cản trở lối đi của nhau và vấp phải nhau, và tôi nghĩ nhờ thế mà ta đánh mất đi phần nào sự tôn trọng dành cho nhau."
+    "translation": "Ta gặp nhau ở bưu điện, ở buổi họp mặt, và quanh lò sưởi mỗi tối; ta sống chen chúc, cản trở lối đi của nhau và vấp phải nhau, và tôi nghĩ nhờ thế mà ta đánh mất đi phần nào sự tôn trọng dành cho nhau.",
+    "para": 58
   },
   {
     "start": 1427.26,
     "end": 1432.44,
     "text": "Certainly less frequency would suffice for all important and hearty communications.",
-    "translation": "Chắc chắn rằng gặp gỡ ít thường xuyên hơn vẫn thừa đủ cho mọi cuộc trao đổi quan trọng và chân thành."
+    "translation": "Chắc chắn rằng gặp gỡ ít thường xuyên hơn vẫn thừa đủ cho mọi cuộc trao đổi quan trọng và chân thành.",
+    "para": 59
   },
   {
     "start": 1434.26,
     "end": 1441.22,
     "text": "Consider the girls in a factory,—never alone, hardly in their dreams.",
-    "translation": "Hãy nghĩ đến những cô gái trong nhà máy — chưa bao giờ được ở một mình, ngay cả trong giấc mơ cũng khó lòng có được."
+    "translation": "Hãy nghĩ đến những cô gái trong nhà máy — chưa bao giờ được ở một mình, ngay cả trong giấc mơ cũng khó lòng có được.",
+    "para": 60
   },
   {
     "start": 1442.14,
     "end": 1448.66,
     "text": "It would be better if there were but one inhabitant to a square mile, as where I live.",
-    "translation": "Sẽ tốt hơn nhiều nếu mỗi dặm vuông chỉ có một cư dân, như nơi tôi đang sống."
+    "translation": "Sẽ tốt hơn nhiều nếu mỗi dặm vuông chỉ có một cư dân, như nơi tôi đang sống.",
+    "para": 60
   },
   {
     "start": 1450.2,
     "end": 1456.02,
     "text": "The value of a man is not in his skin, that we should touch him.",
-    "translation": "Giá trị của một con người không nằm ở làn da, để mà ta cứ phải đụng chạm vào anh ta."
+    "translation": "Giá trị của một con người không nằm ở làn da, để mà ta cứ phải đụng chạm vào anh ta.",
+    "para": 61
   },
   {
     "start": 1457.34,
     "end": 1477.54,
     "text": "I have heard of a man lost in the woods and dying of famine and exhaustion at the foot of a tree, whose loneliness was relieved by the grotesque visions with which, owing to bodily weakness, his diseased imagination surrounded him, and which he believed to be real.",
-    "translation": "Tôi từng nghe kể về một người lạc trong rừng, sắp chết vì đói lả và kiệt sức dưới gốc cây, nỗi cô đơn của ông ta được xoa dịu bởi những ảo ảnh kỳ quái mà do thể xác suy nhược, trí tưởng tượng bệnh hoạn của ông đã vây quanh ông, và ông tin chúng là có thật."
+    "translation": "Tôi từng nghe kể về một người lạc trong rừng, sắp chết vì đói lả và kiệt sức dưới gốc cây, nỗi cô đơn của ông ta được xoa dịu bởi những ảo ảnh kỳ quái mà do thể xác suy nhược, trí tưởng tượng bệnh hoạn của ông đã vây quanh ông, và ông tin chúng là có thật.",
+    "para": 62
   },
   {
     "start": 1479.02,
     "end": 1495.28,
     "text": "So also, owing to bodily and mental health and strength, we may be continually cheered by a like but more normal and natural society, and come to know that we are never alone.",
-    "translation": "Cũng tương tự như thế, nhờ thể chất và tinh thần khỏe mạnh, cường tráng, ta có thể luôn được cổ vũ bởi một mối bầu bạn tương tự nhưng bình thường và tự nhiên hơn, và nhận ra rằng ta chưa bao giờ đơn độc."
+    "translation": "Cũng tương tự như thế, nhờ thể chất và tinh thần khỏe mạnh, cường tráng, ta có thể luôn được cổ vũ bởi một mối bầu bạn tương tự nhưng bình thường và tự nhiên hơn, và nhận ra rằng ta chưa bao giờ đơn độc.",
+    "para": 63
   },
   {
     "start": 1496.46,
     "end": 1503.86,
     "text": "I have a great deal of company in my house; especially in the morning, when nobody calls.",
-    "translation": "Tôi có rất nhiều khách khứa trong nhà mình; nhất là vào buổi sáng, khi chẳng có ai ghé thăm."
+    "translation": "Tôi có rất nhiều khách khứa trong nhà mình; nhất là vào buổi sáng, khi chẳng có ai ghé thăm.",
+    "para": 64
   },
   {
     "start": 1504.94,
     "end": 1513.14,
     "text": "Let me suggest a few comparisons, that some one may convey an idea of my situation.",
-    "translation": "Hãy để tôi gợi ra vài phép so sánh, hầu mong có ai đó hình dung được tình cảnh của tôi."
+    "translation": "Hãy để tôi gợi ra vài phép so sánh, hầu mong có ai đó hình dung được tình cảnh của tôi.",
+    "para": 64
   },
   {
     "start": 1514.56,
     "end": 1523.1,
     "text": "I am no more lonely than the loon in the pond that laughs so loud, or than Walden Pond itself.",
-    "translation": "Tôi chẳng cô đơn hơn con chim lặn trên hồ vẫn cất tiếng cười vang dội, hay cô đơn hơn chính hồ Walden."
+    "translation": "Tôi chẳng cô đơn hơn con chim lặn trên hồ vẫn cất tiếng cười vang dội, hay cô đơn hơn chính hồ Walden.",
+    "para": 65
   },
   {
     "start": 1524.42,
     "end": 1529.66,
     "text": "What company has that lonely lake, I pray?",
-    "translation": "Hỏi thử mặt hồ cô tịch kia có bầu bạn nào không?"
+    "translation": "Hỏi thử mặt hồ cô tịch kia có bầu bạn nào không?",
+    "para": 66
   },
   {
     "start": 1530.58,
     "end": 1538.82,
     "text": "And yet it has not the blue devils, but the blue angels in it, in the azure tint of its waters.",
-    "translation": "Ấy thế mà trong lòng nó không hề có lũ quỷ u sầu, mà có những thiên thần xanh biếc ngự trị, trong sắc lam ngọc của làn nước."
+    "translation": "Ấy thế mà trong lòng nó không hề có lũ quỷ u sầu, mà có những thiên thần xanh biếc ngự trị, trong sắc lam ngọc của làn nước.",
+    "para": 66
   },
   {
     "start": 1540.44,
     "end": 1548.02,
     "text": "The sun is alone, except in thick weather, when there sometimes appear to be two, but one is a mock sun.",
-    "translation": "Mặt trời đứng một mình, trừ khi trời mù sương, lúc ấy đôi khi hiện ra như có hai mặt trời, nhưng một cái chỉ là mặt trời giả."
+    "translation": "Mặt trời đứng một mình, trừ khi trời mù sương, lúc ấy đôi khi hiện ra như có hai mặt trời, nhưng một cái chỉ là mặt trời giả.",
+    "para": 67
   },
   {
     "start": 1549.96,
     "end": 1560.76,
     "text": "God is alone,—but the devil, he is far from being alone; he sees a great deal of company; he is legion.",
-    "translation": "Thượng Đế đứng một mình — còn ma quỷ thì khác xa sự cô độc; hắn có biết bao bầu bạn; hắn là cả một quân đoàn."
+    "translation": "Thượng Đế đứng một mình — còn ma quỷ thì khác xa sự cô độc; hắn có biết bao bầu bạn; hắn là cả một quân đoàn.",
+    "para": 68
   },
   {
     "start": 1562.26,
     "end": 1577.02,
     "text": "I am no more lonely than a single mullein or dandelion in a pasture, or a bean leaf, or sorrel, or a horse-fly, or a bumble-bee.",
-    "translation": "Tôi chẳng cô đơn hơn một nhành hoa mao nhị hay bồ công anh đơn độc trên đồng cỏ, hay một chiếc lá đậu, một ngọn chua me, một con ruồi trâu hay một chú ong nghệ."
+    "translation": "Tôi chẳng cô đơn hơn một nhành hoa mao nhị hay bồ công anh đơn độc trên đồng cỏ, hay một chiếc lá đậu, một ngọn chua me, một con ruồi trâu hay một chú ong nghệ.",
+    "para": 69
   },
   {
     "start": 1577.96,
     "end": 1596.16,
     "text": "I am no more lonely than the Mill Brook, or a weathercock, or the north star, or the south wind, or an April shower, or a January thaw, or the first spider in a new house.",
-    "translation": "Tôi chẳng cô đơn hơn dòng suối Mill Brook, hay chiếc chong chóng gió, hay sao Bắc Đẩu, hay ngọn gió nam, hay cơn mưa rào tháng Tư, hay đợt tan băng tháng Giêng, hay con nhện đầu tiên trong một ngôi nhà mới."
+    "translation": "Tôi chẳng cô đơn hơn dòng suối Mill Brook, hay chiếc chong chóng gió, hay sao Bắc Đẩu, hay ngọn gió nam, hay cơn mưa rào tháng Tư, hay đợt tan băng tháng Giêng, hay con nhện đầu tiên trong một ngôi nhà mới.",
+    "para": 69
   },
   {
     "start": 1597.22,
     "end": 1648.38,
     "text": "I have occasional visits in the long winter evenings, when the snow falls fast and the wind howls in the wood, from an old settler and original proprietor, who is reported to have dug Walden Pond, and stoned it, and fringed it with pine woods; who tells me stories of old time and of new eternity; and between us we manage to pass a cheerful evening with social mirth and pleasant views of things, even without apples or cider,—a most wise and humorous friend, whom I love much, who keeps himself more secret than ever did Goffe or Whalley; and though he is thought to be dead, none can show where he is buried.",
-    "translation": "Vào những buổi tối mùa đông dài đằng đẵng, khi tuyết rơi dày và gió hú trong rừng, thỉnh thoảng tôi lại đón chuyến viếng thăm của một vị cư dân cổ xưa và là chủ nhân nguyên thủy, người được đồn đại là đã đào nên hồ Walden, lát đá quanh bờ và viền rừng thông bao bọc; ông kể cho tôi nghe những câu chuyện về thời xa xưa và về cõi vĩnh hằng mới mẻ; và hai chúng tôi cùng nhau trải qua một buổi tối vui vẻ với niềm hân hoan giao cảm và những góc nhìn thú vị về vạn vật, ngay cả khi chẳng có táo hay rượu táo — một người bạn cực kỳ thông thái và hóm hỉnh mà tôi vô cùng yêu quý, người giữ mình kín đáo hơn cả Goffe hay Whalley năm xưa; và dẫu người ta tưởng ông đã qua đời, chẳng ai có thể chỉ ra mộ ông nằm ở đâu."
+    "translation": "Vào những buổi tối mùa đông dài đằng đẵng, khi tuyết rơi dày và gió hú trong rừng, thỉnh thoảng tôi lại đón chuyến viếng thăm của một vị cư dân cổ xưa và là chủ nhân nguyên thủy, người được đồn đại là đã đào nên hồ Walden, lát đá quanh bờ và viền rừng thông bao bọc; ông kể cho tôi nghe những câu chuyện về thời xa xưa và về cõi vĩnh hằng mới mẻ; và hai chúng tôi cùng nhau trải qua một buổi tối vui vẻ với niềm hân hoan giao cảm và những góc nhìn thú vị về vạn vật, ngay cả khi chẳng có táo hay rượu táo — một người bạn cực kỳ thông thái và hóm hỉnh mà tôi vô cùng yêu quý, người giữ mình kín đáo hơn cả Goffe hay Whalley năm xưa; và dẫu người ta tưởng ông đã qua đời, chẳng ai có thể chỉ ra mộ ông nằm ở đâu.",
+    "para": 69
   },
   {
     "start": 1649.86,
     "end": 1684.82,
     "text": "An elderly dame, too, dwells in my neighborhood, invisible to most persons, in whose odorous herb garden I love to stroll sometimes, gathering simples and listening to her fables; for she has a genius of unequalled fertility, and her memory runs back farther than mythology, and she can tell me the original of every fable, and on what fact every one is founded, for the incidents occurred when she was young.",
-    "translation": "Một bà lão nữa cũng sống trong vùng lân cận tôi, vô hình trước mắt hầu hết mọi người; trong khu vườn thảo mộc ngát hương của bà, tôi đôi khi thích rảo bước dạo chơi, hái vài vị thuốc và lắng nghe những câu chuyện ngụ ngôn của bà; bởi bà có một thiên tài sinh sôi vô song, trí nhớ của bà ngược dòng xa hơn cả thần thoại, và bà có thể kể cho tôi nghe nguồn gốc của mọi truyền thuyết cũng như sự thật làm nền cho từng câu chuyện, bởi những biến cố ấy đều xảy ra khi bà còn trẻ."
+    "translation": "Một bà lão nữa cũng sống trong vùng lân cận tôi, vô hình trước mắt hầu hết mọi người; trong khu vườn thảo mộc ngát hương của bà, tôi đôi khi thích rảo bước dạo chơi, hái vài vị thuốc và lắng nghe những câu chuyện ngụ ngôn của bà; bởi bà có một thiên tài sinh sôi vô song, trí nhớ của bà ngược dòng xa hơn cả thần thoại, và bà có thể kể cho tôi nghe nguồn gốc của mọi truyền thuyết cũng như sự thật làm nền cho từng câu chuyện, bởi những biến cố ấy đều xảy ra khi bà còn trẻ.",
+    "para": 70
   },
   {
     "start": 1685.74,
     "end": 1696.18,
     "text": "A ruddy and lusty old dame, who delights in all weathers and seasons, and is likely to outlive all her children yet.",
-    "translation": "Một bà lão hồng hào và tráng kiện, người say mê mọi tiết trời và bốn mùa, và hẳn sẽ còn sống lâu hơn hết thảy các con cháu của mình."
+    "translation": "Một bà lão hồng hào và tráng kiện, người say mê mọi tiết trời và bốn mùa, và hẳn sẽ còn sống lâu hơn hết thảy các con cháu của mình.",
+    "para": 70
   },
   {
     "start": 1697.56,
     "end": 1737.64,
     "text": "The indescribable innocence and beneficence of Nature,—of sun and wind and rain, of summer and winter,—such health, such cheer, they afford forever! and such sympathy have they ever with our race, that all Nature would be affected, and the sun’s brightness fade, and the winds would sigh humanely, and the clouds rain tears, and the woods shed their leaves and put on mourning in midsummer, if any man should ever for a just cause grieve.",
-    "translation": "Sự hồn nhiên và nhân từ khôn tả của Thiên nhiên — của nắng, gió và mưa, của mùa hạ và mùa đông — thứ sức khỏe, thứ niềm vui mà chúng ban tặng mãi mãi! Và chúng hằng giữ niềm đồng cảm sâu sắc với giống loài ta đến nỗi toàn thể Thiên nhiên sẽ rung động, ánh sáng mặt trời sẽ phai nhạt, những cơn gió sẽ thở dài đầy nhân tính, mây sẽ tuôn mưa nước mắt, và rừng cây sẽ trút lá mặc tang giữa mùa hạ, nếu có một con người nào phải đau buồn vì một nguyên cớ chính đáng."
+    "translation": "Sự hồn nhiên và nhân từ khôn tả của Thiên nhiên — của nắng, gió và mưa, của mùa hạ và mùa đông — thứ sức khỏe, thứ niềm vui mà chúng ban tặng mãi mãi! Và chúng hằng giữ niềm đồng cảm sâu sắc với giống loài ta đến nỗi toàn thể Thiên nhiên sẽ rung động, ánh sáng mặt trời sẽ phai nhạt, những cơn gió sẽ thở dài đầy nhân tính, mây sẽ tuôn mưa nước mắt, và rừng cây sẽ trút lá mặc tang giữa mùa hạ, nếu có một con người nào phải đau buồn vì một nguyên cớ chính đáng.",
+    "para": 71
   },
   {
     "start": 1739.82,
     "end": 1742.68,
     "text": "Shall I not have intelligence with the earth?",
-    "translation": "Há tôi lại không có sự tương thông với mặt đất sao?"
+    "translation": "Há tôi lại không có sự tương thông với mặt đất sao?",
+    "para": 72
   },
   {
     "start": 1742.68,
     "end": 1749.52,
     "text": "Am I not partly leaves and vegetable mould myself?",
-    "translation": "Chẳng phải chính tôi cũng có một phần là lá cây và lớp đất mùn thảo mộc hay sao?"
+    "translation": "Chẳng phải chính tôi cũng có một phần là lá cây và lớp đất mùn thảo mộc hay sao?",
+    "para": 72
   },
   {
     "start": 1752.3,
     "end": 1757.58,
     "text": "What is the pill which will keep us well, serene, contented?",
-    "translation": "Đâu là viên thuốc giữ cho ta khỏe mạnh, thanh thản và mãn nguyện?"
+    "translation": "Đâu là viên thuốc giữ cho ta khỏe mạnh, thanh thản và mãn nguyện?",
+    "para": 73
   },
   {
     "start": 1758.6,
     "end": 1785.62,
     "text": "Not my or thy great-grandfather’s, but our great-grandmother Nature’s universal, vegetable, botanic medicines, by which she has kept herself young always, outlived so many old Parrs in her day, and fed her health with their decaying fatness.",
-    "translation": "Không phải thứ thuốc của cụ cố tôi hay cụ cố anh, mà là những vị thuốc thảo mộc phổ quát của bà cố Thiên nhiên, thứ mà nhờ đó nàng luôn giữ được tuổi thanh xuân, sống lâu hơn biết bao cụ ông Parr trong thời đại mình, và nuôi dưỡng sức khỏe của nàng bằng chính xác thịt phì nhiêu đang phân hủy của họ."
+    "translation": "Không phải thứ thuốc của cụ cố tôi hay cụ cố anh, mà là những vị thuốc thảo mộc phổ quát của bà cố Thiên nhiên, thứ mà nhờ đó nàng luôn giữ được tuổi thanh xuân, sống lâu hơn biết bao cụ ông Parr trong thời đại mình, và nuôi dưỡng sức khỏe của nàng bằng chính xác thịt phì nhiêu đang phân hủy của họ.",
+    "para": 73
   },
   {
     "start": 1787.14,
     "end": 1812.14,
     "text": "For my panacea, instead of one of those quack vials of a mixture dipped from Acheron and the Dead Sea, which come out of those long shallow black-schooner looking wagons which we sometimes see made to carry bottles, let me have a draught of undiluted morning air.",
-    "translation": "Về phần liều thuốc bách bệnh của riêng tôi, thay vì một trong những lọ thuốc lang băm pha chế từ dòng sông Acheron và Biển Chết, được chở ra từ những cỗ xe đen dài và nông trông như thuyền buồm mà ta đôi khi thấy dùng để chở chai lọ, hãy cho tôi một ngụm không khí ban mai nguyên chất."
+    "translation": "Về phần liều thuốc bách bệnh của riêng tôi, thay vì một trong những lọ thuốc lang băm pha chế từ dòng sông Acheron và Biển Chết, được chở ra từ những cỗ xe đen dài và nông trông như thuyền buồm mà ta đôi khi thấy dùng để chở chai lọ, hãy cho tôi một ngụm không khí ban mai nguyên chất.",
+    "para": 74
   },
   {
     "start": 1812.14,
     "end": 1815.18,
     "text": "Morning air!",
-    "translation": "Không khí ban mai!"
+    "translation": "Không khí ban mai!",
+    "para": 74
   },
   {
     "start": 1816.34,
     "end": 1836.6,
     "text": "If men will not drink of this at the fountain-head of the day, why, then, we must even bottle up some and sell it in the shops, for the benefit of those who have lost their subscription ticket to morning time in this world.",
-    "translation": "Nếu con người không chịu uống thứ này ngay tại đầu nguồn của ngày mới, vậy thì ta đành phải đóng chai một ít mà bán trong các cửa hiệu, vì lợi ích của những kẻ đã đánh mất tấm vé đặt mua buổi sớm mai trên cõi đời này."
+    "translation": "Nếu con người không chịu uống thứ này ngay tại đầu nguồn của ngày mới, vậy thì ta đành phải đóng chai một ít mà bán trong các cửa hiệu, vì lợi ích của những kẻ đã đánh mất tấm vé đặt mua buổi sớm mai trên cõi đời này.",
+    "para": 75
   },
   {
     "start": 1837.96,
     "end": 1855.8,
     "text": "But remember, it will not keep quite till noon-day even in the coolest cellar, but drive out the stopples long ere that and follow westward the steps of Aurora.",
-    "translation": "Nhưng hãy nhớ rằng, nó sẽ không giữ được đến tận giữa trưa ngay cả trong hầm rượu mát nhất, mà sẽ bật tung nút chai từ lâu trước đó để đuổi theo bước chân của nữ thần Bình Minh Aurora về phía tây."
+    "translation": "Nhưng hãy nhớ rằng, nó sẽ không giữ được đến tận giữa trưa ngay cả trong hầm rượu mát nhất, mà sẽ bật tung nút chai từ lâu trước đó để đuổi theo bước chân của nữ thần Bình Minh Aurora về phía tây.",
+    "para": 76
   },
   {
     "start": 1857.36,
     "end": 1889.46,
     "text": "I am no worshipper of Hygeia, who was the daughter of that old herb-doctor Æsculapius, and who is represented on monuments holding a serpent in one hand, and in the other a cup out of which the serpent sometimes drinks; but rather of Hebe, cupbearer to Jupiter, who was the daughter of Juno and wild lettuce, and who had the power of restoring gods and men to the vigor of youth.",
-    "translation": "Tôi không phải là tín đồ của Hygeia, con gái của ông thầy thuốc thảo dược già nua Æsculapius, người thường được tạc trên các tượng đài với một tay cầm con rắn và tay kia cầm chiếc cốc mà đôi khi con rắn uống nước từ đó; mà đúng hơn là của Hebe, nữ thần rót rượu cho Jupiter, con gái của Juno và rau diếp hoang, người có quyền năng phục hồi sinh lực thanh xuân cho cả thần linh lẫn loài người."
+    "translation": "Tôi không phải là tín đồ của Hygeia, con gái của ông thầy thuốc thảo dược già nua Æsculapius, người thường được tạc trên các tượng đài với một tay cầm con rắn và tay kia cầm chiếc cốc mà đôi khi con rắn uống nước từ đó; mà đúng hơn là của Hebe, nữ thần rót rượu cho Jupiter, con gái của Juno và rau diếp hoang, người có quyền năng phục hồi sinh lực thanh xuân cho cả thần linh lẫn loài người.",
+    "para": 77
   },
   {
     "start": 1889.46,
     "end": 1904.96,
     "text": "She was probably the only thoroughly sound-conditioned, healthy, and robust young lady that ever walked the globe, and wherever she came it was spring.",
-    "translation": "Nàng có lẽ là thiếu nữ duy nhất thực sự cường tráng, khỏe khoắn và tràn đầy sức sống từng đặt chân lên địa cầu này, và bất cứ nơi nào nàng đến, nơi ấy liền hóa thành mùa xuân."
+    "translation": "Nàng có lẽ là thiếu nữ duy nhất thực sự cường tráng, khỏe khoắn và tràn đầy sức sống từng đặt chân lên địa cầu này, và bất cứ nơi nào nàng đến, nơi ấy liền hóa thành mùa xuân.",
+    "para": 77
   }
 ]

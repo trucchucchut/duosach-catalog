@@ -3,186 +3,217 @@
     "start": 9.86,
     "end": 11.44,
     "text": "On Beauty",
-    "translation": "Bàn về Cái Đẹp"
+    "translation": "Bàn về Cái Đẹp",
+    "para": 0
   },
   {
     "start": 12.98,
     "end": 15.88,
     "text": "And a poet said, Speak to us of Beauty.",
-    "translation": "Và một thi sĩ lên tiếng: Xin hãy nói với chúng tôi về Cái Đẹp."
+    "translation": "Và một thi sĩ lên tiếng: Xin hãy nói với chúng tôi về Cái Đẹp.",
+    "para": 1
   },
   {
     "start": 16.86,
     "end": 17.78,
     "text": "And he answered:",
-    "translation": "Và người đáp:"
+    "translation": "Và người đáp:",
+    "para": 1
   },
   {
     "start": 18.88,
     "end": 26.12,
     "text": "Where shall you seek beauty, and how shall you find her unless she herself be your way and your guide?",
-    "translation": "Các ngươi sẽ tìm cái đẹp ở nơi đâu, và làm sao tìm thấy nàng, nếu chính nàng không phải là con đường và người dẫn lối của các ngươi?"
+    "translation": "Các ngươi sẽ tìm cái đẹp ở nơi đâu, và làm sao tìm thấy nàng, nếu chính nàng không phải là con đường và người dẫn lối của các ngươi?",
+    "para": 1
   },
   {
     "start": 26.96,
     "end": 31.3,
     "text": "And how shall you speak of her except she be the weaver of your speech?",
-    "translation": "Và làm sao các ngươi có thể nói về nàng, nếu nàng không phải là người dệt nên lời nói của các ngươi?"
+    "translation": "Và làm sao các ngươi có thể nói về nàng, nếu nàng không phải là người dệt nên lời nói của các ngươi?",
+    "para": 1
   },
   {
     "start": 32.14,
     "end": 35.98,
     "text": "The aggrieved and the injured say, “Beauty is kind and gentle.",
-    "translation": "Kẻ đau khổ và người mang thương tích nói rằng: “Cái đẹp thật nhân hậu và dịu dàng."
+    "translation": "Kẻ đau khổ và người mang thương tích nói rằng: “Cái đẹp thật nhân hậu và dịu dàng.",
+    "para": 2
   },
   {
     "start": 36.68,
     "end": 40.76,
     "text": "Like a young mother half-shy of her own glory she walks among us.”",
-    "translation": "Như một người mẹ trẻ nửa e ấp trước vinh quang của chính mình, nàng bước đi giữa chúng ta.”"
+    "translation": "Như một người mẹ trẻ nửa e ấp trước vinh quang của chính mình, nàng bước đi giữa chúng ta.”",
+    "para": 2
   },
   {
     "start": 41.06,
     "end": 45.3,
     "text": "And the passionate say, “Nay, beauty is a thing of might and dread.",
-    "translation": "Còn người cuồng nhiệt lại nói: “Không, cái đẹp là điều đầy uy lực và kinh hoàng."
+    "translation": "Còn người cuồng nhiệt lại nói: “Không, cái đẹp là điều đầy uy lực và kinh hoàng.",
+    "para": 2
   },
   {
     "start": 45.86,
     "end": 49.88,
     "text": "Like the tempest she shakes the earth beneath us and the sky above us.”",
-    "translation": "Như cơn bão tố, nàng làm rung chuyển mặt đất dưới chân ta và bầu trời trên đầu ta.”"
+    "translation": "Như cơn bão tố, nàng làm rung chuyển mặt đất dưới chân ta và bầu trời trên đầu ta.”",
+    "para": 2
   },
   {
     "start": 50.56,
     "end": 55.54,
     "text": "The tired and the weary say, “Beauty is of soft whisperings.",
-    "translation": "Kẻ mỏi mệt và chán chường nói rằng: “Cái đẹp là những lời thì thầm êm ái."
+    "translation": "Kẻ mỏi mệt và chán chường nói rằng: “Cái đẹp là những lời thì thầm êm ái.",
+    "para": 2
   },
   {
     "start": 56.12,
     "end": 57.58,
     "text": "She speaks in our spirit.",
-    "translation": "Nàng cất tiếng trong tâm linh ta."
+    "translation": "Nàng cất tiếng trong tâm linh ta.",
+    "para": 2
   },
   {
     "start": 58.12,
     "end": 63.0,
     "text": "Her voice yields to our silences like a faint light that quivers in fear of the shadow.”",
-    "translation": "Giọng nàng nhường bước cho những khoảng lặng của ta như tia sáng mong manh run rẩy trước bóng tối.”"
+    "translation": "Giọng nàng nhường bước cho những khoảng lặng của ta như tia sáng mong manh run rẩy trước bóng tối.”",
+    "para": 3
   },
   {
     "start": 64.72,
     "end": 69.2,
     "text": "But the restless say, “We have heard her shouting among the mountains,",
-    "translation": "Nhưng những kẻ bồn chồn không yên lại nói: “Chúng tôi đã nghe nàng gào thét giữa núi non,"
+    "translation": "Nhưng những kẻ bồn chồn không yên lại nói: “Chúng tôi đã nghe nàng gào thét giữa núi non,",
+    "para": 4
   },
   {
     "start": 69.52,
     "end": 74.8,
     "text": "And with her cries came the sound of hoofs, and the beating of wings and the roaring of lions.”",
-    "translation": "Và theo tiếng thét của nàng là tiếng vó ngựa dồn dập, tiếng vỗ cánh và tiếng sư tử gầm vang.”"
+    "translation": "Và theo tiếng thét của nàng là tiếng vó ngựa dồn dập, tiếng vỗ cánh và tiếng sư tử gầm vang.”",
+    "para": 4
   },
   {
     "start": 75.62,
     "end": 81.98,
     "text": "At night the watchmen of the city say, “Beauty shall rise with the dawn from the east.”",
-    "translation": "Ban đêm, những người canh gác thành phố nói: “Cái đẹp sẽ trỗi dậy cùng rạng đông từ phương đông.”"
+    "translation": "Ban đêm, những người canh gác thành phố nói: “Cái đẹp sẽ trỗi dậy cùng rạng đông từ phương đông.”",
+    "para": 4
   },
   {
     "start": 82.9,
     "end": 91.04,
     "text": "And at noontide the toilers and the wayfarers say, “We have seen her leaning over the earth from the windows of the sunset.”",
-    "translation": "Còn lúc chính ngọ, những người lao nhọc và khách bộ hành lại nói: “Chúng tôi đã thấy nàng nghiêng mình nhìn xuống mặt đất từ khung cửa sổ hoàng hôn.”"
+    "translation": "Còn lúc chính ngọ, những người lao nhọc và khách bộ hành lại nói: “Chúng tôi đã thấy nàng nghiêng mình nhìn xuống mặt đất từ khung cửa sổ hoàng hôn.”",
+    "para": 4
   },
   {
     "start": 92.74,
     "end": 98.48,
     "text": "In winter say the snow-bound, “She shall come with the spring leaping upon the hills.”",
-    "translation": "Mùa đông, những người bị tuyết vây hãm nói: “Nàng sẽ đến cùng mùa xuân, nhảy múa trên những ngọn đồi.”"
+    "translation": "Mùa đông, những người bị tuyết vây hãm nói: “Nàng sẽ đến cùng mùa xuân, nhảy múa trên những ngọn đồi.”",
+    "para": 5
   },
   {
     "start": 98.96,
     "end": 107.4,
     "text": "And in the summer heat the reapers say, “We have seen her dancing with the autumn leaves, and we saw a drift of snow in her hair.”",
-    "translation": "Và giữa cái nắng oi ả mùa hạ, những người thợ gặt nói: “Chúng tôi đã thấy nàng khiêu vũ cùng lá thu, và thấy một vệt tuyết vương trên mái tóc nàng.”"
+    "translation": "Và giữa cái nắng oi ả mùa hạ, những người thợ gặt nói: “Chúng tôi đã thấy nàng khiêu vũ cùng lá thu, và thấy một vệt tuyết vương trên mái tóc nàng.”",
+    "para": 5
   },
   {
     "start": 108.56,
     "end": 110.7,
     "text": "All these things have you said of beauty,",
-    "translation": "Tất cả những điều ấy các ngươi đã nói về cái đẹp,"
+    "translation": "Tất cả những điều ấy các ngươi đã nói về cái đẹp,",
+    "para": 6
   },
   {
     "start": 112.1,
     "end": 117.04,
     "text": "Yet in truth you spoke not of her but of needs unsatisfied,",
-    "translation": "Song sự thật là các ngươi chẳng nói về nàng, mà chỉ nói về những nhu cầu chưa được thỏa mãn,"
+    "translation": "Song sự thật là các ngươi chẳng nói về nàng, mà chỉ nói về những nhu cầu chưa được thỏa mãn,",
+    "para": 7
   },
   {
     "start": 118.02,
     "end": 120.82,
     "text": "And beauty is not a need but an ecstasy.",
-    "translation": "Và cái đẹp không phải là một nhu cầu, mà là một niềm ngây ngất."
+    "translation": "Và cái đẹp không phải là một nhu cầu, mà là một niềm ngây ngất.",
+    "para": 7
   },
   {
     "start": 122.06,
     "end": 125.72,
     "text": "It is not a mouth thirsting nor an empty hand stretched forth,",
-    "translation": "Nó không phải là đôi môi khô khát, cũng không phải bàn tay trống rỗng chìa ra,"
+    "translation": "Nó không phải là đôi môi khô khát, cũng không phải bàn tay trống rỗng chìa ra,",
+    "para": 8
   },
   {
     "start": 125.94,
     "end": 129.48,
     "text": "But rather a heart enflamed and a soul enchanted.",
-    "translation": "Mà là một trái tim rực cháy và một tâm hồn say đắm."
+    "translation": "Mà là một trái tim rực cháy và một tâm hồn say đắm.",
+    "para": 8
   },
   {
     "start": 130.7,
     "end": 134.14,
     "text": "It is not the image you would see nor the song you would hear,",
-    "translation": "Nó không phải hình ảnh các ngươi muốn ngắm nhìn, cũng không phải khúc ca các ngươi muốn lắng nghe,"
+    "translation": "Nó không phải hình ảnh các ngươi muốn ngắm nhìn, cũng không phải khúc ca các ngươi muốn lắng nghe,",
+    "para": 9
   },
   {
     "start": 134.7,
     "end": 140.94,
     "text": "But rather an image you see though you close your eyes and a song you hear though you shut your ears.",
-    "translation": "Mà là hình ảnh các ngươi vẫn thấy dẫu nhắm mắt lại, và khúc ca các ngươi vẫn nghe dẫu bịt tai đi."
+    "translation": "Mà là hình ảnh các ngươi vẫn thấy dẫu nhắm mắt lại, và khúc ca các ngươi vẫn nghe dẫu bịt tai đi.",
+    "para": 9
   },
   {
     "start": 142.04,
     "end": 146.44,
     "text": "It is not the sap within the furrowed bark, nor a wing attached to a claw,",
-    "translation": "Nó không phải dòng nhựa chảy trong lớp vỏ cây sần sùi, cũng chẳng phải đôi cánh gắn liền với móng vuốt,"
+    "translation": "Nó không phải dòng nhựa chảy trong lớp vỏ cây sần sùi, cũng chẳng phải đôi cánh gắn liền với móng vuốt,",
+    "para": 9
   },
   {
     "start": 147.1,
     "end": 152.18,
     "text": "But rather a garden for ever in bloom and a flock of angels for ever in flight.",
-    "translation": "Mà là một khu vườn nở hoa bất tận và một đàn thiên sứ tung cánh mãi không ngừng."
+    "translation": "Mà là một khu vườn nở hoa bất tận và một đàn thiên sứ tung cánh mãi không ngừng.",
+    "para": 9
   },
   {
     "start": 153.06,
     "end": 158.94,
     "text": "People of Orphalese, beauty is life when life unveils her holy face.",
-    "translation": "Hỡi những người dân thành Orphalese, cái đẹp chính là sự sống khi sự sống vén tấm màn che dung nhan thiêng liêng của mình."
+    "translation": "Hỡi những người dân thành Orphalese, cái đẹp chính là sự sống khi sự sống vén tấm màn che dung nhan thiêng liêng của mình.",
+    "para": 10
   },
   {
     "start": 159.7,
     "end": 162.0,
     "text": "But you are life and you are the veil.",
-    "translation": "Nhưng các ngươi chính là sự sống, và các ngươi cũng chính là tấm màn che."
+    "translation": "Nhưng các ngươi chính là sự sống, và các ngươi cũng chính là tấm màn che.",
+    "para": 10
   },
   {
     "start": 163.22,
     "end": 166.18,
     "text": "Beauty is eternity gazing at itself in a mirror.",
-    "translation": "Cái đẹp là sự vĩnh hằng tự ngắm mình trong gương."
+    "translation": "Cái đẹp là sự vĩnh hằng tự ngắm mình trong gương.",
+    "para": 11
   },
   {
     "start": 166.96,
     "end": 170.74,
     "text": "But you are eternity and you are the mirror.",
-    "translation": "Nhưng các ngươi chính là sự vĩnh hằng, và các ngươi cũng chính là tấm gương ấy."
+    "translation": "Nhưng các ngươi chính là sự vĩnh hằng, và các ngươi cũng chính là tấm gương ấy.",
+    "para": 11
   }
 ]

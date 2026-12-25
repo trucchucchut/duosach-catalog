@@ -3,1164 +3,1358 @@
     "start": 25.4,
     "end": 26.44,
     "text": "Brute Neighbors",
-    "translation": "Những người hàng xóm loài vật"
+    "translation": "Những người hàng xóm loài vật",
+    "para": 0
   },
   {
     "start": 29.14,
     "end": 41.5,
     "text": "Sometimes I had a companion in my fishing, who came through the village to my house from the other side of the town, and the catching of the dinner was as much a social exercise as the eating of it.",
-    "translation": "Đôi khi tôi có một người bạn đồng hành trong những buổi đi câu, ông đi xuyên qua ngôi làng từ phía bên kia thị trấn sang nhà tôi, và việc câu bữa tối cũng là một cuộc giao lưu chẳng kém gì việc cùng nhau ăn nó."
+    "translation": "Đôi khi tôi có một người bạn đồng hành trong những buổi đi câu, ông đi xuyên qua ngôi làng từ phía bên kia thị trấn sang nhà tôi, và việc câu bữa tối cũng là một cuộc giao lưu chẳng kém gì việc cùng nhau ăn nó.",
+    "para": 1
   },
   {
     "start": 42.24,
     "end": 42.7,
     "text": "Hermit.",
-    "translation": "Ẩn sĩ."
+    "translation": "Ẩn sĩ.",
+    "para": 1
   },
   {
     "start": 44.9,
     "end": 47.18,
     "text": "I wonder what the world is doing now.",
-    "translation": "Không biết thế gian lúc này đang làm gì nhỉ."
+    "translation": "Không biết thế gian lúc này đang làm gì nhỉ.",
+    "para": 2
   },
   {
     "start": 47.94,
     "end": 52.02,
     "text": "I have not heard so much as a locust over the sweet-fern these three hours.",
-    "translation": "Suốt ba tiếng đồng hồ rồi tôi chẳng nghe thấy dù chỉ một con châu chấu kêu trên khóm dương xỉ thơm."
+    "translation": "Suốt ba tiếng đồng hồ rồi tôi chẳng nghe thấy dù chỉ một con châu chấu kêu trên khóm dương xỉ thơm.",
+    "para": 2
   },
   {
     "start": 52.02,
     "end": 58.22,
     "text": "The pigeons are all asleep upon their roosts,—no flutter from them.",
-    "translation": "Lũ bồ câu đều đã ngủ yên trên cành đậu,—chẳng một tiếng vỗ cánh."
+    "translation": "Lũ bồ câu đều đã ngủ yên trên cành đậu,—chẳng một tiếng vỗ cánh.",
+    "para": 2
   },
   {
     "start": 59.34,
     "end": 64.12,
     "text": "Was that a farmer’s noon horn which sounded from beyond the woods just now?",
-    "translation": "Có phải tiếng tù và báo giờ trưa của nhà nông vừa vang lên từ bên kia khu rừng không nhỉ?"
+    "translation": "Có phải tiếng tù và báo giờ trưa của nhà nông vừa vang lên từ bên kia khu rừng không nhỉ?",
+    "para": 2
   },
   {
     "start": 65.18,
     "end": 71.02,
     "text": "The hands are coming in to boiled salt beef and cider and Indian bread.",
-    "translation": "Đám nhân công đang trở về ăn thịt bò muối luộc, uống rượu táo và ăn bánh mì ngô."
+    "translation": "Đám nhân công đang trở về ăn thịt bò muối luộc, uống rượu táo và ăn bánh mì ngô.",
+    "para": 3
   },
   {
     "start": 72.06,
     "end": 75.06,
     "text": "Why will men worry themselves so?",
-    "translation": "Sao con người cứ phải tự làm khổ mình thế nhỉ?"
+    "translation": "Sao con người cứ phải tự làm khổ mình thế nhỉ?",
+    "para": 3
   },
   {
     "start": 75.84,
     "end": 79.84,
     "text": "He that does not eat need not work.",
-    "translation": "Kẻ không ăn thì chẳng cần phải làm."
+    "translation": "Kẻ không ăn thì chẳng cần phải làm.",
+    "para": 3
   },
   {
     "start": 81.02,
     "end": 83.42,
     "text": "I wonder how much they have reaped.",
-    "translation": "Chẳng biết họ đã gặt hái được bao nhiêu rồi."
+    "translation": "Chẳng biết họ đã gặt hái được bao nhiêu rồi.",
+    "para": 4
   },
   {
     "start": 85.12,
     "end": 88.9,
     "text": "Who would live there where a body can never think for the barking of Bose?",
-    "translation": "Ai mà muốn sống ở nơi chẳng thể nào suy nghĩ nổi vì tiếng sủa của con chó Bose cơ chứ?"
+    "translation": "Ai mà muốn sống ở nơi chẳng thể nào suy nghĩ nổi vì tiếng sủa của con chó Bose cơ chứ?",
+    "para": 5
   },
   {
     "start": 91.0,
     "end": 101.58,
     "text": "And O, the housekeeping! to keep bright the devil’s door-knobs, and scour his tubs this bright day!",
-    "translation": "Và ôi, chuyện nội trợ! Giữa ngày tươi sáng thế này mà cứ phải đánh bóng mấy cái nắm cửa của quỷ dữ, rồi cọ rửa chậu thùng của hắn!"
+    "translation": "Và ôi, chuyện nội trợ! Giữa ngày tươi sáng thế này mà cứ phải đánh bóng mấy cái nắm cửa của quỷ dữ, rồi cọ rửa chậu thùng của hắn!",
+    "para": 6
   },
   {
     "start": 102.1,
     "end": 103.92,
     "text": "Better not keep a house.",
-    "translation": "Thà đừng giữ nhà giữ cửa còn hơn."
+    "translation": "Thà đừng giữ nhà giữ cửa còn hơn.",
+    "para": 6
   },
   {
     "start": 105.02,
     "end": 110.62,
     "text": "Say, some hollow tree; and then for morning calls and dinner-parties!",
-    "translation": "Chẳng hạn như một hốc cây rỗng nào đó; rồi xem còn ai đến thăm viếng buổi sáng hay tiệc tùng buổi tối nữa không!"
+    "translation": "Chẳng hạn như một hốc cây rỗng nào đó; rồi xem còn ai đến thăm viếng buổi sáng hay tiệc tùng buổi tối nữa không!",
+    "para": 6
   },
   {
     "start": 112.38,
     "end": 114.8,
     "text": "Only a woodpecker tapping.",
-    "translation": "Chỉ có tiếng chim gõ kiến gõ lóc cóc thôi."
+    "translation": "Chỉ có tiếng chim gõ kiến gõ lóc cóc thôi.",
+    "para": 7
   },
   {
     "start": 118.04,
     "end": 125.8,
     "text": "O, they swarm; the sun is too warm there; they are born too far into life for me.",
-    "translation": "Ôi, họ bu đông lúc nhúc; nắng ở ngoài đó gay gắt quá; họ sinh ra đã dấn quá sâu vào dòng đời so với tôi."
+    "translation": "Ôi, họ bu đông lúc nhúc; nắng ở ngoài đó gay gắt quá; họ sinh ra đã dấn quá sâu vào dòng đời so với tôi.",
+    "para": 8
   },
   {
     "start": 126.9,
     "end": 132.9,
     "text": "I have water from the spring, and a loaf of brown bread on the shelf.—Hark!",
-    "translation": "Tôi có nước từ con suối nguồn, và một ổ bánh mì đen trên kệ.—Suỵt, nghe kìa!"
+    "translation": "Tôi có nước từ con suối nguồn, và một ổ bánh mì đen trên kệ.—Suỵt, nghe kìa!",
+    "para": 8
   },
   {
     "start": 133.92,
     "end": 135.8,
     "text": "I hear a rustling of the leaves.",
-    "translation": "Tôi nghe thấy tiếng lá xào xạc."
+    "translation": "Tôi nghe thấy tiếng lá xào xạc.",
+    "para": 8
   },
   {
     "start": 136.8,
     "end": 148.26,
     "text": "Is it some ill-fed village hound yielding to the instinct of the chase? or the lost pig which is said to be in these woods, whose tracks I saw after the rain?",
-    "translation": "Có phải một con chó săn đói ăn trong làng đang chạy theo bản năng săn đuổi? Hay con lợn đi lạc mà người ta đồn ở trong khu rừng này, thứ mà tôi thấy dấu chân sau cơn mưa?"
+    "translation": "Có phải một con chó săn đói ăn trong làng đang chạy theo bản năng săn đuổi? Hay con lợn đi lạc mà người ta đồn ở trong khu rừng này, thứ mà tôi thấy dấu chân sau cơn mưa?",
+    "para": 8
   },
   {
     "start": 149.82,
     "end": 159.7,
     "text": "It comes on apace; my sumachs and sweet-briers tremble.—Eh, Mr. Poet, is it you?",
-    "translation": "Nó đang tiến lại rất nhanh; những bụi sơn thù du và tầm xuân của tôi đang rung lên.—Chà, ngài Thi sĩ, là ông đấy ư?"
+    "translation": "Nó đang tiến lại rất nhanh; những bụi sơn thù du và tầm xuân của tôi đang rung lên.—Chà, ngài Thi sĩ, là ông đấy ư?",
+    "para": 9
   },
   {
     "start": 160.48,
     "end": 161.78,
     "text": "How do you like the world to-day?",
-    "translation": "Hôm nay ông thấy thế gian thế nào?"
+    "translation": "Hôm nay ông thấy thế gian thế nào?",
+    "para": 9
   },
   {
     "start": 163.94,
     "end": 164.54,
     "text": "Poet.",
-    "translation": "Thi sĩ."
+    "translation": "Thi sĩ.",
+    "para": 10
   },
   {
     "start": 166.02,
     "end": 168.78,
     "text": "See those clouds; how they hang!",
-    "translation": "Nhìn những đám mây kia kìa; chúng treo lơ lửng làm sao!"
+    "translation": "Nhìn những đám mây kia kìa; chúng treo lơ lửng làm sao!",
+    "para": 11
   },
   {
     "start": 169.74,
     "end": 171.58,
     "text": "That’s the greatest thing I have seen to-day.",
-    "translation": "Đó là điều tuyệt vời nhất tôi được thấy hôm nay."
+    "translation": "Đó là điều tuyệt vời nhất tôi được thấy hôm nay.",
+    "para": 11
   },
   {
     "start": 173.12,
     "end": 181.48,
     "text": "There’s nothing like it in old paintings, nothing like it in foreign lands,—unless when we were off the coast of Spain.",
-    "translation": "Chẳng có gì giống thế trong những bức tranh cổ, chẳng có gì giống thế ở những miền đất lạ,—trừ khi lúc ta ở ngoài khơi bờ biển Tây Ban Nha."
+    "translation": "Chẳng có gì giống thế trong những bức tranh cổ, chẳng có gì giống thế ở những miền đất lạ,—trừ khi lúc ta ở ngoài khơi bờ biển Tây Ban Nha.",
+    "para": 12
   },
   {
     "start": 182.4,
     "end": 184.56,
     "text": "That’s a true Mediterranean sky.",
-    "translation": "Đó đích thực là một bầu trời Địa Trung Hải."
+    "translation": "Đó đích thực là một bầu trời Địa Trung Hải.",
+    "para": 12
   },
   {
     "start": 186.16,
     "end": 191.16,
     "text": "I thought, as I have my living to get, and have not eaten to-day, that I might go a-fishing.",
-    "translation": "Tôi nghĩ, vì mình vẫn phải kiếm sống mà hôm nay lại chưa ăn gì, nên có lẽ tôi sẽ đi câu cá."
+    "translation": "Tôi nghĩ, vì mình vẫn phải kiếm sống mà hôm nay lại chưa ăn gì, nên có lẽ tôi sẽ đi câu cá.",
+    "para": 13
   },
   {
     "start": 192.08,
     "end": 194.36,
     "text": "That’s the true industry for poets.",
-    "translation": "Đó mới là nghề đích thực của các thi sĩ."
+    "translation": "Đó mới là nghề đích thực của các thi sĩ.",
+    "para": 13
   },
   {
     "start": 195.48,
     "end": 197.56,
     "text": "It is the only trade I have learned.",
-    "translation": "Đó là cái nghề duy nhất tôi từng học."
+    "translation": "Đó là cái nghề duy nhất tôi từng học.",
+    "para": 13
   },
   {
     "start": 198.36,
     "end": 200.14,
     "text": "Come, let’s along.",
-    "translation": "Nào, ta đi thôi."
+    "translation": "Nào, ta đi thôi.",
+    "para": 13
   },
   {
     "start": 203.28,
     "end": 203.82,
     "text": "Hermit.",
-    "translation": "Ẩn sĩ."
+    "translation": "Ẩn sĩ.",
+    "para": 14
   },
   {
     "start": 203.82,
     "end": 205.28,
     "text": "I cannot resist.",
-    "translation": "Tôi không thể cưỡng lại được."
+    "translation": "Tôi không thể cưỡng lại được.",
+    "para": 14
   },
   {
     "start": 206.5,
     "end": 208.94,
     "text": "My brown bread will soon be gone.",
-    "translation": "Ổ bánh mì đen của tôi cũng sắp hết rồi."
+    "translation": "Ổ bánh mì đen của tôi cũng sắp hết rồi.",
+    "para": 15
   },
   {
     "start": 209.34,
     "end": 214.98,
     "text": "I will go with you gladly soon, but I am just concluding a serious meditation.",
-    "translation": "Tôi sẽ vui vẻ đi cùng ông ngay thôi, nhưng tôi đang kết thúc một buổi trầm tư nghiêm túc."
+    "translation": "Tôi sẽ vui vẻ đi cùng ông ngay thôi, nhưng tôi đang kết thúc một buổi trầm tư nghiêm túc.",
+    "para": 15
   },
   {
     "start": 216.0,
     "end": 217.66,
     "text": "I think that I am near the end of it.",
-    "translation": "Tôi nghĩ mình sắp đi đến hồi kết của nó rồi."
+    "translation": "Tôi nghĩ mình sắp đi đến hồi kết của nó rồi.",
+    "para": 15
   },
   {
     "start": 218.38,
     "end": 220.0,
     "text": "Leave me alone, then, for a while.",
-    "translation": "Vậy hãy để tôi một mình một lát nhé."
+    "translation": "Vậy hãy để tôi một mình một lát nhé.",
+    "para": 15
   },
   {
     "start": 220.94,
     "end": 225.06,
     "text": "But that we may not be delayed, you shall be digging the bait meanwhile.",
-    "translation": "Nhưng để chúng ta khỏi bị chậm trễ, trong lúc ấy ông cứ đi đào mồi trước đi."
+    "translation": "Nhưng để chúng ta khỏi bị chậm trễ, trong lúc ấy ông cứ đi đào mồi trước đi.",
+    "para": 16
   },
   {
     "start": 226.64,
     "end": 234.38,
     "text": "Angle-worms are rarely to be met with in these parts, where the soil was never fattened with manure; the race is nearly extinct.",
-    "translation": "Giun câu hiếm khi thấy ở vùng này, nơi đất đai chưa từng được bón phân cho màu mỡ; giống giun ấy gần như tuyệt chủng rồi."
+    "translation": "Giun câu hiếm khi thấy ở vùng này, nơi đất đai chưa từng được bón phân cho màu mỡ; giống giun ấy gần như tuyệt chủng rồi.",
+    "para": 17
   },
   {
     "start": 235.94,
     "end": 245.42,
     "text": "The sport of digging the bait is nearly equal to that of catching the fish, when one’s appetite is not too keen; and this you may have all to yourself to-day.",
-    "translation": "Thú vui đào mồi cũng gần ngang ngửa với thú câu cá, khi cơn đói của ta chưa quá cồn cào; và hôm nay ông cứ tha hồ tận hưởng trọn vẹn thú vui ấy một mình."
+    "translation": "Thú vui đào mồi cũng gần ngang ngửa với thú câu cá, khi cơn đói của ta chưa quá cồn cào; và hôm nay ông cứ tha hồ tận hưởng trọn vẹn thú vui ấy một mình.",
+    "para": 18
   },
   {
     "start": 247.04,
     "end": 254.14,
     "text": "I would advise you to set in the spade down yonder among the ground-nuts, where you see the johnswort waving.",
-    "translation": "Tôi khuyên ông hãy cắm thuổng xuống đằng kia giữa đám lạc dại, chỗ ông thấy khóm cỏ ban đang đung đưa."
+    "translation": "Tôi khuyên ông hãy cắm thuổng xuống đằng kia giữa đám lạc dại, chỗ ông thấy khóm cỏ ban đang đung đưa.",
+    "para": 19
   },
   {
     "start": 254.94,
     "end": 264.38,
     "text": "I think that I may warrant you one worm to every three sods you turn up, if you look well in among the roots of the grass, as if you were weeding.",
-    "translation": "Tôi nghĩ mình có thể bảo đảm cho ông cứ lật ba tảng đất cỏ thì được một con giun, nếu ông chịu khó tìm kỹ giữa các rễ cỏ, hệt như đang nhổ cỏ dại vậy."
+    "translation": "Tôi nghĩ mình có thể bảo đảm cho ông cứ lật ba tảng đất cỏ thì được một con giun, nếu ông chịu khó tìm kỹ giữa các rễ cỏ, hệt như đang nhổ cỏ dại vậy.",
+    "para": 19
   },
   {
     "start": 265.38,
     "end": 275.78,
     "text": "Or, if you choose to go farther, it will not be unwise, for I have found the increase of fair bait to be very nearly as the squares of the distances.",
-    "translation": "Hoặc, nếu ông chọn đi xa hơn nữa, cũng chẳng phải là dại, bởi tôi nhận thấy lượng mồi ngon tăng lên gần như tỷ lệ thuận với bình phương khoảng cách."
+    "translation": "Hoặc, nếu ông chọn đi xa hơn nữa, cũng chẳng phải là dại, bởi tôi nhận thấy lượng mồi ngon tăng lên gần như tỷ lệ thuận với bình phương khoảng cách.",
+    "para": 19
   },
   {
     "start": 277.66,
     "end": 278.8,
     "text": "Hermit alone.",
-    "translation": "Ẩn sĩ một mình."
+    "translation": "Ẩn sĩ một mình.",
+    "para": 20
   },
   {
     "start": 280.0,
     "end": 282.92,
     "text": "Let me see; where was I?",
-    "translation": "Để xem nào; lúc nãy tôi đang ở đâu nhỉ?"
+    "translation": "Để xem nào; lúc nãy tôi đang ở đâu nhỉ?",
+    "para": 21
   },
   {
     "start": 283.98,
     "end": 291.48,
     "text": "Methinks I was nearly in this frame of mind; the world lay about at this angle.",
-    "translation": "Tôi ngỡ mình gần như đang ở trong tâm trạng này; thế gian lúc ấy nằm nghiêng ở khoảng góc độ này."
+    "translation": "Tôi ngỡ mình gần như đang ở trong tâm trạng này; thế gian lúc ấy nằm nghiêng ở khoảng góc độ này.",
+    "para": 21
   },
   {
     "start": 293.04,
     "end": 296.24,
     "text": "Shall I go to heaven or a-fishing?",
-    "translation": "Ta nên lên thiên đường hay đi câu cá đây?"
+    "translation": "Ta nên lên thiên đường hay đi câu cá đây?",
+    "para": 22
   },
   {
     "start": 298.08,
     "end": 304.08,
     "text": "If I should soon bring this meditation to an end, would another so sweet occasion be likely to offer?",
-    "translation": "Nếu giờ tôi sớm chấm dứt cuộc trầm tư này, liệu có còn cơ hội ngọt ngào nào khác như thế đến nữa không?"
+    "translation": "Nếu giờ tôi sớm chấm dứt cuộc trầm tư này, liệu có còn cơ hội ngọt ngào nào khác như thế đến nữa không?",
+    "para": 23
   },
   {
     "start": 305.3,
     "end": 312.66,
     "text": "I was as near being resolved into the essence of things as ever I was in my life.",
-    "translation": "Tôi đã ở gần với việc tan hòa vào bản chất của vạn vật hơn bất kỳ lúc nào trong đời."
+    "translation": "Tôi đã ở gần với việc tan hòa vào bản chất của vạn vật hơn bất kỳ lúc nào trong đời.",
+    "para": 24
   },
   {
     "start": 314.1,
     "end": 318.1,
     "text": "I fear my thoughts will not come back to me.",
-    "translation": "Tôi e rằng những ý nghĩ của mình sẽ không quay lại với tôi nữa."
+    "translation": "Tôi e rằng những ý nghĩ của mình sẽ không quay lại với tôi nữa.",
+    "para": 25
   },
   {
     "start": 318.78,
     "end": 322.2,
     "text": "If it would do any good, I would whistle for them.",
-    "translation": "Nếu có ích gì, tôi hẳn đã huýt sáo gọi chúng về."
+    "translation": "Nếu có ích gì, tôi hẳn đã huýt sáo gọi chúng về.",
+    "para": 25
   },
   {
     "start": 323.52,
     "end": 329.38,
     "text": "When they make us an offer, is it wise to say, We will think of it?",
-    "translation": "Khi chúng đưa ra cho ta một lời đề nghị, nói rằng “Để chúng tôi suy nghĩ đã” có phải là khôn ngoan không?"
+    "translation": "Khi chúng đưa ra cho ta một lời đề nghị, nói rằng “Để chúng tôi suy nghĩ đã” có phải là khôn ngoan không?",
+    "para": 26
   },
   {
     "start": 330.98,
     "end": 336.98,
     "text": "My thoughts have left no track, and I cannot find the path again.",
-    "translation": "Những ý nghĩ của tôi chẳng để lại dấu vết gì, và tôi không thể tìm lại lối cũ nữa."
+    "translation": "Những ý nghĩ của tôi chẳng để lại dấu vết gì, và tôi không thể tìm lại lối cũ nữa.",
+    "para": 27
   },
   {
     "start": 337.82,
     "end": 341.54,
     "text": "What was it that I was thinking of?",
-    "translation": "Lúc nãy tôi đang nghĩ về điều gì nhỉ?"
+    "translation": "Lúc nãy tôi đang nghĩ về điều gì nhỉ?",
+    "para": 27
   },
   {
     "start": 342.66,
     "end": 344.34,
     "text": "It was a very hazy day.",
-    "translation": "Đó là một ngày thật mờ sương."
+    "translation": "Đó là một ngày thật mờ sương.",
+    "para": 27
   },
   {
     "start": 345.4,
     "end": 355.62,
     "text": "I will just try these three sentences of Con-fut-see; they may fetch that state about again.",
-    "translation": "Tôi sẽ thử nhẩm lại ba câu này của Khổng Tử xem; biết đâu chúng lại đưa trạng thái ấy trở về."
+    "translation": "Tôi sẽ thử nhẩm lại ba câu này của Khổng Tử xem; biết đâu chúng lại đưa trạng thái ấy trở về.",
+    "para": 27
   },
   {
     "start": 356.6,
     "end": 360.86,
     "text": "I know not whether it was the dumps or a budding ecstasy.",
-    "translation": "Tôi chẳng biết đó là cơn ủ rũ hay một niềm xuất thần mới chớm nữa."
+    "translation": "Tôi chẳng biết đó là cơn ủ rũ hay một niềm xuất thần mới chớm nữa.",
+    "para": 28
   },
   {
     "start": 360.86,
     "end": 363.5,
     "text": "Mem.",
-    "translation": "Ghi nhớ."
+    "translation": "Ghi nhớ.",
+    "para": 28
   },
   {
     "start": 363.5,
     "end": 367.64,
     "text": "There never is but one opportunity of a kind.",
-    "translation": "Chẳng bao giờ có hơn một cơ hội thuộc cùng một loại."
+    "translation": "Chẳng bao giờ có hơn một cơ hội thuộc cùng một loại.",
+    "para": 28
   },
   {
     "start": 369.06,
     "end": 369.62,
     "text": "Poet.",
-    "translation": "Thi sĩ."
+    "translation": "Thi sĩ.",
+    "para": 29
   },
   {
     "start": 371.22,
     "end": 373.84,
     "text": "How now, Hermit, is it too soon?",
-    "translation": "Sao rồi, Ẩn sĩ, có quá sớm không?"
+    "translation": "Sao rồi, Ẩn sĩ, có quá sớm không?",
+    "para": 30
   },
   {
     "start": 374.72,
     "end": 384.68,
     "text": "I have got just thirteen whole ones, beside several which are imperfect or undersized; but they will do for the smaller fry; they do not cover up the hook so much.",
-    "translation": "Tôi đào được đúng mười ba con nguyên vẹn, ngoài ra còn vài con bị đứt hay hơi nhỏ; nhưng chúng sẽ vừa cho lũ cá con; chúng không che lấp lưỡi câu quá nhiều."
+    "translation": "Tôi đào được đúng mười ba con nguyên vẹn, ngoài ra còn vài con bị đứt hay hơi nhỏ; nhưng chúng sẽ vừa cho lũ cá con; chúng không che lấp lưỡi câu quá nhiều.",
+    "para": 30
   },
   {
     "start": 385.52,
     "end": 391.66,
     "text": "Those village worms are quite too large; a shiner may make a meal off one without finding the skewer.",
-    "translation": "Mấy con giun ngoài làng to quá mức; một con cá nhỏ có thể đánh chén no nê một con giun mà chẳng hề chạm tới lưỡi câu."
+    "translation": "Mấy con giun ngoài làng to quá mức; một con cá nhỏ có thể đánh chén no nê một con giun mà chẳng hề chạm tới lưỡi câu.",
+    "para": 30
   },
   {
     "start": 393.12,
     "end": 393.76,
     "text": "Hermit.",
-    "translation": "Ẩn sĩ."
+    "translation": "Ẩn sĩ.",
+    "para": 31
   },
   {
     "start": 395.14,
     "end": 397.76,
     "text": "Well, then, let’s be off.",
-    "translation": "Vậy thì ta lên đường thôi."
+    "translation": "Vậy thì ta lên đường thôi.",
+    "para": 32
   },
   {
     "start": 398.26,
     "end": 399.28,
     "text": "Shall we to the Concord?",
-    "translation": "Ta ra sông Concord chứ?"
+    "translation": "Ta ra sông Concord chứ?",
+    "para": 32
   },
   {
     "start": 399.28,
     "end": 402.22,
     "text": "There’s good sport there if the water be not too high.",
-    "translation": "Ở đó câu thú lắm nếu nước không quá lớn."
+    "translation": "Ở đó câu thú lắm nếu nước không quá lớn.",
+    "para": 32
   },
   {
     "start": 404.4,
     "end": 408.7,
     "text": "Why do precisely these objects which we behold make a world?",
-    "translation": "Tại sao chính những sự vật mà chúng ta trông thấy lại tạo nên một thế giới?"
+    "translation": "Tại sao chính những sự vật mà chúng ta trông thấy lại tạo nên một thế giới?",
+    "para": 33
   },
   {
     "start": 410.02,
     "end": 418.94,
     "text": "Why has man just these species of animals for his neighbors; as if nothing but a mouse could have filled this crevice?",
-    "translation": "Tại sao con người lại có đúng những loài vật này làm hàng xóm; cứ như thể chẳng gì ngoài một con chuột mới có thể lấp đầy cái khe hở này vậy?"
+    "translation": "Tại sao con người lại có đúng những loài vật này làm hàng xóm; cứ như thể chẳng gì ngoài một con chuột mới có thể lấp đầy cái khe hở này vậy?",
+    "para": 34
   },
   {
     "start": 420.62,
     "end": 434.76,
     "text": "I suspect that Pilpay & Co. have put animals to their best use, for they are all beasts of burden, in a sense, made to carry some portion of our thoughts.",
-    "translation": "Tôi ngờ rằng Pilpay và cộng sự đã sử dụng loài vật một cách hữu ích nhất, bởi theo một nghĩa nào đó, tất cả chúng đều là những con vật thồ hàng, được tạo ra để chuyên chở một phần nào đó trong những tư tưởng của chúng ta."
+    "translation": "Tôi ngờ rằng Pilpay và cộng sự đã sử dụng loài vật một cách hữu ích nhất, bởi theo một nghĩa nào đó, tất cả chúng đều là những con vật thồ hàng, được tạo ra để chuyên chở một phần nào đó trong những tư tưởng của chúng ta.",
+    "para": 35
   },
   {
     "start": 436.38,
     "end": 446.38,
     "text": "The mice which haunted my house were not the common ones, which are said to have been introduced into the country, but a wild native kind not found in the village.",
-    "translation": "Lũ chuột thường lui tới nhà tôi không phải là loài chuột thường mà người ta bảo được du nhập vào xứ này, mà là một giống chuột hoang bản địa không có trong làng."
+    "translation": "Lũ chuột thường lui tới nhà tôi không phải là loài chuột thường mà người ta bảo được du nhập vào xứ này, mà là một giống chuột hoang bản địa không có trong làng.",
+    "para": 36
   },
   {
     "start": 448.0,
     "end": 451.76,
     "text": "I sent one to a distinguished naturalist, and it interested him much.",
-    "translation": "Tôi từng gửi một con cho một nhà tự nhiên học danh tiếng, và nó khiến ông vô cùng thích thú."
+    "translation": "Tôi từng gửi một con cho một nhà tự nhiên học danh tiếng, và nó khiến ông vô cùng thích thú.",
+    "para": 37
   },
   {
     "start": 453.24,
     "end": 466.36,
     "text": "When I was building, one of these had its nest underneath the house, and before I had laid the second floor, and swept out the shavings, would come out regularly at lunch time and pick up the crumbs at my feet.",
-    "translation": "Khi tôi đang dựng nhà, một con trong số đó làm tổ ngay dưới nền nhà, và trước khi tôi lát tầng sàn thứ hai và quét dọn phoi bào, nó cứ đều đặn bò ra vào giờ ăn trưa để nhặt những mẩu vụn dưới chân tôi."
+    "translation": "Khi tôi đang dựng nhà, một con trong số đó làm tổ ngay dưới nền nhà, và trước khi tôi lát tầng sàn thứ hai và quét dọn phoi bào, nó cứ đều đặn bò ra vào giờ ăn trưa để nhặt những mẩu vụn dưới chân tôi.",
+    "para": 38
   },
   {
     "start": 467.38,
     "end": 475.48,
     "text": "It probably had never seen a man before; and it soon became quite familiar, and would run over my shoes and up my clothes.",
-    "translation": "Có lẽ trước đó nó chưa từng thấy con người bao giờ; và nó nhanh chóng trở nên khá dạn dĩ, chạy cả lên giày và leo lên quần áo tôi."
+    "translation": "Có lẽ trước đó nó chưa từng thấy con người bao giờ; và nó nhanh chóng trở nên khá dạn dĩ, chạy cả lên giày và leo lên quần áo tôi.",
+    "para": 38
   },
   {
     "start": 476.64,
     "end": 483.58,
     "text": "It could readily ascend the sides of the room by short impulses, like a squirrel, which it resembled in its motions.",
-    "translation": "Nó có thể dễ dàng leo lên vách phòng bằng những cú bật ngắn, giống như một con sóc, loài vật mà nó rất giống ở dáng điệu cử động."
+    "translation": "Nó có thể dễ dàng leo lên vách phòng bằng những cú bật ngắn, giống như một con sóc, loài vật mà nó rất giống ở dáng điệu cử động.",
+    "para": 39
   },
   {
     "start": 484.86,
     "end": 516.62,
     "text": "At length, as I leaned with my elbow on the bench one day, it ran up my clothes, and along my sleeve, and round and round the paper which held my dinner, while I kept the latter close, and dodged and played at bopeep with it; and when at last I held still a piece of cheese between my thumb and finger, it came and nibbled it, sitting in my hand, and afterward cleaned its face and paws, like a fly, and walked away.",
-    "translation": "Cuối cùng, một hôm khi tôi đang chống khuỷu tay lên chiếc ghế dài, nó chạy ngược lên quần áo tôi, dọc theo tay áo, rồi chạy vòng quanh tờ giấy gói bữa trưa của tôi, trong khi tôi giữ chặt gói đồ, né tránh và chơi trò ú òa với nó; và khi cuối cùng tôi giữ yên một miếng phô mai giữa ngón cái và ngón trỏ, nó tiến lại ngồi ngay trong lòng bàn tay tôi mà gặm nhấm, sau đó lau mặt và chân hệt như một con ruồi, rồi bỏ đi."
+    "translation": "Cuối cùng, một hôm khi tôi đang chống khuỷu tay lên chiếc ghế dài, nó chạy ngược lên quần áo tôi, dọc theo tay áo, rồi chạy vòng quanh tờ giấy gói bữa trưa của tôi, trong khi tôi giữ chặt gói đồ, né tránh và chơi trò ú òa với nó; và khi cuối cùng tôi giữ yên một miếng phô mai giữa ngón cái và ngón trỏ, nó tiến lại ngồi ngay trong lòng bàn tay tôi mà gặm nhấm, sau đó lau mặt và chân hệt như một con ruồi, rồi bỏ đi.",
+    "para": 40
   },
   {
     "start": 518.4,
     "end": 526.56,
     "text": "A phœbe soon built in my shed, and a robin for protection in a pine which grew against the house.",
-    "translation": "Chẳng bao lâu một con chim đớp ruồi phoebe đến làm tổ trong nhà kho của tôi, và một con chim cổ đỏ tìm chốn che chở trên một cây thông mọc sát vách nhà."
+    "translation": "Chẳng bao lâu một con chim đớp ruồi phoebe đến làm tổ trong nhà kho của tôi, và một con chim cổ đỏ tìm chốn che chở trên một cây thông mọc sát vách nhà.",
+    "para": 41
   },
   {
     "start": 527.32,
     "end": 548.46,
     "text": "In June the partridge (Tetrao umbellus,) which is so shy a bird, led her brood past my windows, from the woods in the rear to the front of my house, clucking and calling to them like a hen, and in all her behavior proving herself the hen of the woods.",
-    "translation": "Vào tháng Sáu, con gà gô rừng (Tetrao umbellus), một loài chim vốn vô cùng nhút nhát, dẫn đàn con đi ngang qua cửa sổ nhà tôi, từ khu rừng phía sau ra trước nhà, cục tác gọi con hệt như một con gà mái, và trong mọi cử chỉ đều chứng tỏ mình đúng là con gà mái của rừng sâu."
+    "translation": "Vào tháng Sáu, con gà gô rừng (Tetrao umbellus), một loài chim vốn vô cùng nhút nhát, dẫn đàn con đi ngang qua cửa sổ nhà tôi, từ khu rừng phía sau ra trước nhà, cục tác gọi con hệt như một con gà mái, và trong mọi cử chỉ đều chứng tỏ mình đúng là con gà mái của rừng sâu.",
+    "para": 41
   },
   {
     "start": 549.94,
     "end": 579.74,
     "text": "The young suddenly disperse on your approach, at a signal from the mother, as if a whirlwind had swept them away, and they so exactly resemble the dried leaves and twigs that many a traveler has placed his foot in the midst of a brood, and heard the whir of the old bird as she flew off, and her anxious calls and mewing, or seen her trail her wings to attract his attention, without suspecting their neighborhood.",
-    "translation": "Đàn chim non đột ngột tản ra khi bạn đến gần, theo một tín hiệu từ chim mẹ, cứ như một cơn gió lốc vừa cuốn chúng đi, và chúng giống lá khô cùng cành củi khô một cách hoàn hảo đến nỗi bao người lữ hành từng đặt chân ngay giữa một bầy chim non, nghe tiếng vỗ cánh phành phạch của con chim mẹ bay vọt lên cùng những tiếng kêu lo âu như tiếng mèo, hay thấy nó kéo lê đôi cánh để thu hút sự chú ý của mình, mà chẳng hề hay biết sự hiện diện của đàn con ngay bên cạnh."
+    "translation": "Đàn chim non đột ngột tản ra khi bạn đến gần, theo một tín hiệu từ chim mẹ, cứ như một cơn gió lốc vừa cuốn chúng đi, và chúng giống lá khô cùng cành củi khô một cách hoàn hảo đến nỗi bao người lữ hành từng đặt chân ngay giữa một bầy chim non, nghe tiếng vỗ cánh phành phạch của con chim mẹ bay vọt lên cùng những tiếng kêu lo âu như tiếng mèo, hay thấy nó kéo lê đôi cánh để thu hút sự chú ý của mình, mà chẳng hề hay biết sự hiện diện của đàn con ngay bên cạnh.",
+    "para": 42
   },
   {
     "start": 581.66,
     "end": 592.08,
     "text": "The parent will sometimes roll and spin round before you in such a dishabille, that you cannot, for a few moments, detect what kind of creature it is.",
-    "translation": "Con chim mẹ đôi khi còn lăn lộn và xoay tròn trước mặt bạn trong bộ dạng xộc xệch đến mức trong vài khoảnh khắc bạn chẳng thể nhận ra đó là giống sinh vật gì."
+    "translation": "Con chim mẹ đôi khi còn lăn lộn và xoay tròn trước mặt bạn trong bộ dạng xộc xệch đến mức trong vài khoảnh khắc bạn chẳng thể nhận ra đó là giống sinh vật gì.",
+    "para": 43
   },
   {
     "start": 593.68,
     "end": 607.06,
     "text": "The young squat still and flat, often running their heads under a leaf, and mind only their mother’s directions given from a distance, nor will your approach make them run again and betray themselves.",
-    "translation": "Đàn chim non nằm bẹp im phăng phắc, thường rúc đầu xuống dưới một chiếc lá, chỉ nghe theo sự chỉ dẫn của mẹ từ đằng xa, và dù bạn có bước lại gần cũng chẳng khiến chúng chạy loạn mà để lộ mình."
+    "translation": "Đàn chim non nằm bẹp im phăng phắc, thường rúc đầu xuống dưới một chiếc lá, chỉ nghe theo sự chỉ dẫn của mẹ từ đằng xa, và dù bạn có bước lại gần cũng chẳng khiến chúng chạy loạn mà để lộ mình.",
+    "para": 44
   },
   {
     "start": 607.06,
     "end": 613.66,
     "text": "You may even tread on them, or have your eyes on them for a minute, without discovering them.",
-    "translation": "Bạn thậm chí có thể giẫm lên chúng, hay nhìn chằm chằm vào chúng suốt cả phút mà vẫn không phát hiện ra."
+    "translation": "Bạn thậm chí có thể giẫm lên chúng, hay nhìn chằm chằm vào chúng suốt cả phút mà vẫn không phát hiện ra.",
+    "para": 44
   },
   {
     "start": 614.12,
     "end": 625.64,
     "text": "I have held them in my open hand at such a time, and still their only care, obedient to their mother and their instinct, was to squat there without fear or trembling.",
-    "translation": "Tôi từng nâng chúng trên lòng bàn tay mở rộng vào những lúc như thế, và mối bận tâm duy nhất của chúng, trong sự vâng lời chim mẹ và bản năng, vẫn là nằm im ở đó không chút sợ hãi hay run rẩy."
+    "translation": "Tôi từng nâng chúng trên lòng bàn tay mở rộng vào những lúc như thế, và mối bận tâm duy nhất của chúng, trong sự vâng lời chim mẹ và bản năng, vẫn là nằm im ở đó không chút sợ hãi hay run rẩy.",
+    "para": 44
   },
   {
     "start": 627.42,
     "end": 640.34,
     "text": "So perfect is this instinct, that once, when I had laid them on the leaves again, and one accidentally fell on its side, it was found with the rest in exactly the same position ten minutes afterward.",
-    "translation": "Bản năng ấy hoàn hảo đến mức có lần, khi tôi đặt chúng trở lại trên lớp lá khô và một con vô tình ngã nghiêng sang một bên, mười phút sau người ta vẫn thấy nó nằm cùng cả đàn ở nguyên vẹn tư thế ấy."
+    "translation": "Bản năng ấy hoàn hảo đến mức có lần, khi tôi đặt chúng trở lại trên lớp lá khô và một con vô tình ngã nghiêng sang một bên, mười phút sau người ta vẫn thấy nó nằm cùng cả đàn ở nguyên vẹn tư thế ấy.",
+    "para": 45
   },
   {
     "start": 642.32,
     "end": 650.3,
     "text": "They are not callow like the young of most birds, but more perfectly developed and precocious even than chickens.",
-    "translation": "Chúng không trần trụi yếu ớt như con non của hầu hết các loài chim khác, mà phát triển hoàn chỉnh và sớm khôn hơn cả gà con."
+    "translation": "Chúng không trần trụi yếu ớt như con non của hầu hết các loài chim khác, mà phát triển hoàn chỉnh và sớm khôn hơn cả gà con.",
+    "para": 46
   },
   {
     "start": 652.64,
     "end": 659.72,
     "text": "The remarkably adult yet innocent expression of their open and serene eyes is very memorable.",
-    "translation": "Vẻ trưởng thành lạ lùng mà vẫn ngây thơ trong đôi mắt mở to và bình thản của chúng thật khó quên."
+    "translation": "Vẻ trưởng thành lạ lùng mà vẫn ngây thơ trong đôi mắt mở to và bình thản của chúng thật khó quên.",
+    "para": 47
   },
   {
     "start": 661.04,
     "end": 665.1,
     "text": "All intelligence seems reflected in them.",
-    "translation": "Mọi trí tuệ dường như đều phản chiếu trong đôi mắt ấy."
+    "translation": "Mọi trí tuệ dường như đều phản chiếu trong đôi mắt ấy.",
+    "para": 48
   },
   {
     "start": 666.22,
     "end": 673.74,
     "text": "They suggest not merely the purity of infancy, but a wisdom clarified by experience.",
-    "translation": "Chúng gợi lên không chỉ sự thuần khiết của tuổi thơ ấu, mà cả một sự minh triết đã được gạn lọc qua trải nghiệm."
+    "translation": "Chúng gợi lên không chỉ sự thuần khiết của tuổi thơ ấu, mà cả một sự minh triết đã được gạn lọc qua trải nghiệm.",
+    "para": 48
   },
   {
     "start": 675.5,
     "end": 682.74,
     "text": "Such an eye was not born when the bird was, but is coeval with the sky it reflects.",
-    "translation": "Đôi mắt như thế không phải mới sinh ra cùng lúc với con chim, mà đồng niên với chính bầu trời mà nó đang soi bóng."
+    "translation": "Đôi mắt như thế không phải mới sinh ra cùng lúc với con chim, mà đồng niên với chính bầu trời mà nó đang soi bóng.",
+    "para": 49
   },
   {
     "start": 684.22,
     "end": 688.48,
     "text": "The woods do not yield another such a gem.",
-    "translation": "Khu rừng không sản sinh ra viên ngọc thứ hai nào như thế."
+    "translation": "Khu rừng không sản sinh ra viên ngọc thứ hai nào như thế.",
+    "para": 50
   },
   {
     "start": 690.14,
     "end": 693.88,
     "text": "The traveller does not often look into such a limpid well.",
-    "translation": "Kẻ lữ hành chẳng mấy khi được nhìn xuống một giếng nước trong veo đến vậy."
+    "translation": "Kẻ lữ hành chẳng mấy khi được nhìn xuống một giếng nước trong veo đến vậy.",
+    "para": 51
   },
   {
     "start": 695.18,
     "end": 715.02,
     "text": "The ignorant or reckless sportsman often shoots the parent at such a time, and leaves these innocents to fall a prey to some prowling beast or bird, or gradually mingle with the decaying leaves which they so much resemble.",
-    "translation": "Người thợ săn ngu dốt hoặc liều lĩnh thường bắn chết con chim mẹ vào những lúc như thế, để mặc những sinh linh vô tội này làm mồi cho thú dữ hay chim săn mồi rình rập, hoặc dần dần hòa tan vào lớp lá mục mà chúng giống đến kỳ lạ."
+    "translation": "Người thợ săn ngu dốt hoặc liều lĩnh thường bắn chết con chim mẹ vào những lúc như thế, để mặc những sinh linh vô tội này làm mồi cho thú dữ hay chim săn mồi rình rập, hoặc dần dần hòa tan vào lớp lá mục mà chúng giống đến kỳ lạ.",
+    "para": 52
   },
   {
     "start": 716.86,
     "end": 728.88,
     "text": "It is said that when hatched by a hen they will directly disperse on some alarm, and so are lost, for they never hear the mother’s call which gathers them again.",
-    "translation": "Người ta kể rằng khi được một con gà mái nhà ấp nở, chúng sẽ lập tức tản mát mỗi khi có báo động, và thế là lạc mất luôn, bởi chúng chẳng bao giờ nghe được tiếng gọi của chim mẹ để tụ họp lại nữa."
+    "translation": "Người ta kể rằng khi được một con gà mái nhà ấp nở, chúng sẽ lập tức tản mát mỗi khi có báo động, và thế là lạc mất luôn, bởi chúng chẳng bao giờ nghe được tiếng gọi của chim mẹ để tụ họp lại nữa.",
+    "para": 53
   },
   {
     "start": 729.64,
     "end": 732.52,
     "text": "These were my hens and chickens.",
-    "translation": "Đó chính là đàn gà mái và gà con của tôi."
+    "translation": "Đó chính là đàn gà mái và gà con của tôi.",
+    "para": 53
   },
   {
     "start": 734.48,
     "end": 746.04,
     "text": "It is remarkable how many creatures live wild and free though secret in the woods, and still sustain themselves in the neighborhood of towns, suspected by hunters only.",
-    "translation": "Thật đáng kinh ngạc khi biết có bao nhiêu sinh vật sống hoang dã và tự do dù ẩn mình kín đáo trong rừng, và vẫn tự nuôi sống được ngay gần các thị trấn, chỉ có những người thợ săn mới ngờ tới sự tồn tại của chúng."
+    "translation": "Thật đáng kinh ngạc khi biết có bao nhiêu sinh vật sống hoang dã và tự do dù ẩn mình kín đáo trong rừng, và vẫn tự nuôi sống được ngay gần các thị trấn, chỉ có những người thợ săn mới ngờ tới sự tồn tại của chúng.",
+    "para": 54
   },
   {
     "start": 747.54,
     "end": 751.86,
     "text": "How retired the otter manages to live here!",
-    "translation": "Con rái cá sống ẩn dật ở đây mới tài tình làm sao!"
+    "translation": "Con rái cá sống ẩn dật ở đây mới tài tình làm sao!",
+    "para": 55
   },
   {
     "start": 752.4,
     "end": 761.26,
     "text": "He grows to be four feet long, as big as a small boy, perhaps without any human being getting a glimpse of him.",
-    "translation": "Nó lớn lên dài tới bốn bộ, to bằng một cậu bé nhỏ, vậy mà có lẽ chẳng có con người nào từng thoáng nhìn thấy nó."
+    "translation": "Nó lớn lên dài tới bốn bộ, to bằng một cậu bé nhỏ, vậy mà có lẽ chẳng có con người nào từng thoáng nhìn thấy nó.",
+    "para": 55
   },
   {
     "start": 762.48,
     "end": 772.06,
     "text": "I formerly saw the raccoon in the woods behind where my house is built, and probably still heard their whinnering at night.",
-    "translation": "Trước đây tôi từng thấy con gấu mèo trong khu rừng phía sau nơi nhà tôi dựng lên, và có lẽ về đêm tôi vẫn nghe thấy tiếng kêu ríu rít của chúng."
+    "translation": "Trước đây tôi từng thấy con gấu mèo trong khu rừng phía sau nơi nhà tôi dựng lên, và có lẽ về đêm tôi vẫn nghe thấy tiếng kêu ríu rít của chúng.",
+    "para": 56
   },
   {
     "start": 773.16,
     "end": 790.24,
     "text": "Commonly I rested an hour or two in the shade at noon, after planting, and ate my lunch, and read a little by a spring which was the source of a swamp and of a brook, oozing from under Brister’s Hill, half a mile from my field.",
-    "translation": "Thông thường, sau khi gieo trồng xong, tôi nghỉ một hai tiếng dưới bóng râm vào buổi trưa, ăn bữa trưa và đọc vài trang sách bên một con suối nhỏ là nguồn của một đầm lầy và một dòng lạch, rỉ ra từ dưới chân đồi Brister, cách cánh đồng của tôi nửa dặm."
+    "translation": "Thông thường, sau khi gieo trồng xong, tôi nghỉ một hai tiếng dưới bóng râm vào buổi trưa, ăn bữa trưa và đọc vài trang sách bên một con suối nhỏ là nguồn của một đầm lầy và một dòng lạch, rỉ ra từ dưới chân đồi Brister, cách cánh đồng của tôi nửa dặm.",
+    "para": 56
   },
   {
     "start": 792.22,
     "end": 805.7,
     "text": "The approach to this was through a succession of descending grassy hollows, full of young pitch-pines, into a larger wood about the swamp.",
-    "translation": "Lối dẫn tới đó đi qua một chuỗi những thung lũng cỏ thoai thoải thấp dần, mọc đầy thông nhựa non, rồi bước vào một khu rừng lớn hơn bao quanh đầm lầy."
+    "translation": "Lối dẫn tới đó đi qua một chuỗi những thung lũng cỏ thoai thoải thấp dần, mọc đầy thông nhựa non, rồi bước vào một khu rừng lớn hơn bao quanh đầm lầy.",
+    "para": 57
   },
   {
     "start": 807.58,
     "end": 820.22,
     "text": "There, in a very secluded and shaded spot, under a spreading white-pine, there was yet a clean, firm sward to sit on.",
-    "translation": "Ở đó, tại một góc vô cùng khuất nẻo và râm mát dưới tán một cây thông trắng xòe rộng, vẫn có một thảm cỏ sạch sẽ, chắc chắn để ngồi."
+    "translation": "Ở đó, tại một góc vô cùng khuất nẻo và râm mát dưới tán một cây thông trắng xòe rộng, vẫn có một thảm cỏ sạch sẽ, chắc chắn để ngồi.",
+    "para": 58
   },
   {
     "start": 820.22,
     "end": 836.28,
     "text": "I had dug out the spring and made a well of clear gray water, where I could dip up a pailful without roiling it, and thither I went for this purpose almost every day in midsummer, when the pond was warmest.",
-    "translation": "Tôi đã đào rộng con suối thành một cái giếng nước màu xám trong vắt, nơi tôi có thể múc đầy một xô nước mà không làm đục nó, và hầu như ngày nào giữa mùa hè, khi nước hồ ấm nhất, tôi cũng đến đó lấy nước."
+    "translation": "Tôi đã đào rộng con suối thành một cái giếng nước màu xám trong vắt, nơi tôi có thể múc đầy một xô nước mà không làm đục nó, và hầu như ngày nào giữa mùa hè, khi nước hồ ấm nhất, tôi cũng đến đó lấy nước.",
+    "para": 58
   },
   {
     "start": 837.26,
     "end": 876.06,
     "text": "Thither, too, the wood-cock led her brood, to probe the mud for worms, flying but a foot above them down the bank, while they ran in a troop beneath; but at last, spying me, she would leave her young and circle round and round me, nearer and nearer till within four or five feet, pretending broken wings and legs, to attract my attention, and get off her young, who would already have taken up their march, with faint wiry peep, single file through the swamp, as she directed.",
-    "translation": "Cũng chính đến nơi ấy, con chim dẽ giun dẫn đàn con đi sục bùn tìm giun, bay là là chỉ cách chúng một bộ dọc theo bờ dốc, trong khi lũ con chạy theo từng tốp bên dưới; nhưng cuối cùng, khi phát hiện ra tôi, nó liền bỏ đàn con lại mà bay lượn vòng quanh tôi, mỗi lúc một gần hơn cho đến khi chỉ còn cách bốn năm bộ, giả vờ gãy cánh gãy chân để đánh lạc hướng tôi, giúp đàn con thoát thân—lúc ấy chúng đã kịp bắt đầu cuộc hành quân, phát ra những tiếng chíp chíp mảnh khảnh, đi thành hàng một xuyên qua đầm lầy đúng như mẹ chúng chỉ dẫn."
+    "translation": "Cũng chính đến nơi ấy, con chim dẽ giun dẫn đàn con đi sục bùn tìm giun, bay là là chỉ cách chúng một bộ dọc theo bờ dốc, trong khi lũ con chạy theo từng tốp bên dưới; nhưng cuối cùng, khi phát hiện ra tôi, nó liền bỏ đàn con lại mà bay lượn vòng quanh tôi, mỗi lúc một gần hơn cho đến khi chỉ còn cách bốn năm bộ, giả vờ gãy cánh gãy chân để đánh lạc hướng tôi, giúp đàn con thoát thân—lúc ấy chúng đã kịp bắt đầu cuộc hành quân, phát ra những tiếng chíp chíp mảnh khảnh, đi thành hàng một xuyên qua đầm lầy đúng như mẹ chúng chỉ dẫn.",
+    "para": 58
   },
   {
     "start": 877.66,
     "end": 882.36,
     "text": "Or I heard the peep of the young when I could not see the parent bird.",
-    "translation": "Hoặc có khi tôi nghe thấy tiếng chíp chíp của chim non dù chẳng nhìn thấy chim mẹ đâu."
+    "translation": "Hoặc có khi tôi nghe thấy tiếng chíp chíp của chim non dù chẳng nhìn thấy chim mẹ đâu.",
+    "para": 59
   },
   {
     "start": 884.1,
     "end": 900.28,
     "text": "There too the turtle-doves sat over the spring, or fluttered from bough to bough of the soft white-pines over my head; or the red squirrel, coursing down the nearest bough, was particularly familiar and inquisitive.",
-    "translation": "Cũng ở nơi ấy, lũ chim cu gáy đậu phía trên dòng suối, hay vỗ cánh bay từ cành này sang cành khác trên những cây thông trắng mềm mại phía trên đầu tôi; hoặc con sóc đỏ, phóng vút xuống cành cây gần nhất, tỏ ra đặc biệt thân quen và tò mò."
+    "translation": "Cũng ở nơi ấy, lũ chim cu gáy đậu phía trên dòng suối, hay vỗ cánh bay từ cành này sang cành khác trên những cây thông trắng mềm mại phía trên đầu tôi; hoặc con sóc đỏ, phóng vút xuống cành cây gần nhất, tỏ ra đặc biệt thân quen và tò mò.",
+    "para": 60
   },
   {
     "start": 900.94,
     "end": 909.46,
     "text": "You only need sit still long enough in some attractive spot in the woods that all its inhabitants may exhibit themselves to you by turns.",
-    "translation": "Bạn chỉ cần ngồi yên đủ lâu ở một góc hấp dẫn nào đó trong rừng là mọi cư dân của khu rừng sẽ lần lượt hiện ra trước mắt bạn."
+    "translation": "Bạn chỉ cần ngồi yên đủ lâu ở một góc hấp dẫn nào đó trong rừng là mọi cư dân của khu rừng sẽ lần lượt hiện ra trước mắt bạn.",
+    "para": 60
   },
   {
     "start": 911.26,
     "end": 914.18,
     "text": "I was witness to events of a less peaceful character.",
-    "translation": "Tôi cũng từng chứng kiến những sự kiện mang tính chất kém yên bình hơn."
+    "translation": "Tôi cũng từng chứng kiến những sự kiện mang tính chất kém yên bình hơn.",
+    "para": 61
   },
   {
     "start": 915.02,
     "end": 932.72,
     "text": "One day when I went out to my wood-pile, or rather my pile of stumps, I observed two large ants, the one red, the other much larger, nearly half an inch long, and black, fiercely contending with one another.",
-    "translation": "Một hôm khi tôi bước ra đống củi, hay đúng hơn là đống gốc cây của mình, tôi quan sát thấy hai con kiến lớn, một con màu đỏ, con kia to hơn nhiều, dài gần nửa tấc Anh và màu đen, đang giao chiến dữ dội với nhau."
+    "translation": "Một hôm khi tôi bước ra đống củi, hay đúng hơn là đống gốc cây của mình, tôi quan sát thấy hai con kiến lớn, một con màu đỏ, con kia to hơn nhiều, dài gần nửa tấc Anh và màu đen, đang giao chiến dữ dội với nhau.",
+    "para": 61
   },
   {
     "start": 933.94,
     "end": 941.2,
     "text": "Having once got hold they never let go, but struggled and wrestled and rolled on the chips incessantly.",
-    "translation": "Một khi đã ngoạm chặt thì chúng chẳng bao giờ buông ra, mà cứ vật lộn, giằng co và lăn lóc không ngừng trên những mảnh vỏ bào."
+    "translation": "Một khi đã ngoạm chặt thì chúng chẳng bao giờ buông ra, mà cứ vật lộn, giằng co và lăn lóc không ngừng trên những mảnh vỏ bào.",
+    "para": 62
   },
   {
     "start": 942.7,
     "end": 963.94,
     "text": "Looking farther, I was surprised to find that the chips were covered with such combatants, that it was not a duellum, but a bellum, a war between two races of ants, the red always pitted against the black, and frequently two red ones to one black.",
-    "translation": "Nhìn xa hơn, tôi kinh ngạc nhận ra những mảnh dăm gỗ phủ đầy những chiến binh như thế, rằng đây không phải là một cuộc quyết đấu (duellum), mà là một cuộc chiến tranh (bellum), cuộc chiến giữa hai giống loài kiến, kiến đỏ luôn đối đầu với kiến đen, và thường là hai con kiến đỏ chọi một con kiến đen."
+    "translation": "Nhìn xa hơn, tôi kinh ngạc nhận ra những mảnh dăm gỗ phủ đầy những chiến binh như thế, rằng đây không phải là một cuộc quyết đấu (duellum), mà là một cuộc chiến tranh (bellum), cuộc chiến giữa hai giống loài kiến, kiến đỏ luôn đối đầu với kiến đen, và thường là hai con kiến đỏ chọi một con kiến đen.",
+    "para": 63
   },
   {
     "start": 966.06,
     "end": 978.7,
     "text": "The legions of these Myrmidons covered all the hills and vales in my wood-yard, and the ground was already strewn with the dead and dying, both red and black.",
-    "translation": "Những quân đoàn Myrmidon này phủ kín mọi ngọn đồi và thung lũng trong bãi củi của tôi, và mặt đất đã ngổn ngang xác chết cùng kẻ hấp hối, cả đỏ lẫn đen."
+    "translation": "Những quân đoàn Myrmidon này phủ kín mọi ngọn đồi và thung lũng trong bãi củi của tôi, và mặt đất đã ngổn ngang xác chết cùng kẻ hấp hối, cả đỏ lẫn đen.",
+    "para": 64
   },
   {
     "start": 979.8,
     "end": 1001.78,
     "text": "It was the only battle which I have ever witnessed, the only battle-field I ever trod while the battle was raging; internecine war; the red republicans on the one hand, and the black imperialists on the other.",
-    "translation": "Đó là trận chiến duy nhất tôi từng chứng kiến, chiến trường duy nhất tôi từng đặt chân lên giữa lúc giao tranh đang ác liệt; một cuộc nội chiến tàn khốc; một bên là phe cộng hòa đỏ, và bên kia là phe đế quốc đen."
+    "translation": "Đó là trận chiến duy nhất tôi từng chứng kiến, chiến trường duy nhất tôi từng đặt chân lên giữa lúc giao tranh đang ác liệt; một cuộc nội chiến tàn khốc; một bên là phe cộng hòa đỏ, và bên kia là phe đế quốc đen.",
+    "para": 64
   },
   {
     "start": 1002.88,
     "end": 1013.32,
     "text": "On every side they were engaged in deadly combat, yet without any noise that I could hear, and human soldiers never fought so resolutely.",
-    "translation": "Khắp mọi phía chúng lao vào cuộc tử chiến, vậy mà chẳng hề có tiếng động nào tôi có thể nghe thấy, và những người lính loài người chưa từng bao giờ chiến đấu kiên cường đến thế."
+    "translation": "Khắp mọi phía chúng lao vào cuộc tử chiến, vậy mà chẳng hề có tiếng động nào tôi có thể nghe thấy, và những người lính loài người chưa từng bao giờ chiến đấu kiên cường đến thế.",
+    "para": 64
   },
   {
     "start": 1014.74,
     "end": 1029.38,
     "text": "I watched a couple that were fast locked in each other’s embraces, in a little sunny valley amid the chips, now at noon-day prepared to fight till the sun went down, or life went out.",
-    "translation": "Tôi dõi theo một cặp đang khóa chặt trong vòng ôm của nhau, nơi một thung lũng nhỏ ngập nắng giữa các mảnh dăm gỗ, lúc ấy là giữa trưa và chúng sẵn sàng chiến đấu cho đến khi mặt trời lặn, hoặc cho đến khi tắt thở."
+    "translation": "Tôi dõi theo một cặp đang khóa chặt trong vòng ôm của nhau, nơi một thung lũng nhỏ ngập nắng giữa các mảnh dăm gỗ, lúc ấy là giữa trưa và chúng sẵn sàng chiến đấu cho đến khi mặt trời lặn, hoặc cho đến khi tắt thở.",
+    "para": 65
   },
   {
     "start": 1031.08,
     "end": 1060.32,
     "text": "The smaller red champion had fastened himself like a vice to his adversary’s front, and through all the tumblings on that field never for an instant ceased to gnaw at one of his feelers near the root, having already caused the other to go by the board; while the stronger black one dashed him from side to side, and, as I saw on looking nearer, had already divested him of several of his members.",
-    "translation": "Vị tráng sĩ kiến đỏ nhỏ bé hơn đã bám chặt như một chiếc ê-tô vào trán đối thủ, và xuyên suốt mọi cú nhào lộn trên chiến địa ấy, không một giây nào nó ngừng gặm một bên râu gần gốc của kẻ thù, sau khi đã làm đứt phăng bên râu kia; trong khi con kiến đen khỏe hơn quăng quật nó từ bên này sang bên kia, và khi nhìn gần hơn tôi thấy nó đã tước mất của con kiến đỏ nhiều chi thể."
+    "translation": "Vị tráng sĩ kiến đỏ nhỏ bé hơn đã bám chặt như một chiếc ê-tô vào trán đối thủ, và xuyên suốt mọi cú nhào lộn trên chiến địa ấy, không một giây nào nó ngừng gặm một bên râu gần gốc của kẻ thù, sau khi đã làm đứt phăng bên râu kia; trong khi con kiến đen khỏe hơn quăng quật nó từ bên này sang bên kia, và khi nhìn gần hơn tôi thấy nó đã tước mất của con kiến đỏ nhiều chi thể.",
+    "para": 66
   },
   {
     "start": 1061.94,
     "end": 1064.98,
     "text": "They fought with more pertinacity than bull-dogs.",
-    "translation": "Chúng chiến đấu ngoan cường hơn cả loài chó bun."
+    "translation": "Chúng chiến đấu ngoan cường hơn cả loài chó bun.",
+    "para": 67
   },
   {
     "start": 1067.26,
     "end": 1070.58,
     "text": "Neither manifested the least disposition to retreat.",
-    "translation": "Chẳng bên nào tỏ ra chút ý định rút lui."
+    "translation": "Chẳng bên nào tỏ ra chút ý định rút lui.",
+    "para": 68
   },
   {
     "start": 1072.24,
     "end": 1076.84,
     "text": "It was evident that their battle-cry was Conquer or die.",
-    "translation": "Rõ ràng tiếng hô xung trận của chúng là: Chiến thắng hoặc là chết."
+    "translation": "Rõ ràng tiếng hô xung trận của chúng là: Chiến thắng hoặc là chết.",
+    "para": 69
   },
   {
     "start": 1078.16,
     "end": 1101.62,
     "text": "In the mean while there came along a single red ant on the hill-side of this valley, evidently full of excitement, who either had despatched his foe, or had not yet taken part in the battle; probably the latter, for he had lost none of his limbs; whose mother had charged him to return with his shield or upon it.",
-    "translation": "Giữa lúc ấy, xuất hiện một con kiến đỏ đơn độc trên sườn đồi của thung lũng này, rõ ràng đang tràn đầy phấn khích, hoặc là vừa kết liễu xong kẻ thù của mình, hoặc vẫn chưa tham chiến; có lẽ là trường hợp sau, vì nó chưa mất một chi nào; người mẹ của nó hẳn đã căn dặn nó phải trở về cùng tấm khiên hoặc nằm trên tấm khiên."
+    "translation": "Giữa lúc ấy, xuất hiện một con kiến đỏ đơn độc trên sườn đồi của thung lũng này, rõ ràng đang tràn đầy phấn khích, hoặc là vừa kết liễu xong kẻ thù của mình, hoặc vẫn chưa tham chiến; có lẽ là trường hợp sau, vì nó chưa mất một chi nào; người mẹ của nó hẳn đã căn dặn nó phải trở về cùng tấm khiên hoặc nằm trên tấm khiên.",
+    "para": 70
   },
   {
     "start": 1102.66,
     "end": 1111.54,
     "text": "Or perchance he was some Achilles, who had nourished his wrath apart, and had now come to avenge or rescue his Patroclus.",
-    "translation": "Hoặc biết đâu nó là một Achilles nào đó, vốn nuôi dưỡng cơn thịnh nộ ở một nơi tách biệt, và nay tiến tới để báo thù hay giải cứu Patroclus của mình."
+    "translation": "Hoặc biết đâu nó là một Achilles nào đó, vốn nuôi dưỡng cơn thịnh nộ ở một nơi tách biệt, và nay tiến tới để báo thù hay giải cứu Patroclus của mình.",
+    "para": 70
   },
   {
     "start": 1113.88,
     "end": 1155.66,
     "text": "He saw this unequal combat from afar,—for the blacks were nearly twice the size of the red,—he drew near with rapid pace till he stood on his guard within half an inch of the combatants; then, watching his opportunity, he sprang upon the black warrior, and commenced his operations near the root of his right fore-leg, leaving the foe to select among his own members; and so there were three united for life, as if a new kind of attraction had been invented which put all other locks and cements to shame.",
-    "translation": "Nó nhìn thấy cuộc chiến không cân sức này từ đằng xa,—vì kiến đen to gần gấp đôi kiến đỏ,—nó rảo bước nhanh tiến lại cho đến khi đứng vào thế phòng thủ chỉ cách hai kẻ đang giao tranh nửa tấc Anh; rồi, chớp lấy thời cơ, nó nhảy bổ lên người chiến binh đen, và bắt đầu tấn công gần gốc chân trước bên phải của đối phương, mặc cho kẻ thù tự chọn lấy một chi nào đó trên thân mình; và thế là cả ba gắn chặt lấy nhau suốt đời, cứ như một thứ lực hút kiểu mới vừa được phát minh khiến mọi ổ khóa và chất kết dính khác phải hổ thẹn."
+    "translation": "Nó nhìn thấy cuộc chiến không cân sức này từ đằng xa,—vì kiến đen to gần gấp đôi kiến đỏ,—nó rảo bước nhanh tiến lại cho đến khi đứng vào thế phòng thủ chỉ cách hai kẻ đang giao tranh nửa tấc Anh; rồi, chớp lấy thời cơ, nó nhảy bổ lên người chiến binh đen, và bắt đầu tấn công gần gốc chân trước bên phải của đối phương, mặc cho kẻ thù tự chọn lấy một chi nào đó trên thân mình; và thế là cả ba gắn chặt lấy nhau suốt đời, cứ như một thứ lực hút kiểu mới vừa được phát minh khiến mọi ổ khóa và chất kết dính khác phải hổ thẹn.",
+    "para": 71
   },
   {
     "start": 1156.58,
     "end": 1172.96,
     "text": "I should not have wondered by this time to find that they had their respective musical bands stationed on some eminent chip, and playing their national airs the while, to excite the slow and cheer the dying combatants.",
-    "translation": "Đến lúc này, tôi hẳn cũng chẳng lấy làm lạ nếu thấy hai bên đều có dàn quân nhạc riêng đóng trên một mảnh dăm gỗ cao ráo nào đó, vừa tấu lên quốc ca để khích lệ kẻ chậm chạp và cổ vũ những chiến binh đang hấp hối."
+    "translation": "Đến lúc này, tôi hẳn cũng chẳng lấy làm lạ nếu thấy hai bên đều có dàn quân nhạc riêng đóng trên một mảnh dăm gỗ cao ráo nào đó, vừa tấu lên quốc ca để khích lệ kẻ chậm chạp và cổ vũ những chiến binh đang hấp hối.",
+    "para": 71
   },
   {
     "start": 1174.68,
     "end": 1179.94,
     "text": "I was myself excited somewhat even as if they had been men.",
-    "translation": "Chính bản thân tôi cũng thấy phấn khích đôi chút cứ như thể chúng là con người vậy."
+    "translation": "Chính bản thân tôi cũng thấy phấn khích đôi chút cứ như thể chúng là con người vậy.",
+    "para": 72
   },
   {
     "start": 1180.94,
     "end": 1186.12,
     "text": "The more you think of it, the less the difference.",
-    "translation": "Càng ngẫm nghĩ về chuyện ấy, sự khác biệt lại càng nhỏ đi."
+    "translation": "Càng ngẫm nghĩ về chuyện ấy, sự khác biệt lại càng nhỏ đi.",
+    "para": 72
   },
   {
     "start": 1188.32,
     "end": 1204.34,
     "text": "And certainly there is not the fight recorded in Concord history, at least, if in the history of America, that will bear a moment’s comparison with this, whether for the numbers engaged in it, or for the patriotism and heroism displayed.",
-    "translation": "Và chắc chắn không có trận đánh nào được ghi chép trong lịch sử Concord, ít nhất là thế, nếu không muốn nói là trong lịch sử nước Mỹ, có thể sánh được dù chỉ một khoảnh khắc với trận này, xét cả về quân số tham chiến lẫn lòng yêu nước và chủ nghĩa anh hùng được phô bày."
+    "translation": "Và chắc chắn không có trận đánh nào được ghi chép trong lịch sử Concord, ít nhất là thế, nếu không muốn nói là trong lịch sử nước Mỹ, có thể sánh được dù chỉ một khoảnh khắc với trận này, xét cả về quân số tham chiến lẫn lòng yêu nước và chủ nghĩa anh hùng được phô bày.",
+    "para": 73
   },
   {
     "start": 1204.34,
     "end": 1211.22,
     "text": "For numbers and for carnage it was an Austerlitz or Dresden.",
-    "translation": "Về quy mô quân số và sự tàn khốc, đó quả là một trận Austerlitz hay Dresden."
+    "translation": "Về quy mô quân số và sự tàn khốc, đó quả là một trận Austerlitz hay Dresden.",
+    "para": 73
   },
   {
     "start": 1213.04,
     "end": 1213.64,
     "text": "Concord Fight!",
-    "translation": "Trận chiến Concord ư!"
+    "translation": "Trận chiến Concord ư!",
+    "para": 74
   },
   {
     "start": 1214.98,
     "end": 1220.04,
     "text": "Two killed on the patriots’ side, and Luther Blanchard wounded!",
-    "translation": "Hai người tử trận bên phe ái quốc, và Luther Blanchard bị thương!"
+    "translation": "Hai người tử trận bên phe ái quốc, và Luther Blanchard bị thương!",
+    "para": 75
   },
   {
     "start": 1222.22,
     "end": 1233.52,
     "text": "Why here every ant was a Buttrick,—“Fire! for God’s sake fire!”—and thousands shared the fate of Davis and Hosmer.",
-    "translation": "Ôi chao, ở đây mỗi con kiến đều là một Buttrick,—“Bắn đi! Nhân danh Chúa, bắn đi!”—và hàng ngàn con đã chịu chung số phận với Davis và Hosmer."
+    "translation": "Ôi chao, ở đây mỗi con kiến đều là một Buttrick,—“Bắn đi! Nhân danh Chúa, bắn đi!”—và hàng ngàn con đã chịu chung số phận với Davis và Hosmer.",
+    "para": 76
   },
   {
     "start": 1234.82,
     "end": 1237.74,
     "text": "There was not one hireling there.",
-    "translation": "Chẳng có lấy một tên lính đánh thuê nào ở đó."
+    "translation": "Chẳng có lấy một tên lính đánh thuê nào ở đó.",
+    "para": 77
   },
   {
     "start": 1238.22,
     "end": 1258.62,
     "text": "I have no doubt that it was a principle they fought for, as much as our ancestors, and not to avoid a three-penny tax on their tea; and the results of this battle will be as important and memorable to those whom it concerns as those of the battle of Bunker Hill, at least.",
-    "translation": "Tôi không chút nghi ngờ rằng chúng chiến đấu vì một nguyên lý, chẳng kém gì tổ tiên chúng ta, chứ không phải để tránh thứ thuế ba xu đánh vào trà; và kết quả của trận chiến này sẽ quan trọng và đáng nhớ đối với những kẻ liên quan ít nhất cũng ngang với trận Bunker Hill."
+    "translation": "Tôi không chút nghi ngờ rằng chúng chiến đấu vì một nguyên lý, chẳng kém gì tổ tiên chúng ta, chứ không phải để tránh thứ thuế ba xu đánh vào trà; và kết quả của trận chiến này sẽ quan trọng và đáng nhớ đối với những kẻ liên quan ít nhất cũng ngang với trận Bunker Hill.",
+    "para": 77
   },
   {
     "start": 1259.7,
     "end": 1271.16,
     "text": "I took up the chip on which the three I have particularly described were struggling, carried it into my house, and placed it under a tumbler on my window-sill, in order to see the issue.",
-    "translation": "Tôi nhặt mảnh dăm gỗ nơi ba con kiến tôi vừa tả kỹ đang vật lộn, mang vào nhà, và đặt nó dưới một chiếc cốc thủy tinh trên bậu cửa sổ để xem kết cục ra sao."
+    "translation": "Tôi nhặt mảnh dăm gỗ nơi ba con kiến tôi vừa tả kỹ đang vật lộn, mang vào nhà, và đặt nó dưới một chiếc cốc thủy tinh trên bậu cửa sổ để xem kết cục ra sao.",
+    "para": 77
   },
   {
     "start": 1272.7,
     "end": 1304.76,
     "text": "Holding a microscope to the first-mentioned red ant, I saw that, though he was assiduously gnawing at the near fore-leg of his enemy, having severed his remaining feeler, his own breast was all torn away, exposing what vitals he had there to the jaws of the black warrior, whose breastplate was apparently too thick for him to pierce; and the dark carbuncles of the sufferer’s eyes shone with ferocity such as war only could excite.",
-    "translation": "Đưa kính hiển vi soi vào con kiến đỏ đầu tiên, tôi thấy rằng dù nó vẫn miệt mài gặm chiếc chân trước gần nhất của kẻ địch sau khi đã cắn đứt chiếc râu còn lại, toàn bộ phần ngực của chính nó đã bị xé toạc, để lộ những cơ quan sống còn bên trong trước bộ hàm của chiến binh đen—kẻ mà lớp giáp ngực dường như quá dày để nó có thể xuyên thủng; và đôi mắt đỏ sẫm như ngọc thạch lựu của kẻ chịu thương tổn ấy ánh lên sự hung dữ mà chỉ có chiến tranh mới khơi dậy nổi."
+    "translation": "Đưa kính hiển vi soi vào con kiến đỏ đầu tiên, tôi thấy rằng dù nó vẫn miệt mài gặm chiếc chân trước gần nhất của kẻ địch sau khi đã cắn đứt chiếc râu còn lại, toàn bộ phần ngực của chính nó đã bị xé toạc, để lộ những cơ quan sống còn bên trong trước bộ hàm của chiến binh đen—kẻ mà lớp giáp ngực dường như quá dày để nó có thể xuyên thủng; và đôi mắt đỏ sẫm như ngọc thạch lựu của kẻ chịu thương tổn ấy ánh lên sự hung dữ mà chỉ có chiến tranh mới khơi dậy nổi.",
+    "para": 78
   },
   {
     "start": 1305.7,
     "end": 1344.7,
     "text": "They struggled half an hour longer under the tumbler, and when I looked again the black soldier had severed the heads of his foes from their bodies, and the still living heads were hanging on either side of him like ghastly trophies at his saddle-bow, still apparently as firmly fastened as ever, and he was endeavoring with feeble struggles, being without feelers and with only the remnant of a leg, and I know not how many other wounds, to divest himself of them; which at length, after half an hour more, he accomplished.",
-    "translation": "Chúng vật lộn thêm nửa giờ nữa dưới chiếc cốc, và khi tôi nhìn lại thì người lính đen đã cắn đứt đầu hai kẻ thù khỏi thân xác chúng, và hai cái đầu vẫn còn sống ấy treo lủng lẳng hai bên sườn nó như những chiến lợi phẩm rùng rợn bên yên ngựa, dường như vẫn ngoạm chặt như cũ, còn nó thì đang gắng sức với những cử động yếu ớt—không còn râu, chỉ còn mẩu cụt của một chiếc chân và chẳng biết bao nhiêu vết thương khác—để gỡ bỏ chúng đi; cuối cùng, sau nửa giờ nữa, nó cũng làm được."
+    "translation": "Chúng vật lộn thêm nửa giờ nữa dưới chiếc cốc, và khi tôi nhìn lại thì người lính đen đã cắn đứt đầu hai kẻ thù khỏi thân xác chúng, và hai cái đầu vẫn còn sống ấy treo lủng lẳng hai bên sườn nó như những chiến lợi phẩm rùng rợn bên yên ngựa, dường như vẫn ngoạm chặt như cũ, còn nó thì đang gắng sức với những cử động yếu ớt—không còn râu, chỉ còn mẩu cụt của một chiếc chân và chẳng biết bao nhiêu vết thương khác—để gỡ bỏ chúng đi; cuối cùng, sau nửa giờ nữa, nó cũng làm được.",
+    "para": 78
   },
   {
     "start": 1346.6,
     "end": 1352.18,
     "text": "I raised the glass, and he went off over the window-sill in that crippled state.",
-    "translation": "Tôi nhấc chiếc cốc lên, và nó lê bước đi qua bậu cửa sổ trong tình trạng tàn phế ấy."
+    "translation": "Tôi nhấc chiếc cốc lên, và nó lê bước đi qua bậu cửa sổ trong tình trạng tàn phế ấy.",
+    "para": 79
   },
   {
     "start": 1353.06,
     "end": 1367.64,
     "text": "Whether he finally survived that combat, and spent the remainder of his days in some Hotel des Invalides, I do not know; but I thought that his industry would not be worth much thereafter.",
-    "translation": "Liệu cuối cùng nó có sống sót sau trận chiến đó và trải qua phần đời còn lại trong một Điện Invalides nào không, tôi không biết; nhưng tôi nghĩ sức lao động của nó từ đó về sau hẳn chẳng còn đáng giá bao nhiêu nữa."
+    "translation": "Liệu cuối cùng nó có sống sót sau trận chiến đó và trải qua phần đời còn lại trong một Điện Invalides nào không, tôi không biết; nhưng tôi nghĩ sức lao động của nó từ đó về sau hẳn chẳng còn đáng giá bao nhiêu nữa.",
+    "para": 79
   },
   {
     "start": 1369.0,
     "end": 1390.66,
     "text": "I never learned which party was victorious, nor the cause of the war; but I felt for the rest of that day as if I had had my feelings excited and harrowed by witnessing the struggle, the ferocity and carnage, of a human battle before my door.",
-    "translation": "Tôi chưa bao giờ biết phe nào đã thắng trận, hay nguyên nhân của cuộc chiến là gì; nhưng suốt phần còn lại của ngày hôm ấy, tôi cảm thấy lòng mình xao động và day dứt cứ như vừa chứng kiến cuộc vật lộn, sự tàn bạo và cảnh chém giết của một trận chiến loài người ngay trước cửa nhà mình."
+    "translation": "Tôi chưa bao giờ biết phe nào đã thắng trận, hay nguyên nhân của cuộc chiến là gì; nhưng suốt phần còn lại của ngày hôm ấy, tôi cảm thấy lòng mình xao động và day dứt cứ như vừa chứng kiến cuộc vật lộn, sự tàn bạo và cảnh chém giết của một trận chiến loài người ngay trước cửa nhà mình.",
+    "para": 80
   },
   {
     "start": 1391.94,
     "end": 1406.58,
     "text": "Kirby and Spence tell us that the battles of ants have long been celebrated and the date of them recorded, though they say that Huber is the only modern author who appears to have witnessed them.",
-    "translation": "Kirby và Spence cho chúng ta biết rằng những trận chiến của loài kiến từ lâu đã nổi tiếng và ngày tháng của chúng đã được ghi chép lại, dù họ nói rằng Huber là tác giả hiện đại duy nhất dường như từng tận mắt chứng kiến chúng."
+    "translation": "Kirby và Spence cho chúng ta biết rằng những trận chiến của loài kiến từ lâu đã nổi tiếng và ngày tháng của chúng đã được ghi chép lại, dù họ nói rằng Huber là tác giả hiện đại duy nhất dường như từng tận mắt chứng kiến chúng.",
+    "para": 81
   },
   {
     "start": 1408.92,
     "end": 1453.55,
     "text": "“Æneas Sylvius,” say they, “after giving a very circumstantial account of one contested with great obstinacy by a great and small species on the trunk of a pear tree,” adds that “‘This action was fought in the pontificate of Eugenius the Fourth, in the presence of Nicholas Pistoriensis, an eminent lawyer, who related the whole history of the battle with the greatest fidelity.’ A similar engagement between great and small ants is recorded by Olaus Magnus, in which the small ones, being victorious, are said to have buried the bodies of their own soldiers, but left those of their giant enemies a prey to the birds.",
-    "translation": "“Æneas Sylvius,” họ kể, “sau khi thuật lại vô cùng chi tiết một trận đánh diễn ra hết sức ngoan cố giữa một giống kiến lớn và một giống kiến nhỏ trên thân một cây lê,” đã thêm rằng “‘Trận giao tranh này diễn ra dưới triều Giáo hoàng Eugenius Đệ Tứ, trước sự chứng kiến của Nicholas Pistoriensis, một luật gia lỗi lạc, người đã thuật lại toàn bộ lịch sử trận chiến với sự trung thực tối đa.’ Một cuộc đụng độ tương tự giữa kiến lớn và kiến nhỏ cũng được Olaus Magnus ghi chép lại, trong đó loài kiến nhỏ giành chiến thắng, và người ta kể rằng chúng đã chôn cất xác binh sĩ của mình, nhưng bỏ mặc xác của những kẻ thù khổng lồ làm mồi cho chim chóc."
+    "translation": "“Æneas Sylvius,” họ kể, “sau khi thuật lại vô cùng chi tiết một trận đánh diễn ra hết sức ngoan cố giữa một giống kiến lớn và một giống kiến nhỏ trên thân một cây lê,” đã thêm rằng “‘Trận giao tranh này diễn ra dưới triều Giáo hoàng Eugenius Đệ Tứ, trước sự chứng kiến của Nicholas Pistoriensis, một luật gia lỗi lạc, người đã thuật lại toàn bộ lịch sử trận chiến với sự trung thực tối đa.’ Một cuộc đụng độ tương tự giữa kiến lớn và kiến nhỏ cũng được Olaus Magnus ghi chép lại, trong đó loài kiến nhỏ giành chiến thắng, và người ta kể rằng chúng đã chôn cất xác binh sĩ của mình, nhưng bỏ mặc xác của những kẻ thù khổng lồ làm mồi cho chim chóc.",
+    "para": 82
   },
   {
     "start": 1454.69,
     "end": 1460.35,
     "text": "This event happened previous to the expulsion of the tyrant Christiern the Second from Sweden.”",
-    "translation": "Sự kiện này xảy ra trước khi bạo chúa Christiern Đệ Nhị bị trục xuất khỏi Thụy Điển.”"
+    "translation": "Sự kiện này xảy ra trước khi bạo chúa Christiern Đệ Nhị bị trục xuất khỏi Thụy Điển.”",
+    "para": 82
   },
   {
     "start": 1462.01,
     "end": 1471.05,
     "text": "The battle which I witnessed took place in the Presidency of Polk, five years before the passage of Webster’s Fugitive-Slave Bill.",
-    "translation": "Trận chiến mà tôi chứng kiến diễn ra dưới nhiệm kỳ Tổng thống Polk, năm năm trước khi Đạo luật Nô lệ Bỏ trốn của Webster được thông qua."
+    "translation": "Trận chiến mà tôi chứng kiến diễn ra dưới nhiệm kỳ Tổng thống Polk, năm năm trước khi Đạo luật Nô lệ Bỏ trốn của Webster được thông qua.",
+    "para": 83
   },
   {
     "start": 1472.09,
     "end": 1517.37,
     "text": "Many a village Bose, fit only to course a mud-turtle in a victualling cellar, sported his heavy quarters in the woods, without the knowledge of his master, and ineffectually smelled at old fox burrows and woodchucks’ holes; led perchance by some slight cur which nimbly threaded the wood, and might still inspire a natural terror in its denizens;—now far behind his guide, barking like a canine bull toward some small squirrel which had treed itself for scrutiny, then, cantering off, bending the bushes with his weight, imagining that he is on the track of some stray member of the jerbilla family.",
-    "translation": "Biết bao con chó Bose trong làng, vốn chỉ hợp đuổi rùa bùn trong hầm chứa thực phẩm, lại lén chủ mang cái thân hình nặng nề vào rừng tung tăng, đánh hơi vô ích bên những hang cáo cũ và lỗ sóc đất; đôi khi được dẫn đường bởi một con chó tạp mảnh khảnh luồn lách nhanh nhẹn qua khu rừng mà vẫn có thể gieo rắc nỗi kinh hoàng tự nhiên cho cư dân nơi đây;—lúc thì tụt lại xa phía sau kẻ dẫn đường, sủa ầm lên như một con bò mộng đội lốt chó hướng về một chú sóc nhỏ đã leo tót lên cây để quan sát, lúc lại phi nước kiệu đi, đè rạp cả bụi rậm dưới sức nặng của mình, tưởng tượng rằng mình đang lần theo dấu vết của một thành viên đi lạc nào đó thuộc họ chuột nhảy."
+    "translation": "Biết bao con chó Bose trong làng, vốn chỉ hợp đuổi rùa bùn trong hầm chứa thực phẩm, lại lén chủ mang cái thân hình nặng nề vào rừng tung tăng, đánh hơi vô ích bên những hang cáo cũ và lỗ sóc đất; đôi khi được dẫn đường bởi một con chó tạp mảnh khảnh luồn lách nhanh nhẹn qua khu rừng mà vẫn có thể gieo rắc nỗi kinh hoàng tự nhiên cho cư dân nơi đây;—lúc thì tụt lại xa phía sau kẻ dẫn đường, sủa ầm lên như một con bò mộng đội lốt chó hướng về một chú sóc nhỏ đã leo tót lên cây để quan sát, lúc lại phi nước kiệu đi, đè rạp cả bụi rậm dưới sức nặng của mình, tưởng tượng rằng mình đang lần theo dấu vết của một thành viên đi lạc nào đó thuộc họ chuột nhảy.",
+    "para": 83
   },
   {
     "start": 1519.05,
     "end": 1526.97,
     "text": "Once I was surprised to see a cat walking along the stony shore of the pond, for they rarely wander so far from home.",
-    "translation": "Có lần tôi ngạc nhiên khi thấy một con mèo đi dọc theo bờ đá ven hồ, vì chúng hiếm khi đi lang thang xa nhà đến thế."
+    "translation": "Có lần tôi ngạc nhiên khi thấy một con mèo đi dọc theo bờ đá ven hồ, vì chúng hiếm khi đi lang thang xa nhà đến thế.",
+    "para": 84
   },
   {
     "start": 1527.97,
     "end": 1529.53,
     "text": "The surprise was mutual.",
-    "translation": "Sự ngạc nhiên đến từ cả hai phía."
+    "translation": "Sự ngạc nhiên đến từ cả hai phía.",
+    "para": 84
   },
   {
     "start": 1530.93,
     "end": 1548.03,
     "text": "Nevertheless the most domestic cat, which has lain on a rug all her days, appears quite at home in the woods, and, by her sly and stealthy behavior, proves herself more native there than the regular inhabitants.",
-    "translation": "Tuy vậy, ngay cả con mèo nhà thuần tính nhất, vốn nằm dài trên thảm suốt cả đời, khi vào rừng vẫn tỏ ra hoàn toàn tự nhiên như ở nhà, và bằng dáng vẻ tinh ranh, lén lút của mình, nó chứng tỏ mình còn mang bản chất hoang dã bản địa hơn cả những cư dân thường trực nơi đây."
+    "translation": "Tuy vậy, ngay cả con mèo nhà thuần tính nhất, vốn nằm dài trên thảm suốt cả đời, khi vào rừng vẫn tỏ ra hoàn toàn tự nhiên như ở nhà, và bằng dáng vẻ tinh ranh, lén lút của mình, nó chứng tỏ mình còn mang bản chất hoang dã bản địa hơn cả những cư dân thường trực nơi đây.",
+    "para": 85
   },
   {
     "start": 1548.03,
     "end": 1562.03,
     "text": "Once, when berrying, I met with a cat with young kittens in the woods, quite wild, and they all, like their mother, had their backs up and were fiercely spitting at me.",
-    "translation": "Có lần, khi đi hái quả mọng, tôi bắt gặp một con mèo cùng đàn mèo con trong rừng, hoàn toàn hoang dã, và cả lũ, giống hệt mèo mẹ, đều dựng cong lưng lên và khè dữ dội về phía tôi."
+    "translation": "Có lần, khi đi hái quả mọng, tôi bắt gặp một con mèo cùng đàn mèo con trong rừng, hoàn toàn hoang dã, và cả lũ, giống hệt mèo mẹ, đều dựng cong lưng lên và khè dữ dội về phía tôi.",
+    "para": 85
   },
   {
     "start": 1563.07,
     "end": 1574.19,
     "text": "A few years before I lived in the woods there was what was called a “winged cat” in one of the farm-houses in Lincoln nearest the pond, Mr. Gilian Baker’s.",
-    "translation": "Vài năm trước khi tôi vào rừng sống, có một con vật được gọi là “mèo có cánh” ở một trong những nông trại tại Lincoln gần hồ nhất, nhà ông Gilian Baker."
+    "translation": "Vài năm trước khi tôi vào rừng sống, có một con vật được gọi là “mèo có cánh” ở một trong những nông trại tại Lincoln gần hồ nhất, nhà ông Gilian Baker.",
+    "para": 85
   },
   {
     "start": 1575.79,
     "end": 1632.79,
     "text": "When I called to see her in June, 1842, she was gone a-hunting in the woods, as was her wont, (I am not sure whether it was a male or female, and so use the more common pronoun,) but her mistress told me that she came into the neighborhood a little more than a year before, in April, and was finally taken into their house; that she was of a dark brownish-gray color, with a white spot on her throat, and white feet, and had a large bushy tail like a fox; that in the winter the fur grew thick and flatted out along her sides, forming stripes ten or twelve inches long by two and a half wide, and under her chin like a muff, the upper side loose, the under matted like felt, and in the spring these appendages dropped off.",
-    "translation": "Khi tôi ghé thăm nó vào tháng Sáu năm 1842, nó đã vào rừng đi săn theo thói quen, (tôi không chắc nó là mèo đực hay mèo cái, nên cứ dùng đại từ thông dụng hơn,) nhưng bà chủ của nó kể với tôi rằng nó đến vùng này hơn một năm trước, vào tháng Tư, và cuối cùng được họ nhận nuôi trong nhà; rằng nó có bộ lông màu xám nâu sẫm, một đốm trắng trên cổ họng, bốn bàn chân trắng, và một chiếc đuôi lớn xù lông như đuôi cáo; rằng vào mùa đông bộ lông mọc dày và xòe dẹt ra dọc hai bên sườn, tạo thành những dải dài mười hoặc mười hai tấc Anh và rộng hai tấc rưỡi, còn dưới cằm thì như một chiếc ống sưởi tay bằng lông, mặt trên tơi xốp, mặt dưới kết bết lại như nỉ, và đến mùa xuân những phần phụ ấy rụng đi."
+    "translation": "Khi tôi ghé thăm nó vào tháng Sáu năm 1842, nó đã vào rừng đi săn theo thói quen, (tôi không chắc nó là mèo đực hay mèo cái, nên cứ dùng đại từ thông dụng hơn,) nhưng bà chủ của nó kể với tôi rằng nó đến vùng này hơn một năm trước, vào tháng Tư, và cuối cùng được họ nhận nuôi trong nhà; rằng nó có bộ lông màu xám nâu sẫm, một đốm trắng trên cổ họng, bốn bàn chân trắng, và một chiếc đuôi lớn xù lông như đuôi cáo; rằng vào mùa đông bộ lông mọc dày và xòe dẹt ra dọc hai bên sườn, tạo thành những dải dài mười hoặc mười hai tấc Anh và rộng hai tấc rưỡi, còn dưới cằm thì như một chiếc ống sưởi tay bằng lông, mặt trên tơi xốp, mặt dưới kết bết lại như nỉ, và đến mùa xuân những phần phụ ấy rụng đi.",
+    "para": 86
   },
   {
     "start": 1633.45,
     "end": 1637.61,
     "text": "They gave me a pair of her “wings,” which I keep still.",
-    "translation": "Họ tặng tôi một cặp “cánh” của nó, thứ mà tôi vẫn còn giữ đến tận bây giờ."
+    "translation": "Họ tặng tôi một cặp “cánh” của nó, thứ mà tôi vẫn còn giữ đến tận bây giờ.",
+    "para": 86
   },
   {
     "start": 1639.03,
     "end": 1642.15,
     "text": "There is no appearance of a membrane about them.",
-    "translation": "Chẳng có dấu hiệu nào của màng da trên đó cả."
+    "translation": "Chẳng có dấu hiệu nào của màng da trên đó cả.",
+    "para": 87
   },
   {
     "start": 1642.79,
     "end": 1656.65,
     "text": "Some thought it was part flying-squirrel or some other wild animal, which is not impossible, for, according to naturalists, prolific hybrids have been produced by the union of the marten and domestic cat.",
-    "translation": "Một số người nghĩ nó mang một phần dòng máu sóc bay hay loài thú hoang nào khác, điều này không phải không thể, bởi theo các nhà tự nhiên học, những con lai có khả năng sinh sản từng ra đời từ sự kết hợp giữa loài chồn marten và mèo nhà."
+    "translation": "Một số người nghĩ nó mang một phần dòng máu sóc bay hay loài thú hoang nào khác, điều này không phải không thể, bởi theo các nhà tự nhiên học, những con lai có khả năng sinh sản từng ra đời từ sự kết hợp giữa loài chồn marten và mèo nhà.",
+    "para": 87
   },
   {
     "start": 1657.51,
     "end": 1667.91,
     "text": "This would have been the right kind of cat for me to keep, if I had kept any; for why should not a poet’s cat be winged as well as his horse?",
-    "translation": "Đó hẳn sẽ là giống mèo đúng điệu để tôi nuôi, nếu tôi có nuôi một con nào; bởi lẽ tại sao mèo của một thi sĩ lại không thể có cánh cũng như con ngựa của anh ta cơ chứ?"
+    "translation": "Đó hẳn sẽ là giống mèo đúng điệu để tôi nuôi, nếu tôi có nuôi một con nào; bởi lẽ tại sao mèo của một thi sĩ lại không thể có cánh cũng như con ngựa của anh ta cơ chứ?",
+    "para": 87
   },
   {
     "start": 1669.25,
     "end": 1682.31,
     "text": "In the fall the loon (Colymbus glacialis) came, as usual, to moult and bathe in the pond, making the woods ring with his wild laughter before I had risen.",
-    "translation": "Vào mùa thu, con chim lặn (Colymbus glacialis) lại tìm về như thường lệ để thay lông và tắm mát trên mặt hồ, làm vang vọng cả khu rừng bằng tiếng cười hoang dại của nó trước khi tôi kịp thức dậy."
+    "translation": "Vào mùa thu, con chim lặn (Colymbus glacialis) lại tìm về như thường lệ để thay lông và tắm mát trên mặt hồ, làm vang vọng cả khu rừng bằng tiếng cười hoang dại của nó trước khi tôi kịp thức dậy.",
+    "para": 88
   },
   {
     "start": 1683.49,
     "end": 1696.37,
     "text": "At rumor of his arrival all the Mill-dam sportsmen are on the alert, in gigs and on foot, two by two and three by three, with patent rifles and conical balls and spy-glasses.",
-    "translation": "Vừa nghe tin đồn nó tới, tất cả các tay săn ở Mill-dam đều lập tức vào thế sẵn sàng, đi xe ngựa nhẹ lẫn đi bộ, từng đôi từng ba một, với súng trường sáng chế mới, đạn đầu nhọn và ống nhòm."
+    "translation": "Vừa nghe tin đồn nó tới, tất cả các tay săn ở Mill-dam đều lập tức vào thế sẵn sàng, đi xe ngựa nhẹ lẫn đi bộ, từng đôi từng ba một, với súng trường sáng chế mới, đạn đầu nhọn và ống nhòm.",
+    "para": 89
   },
   {
     "start": 1697.59,
     "end": 1703.29,
     "text": "They come rustling through the woods like autumn leaves, at least ten men to one loon.",
-    "translation": "Họ xào xạc kéo nhau xuyên qua khu rừng như lá mùa thu, ít nhất mười người đàn ông chọi một con chim lặn."
+    "translation": "Họ xào xạc kéo nhau xuyên qua khu rừng như lá mùa thu, ít nhất mười người đàn ông chọi một con chim lặn.",
+    "para": 90
   },
   {
     "start": 1704.15,
     "end": 1715.37,
     "text": "Some station themselves on this side of the pond, some on that, for the poor bird cannot be omnipresent; if he dive here he must come up there.",
-    "translation": "Người thì ém quân bên bờ này của hồ, kẻ thì phục kích bên bờ kia, bởi con chim tội nghiệp đâu thể có mặt khắp nơi cùng lúc; nếu nó lặn ở đây thì tất phải ngoi lên ở đằng kia."
+    "translation": "Người thì ém quân bên bờ này của hồ, kẻ thì phục kích bên bờ kia, bởi con chim tội nghiệp đâu thể có mặt khắp nơi cùng lúc; nếu nó lặn ở đây thì tất phải ngoi lên ở đằng kia.",
+    "para": 90
   },
   {
     "start": 1716.69,
     "end": 1735.47,
     "text": "But now the kind October wind rises, rustling the leaves and rippling the surface of the water, so that no loon can be heard or seen, though his foes sweep the pond with spy-glasses, and make the woods resound with their discharges.",
-    "translation": "Nhưng đúng lúc ấy, cơn gió tháng Mười nhân hậu nổi lên, làm xào xạc tán lá và gợn sóng mặt nước, khiến chẳng ai còn nghe thấy hay trông thấy con chim lặn đâu nữa, dù kẻ thù của nó cứ lia ống nhòm quét khắp mặt hồ và làm vang rền cả khu rừng bằng những phát súng."
+    "translation": "Nhưng đúng lúc ấy, cơn gió tháng Mười nhân hậu nổi lên, làm xào xạc tán lá và gợn sóng mặt nước, khiến chẳng ai còn nghe thấy hay trông thấy con chim lặn đâu nữa, dù kẻ thù của nó cứ lia ống nhòm quét khắp mặt hồ và làm vang rền cả khu rừng bằng những phát súng.",
+    "para": 91
   },
   {
     "start": 1736.79,
     "end": 1749.89,
     "text": "The waves generously rise and dash angrily, taking sides with all water-fowl, and our sportsmen must beat a retreat to town and shop and unfinished jobs.",
-    "translation": "Những con sóng hào hiệp dâng cao và vỗ giận dữ, đứng về phía mọi loài thủy cầm, và các tay săn của chúng ta đành phải rút lui về thị trấn, về với cửa hiệu và những công việc còn dang dở."
+    "translation": "Những con sóng hào hiệp dâng cao và vỗ giận dữ, đứng về phía mọi loài thủy cầm, và các tay săn của chúng ta đành phải rút lui về thị trấn, về với cửa hiệu và những công việc còn dang dở.",
+    "para": 92
   },
   {
     "start": 1751.29,
     "end": 1753.81,
     "text": "But they were too often successful.",
-    "translation": "Nhưng họ vẫn quá thường xuyên thành công."
+    "translation": "Nhưng họ vẫn quá thường xuyên thành công.",
+    "para": 93
   },
   {
     "start": 1756.11,
     "end": 1765.27,
     "text": "When I went to get a pail of water early in the morning I frequently saw this stately bird sailing out of my cove within a few rods.",
-    "translation": "Khi tôi ra múc một xô nước vào sáng sớm, tôi thường thấy loài chim đường bệ này lướt ra khỏi vịnh nhỏ của mình chỉ cách vài thước."
+    "translation": "Khi tôi ra múc một xô nước vào sáng sớm, tôi thường thấy loài chim đường bệ này lướt ra khỏi vịnh nhỏ của mình chỉ cách vài thước.",
+    "para": 94
   },
   {
     "start": 1766.89,
     "end": 1779.45,
     "text": "If I endeavored to overtake him in a boat, in order to see how he would manœuvre, he would dive and be completely lost, so that I did not discover him again, sometimes, till the latter part of the day.",
-    "translation": "Nếu tôi cố chèo thuyền đuổi theo để xem nó xoay xở ra sao, nó sẽ lặn xuống và biến mất hoàn toàn, đến nỗi đôi khi mãi tới cuối ngày tôi mới lại phát hiện ra nó."
+    "translation": "Nếu tôi cố chèo thuyền đuổi theo để xem nó xoay xở ra sao, nó sẽ lặn xuống và biến mất hoàn toàn, đến nỗi đôi khi mãi tới cuối ngày tôi mới lại phát hiện ra nó.",
+    "para": 95
   },
   {
     "start": 1780.79,
     "end": 1783.51,
     "text": "But I was more than a match for him on the surface.",
-    "translation": "Nhưng trên mặt nước thì tôi thừa sức sánh kịp nó."
+    "translation": "Nhưng trên mặt nước thì tôi thừa sức sánh kịp nó.",
+    "para": 96
   },
   {
     "start": 1784.53,
     "end": 1786.51,
     "text": "He commonly went off in a rain.",
-    "translation": "Nó thường bay đi trong một cơn mưa."
+    "translation": "Nó thường bay đi trong một cơn mưa.",
+    "para": 96
   },
   {
     "start": 1788.13,
     "end": 1813.41,
     "text": "As I was paddling along the north shore one very calm October afternoon, for such days especially they settle on to the lakes, like the milkweed down, having looked in vain over the pond for a loon, suddenly one, sailing out from the shore toward the middle a few rods in front of me, set up his wild laugh and betrayed himself.",
-    "translation": "Một buổi chiều tháng Mười rất lặng gió, khi tôi đang chèo xuồng dọc theo bờ bắc—vì đặc biệt vào những ngày như thế chúng thường sà xuống các mặt hồ hệt như tơ bông của cây bông tai—sau khi nhìn khắp mặt hồ tìm một con chim lặn mà chẳng thấy, bỗng nhiên một con từ trong bờ lướt ra phía giữa hồ ngay trước mặt tôi vài thước, cất lên tiếng cười hoang dại và tự làm lộ mình."
+    "translation": "Một buổi chiều tháng Mười rất lặng gió, khi tôi đang chèo xuồng dọc theo bờ bắc—vì đặc biệt vào những ngày như thế chúng thường sà xuống các mặt hồ hệt như tơ bông của cây bông tai—sau khi nhìn khắp mặt hồ tìm một con chim lặn mà chẳng thấy, bỗng nhiên một con từ trong bờ lướt ra phía giữa hồ ngay trước mặt tôi vài thước, cất lên tiếng cười hoang dại và tự làm lộ mình.",
+    "para": 97
   },
   {
     "start": 1814.55,
     "end": 1820.87,
     "text": "I pursued with a paddle and he dived, but when he came up I was nearer than before.",
-    "translation": "Tôi dùng mái chèo đuổi theo và nó liền lặn xuống, nhưng khi nó ngoi lên thì tôi đã ở gần hơn trước."
+    "translation": "Tôi dùng mái chèo đuổi theo và nó liền lặn xuống, nhưng khi nó ngoi lên thì tôi đã ở gần hơn trước.",
+    "para": 97
   },
   {
     "start": 1821.73,
     "end": 1840.49,
     "text": "He dived again, but I miscalculated the direction he would take, and we were fifty rods apart when he came to the surface this time, for I had helped to widen the interval; and again he laughed long and loud, and with more reason than before.",
-    "translation": "Nó lại lặn tiếp, nhưng tôi tính nhầm hướng nó sẽ đi, và lần này khi nó trồi lên mặt nước thì chúng tôi cách nhau tới năm mươi thước đo, bởi chính tôi đã góp phần nới rộng khoảng cách ấy; và nó lại cười vang một tràng dài, lần này càng có lý do hơn trước."
+    "translation": "Nó lại lặn tiếp, nhưng tôi tính nhầm hướng nó sẽ đi, và lần này khi nó trồi lên mặt nước thì chúng tôi cách nhau tới năm mươi thước đo, bởi chính tôi đã góp phần nới rộng khoảng cách ấy; và nó lại cười vang một tràng dài, lần này càng có lý do hơn trước.",
+    "para": 97
   },
   {
     "start": 1841.41,
     "end": 1847.17,
     "text": "He manœuvred so cunningly that I could not get within half a dozen rods of him.",
-    "translation": "Nó điều khiển đường đi khôn ngoan đến mức tôi không sao tiến lại gần nó trong vòng nửa tá thước đo."
+    "translation": "Nó điều khiển đường đi khôn ngoan đến mức tôi không sao tiến lại gần nó trong vòng nửa tá thước đo.",
+    "para": 97
   },
   {
     "start": 1848.17,
     "end": 1864.87,
     "text": "Each time, when he came to the surface, turning his head this way and that, he cooly surveyed the water and the land, and apparently chose his course so that he might come up where there was the widest expanse of water and at the greatest distance from the boat.",
-    "translation": "Mỗi lần trồi lên mặt nước, ngoái đầu nhìn bên này bên kia, nó bình tĩnh quan sát mặt nước và bờ đất, rồi rõ ràng chọn hướng đi sao cho có thể ngoi lên nơi mặt nước rộng thoáng nhất và cách xa con thuyền nhất."
+    "translation": "Mỗi lần trồi lên mặt nước, ngoái đầu nhìn bên này bên kia, nó bình tĩnh quan sát mặt nước và bờ đất, rồi rõ ràng chọn hướng đi sao cho có thể ngoi lên nơi mặt nước rộng thoáng nhất và cách xa con thuyền nhất.",
+    "para": 98
   },
   {
     "start": 1866.21,
     "end": 1871.37,
     "text": "It was surprising how quickly he made up his mind and put his resolve into execution.",
-    "translation": "Thật đáng kinh ngạc khi thấy nó quyết định và thực thi quyết định của mình nhanh đến nhường nào."
+    "translation": "Thật đáng kinh ngạc khi thấy nó quyết định và thực thi quyết định của mình nhanh đến nhường nào.",
+    "para": 99
   },
   {
     "start": 1873.05,
     "end": 1878.09,
     "text": "He led me at once to the widest part of the pond, and could not be driven from it.",
-    "translation": "Nó lập tức dẫn tôi ra phần rộng nhất của mặt hồ, và chẳng tài nào xua nó rời khỏi đó được."
+    "translation": "Nó lập tức dẫn tôi ra phần rộng nhất của mặt hồ, và chẳng tài nào xua nó rời khỏi đó được.",
+    "para": 100
   },
   {
     "start": 1879.31,
     "end": 1883.65,
     "text": "While he was thinking one thing in his brain, I was endeavoring to divine his thought in mine.",
-    "translation": "Trong khi nó suy tính một điều trong đầu nó, tôi lại cố gắng đoán định ý nghĩ của nó trong đầu tôi."
+    "translation": "Trong khi nó suy tính một điều trong đầu nó, tôi lại cố gắng đoán định ý nghĩ của nó trong đầu tôi.",
+    "para": 101
   },
   {
     "start": 1884.97,
     "end": 1891.75,
     "text": "It was a pretty game, played on the smooth surface of the pond, a man against a loon.",
-    "translation": "Đó là một ván cờ thật đẹp, diễn ra trên mặt hồ phẳng lặng, giữa một con người và một con chim lặn."
+    "translation": "Đó là một ván cờ thật đẹp, diễn ra trên mặt hồ phẳng lặng, giữa một con người và một con chim lặn.",
+    "para": 102
   },
   {
     "start": 1893.75,
     "end": 1902.29,
     "text": "Suddenly your adversary’s checker disappears beneath the board, and the problem is to place yours nearest to where his will appear again.",
-    "translation": "Đột nhiên quân cờ của đối thủ biến mất xuống dưới bàn cờ, và bài toán đặt ra là đặt quân cờ của bạn gần nhất với nơi quân cờ của nó sẽ hiện lên trở lại."
+    "translation": "Đột nhiên quân cờ của đối thủ biến mất xuống dưới bàn cờ, và bài toán đặt ra là đặt quân cờ của bạn gần nhất với nơi quân cờ của nó sẽ hiện lên trở lại.",
+    "para": 103
   },
   {
     "start": 1903.33,
     "end": 1909.31,
     "text": "Sometimes he would come up unexpectedly on the opposite side of me, having apparently passed directly under the boat.",
-    "translation": "Đôi khi nó bất ngờ trồi lên ở phía đối diện với tôi, rõ ràng đã bơi luồn thẳng xuống dưới đáy thuyền."
+    "translation": "Đôi khi nó bất ngờ trồi lên ở phía đối diện với tôi, rõ ràng đã bơi luồn thẳng xuống dưới đáy thuyền.",
+    "para": 103
   },
   {
     "start": 1910.51,
     "end": 1934.71,
     "text": "So long-winded was he and so unweariable, that when he had swum farthest he would immediately plunge again, nevertheless; and then no wit could divine where in the deep pond, beneath the smooth surface, he might be speeding his way like a fish, for he had time and ability to visit the bottom of the pond in its deepest part.",
-    "translation": "Nó dẻo dai hơi sức và không biết mệt mỏi đến mức ngay cả khi vừa bơi một quãng xa nhất, nó vẫn lập tức lặn tiếp; và lúc ấy chẳng trí tuệ nào đoán nổi giữa lòng hồ sâu thẳm dưới mặt nước phẳng lặng kia, nó đang lao đi như một con cá ở phương nào, bởi nó có đủ thời gian và khả năng để ghé thăm tận đáy hồ ở chỗ sâu nhất."
+    "translation": "Nó dẻo dai hơi sức và không biết mệt mỏi đến mức ngay cả khi vừa bơi một quãng xa nhất, nó vẫn lập tức lặn tiếp; và lúc ấy chẳng trí tuệ nào đoán nổi giữa lòng hồ sâu thẳm dưới mặt nước phẳng lặng kia, nó đang lao đi như một con cá ở phương nào, bởi nó có đủ thời gian và khả năng để ghé thăm tận đáy hồ ở chỗ sâu nhất.",
+    "para": 104
   },
   {
     "start": 1936.11,
     "end": 1948.85,
     "text": "It is said that loons have been caught in the New York lakes eighty feet beneath the surface, with hooks set for trout,—though Walden is deeper than that.",
-    "translation": "Người ta kể rằng ở các hồ tại New York, chim lặn từng bị mắc câu ở độ sâu tám mươi bộ dưới mặt nước, bằng những lưỡi câu thả bắt cá hồi,—dù hồ Walden còn sâu hơn thế nữa."
+    "translation": "Người ta kể rằng ở các hồ tại New York, chim lặn từng bị mắc câu ở độ sâu tám mươi bộ dưới mặt nước, bằng những lưỡi câu thả bắt cá hồi,—dù hồ Walden còn sâu hơn thế nữa.",
+    "para": 105
   },
   {
     "start": 1950.13,
     "end": 1958.53,
     "text": "How surprised must the fishes be to see this ungainly visitor from another sphere speeding his way amid their schools!",
-    "translation": "Lũ cá hẳn phải kinh ngạc biết bao khi thấy vị khách vụng về từ một thế giới khác lao vút đi giữa đàn của chúng!"
+    "translation": "Lũ cá hẳn phải kinh ngạc biết bao khi thấy vị khách vụng về từ một thế giới khác lao vút đi giữa đàn của chúng!",
+    "para": 106
   },
   {
     "start": 1960.03,
     "end": 1967.03,
     "text": "Yet he appeared to know his course as surely under water as on the surface, and swam much faster there.",
-    "translation": "Ấy vậy mà nó dường như nắm chắc phương hướng dưới nước chẳng kém gì trên mặt nước, lại còn bơi nhanh hơn nhiều ở dưới đó."
+    "translation": "Ấy vậy mà nó dường như nắm chắc phương hướng dưới nước chẳng kém gì trên mặt nước, lại còn bơi nhanh hơn nhiều ở dưới đó.",
+    "para": 107
   },
   {
     "start": 1968.29,
     "end": 1976.95,
     "text": "Once or twice I saw a ripple where he approached the surface, just put his head out to reconnoitre, and instantly dived again.",
-    "translation": "Một hai lần tôi thấy một gợn sóng nơi nó tiến sát mặt nước, chỉ kịp nhô đầu lên trinh sát, rồi lập tức lại lặn xuống ngay."
+    "translation": "Một hai lần tôi thấy một gợn sóng nơi nó tiến sát mặt nước, chỉ kịp nhô đầu lên trinh sát, rồi lập tức lại lặn xuống ngay.",
+    "para": 108
   },
   {
     "start": 1977.81,
     "end": 1996.73,
     "text": "I found that it was as well for me to rest on my oars and wait his reappearing as to endeavor to calculate where he would rise; for again and again, when I was straining my eyes over the surface one way, I would suddenly be startled by his unearthly laugh behind me.",
-    "translation": "Tôi nhận thấy mình cứ gác mái chèo chờ nó ngoi lên cũng chẳng kém gì cố công tính toán nơi nó sẽ trồi ra; bởi hết lần này đến lần khác, khi tôi đang căng mắt dõi theo mặt hồ về một hướng, tôi lại bất ngờ giật mình bởi tiếng cười ma quái của nó vang lên ngay sau lưng."
+    "translation": "Tôi nhận thấy mình cứ gác mái chèo chờ nó ngoi lên cũng chẳng kém gì cố công tính toán nơi nó sẽ trồi ra; bởi hết lần này đến lần khác, khi tôi đang căng mắt dõi theo mặt hồ về một hướng, tôi lại bất ngờ giật mình bởi tiếng cười ma quái của nó vang lên ngay sau lưng.",
+    "para": 108
   },
   {
     "start": 1997.53,
     "end": 2006.65,
     "text": "But why, after displaying so much cunning, did he invariably betray himself the moment he came up by that loud laugh?",
-    "translation": "Nhưng tại sao, sau khi thể hiện biết bao sự khôn ngoan đến thế, lần nào vừa ngoi lên nó cũng tự làm lộ mình bằng tiếng cười vang dội kia?"
+    "translation": "Nhưng tại sao, sau khi thể hiện biết bao sự khôn ngoan đến thế, lần nào vừa ngoi lên nó cũng tự làm lộ mình bằng tiếng cười vang dội kia?",
+    "para": 108
   },
   {
     "start": 2008.15,
     "end": 2011.31,
     "text": "Did not his white breast enough betray him?",
-    "translation": "Bộ ức trắng của nó chưa đủ để làm lộ nó hay sao?"
+    "translation": "Bộ ức trắng của nó chưa đủ để làm lộ nó hay sao?",
+    "para": 109
   },
   {
     "start": 2012.05,
     "end": 2015.39,
     "text": "He was indeed a silly loon, I thought.",
-    "translation": "Nó quả thực là một con chim lặn ngốc nghếch, tôi thầm nghĩ."
+    "translation": "Nó quả thực là một con chim lặn ngốc nghếch, tôi thầm nghĩ.",
+    "para": 109
   },
   {
     "start": 2016.81,
     "end": 2022.41,
     "text": "I could commonly hear the splash of the water when he came up, and so also detected him.",
-    "translation": "Tôi thường nghe thấy tiếng nước bắn lên khi nó trồi ra, và nhờ thế cũng phát hiện ra nó."
+    "translation": "Tôi thường nghe thấy tiếng nước bắn lên khi nó trồi ra, và nhờ thế cũng phát hiện ra nó.",
+    "para": 110
   },
   {
     "start": 2022.97,
     "end": 2030.29,
     "text": "But after an hour he seemed as fresh as ever, dived as willingly and swam yet farther than at first.",
-    "translation": "Nhưng sau một giờ đồng hồ nó trông vẫn sung sức như ban đầu, vẫn sẵn lòng lặn xuống và thậm chí còn bơi xa hơn lúc mới đầu."
+    "translation": "Nhưng sau một giờ đồng hồ nó trông vẫn sung sức như ban đầu, vẫn sẵn lòng lặn xuống và thậm chí còn bơi xa hơn lúc mới đầu.",
+    "para": 110
   },
   {
     "start": 2031.61,
     "end": 2042.05,
     "text": "It was surprising to see how serenely he sailed off with unruffled breast when he came to the surface, doing all the work with his webbed feet beneath.",
-    "translation": "Thật đáng ngạc nhiên khi thấy nó lướt đi thanh thản làm sao với bộ ức phẳng phiu không chút xù lông khi nổi lên mặt nước, giao toàn bộ công việc cho đôi chân có màng bên dưới."
+    "translation": "Thật đáng ngạc nhiên khi thấy nó lướt đi thanh thản làm sao với bộ ức phẳng phiu không chút xù lông khi nổi lên mặt nước, giao toàn bộ công việc cho đôi chân có màng bên dưới.",
+    "para": 111
   },
   {
     "start": 2043.07,
     "end": 2072.25,
     "text": "His usual note was this demoniac laughter, yet somewhat like that of a water-fowl; but occasionally, when he had balked me most successfully and come up a long way off, he uttered a long-drawn unearthly howl, probably more like that of a wolf than any bird; as when a beast puts his muzzle to the ground and deliberately howls.",
-    "translation": "Âm thanh thường lệ của nó là tiếng cười ma quái ấy, nhưng vẫn có nét gì đó giống loài thủy cầm; tuy nhiên đôi lúc, khi đã đánh lừa tôi thành công nhất và ngoi lên ở một khoảng cách rất xa, nó lại cất lên một tiếng hú dài đầy ma mị, có lẽ giống tiếng chó sói hơn bất kỳ loài chim nào; hệt như khi một con thú cúi mõm xuống đất và chủ ý cất tiếng hú."
+    "translation": "Âm thanh thường lệ của nó là tiếng cười ma quái ấy, nhưng vẫn có nét gì đó giống loài thủy cầm; tuy nhiên đôi lúc, khi đã đánh lừa tôi thành công nhất và ngoi lên ở một khoảng cách rất xa, nó lại cất lên một tiếng hú dài đầy ma mị, có lẽ giống tiếng chó sói hơn bất kỳ loài chim nào; hệt như khi một con thú cúi mõm xuống đất và chủ ý cất tiếng hú.",
+    "para": 111
   },
   {
     "start": 2073.83,
     "end": 2083.86,
     "text": "This was his looning,—perhaps the wildest sound that is ever heard here, making the woods ring far and wide.",
-    "translation": "Đó chính là tiếng hú đặc trưng của loài chim lặn,—có lẽ là âm thanh hoang dại nhất từng vang lên ở chốn này, làm cả khu rừng ngân vang xa rộng."
+    "translation": "Đó chính là tiếng hú đặc trưng của loài chim lặn,—có lẽ là âm thanh hoang dại nhất từng vang lên ở chốn này, làm cả khu rừng ngân vang xa rộng.",
+    "para": 112
   },
   {
     "start": 2085.56,
     "end": 2090.96,
     "text": "I concluded that he laughed in derision of my efforts, confident of his own resources.",
-    "translation": "Tôi kết luận rằng nó cười nhạo những nỗ lực của tôi, hoàn toàn tự tin vào tài nghệ của chính mình."
+    "translation": "Tôi kết luận rằng nó cười nhạo những nỗ lực của tôi, hoàn toàn tự tin vào tài nghệ của chính mình.",
+    "para": 113
   },
   {
     "start": 2092.3,
     "end": 2101.24,
     "text": "Though the sky was by this time overcast, the pond was so smooth that I could see where he broke the surface when I did not hear him.",
-    "translation": "Dù bầu trời lúc này đã u ám, mặt hồ vẫn phẳng lặng đến mức tôi có thể thấy nơi nó phá vỡ mặt nước ngay cả khi không nghe thấy tiếng."
+    "translation": "Dù bầu trời lúc này đã u ám, mặt hồ vẫn phẳng lặng đến mức tôi có thể thấy nơi nó phá vỡ mặt nước ngay cả khi không nghe thấy tiếng.",
+    "para": 114
   },
   {
     "start": 2102.04,
     "end": 2108.12,
     "text": "His white breast, the stillness of the air, and the smoothness of the water were all against him.",
-    "translation": "Bộ ức trắng của nó, sự tĩnh lặng của không khí và độ phẳng lặng của mặt nước đều bất lợi cho nó."
+    "translation": "Bộ ức trắng của nó, sự tĩnh lặng của không khí và độ phẳng lặng của mặt nước đều bất lợi cho nó.",
+    "para": 114
   },
   {
     "start": 2109.2,
     "end": 2142.66,
     "text": "At length, having come up fifty rods off, he uttered one of those prolonged howls, as if calling on the god of loons to aid him, and immediately there came a wind from the east and rippled the surface, and filled the whole air with misty rain, and I was impressed as if it were the prayer of the loon answered, and his god was angry with me; and so I left him disappearing far away on the tumultuous surface.",
-    "translation": "Cuối cùng, sau khi ngoi lên cách xa năm mươi thước đo, nó cất lên một trong những tiếng hú kéo dài ấy, như thể đang kêu cầu vị thần của loài chim lặn đến cứu giúp, và lập tức một cơn gió từ hướng đông thổi tới làm gợn sóng mặt hồ và phủ đầy không gian bằng màn mưa bụi, khiến tôi xúc động như thể lời cầu nguyện của con chim lặn đã được đáp lời và vị thần của nó đang nổi giận với tôi; và thế là tôi để mặc nó khuất dần về phía xa xăm trên mặt nước đang cuộn sóng."
+    "translation": "Cuối cùng, sau khi ngoi lên cách xa năm mươi thước đo, nó cất lên một trong những tiếng hú kéo dài ấy, như thể đang kêu cầu vị thần của loài chim lặn đến cứu giúp, và lập tức một cơn gió từ hướng đông thổi tới làm gợn sóng mặt hồ và phủ đầy không gian bằng màn mưa bụi, khiến tôi xúc động như thể lời cầu nguyện của con chim lặn đã được đáp lời và vị thần của nó đang nổi giận với tôi; và thế là tôi để mặc nó khuất dần về phía xa xăm trên mặt nước đang cuộn sóng.",
+    "para": 114
   },
   {
     "start": 2144.02,
     "end": 2158.62,
     "text": "For hours, in fall days, I watched the ducks cunningly tack and veer and hold the middle of the pond, far from the sportsman; tricks which they will have less need to practise in Louisiana bayous.",
-    "translation": "Trong những ngày thu, suốt hàng giờ liền, tôi ngắm nhìn lũ vịt trời khôn ngoan đổi hướng, chuyển cánh và giữ vững vị trí giữa lòng hồ, cách xa tay thợ săn; những mánh khóe mà chúng sẽ ít phải dùng đến hơn ở các vùng đầm lầy Louisiana."
+    "translation": "Trong những ngày thu, suốt hàng giờ liền, tôi ngắm nhìn lũ vịt trời khôn ngoan đổi hướng, chuyển cánh và giữ vững vị trí giữa lòng hồ, cách xa tay thợ săn; những mánh khóe mà chúng sẽ ít phải dùng đến hơn ở các vùng đầm lầy Louisiana.",
+    "para": 115
   },
   {
     "start": 2160.46,
     "end": 2211.02,
     "text": "When compelled to rise they would sometimes circle round and round and over the pond at a considerable height, from which they could easily see to other ponds and the river, like black motes in the sky; and, when I thought they had gone off thither long since, they would settle down by a slanting flight of a quarter of a mile on to a distant part which was left free; but what beside safety they got by sailing in the middle of Walden I do not know, unless they love its water for the same reason that I do.",
-    "translation": "Khi bị buộc phải bay lên, đôi lúc chúng lượn vòng tròn hết vòng này đến vòng khác trên mặt hồ ở một độ cao đáng kể, từ đó chúng có thể dễ dàng nhìn sang các hồ khác và dòng sông, trông như những hạt bụi đen trên bầu trời; và khi tôi ngỡ chúng đã bay đi nơi khác từ lâu rồi, chúng lại hạ cánh theo một đường bay chéo dài một phần tư dặm xuống một khoảng nước xa vắng không có người; nhưng ngoài sự an toàn ra, chúng còn nhận được điều gì khi lướt trên mặt nước giữa hồ Walden thì tôi không biết, trừ phi chúng yêu làn nước của hồ vì chính cái lý do mà tôi yêu nó."
+    "translation": "Khi bị buộc phải bay lên, đôi lúc chúng lượn vòng tròn hết vòng này đến vòng khác trên mặt hồ ở một độ cao đáng kể, từ đó chúng có thể dễ dàng nhìn sang các hồ khác và dòng sông, trông như những hạt bụi đen trên bầu trời; và khi tôi ngỡ chúng đã bay đi nơi khác từ lâu rồi, chúng lại hạ cánh theo một đường bay chéo dài một phần tư dặm xuống một khoảng nước xa vắng không có người; nhưng ngoài sự an toàn ra, chúng còn nhận được điều gì khi lướt trên mặt nước giữa hồ Walden thì tôi không biết, trừ phi chúng yêu làn nước của hồ vì chính cái lý do mà tôi yêu nó.",
+    "para": 116
   }
 ]

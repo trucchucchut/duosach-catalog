@@ -3,606 +3,707 @@
     "start": 27.4,
     "end": 37.2,
     "text": "Book II, Chapter Xiii: The Fellow of No Delicacy",
-    "translation": "Quyển II, Chương XIII: Kẻ Chẳng Chút Tinh Tế"
+    "translation": "Quyển II, Chương XIII: Kẻ Chẳng Chút Tinh Tế",
+    "para": 0
   },
   {
     "start": 38.7,
     "end": 46.48,
     "text": "If Sydney Carton ever shone anywhere, he certainly never shone in the house of Doctor Manette.",
-    "translation": "Nếu Sydney Carton từng tỏa sáng ở bất cứ nơi đâu, thì chắc chắn anh chưa bao giờ tỏa sáng trong ngôi nhà của Bác sĩ Manette."
+    "translation": "Nếu Sydney Carton từng tỏa sáng ở bất cứ nơi đâu, thì chắc chắn anh chưa bao giờ tỏa sáng trong ngôi nhà của Bác sĩ Manette.",
+    "para": 1
   },
   {
     "start": 46.48,
     "end": 57.92,
     "text": "He had been there often, during a whole year, and had always been the same moody and morose lounger there.",
-    "translation": "Anh đã lui tới nơi ấy nhiều lần suốt trọn một năm trời, và lúc nào cũng vẫn là gã lang thang u uất, lầm lì ấy."
+    "translation": "Anh đã lui tới nơi ấy nhiều lần suốt trọn một năm trời, và lúc nào cũng vẫn là gã lang thang u uất, lầm lì ấy.",
+    "para": 1
   },
   {
     "start": 58.6,
     "end": 76.04,
     "text": "When he cared to talk, he talked well; but, the cloud of caring for nothing, which overshadowed him with such a fatal darkness, was very rarely pierced by the light within him.",
-    "translation": "Mỗi khi anh buồn lên tiếng, anh nói năng rất hay; nhưng đám mây thờ ơ với tất thảy, thứ phủ kín anh trong màn bóng tối nghiệt ngã, lại rất hiếm khi bị tia sáng bên trong anh xuyên thủng."
+    "translation": "Mỗi khi anh buồn lên tiếng, anh nói năng rất hay; nhưng đám mây thờ ơ với tất thảy, thứ phủ kín anh trong màn bóng tối nghiệt ngã, lại rất hiếm khi bị tia sáng bên trong anh xuyên thủng.",
+    "para": 1
   },
   {
     "start": 77.06,
     "end": 86.9,
     "text": "And yet he did care something for the streets that environed that house, and for the senseless stones that made their pavements.",
-    "translation": "Ấy vậy mà anh lại có chút lưu luyến với những con phố bao quanh ngôi nhà ấy, và với những phiến đá vô tri lát nên vỉa hè nơi đó."
+    "translation": "Ấy vậy mà anh lại có chút lưu luyến với những con phố bao quanh ngôi nhà ấy, và với những phiến đá vô tri lát nên vỉa hè nơi đó.",
+    "para": 1
   },
   {
     "start": 87.54,
     "end": 131.43,
     "text": "Many a night he vaguely and unhappily wandered there, when wine had brought no transitory gladness to him; many a dreary daybreak revealed his solitary figure lingering there, and still lingering there when the first beams of the sun brought into strong relief, removed beauties of architecture in spires of churches and lofty buildings, as perhaps the quiet time brought some sense of better things, else forgotten and unattainable, into his mind.",
-    "translation": "Biết bao đêm anh lang thang vô định và buồn bã quanh đó, khi rượu vang chẳng mang lại nổi cho anh chút vui vẻ phù du nào; biết bao buổi bình minh ảm đạm đã soi rõ bóng dáng cô độc của anh còn nấn ná nơi ấy, và vẫn còn nấn ná nơi ấy khi những tia nắng đầu tiên làm bừng nổi vẻ đẹp xa vời của những chóp nhọn nhà thờ cùng các tòa nhà cao vút, tựa như khoảng thời gian tĩnh lặng ấy có lẽ cũng đánh thức trong tâm trí anh chút cảm thức về những điều tốt đẹp hơn vốn đã bị lãng quên và chẳng thể với tới."
+    "translation": "Biết bao đêm anh lang thang vô định và buồn bã quanh đó, khi rượu vang chẳng mang lại nổi cho anh chút vui vẻ phù du nào; biết bao buổi bình minh ảm đạm đã soi rõ bóng dáng cô độc của anh còn nấn ná nơi ấy, và vẫn còn nấn ná nơi ấy khi những tia nắng đầu tiên làm bừng nổi vẻ đẹp xa vời của những chóp nhọn nhà thờ cùng các tòa nhà cao vút, tựa như khoảng thời gian tĩnh lặng ấy có lẽ cũng đánh thức trong tâm trí anh chút cảm thức về những điều tốt đẹp hơn vốn đã bị lãng quên và chẳng thể với tới.",
+    "para": 1
   },
   {
     "start": 132.41,
     "end": 151.17,
     "text": "Of late, the neglected bed in the Temple Court had known him more scantily than ever; and often when he had thrown himself upon it no longer than a few minutes, he had got up again, and haunted that neighbourhood.",
-    "translation": "Dạo gần đây, chiếc giường lạnh lẽo bỏ bê ở khu Temple Court lại càng ít khi thấy bóng dáng anh hơn bao giờ hết; và thường thì vừa ngả lưng xuống đó chưa đầy vài phút, anh lại vùng dậy rồi đi quanh quẩn như một bóng ma quanh khu phố ấy."
+    "translation": "Dạo gần đây, chiếc giường lạnh lẽo bỏ bê ở khu Temple Court lại càng ít khi thấy bóng dáng anh hơn bao giờ hết; và thường thì vừa ngả lưng xuống đó chưa đầy vài phút, anh lại vùng dậy rồi đi quanh quẩn như một bóng ma quanh khu phố ấy.",
+    "para": 2
   },
   {
     "start": 153.65,
     "end": 187.79,
     "text": "On a day in August, when Mr. Stryver (after notifying to his jackal that “he had thought better of that marrying matter”) had carried his delicacy into Devonshire, and when the sight and scent of flowers in the City streets had some waifs of goodness in them for the worst, of health for the sickliest, and of youth for the oldest, Sydney’s feet still trod those stones.",
-    "translation": "Vào một ngày tháng Tám, khi ông Stryver (sau khi thông báo cho con chó rừng của mình rằng “ông đã nghĩ lại về chuyện cưới xin ấy rồi”) đã mang sự tinh tế của mình đi nghỉ ở Devonshire, và khi sắc hương hoa cỏ trên các con phố London phảng phất chút dịu lành cho cả kẻ xấu xa nhất, chút sức sống cho người ốm yếu nhất, và chút thanh xuân cho người già nua nhất, bước chân Sydney vẫn đặt trên những phiến đá ấy."
+    "translation": "Vào một ngày tháng Tám, khi ông Stryver (sau khi thông báo cho con chó rừng của mình rằng “ông đã nghĩ lại về chuyện cưới xin ấy rồi”) đã mang sự tinh tế của mình đi nghỉ ở Devonshire, và khi sắc hương hoa cỏ trên các con phố London phảng phất chút dịu lành cho cả kẻ xấu xa nhất, chút sức sống cho người ốm yếu nhất, và chút thanh xuân cho người già nua nhất, bước chân Sydney vẫn đặt trên những phiến đá ấy.",
+    "para": 3
   },
   {
     "start": 187.79,
     "end": 203.37,
     "text": "From being irresolute and purposeless, his feet became animated by an intention, and, in the working out of that intention, they took him to the Doctor’s door.",
-    "translation": "Từ chỗ do dự và vô định, bước chân anh chợt được tiếp thêm một chủ ý, và trong lúc thực hiện chủ ý ấy, chúng đưa anh tới tận cửa nhà vị Bác sĩ."
+    "translation": "Từ chỗ do dự và vô định, bước chân anh chợt được tiếp thêm một chủ ý, và trong lúc thực hiện chủ ý ấy, chúng đưa anh tới tận cửa nhà vị Bác sĩ.",
+    "para": 3
   },
   {
     "start": 205.23,
     "end": 210.15,
     "text": "He was shown up-stairs, and found Lucie at her work, alone.",
-    "translation": "Anh được dẫn lên lầu, và thấy Lucie đang ngồi làm việc một mình."
+    "translation": "Anh được dẫn lên lầu, và thấy Lucie đang ngồi làm việc một mình.",
+    "para": 4
   },
   {
     "start": 210.15,
     "end": 221.43,
     "text": "She had never been quite at her ease with him, and received him with some little embarrassment as he seated himself near her table.",
-    "translation": "Nàng vốn chưa bao giờ thực sự thấy thoải mái khi ở bên anh, nên đón tiếp anh với đôi chút lúng túng khi anh ngồi xuống gần bàn nàng."
+    "translation": "Nàng vốn chưa bao giờ thực sự thấy thoải mái khi ở bên anh, nên đón tiếp anh với đôi chút lúng túng khi anh ngồi xuống gần bàn nàng.",
+    "para": 4
   },
   {
     "start": 222.49,
     "end": 232.95,
     "text": "But, looking up at his face in the interchange of the first few common-places, she observed a change in it.",
-    "translation": "Thế nhưng, khi ngước nhìn gương mặt anh trong lúc trao đổi vài câu xã giao đầu tiên, nàng nhận thấy có một sự đổi khác nơi anh."
+    "translation": "Thế nhưng, khi ngước nhìn gương mặt anh trong lúc trao đổi vài câu xã giao đầu tiên, nàng nhận thấy có một sự đổi khác nơi anh.",
+    "para": 4
   },
   {
     "start": 233.73,
     "end": 237.59,
     "text": "“I fear you are not well, Mr. Carton!”",
-    "translation": "“Tôi e rằng ông không được khỏe, ông Carton ạ!”"
+    "translation": "“Tôi e rằng ông không được khỏe, ông Carton ạ!”",
+    "para": 4
   },
   {
     "start": 238.45,
     "end": 246.49,
     "text": "“No. But the life I lead, Miss Manette, is not conducive to health.",
-    "translation": "“Không đâu. Nhưng lối sống của tôi, thưa tiểu thư Manette, vốn chẳng tốt cho sức khỏe chút nào."
+    "translation": "“Không đâu. Nhưng lối sống của tôi, thưa tiểu thư Manette, vốn chẳng tốt cho sức khỏe chút nào.",
+    "para": 5
   },
   {
     "start": 247.49,
     "end": 251.73,
     "text": "What is to be expected of, or by, such profligates?”",
-    "translation": "Còn mong chờ gì được ở một kẻ phóng đãng như vậy, hay kẻ ấy còn mong chờ gì được nữa?”"
+    "translation": "Còn mong chờ gì được ở một kẻ phóng đãng như vậy, hay kẻ ấy còn mong chờ gì được nữa?”",
+    "para": 5
   },
   {
     "start": 254.97,
     "end": 265.09,
     "text": "“Is it not — forgive me; I have begun the question on my lips — a pity to live no better life?”",
-    "translation": "“Chẳng phải là — xin thứ lỗi cho tôi; lời hỏi đã chực sẵn trên môi tôi rồi — thật đáng tiếc nếu không sống một cuộc đời tốt đẹp hơn sao?”"
+    "translation": "“Chẳng phải là — xin thứ lỗi cho tôi; lời hỏi đã chực sẵn trên môi tôi rồi — thật đáng tiếc nếu không sống một cuộc đời tốt đẹp hơn sao?”",
+    "para": 6
   },
   {
     "start": 266.07,
     "end": 269.03,
     "text": "“God knows it is a shame!”",
-    "translation": "“Chúa biết đó là một nỗi nhục nhã!”"
+    "translation": "“Chúa biết đó là một nỗi nhục nhã!”",
+    "para": 7
   },
   {
     "start": 270.15,
     "end": 273.29,
     "text": "“Then why not change it?”",
-    "translation": "“Vậy sao ông không thay đổi nó đi?”"
+    "translation": "“Vậy sao ông không thay đổi nó đi?”",
+    "para": 8
   },
   {
     "start": 274.07,
     "end": 282.57,
     "text": "Looking gently at him again, she was surprised and saddened to see that there were tears in his eyes.",
-    "translation": "Dịu dàng ngước nhìn anh lần nữa, nàng ngạc nhiên và chạnh lòng khi thấy trong mắt anh ngân ngấn lệ."
+    "translation": "Dịu dàng ngước nhìn anh lần nữa, nàng ngạc nhiên và chạnh lòng khi thấy trong mắt anh ngân ngấn lệ.",
+    "para": 8
   },
   {
     "start": 282.57,
     "end": 287.77,
     "text": "There were tears in his voice too, as he answered:",
-    "translation": "Trong giọng nói của anh cũng đẫm nước mắt khi anh đáp lại:"
+    "translation": "Trong giọng nói của anh cũng đẫm nước mắt khi anh đáp lại:",
+    "para": 8
   },
   {
     "start": 288.23,
     "end": 291.97,
     "text": "“It is too late for that.",
-    "translation": "“Đã quá muộn cho điều đó rồi."
+    "translation": "“Đã quá muộn cho điều đó rồi.",
+    "para": 8
   },
   {
     "start": 291.99,
     "end": 295.97,
     "text": "I shall never be better than I am.",
-    "translation": "Tôi sẽ chẳng bao giờ tốt hơn được nữa."
+    "translation": "Tôi sẽ chẳng bao giờ tốt hơn được nữa.",
+    "para": 8
   },
   {
     "start": 297.21,
     "end": 301.13,
     "text": "I shall sink lower, and be worse.”",
-    "translation": "Tôi sẽ chỉ lún sâu hơn, và càng tồi tệ hơn mà thôi.”"
+    "translation": "Tôi sẽ chỉ lún sâu hơn, và càng tồi tệ hơn mà thôi.”",
+    "para": 9
   },
   {
     "start": 301.99,
     "end": 307.71,
     "text": "He leaned an elbow on her table, and covered his eyes with his hand.",
-    "translation": "Anh tì khuỷu tay lên bàn nàng, rồi đưa bàn tay che kín mắt."
+    "translation": "Anh tì khuỷu tay lên bàn nàng, rồi đưa bàn tay che kín mắt.",
+    "para": 9
   },
   {
     "start": 307.71,
     "end": 312.79,
     "text": "The table trembled in the silence that followed.",
-    "translation": "Chiếc bàn khẽ run lên trong khoảng lặng nối tiếp sau đó."
+    "translation": "Chiếc bàn khẽ run lên trong khoảng lặng nối tiếp sau đó.",
+    "para": 9
   },
   {
     "start": 314.31,
     "end": 319.85,
     "text": "She had never seen him softened, and was much distressed.",
-    "translation": "Nàng chưa bao giờ thấy anh mềm lòng đến thế, nên vô cùng bối rối xót xa."
+    "translation": "Nàng chưa bao giờ thấy anh mềm lòng đến thế, nên vô cùng bối rối xót xa.",
+    "para": 10
   },
   {
     "start": 320.93,
     "end": 324.83,
     "text": "He knew her to be so, without looking at her, and said:",
-    "translation": "Không cần nhìn nàng, anh vẫn biết nàng đang đau lòng như vậy, và anh cất tiếng:"
+    "translation": "Không cần nhìn nàng, anh vẫn biết nàng đang đau lòng như vậy, và anh cất tiếng:",
+    "para": 10
   },
   {
     "start": 325.43,
     "end": 327.35,
     "text": "“Pray forgive me, Miss Manette.",
-    "translation": "“Xin tiểu thư Manette thứ lỗi cho tôi."
+    "translation": "“Xin tiểu thư Manette thứ lỗi cho tôi.",
+    "para": 10
   },
   {
     "start": 327.79,
     "end": 332.89,
     "text": "I break down before the knowledge of what I want to say to you.",
-    "translation": "Tôi suy sụp trước ý nghĩ về điều mình muốn nói với cô."
+    "translation": "Tôi suy sụp trước ý nghĩ về điều mình muốn nói với cô.",
+    "para": 10
   },
   {
     "start": 333.75,
     "end": 335.97,
     "text": "Will you hear me?”",
-    "translation": "Cô có bằng lòng lắng nghe tôi không?”"
+    "translation": "Cô có bằng lòng lắng nghe tôi không?”",
+    "para": 11
   },
   {
     "start": 335.97,
     "end": 346.21,
     "text": "“If it will do you any good, Mr. Carton, if it would make you happier, it would make me very glad!”",
-    "translation": "“Nếu điều đó có thể giúp ích gì cho ông, ông Carton ạ, nếu nó khiến ông khuây khỏa hơn, thì tôi sẽ rất vui lòng!”"
+    "translation": "“Nếu điều đó có thể giúp ích gì cho ông, ông Carton ạ, nếu nó khiến ông khuây khỏa hơn, thì tôi sẽ rất vui lòng!”",
+    "para": 11
   },
   {
     "start": 346.21,
     "end": 350.63,
     "text": "“God bless you for your sweet compassion!”",
-    "translation": "“Cầu Chúa ban phước cho lòng trắc ẩn dịu dàng của cô!”"
+    "translation": "“Cầu Chúa ban phước cho lòng trắc ẩn dịu dàng của cô!”",
+    "para": 11
   },
   {
     "start": 352.41,
     "end": 358.01,
     "text": "He unshaded his face after a little while, and spoke steadily.",
-    "translation": "Một lát sau, anh bỏ tay khỏi mặt và cất tiếng điềm tĩnh."
+    "translation": "Một lát sau, anh bỏ tay khỏi mặt và cất tiếng điềm tĩnh.",
+    "para": 12
   },
   {
     "start": 359.27,
     "end": 361.77,
     "text": "“Don’t be afraid to hear me.",
-    "translation": "“Xin cô đừng sợ khi nghe tôi nói."
+    "translation": "“Xin cô đừng sợ khi nghe tôi nói.",
+    "para": 13
   },
   {
     "start": 361.77,
     "end": 364.81,
     "text": "Don’t shrink from anything I say.",
-    "translation": "Xin cô đừng chùn bước trước bất cứ điều gì tôi sắp thốt ra."
+    "translation": "Xin cô đừng chùn bước trước bất cứ điều gì tôi sắp thốt ra.",
+    "para": 13
   },
   {
     "start": 365.03,
     "end": 367.61,
     "text": "I am like one who died young.",
-    "translation": "Tôi giống như một kẻ đã chết trẻ."
+    "translation": "Tôi giống như một kẻ đã chết trẻ.",
+    "para": 13
   },
   {
     "start": 368.19,
     "end": 374.23,
     "text": "All my life might have been.”",
-    "translation": "Cả cuộc đời tôi lẽ ra đã có thể khác.”"
+    "translation": "Cả cuộc đời tôi lẽ ra đã có thể khác.”",
+    "para": 13
   },
   {
     "start": 374.23,
     "end": 375.49,
     "text": "“No, Mr. Carton.",
-    "translation": "“Không đâu, ông Carton."
+    "translation": "“Không đâu, ông Carton.",
+    "para": 13
   },
   {
     "start": 375.93,
     "end": 387.15,
     "text": "I am sure that the best part of it might still be; I am sure that you might be much, much worthier of yourself.”",
-    "translation": "Tôi tin chắc rằng phần tốt đẹp nhất của đời ông vẫn còn có thể xảy đến; tôi tin chắc rằng ông có thể sống xứng đáng với chính mình hơn rất nhiều, rất nhiều.”"
+    "translation": "Tôi tin chắc rằng phần tốt đẹp nhất của đời ông vẫn còn có thể xảy đến; tôi tin chắc rằng ông có thể sống xứng đáng với chính mình hơn rất nhiều, rất nhiều.”",
+    "para": 13
   },
   {
     "start": 388.85,
     "end": 403.47,
     "text": "“Say of you, Miss Manette, and although I know better — although in the mystery of my own wretched heart I know better — I shall never forget it!”",
-    "translation": "“Hãy nói là xứng đáng với cô, thưa tiểu thư Manette, và dẫu tôi hiểu rõ hơn ai hết — dẫu trong nỗi bí ẩn của trái tim khốn khổ mình tôi hiểu rõ hơn ai hết — tôi cũng sẽ chẳng bao giờ quên lời ấy!”"
+    "translation": "“Hãy nói là xứng đáng với cô, thưa tiểu thư Manette, và dẫu tôi hiểu rõ hơn ai hết — dẫu trong nỗi bí ẩn của trái tim khốn khổ mình tôi hiểu rõ hơn ai hết — tôi cũng sẽ chẳng bao giờ quên lời ấy!”",
+    "para": 14
   },
   {
     "start": 404.39,
     "end": 406.85,
     "text": "She was pale and trembling.",
-    "translation": "Nàng tái mặt đi và run rẩy."
+    "translation": "Nàng tái mặt đi và run rẩy.",
+    "para": 14
   },
   {
     "start": 407.21,
     "end": 417.41,
     "text": "He came to her relief with a fixed despair of himself which made the interview unlike any other that could have been holden.",
-    "translation": "Anh liền trấn an nàng bằng một nỗi tuyệt vọng dứt khoát về bản thân, khiến cuộc trò chuyện ấy không giống bất kỳ cuộc trò chuyện nào từng có trên đời."
+    "translation": "Anh liền trấn an nàng bằng một nỗi tuyệt vọng dứt khoát về bản thân, khiến cuộc trò chuyện ấy không giống bất kỳ cuộc trò chuyện nào từng có trên đời.",
+    "para": 14
   },
   {
     "start": 419.07,
     "end": 455.23,
     "text": "“If it had been possible, Miss Manette, that you could have returned the love of the man you see before yourself — flung away, wasted, drunken, poor creature of misuse as you know him to be — he would have been conscious this day and hour, in spite of his happiness, that he would bring you to misery, bring you to sorrow and repentance, blight you, disgrace you, pull you down with him.",
-    "translation": "“Giá như có thể xảy ra chuyện, thưa tiểu thư Manette, rằng cô đáp lại tình yêu của người đàn ông đang ngồi trước mặt cô đây — một kẻ bị vứt bỏ, phí hoài, nát rượu, một sinh linh đáng thương tự hủy hoại đời mình đúng như cô vẫn biết — thì ngay ngày hôm nay và giờ phút này, bất chấp niềm hạnh phúc của mình, anh ta vẫn thừa tỉnh táo để biết rằng mình sẽ chỉ đem đến cho cô bất hạnh, đem đến cho cô đau khổ và hối hận, làm héo úa đời cô, làm ô danh cô, và kéo cô chìm xuống cùng mình."
+    "translation": "“Giá như có thể xảy ra chuyện, thưa tiểu thư Manette, rằng cô đáp lại tình yêu của người đàn ông đang ngồi trước mặt cô đây — một kẻ bị vứt bỏ, phí hoài, nát rượu, một sinh linh đáng thương tự hủy hoại đời mình đúng như cô vẫn biết — thì ngay ngày hôm nay và giờ phút này, bất chấp niềm hạnh phúc của mình, anh ta vẫn thừa tỉnh táo để biết rằng mình sẽ chỉ đem đến cho cô bất hạnh, đem đến cho cô đau khổ và hối hận, làm héo úa đời cô, làm ô danh cô, và kéo cô chìm xuống cùng mình.",
+    "para": 15
   },
   {
     "start": 456.01,
     "end": 470.71,
     "text": "I know very well that you can have no tenderness for me; I ask for none; I am even thankful that it cannot be.”",
-    "translation": "Tôi hiểu rất rõ rằng cô chẳng thể có chút tình cảm nào với tôi; tôi cũng không cầu xin điều đó; tôi thậm chí còn thấy biết ơn vì chuyện ấy không thể xảy ra.”"
+    "translation": "Tôi hiểu rất rõ rằng cô chẳng thể có chút tình cảm nào với tôi; tôi cũng không cầu xin điều đó; tôi thậm chí còn thấy biết ơn vì chuyện ấy không thể xảy ra.”",
+    "para": 15
   },
   {
     "start": 472.17,
     "end": 475.69,
     "text": "“Without it, can I not save you, Mr. Carton?",
-    "translation": "“Dù không có tình cảm ấy, tôi chẳng thể cứu ông được sao, ông Carton?"
+    "translation": "“Dù không có tình cảm ấy, tôi chẳng thể cứu ông được sao, ông Carton?",
+    "para": 16
   },
   {
     "start": 475.87,
     "end": 481.89,
     "text": "Can I not recall you — forgive me again! — to a better course?",
-    "translation": "Tôi chẳng thể đưa ông trở lại — xin thứ lỗi cho tôi lần nữa! — với một con đường tốt đẹp hơn sao?"
+    "translation": "Tôi chẳng thể đưa ông trở lại — xin thứ lỗi cho tôi lần nữa! — với một con đường tốt đẹp hơn sao?",
+    "para": 16
   },
   {
     "start": 482.23,
     "end": 485.19,
     "text": "Can I in no way repay your confidence?",
-    "translation": "Tôi chẳng có cách nào đền đáp lòng tin cậy của ông sao?"
+    "translation": "Tôi chẳng có cách nào đền đáp lòng tin cậy của ông sao?",
+    "para": 16
   },
   {
     "start": 486.17,
     "end": 500.01,
     "text": "I know this is a confidence,” she modestly said, after a little hesitation, and in earnest tears, “I know you would say this to no one else.",
-    "translation": "Tôi biết đây là một lời tâm sự riêng tư,” nàng khiêm nhường nói sau một thoáng ngập ngừng, nước mắt chân thành lã chã rơi, “tôi biết ông sẽ không nói những lời này với bất kỳ ai khác."
+    "translation": "Tôi biết đây là một lời tâm sự riêng tư,” nàng khiêm nhường nói sau một thoáng ngập ngừng, nước mắt chân thành lã chã rơi, “tôi biết ông sẽ không nói những lời này với bất kỳ ai khác.",
+    "para": 16
   },
   {
     "start": 500.81,
     "end": 506.05,
     "text": "Can I turn it to no good account for yourself, Mr. Carton?”",
-    "translation": "Tôi chẳng thể biến nó thành điều gì tốt đẹp cho chính ông được sao, ông Carton?”"
+    "translation": "Tôi chẳng thể biến nó thành điều gì tốt đẹp cho chính ông được sao, ông Carton?”",
+    "para": 17
   },
   {
     "start": 507.15,
     "end": 509.15,
     "text": "He shook his head.",
-    "translation": "Anh lắc đầu."
+    "translation": "Anh lắc đầu.",
+    "para": 17
   },
   {
     "start": 510.23,
     "end": 510.71,
     "text": "“To none.",
-    "translation": "“Không có cách nào đâu."
+    "translation": "“Không có cách nào đâu.",
+    "para": 18
   },
   {
     "start": 511.41,
     "end": 513.53,
     "text": "No, Miss Manette, to none.",
-    "translation": "Không đâu, tiểu thư Manette, chẳng có cách nào cả."
+    "translation": "Không đâu, tiểu thư Manette, chẳng có cách nào cả.",
+    "para": 18
   },
   {
     "start": 514.27,
     "end": 521.75,
     "text": "If you will hear me through a very little more, all you can ever do for me is done.",
-    "translation": "Nếu cô chịu nghe tôi nói thêm một chút nữa thôi, thì tất cả những gì cô có thể làm cho tôi đã trọn vẹn rồi."
+    "translation": "Nếu cô chịu nghe tôi nói thêm một chút nữa thôi, thì tất cả những gì cô có thể làm cho tôi đã trọn vẹn rồi.",
+    "para": 18
   },
   {
     "start": 522.73,
     "end": 528.63,
     "text": "I wish you to know that you have been the last dream of my soul.",
-    "translation": "Tôi muốn cô biết rằng cô chính là giấc mơ cuối cùng của tâm hồn tôi."
+    "translation": "Tôi muốn cô biết rằng cô chính là giấc mơ cuối cùng của tâm hồn tôi.",
+    "para": 18
   },
   {
     "start": 528.63,
     "end": 548.69,
     "text": "In my degradation I have not been so degraded but that the sight of you with your father, and of this home made such a home by you, has stirred old shadows that I thought had died out of me.",
-    "translation": "Trong sự sa đọa của mình, tôi vẫn chưa sa đọa đến mức hình ảnh cô bên cha mình, cùng mái ấm này vốn trở thành mái ấm nhờ có cô, không thể khuấy động lại những bóng hình xưa cũ mà tôi ngỡ đã chết lịm trong lòng tôi."
+    "translation": "Trong sự sa đọa của mình, tôi vẫn chưa sa đọa đến mức hình ảnh cô bên cha mình, cùng mái ấm này vốn trở thành mái ấm nhờ có cô, không thể khuấy động lại những bóng hình xưa cũ mà tôi ngỡ đã chết lịm trong lòng tôi.",
+    "para": 18
   },
   {
     "start": 549.55,
     "end": 566.37,
     "text": "Since I knew you, I have been troubled by a remorse that I thought would never reproach me again, and have heard whispers from old voices impelling me upward, that I thought were silent for ever.",
-    "translation": "Từ khi quen biết cô, tôi đã bị day dứt bởi nỗi ân hận mà tôi ngỡ sẽ chẳng bao giờ còn trách móc mình nữa, và đã nghe thấy tiếng thì thầm từ những giọng nói cũ thúc giục tôi vươn lên, những giọng nói tôi ngỡ đã tắt lặng mãi mãi."
+    "translation": "Từ khi quen biết cô, tôi đã bị day dứt bởi nỗi ân hận mà tôi ngỡ sẽ chẳng bao giờ còn trách móc mình nữa, và đã nghe thấy tiếng thì thầm từ những giọng nói cũ thúc giục tôi vươn lên, những giọng nói tôi ngỡ đã tắt lặng mãi mãi.",
+    "para": 19
   },
   {
     "start": 568.55,
     "end": 584.09,
     "text": "I have had unformed ideas of striving afresh, beginning anew, shaking off sloth and sensuality, and fighting out the abandoned fight.",
-    "translation": "Tôi đã từng thoáng có những ý nghĩ mơ hồ về việc nỗ lực lại từ đầu, bắt đầu một cuộc đời mới, rũ bỏ thói lười biếng cùng thú vui xác thịt, và tiếp tục cuộc chiến mà tôi đã buông bỏ."
+    "translation": "Tôi đã từng thoáng có những ý nghĩ mơ hồ về việc nỗ lực lại từ đầu, bắt đầu một cuộc đời mới, rũ bỏ thói lười biếng cùng thú vui xác thịt, và tiếp tục cuộc chiến mà tôi đã buông bỏ.",
+    "para": 20
   },
   {
     "start": 584.69,
     "end": 602.25,
     "text": "A dream, all a dream, that ends in nothing, and leaves the sleeper where he lay down, but I wish you to know that you inspired it.”",
-    "translation": "Một giấc mơ, tất cả chỉ là một giấc mơ, kết thúc trong hư không và bỏ mặc kẻ nằm mơ ngay tại chỗ anh ta đã ngã xuống, nhưng tôi muốn cô biết rằng chính cô là người đã khơi nguồn cho giấc mơ ấy.”"
+    "translation": "Một giấc mơ, tất cả chỉ là một giấc mơ, kết thúc trong hư không và bỏ mặc kẻ nằm mơ ngay tại chỗ anh ta đã ngã xuống, nhưng tôi muốn cô biết rằng chính cô là người đã khơi nguồn cho giấc mơ ấy.”",
+    "para": 20
   },
   {
     "start": 604.13,
     "end": 605.73,
     "text": "“Will nothing of it remain?",
-    "translation": "“Chẳng lẽ không còn gì từ giấc mơ ấy ở lại sao?"
+    "translation": "“Chẳng lẽ không còn gì từ giấc mơ ấy ở lại sao?",
+    "para": 21
   },
   {
     "start": 607.21,
     "end": 609.55,
     "text": "O Mr. Carton, think again!",
-    "translation": "Ôi ông Carton, xin hãy nghĩ lại đi!"
+    "translation": "Ôi ông Carton, xin hãy nghĩ lại đi!",
+    "para": 22
   },
   {
     "start": 610.19,
     "end": 611.13,
     "text": "Try again!”",
-    "translation": "Xin hãy thử lại lần nữa đi!”"
+    "translation": "Xin hãy thử lại lần nữa đi!”",
+    "para": 22
   },
   {
     "start": 612.19,
     "end": 618.87,
     "text": "“No, Miss Manette; all through it, I have known myself to be quite undeserving.",
-    "translation": "“Không đâu, thưa tiểu thư Manette; suốt cả quãng thời gian ấy, tôi luôn biết mình hoàn toàn không xứng đáng."
+    "translation": "“Không đâu, thưa tiểu thư Manette; suốt cả quãng thời gian ấy, tôi luôn biết mình hoàn toàn không xứng đáng.",
+    "para": 23
   },
   {
     "start": 619.35,
     "end": 657.51,
     "text": "And yet I have had the weakness, and have still the weakness, to wish you to know with what a sudden mastery you kindled me, heap of ashes that I am, into fire — a fire, however, inseparable in its nature from myself, quickening nothing, lighting nothing, doing no service, idly burning away.”",
-    "translation": "Ấy thế mà tôi vẫn mang nỗi yếu đuối, và giờ đây vẫn còn nỗi yếu đuối muốn cô biết cô đã bất ngờ chiếm lĩnh và thổi bùng tôi — một đống tro tàn như tôi — thành ngọn lửa mãnh liệt đến nhường nào; dẫu đó là một ngọn lửa gắn liền với bản chất của chính tôi, chẳng sưởi ấm gì, chẳng soi sáng gì, chẳng giúp ích gì, chỉ lặng lẽ cháy tàn vô ích.”"
+    "translation": "Ấy thế mà tôi vẫn mang nỗi yếu đuối, và giờ đây vẫn còn nỗi yếu đuối muốn cô biết cô đã bất ngờ chiếm lĩnh và thổi bùng tôi — một đống tro tàn như tôi — thành ngọn lửa mãnh liệt đến nhường nào; dẫu đó là một ngọn lửa gắn liền với bản chất của chính tôi, chẳng sưởi ấm gì, chẳng soi sáng gì, chẳng giúp ích gì, chỉ lặng lẽ cháy tàn vô ích.”",
+    "para": 23
   },
   {
     "start": 659.45,
     "end": 666.65,
     "text": "“Since it is my misfortune, Mr. Carton, to have made you more unhappy than you were before you knew me — ”",
-    "translation": "“Nếu nỗi bất hạnh của tôi, thưa ông Carton, là đã khiến ông đau khổ hơn cả trước khi quen biết tôi — ”"
+    "translation": "“Nếu nỗi bất hạnh của tôi, thưa ông Carton, là đã khiến ông đau khổ hơn cả trước khi quen biết tôi — ”",
+    "para": 24
   },
   {
     "start": 666.81,
     "end": 673.55,
     "text": "“Don’t say that, Miss Manette, for you would have reclaimed me, if anything could.",
-    "translation": "“Xin đừng nói thế, tiểu thư Manette, bởi nếu có điều gì cứu chuộc nổi tôi, thì đó chính là cô."
+    "translation": "“Xin đừng nói thế, tiểu thư Manette, bởi nếu có điều gì cứu chuộc nổi tôi, thì đó chính là cô.",
+    "para": 24
   },
   {
     "start": 673.59,
     "end": 678.09,
     "text": "You will not be the cause of my becoming worse.”",
-    "translation": "Cô sẽ không bao giờ là nguyên nhân khiến tôi trở nên tồi tệ hơn.”"
+    "translation": "Cô sẽ không bao giờ là nguyên nhân khiến tôi trở nên tồi tệ hơn.”",
+    "para": 24
   },
   {
     "start": 679.63,
     "end": 699.91,
     "text": "“Since the state of your mind that you describe, is, at all events, attributable to some influence of mine — this is what I mean, if I can make it plain — can I use no influence to serve you?",
-    "translation": "“Vì trạng thái tâm hồn mà ông vừa miêu tả, dù thế nào đi nữa, cũng bắt nguồn từ chút ảnh hưởng nào đó của tôi — ý tôi là thế, giá như tôi có thể diễn đạt cho rõ ràng — chẳng lẽ tôi không thể dùng chút ảnh hưởng nào để giúp ích cho ông sao?"
+    "translation": "“Vì trạng thái tâm hồn mà ông vừa miêu tả, dù thế nào đi nữa, cũng bắt nguồn từ chút ảnh hưởng nào đó của tôi — ý tôi là thế, giá như tôi có thể diễn đạt cho rõ ràng — chẳng lẽ tôi không thể dùng chút ảnh hưởng nào để giúp ích cho ông sao?",
+    "para": 25
   },
   {
     "start": 699.91,
     "end": 704.51,
     "text": "Have I no power for good, with you, at all?”",
-    "translation": "Tôi hoàn toàn không có chút sức mạnh nào để hướng ông tới điều tốt đẹp sao?”"
+    "translation": "Tôi hoàn toàn không có chút sức mạnh nào để hướng ông tới điều tốt đẹp sao?”",
+    "para": 25
   },
   {
     "start": 705.75,
     "end": 712.25,
     "text": "“The utmost good that I am capable of now, Miss Manette, I have come here to realise.",
-    "translation": "“Điều tốt đẹp nhất mà giờ đây tôi còn đủ sức làm, thưa tiểu thư Manette, tôi đã tới đây để thực hiện rồi."
+    "translation": "“Điều tốt đẹp nhất mà giờ đây tôi còn đủ sức làm, thưa tiểu thư Manette, tôi đã tới đây để thực hiện rồi.",
+    "para": 26
   },
   {
     "start": 713.87,
     "end": 736.03,
     "text": "Let me carry through the rest of my misdirected life, the remembrance that I opened my heart to you, last of all the world; and that there was something left in me at this time which you could deplore and pity.”",
-    "translation": "Xin hãy để tôi mang theo suốt phần đời lạc lối còn lại của mình ký ức rằng tôi đã mở lòng với cô, người cuối cùng trên thế gian này; và rằng vào giờ phút này, trong tôi vẫn còn sót lại một điều gì đó khiến cô phải thương cảm và xót xa.”"
+    "translation": "Xin hãy để tôi mang theo suốt phần đời lạc lối còn lại của mình ký ức rằng tôi đã mở lòng với cô, người cuối cùng trên thế gian này; và rằng vào giờ phút này, trong tôi vẫn còn sót lại một điều gì đó khiến cô phải thương cảm và xót xa.”",
+    "para": 27
   },
   {
     "start": 737.59,
     "end": 748.97,
     "text": "“Which I entreated you to believe, again and again, most fervently, with all my heart, was capable of better things, Mr. Carton!”",
-    "translation": "“Một điều mà tôi đã hết lòng cầu xin ông tin hết lần này tới lần khác, bằng cả trái tim thiết tha của mình, rằng nó vẫn có khả năng làm nên những điều tốt đẹp hơn, ông Carton ạ!”"
+    "translation": "“Một điều mà tôi đã hết lòng cầu xin ông tin hết lần này tới lần khác, bằng cả trái tim thiết tha của mình, rằng nó vẫn có khả năng làm nên những điều tốt đẹp hơn, ông Carton ạ!”",
+    "para": 28
   },
   {
     "start": 748.97,
     "end": 752.63,
     "text": "“Entreat me to believe it no more, Miss Manette.",
-    "translation": "“Xin đừng cầu xin tôi tin điều đó nữa, tiểu thư Manette."
+    "translation": "“Xin đừng cầu xin tôi tin điều đó nữa, tiểu thư Manette.",
+    "para": 28
   },
   {
     "start": 753.37,
     "end": 757.09,
     "text": "I have proved myself, and I know better.",
-    "translation": "Tôi đã tự thử thách mình, và tôi hiểu rõ hơn ai hết."
+    "translation": "Tôi đã tự thử thách mình, và tôi hiểu rõ hơn ai hết.",
+    "para": 28
   },
   {
     "start": 757.91,
     "end": 761.41,
     "text": "I distress you; I draw fast to an end.",
-    "translation": "Tôi đang làm cô đau lòng; tôi sắp kết thúc ngay đây."
+    "translation": "Tôi đang làm cô đau lòng; tôi sắp kết thúc ngay đây.",
+    "para": 28
   },
   {
     "start": 761.67,
     "end": 779.69,
     "text": "Will you let me believe, when I recall this day, that the last confidence of my life was reposed in your pure and innocent breast, and that it lies there alone, and will be shared by no one?”",
-    "translation": "Cô có bằng lòng để tôi tin, mỗi khi hồi tưởng lại ngày hôm nay, rằng lời tâm sự cuối cùng của đời tôi đã được gửi gắm vào tấm lòng trong trắng tinh khôi của cô, chỉ nằm yên ở đó một mình, và sẽ không chia sẻ với bất kỳ ai khác không?”"
+    "translation": "Cô có bằng lòng để tôi tin, mỗi khi hồi tưởng lại ngày hôm nay, rằng lời tâm sự cuối cùng của đời tôi đã được gửi gắm vào tấm lòng trong trắng tinh khôi của cô, chỉ nằm yên ở đó một mình, và sẽ không chia sẻ với bất kỳ ai khác không?”",
+    "para": 28
   },
   {
     "start": 780.23,
     "end": 784.65,
     "text": "“If that will be a consolation to you, yes.”",
-    "translation": "“Nếu điều đó là niềm an ủi cho ông, thì vâng.”"
+    "translation": "“Nếu điều đó là niềm an ủi cho ông, thì vâng.”",
+    "para": 28
   },
   {
     "start": 785.77,
     "end": 791.03,
     "text": "“Not even by the dearest one ever to be known to you?”",
-    "translation": "“Ngay cả với người thân yêu nhất mà cô sẽ từng biết trong đời sao?”"
+    "translation": "“Ngay cả với người thân yêu nhất mà cô sẽ từng biết trong đời sao?”",
+    "para": 29
   },
   {
     "start": 792.01,
     "end": 805.59,
     "text": "“Mr. Carton,” she answered, after an agitated pause, “the secret is yours, not mine; and I promise to respect it.”",
-    "translation": "“Thưa ông Carton,” nàng đáp sau một thoáng ngập ngừng đầy xúc động, “bí mật này là của ông, không phải của tôi; và tôi xin hứa sẽ tôn trọng nó.”"
+    "translation": "“Thưa ông Carton,” nàng đáp sau một thoáng ngập ngừng đầy xúc động, “bí mật này là của ông, không phải của tôi; và tôi xin hứa sẽ tôn trọng nó.”",
+    "para": 30
   },
   {
     "start": 806.31,
     "end": 807.11,
     "text": "“Thank you.",
-    "translation": "“Cảm ơn cô."
+    "translation": "“Cảm ơn cô.",
+    "para": 30
   },
   {
     "start": 807.73,
     "end": 810.66,
     "text": "And again, God bless you.”",
-    "translation": "Và một lần nữa, cầu Chúa phù hộ cho cô.”"
+    "translation": "Và một lần nữa, cầu Chúa phù hộ cho cô.”",
+    "para": 30
   },
   {
     "start": 811.49,
     "end": 817.89,
     "text": "He put her hand to his lips, and moved towards the door.",
-    "translation": "Anh đưa bàn tay nàng lên môi hôn nhẹ, rồi bước về phía cửa."
+    "translation": "Anh đưa bàn tay nàng lên môi hôn nhẹ, rồi bước về phía cửa.",
+    "para": 30
   },
   {
     "start": 819.07,
     "end": 828.73,
     "text": "“Be under no apprehension, Miss Manette, of my ever resuming this conversation by so much as a passing word.",
-    "translation": "“Xin tiểu thư Manette chớ mảy may lo ngại rằng tôi sẽ bao giờ khơi lại cuộc trò chuyện này dù chỉ bằng một lời thoáng qua."
+    "translation": "“Xin tiểu thư Manette chớ mảy may lo ngại rằng tôi sẽ bao giờ khơi lại cuộc trò chuyện này dù chỉ bằng một lời thoáng qua.",
+    "para": 31
   },
   {
     "start": 829.59,
     "end": 831.67,
     "text": "I will never refer to it again.",
-    "translation": "Tôi sẽ không bao giờ nhắc tới nó nữa."
+    "translation": "Tôi sẽ không bao giờ nhắc tới nó nữa.",
+    "para": 31
   },
   {
     "start": 832.51,
     "end": 838.43,
     "text": "If I were dead, that could not be surer than it is henceforth.",
-    "translation": "Dẫu tôi có chết đi, điều ấy cũng chẳng thể chắc chắn hơn từ giờ phút này trở đi."
+    "translation": "Dẫu tôi có chết đi, điều ấy cũng chẳng thể chắc chắn hơn từ giờ phút này trở đi.",
+    "para": 31
   },
   {
     "start": 839.31,
     "end": 864.99,
     "text": "In the hour of my death, I shall hold sacred the one good remembrance — and shall thank and bless you for it — that my last avowal of myself was made to you, and that my name, and faults, and miseries were gently carried in your heart.",
-    "translation": "Vào giờ phút lâm chung của mình, tôi sẽ nâng niu như báu vật thiêng liêng một ký ức tốt đẹp duy nhất — và sẽ cảm ơn, chúc phúc cho cô vì điều ấy — rằng lời thú nhận cuối cùng về bản thân tôi đã được trao gửi cho cô, và rằng tên tuổi tôi, những lỗi lầm cùng nỗi khốn khổ của tôi đã được cất giữ dịu dàng trong trái tim cô."
+    "translation": "Vào giờ phút lâm chung của mình, tôi sẽ nâng niu như báu vật thiêng liêng một ký ức tốt đẹp duy nhất — và sẽ cảm ơn, chúc phúc cho cô vì điều ấy — rằng lời thú nhận cuối cùng về bản thân tôi đã được trao gửi cho cô, và rằng tên tuổi tôi, những lỗi lầm cùng nỗi khốn khổ của tôi đã được cất giữ dịu dàng trong trái tim cô.",
+    "para": 31
   },
   {
     "start": 865.33,
     "end": 869.93,
     "text": "May it otherwise be light and happy!”",
-    "translation": "Cầu mong ngoài điều ấy ra, trái tim cô luôn nhẹ nhõm và tràn ngập niềm vui!”"
+    "translation": "Cầu mong ngoài điều ấy ra, trái tim cô luôn nhẹ nhõm và tràn ngập niềm vui!”",
+    "para": 31
   },
   {
     "start": 871.15,
     "end": 894.29,
     "text": "He was so unlike what he had ever shown himself to be, and it was so sad to think how much he had thrown away, and how much he every day kept down and perverted, that Lucie Manette wept mournfully for him as he stood looking back at her.",
-    "translation": "Anh khác xa tất cả những gì anh từng thể hiện trước nay, và thật đau lòng biết bao khi nghĩ tới biết bao tài năng anh đã vứt bỏ, biết bao điều tốt đẹp ngày qua ngày anh tự vùi dập và bóp méo, khiến Lucie Manette khóc thương anh da diết khi anh đứng ngoái nhìn lại nàng."
+    "translation": "Anh khác xa tất cả những gì anh từng thể hiện trước nay, và thật đau lòng biết bao khi nghĩ tới biết bao tài năng anh đã vứt bỏ, biết bao điều tốt đẹp ngày qua ngày anh tự vùi dập và bóp méo, khiến Lucie Manette khóc thương anh da diết khi anh đứng ngoái nhìn lại nàng.",
+    "para": 32
   },
   {
     "start": 894.47,
     "end": 900.99,
     "text": "“Be comforted!” he said, “I am not worth such feeling, Miss Manette.",
-    "translation": "“Xin cô hãy nguôi lòng!” anh nói, “tôi không xứng đáng với tình cảm ấy đâu, thưa tiểu thư Manette."
+    "translation": "“Xin cô hãy nguôi lòng!” anh nói, “tôi không xứng đáng với tình cảm ấy đâu, thưa tiểu thư Manette.",
+    "para": 32
   },
   {
     "start": 903.39,
     "end": 920.19,
     "text": "An hour or two hence, and the low companions and low habits that I scorn but yield to, will render me less worth such tears as those, than any wretch who creeps along the streets.",
-    "translation": "Chỉ một hai tiếng nữa thôi, những kẻ bạn bè thấp kém và những thói hư tật xấu mà tôi khinh bỉ nhưng vẫn chiều theo sẽ khiến tôi chẳng còn xứng đáng với những giọt nước mắt ấy bằng cả kẻ khốn cùng lê lết ngoài đường phố."
+    "translation": "Chỉ một hai tiếng nữa thôi, những kẻ bạn bè thấp kém và những thói hư tật xấu mà tôi khinh bỉ nhưng vẫn chiều theo sẽ khiến tôi chẳng còn xứng đáng với những giọt nước mắt ấy bằng cả kẻ khốn cùng lê lết ngoài đường phố.",
+    "para": 33
   },
   {
     "start": 921.33,
     "end": 922.31,
     "text": "Be comforted!",
-    "translation": "Xin cô hãy nguôi lòng!"
+    "translation": "Xin cô hãy nguôi lòng!",
+    "para": 33
   },
   {
     "start": 923.71,
     "end": 935.91,
     "text": "But, within myself, I shall always be, towards you, what I am now, though outwardly I shall be what you have heretofore seen me.",
-    "translation": "Thế nhưng, sâu thẳm trong lòng, đối với cô tôi sẽ mãi mãi là con người như lúc này đây, dẫu vẻ bề ngoài tôi vẫn sẽ là kẻ cô từng thấy trước nay."
+    "translation": "Thế nhưng, sâu thẳm trong lòng, đối với cô tôi sẽ mãi mãi là con người như lúc này đây, dẫu vẻ bề ngoài tôi vẫn sẽ là kẻ cô từng thấy trước nay.",
+    "para": 34
   },
   {
     "start": 936.43,
     "end": 946.45,
     "text": "The last supplication but one I make to you, is, that you will believe this of me.”",
-    "translation": "Lời khẩn cầu áp chót tôi xin cô, là xin cô hãy tin điều ấy ở tôi.”"
+    "translation": "Lời khẩn cầu áp chót tôi xin cô, là xin cô hãy tin điều ấy ở tôi.”",
+    "para": 34
   },
   {
     "start": 946.49,
     "end": 949.41,
     "text": "“I will, Mr. Carton.”",
-    "translation": "“Tôi tin, ông Carton ạ.”"
+    "translation": "“Tôi tin, ông Carton ạ.”",
+    "para": 34
   },
   {
     "start": 950.17,
     "end": 968.95,
     "text": "“My last supplication of all, is this; and with it, I will relieve you of a visitor with whom I well know you have nothing in unison, and between whom and you there is an impassable space.",
-    "translation": "“Và đây là lời khẩn cầu cuối cùng của tôi; nói xong lời này, tôi sẽ giải thoát cho cô khỏi một vị khách mà tôi biết rõ cô chẳng có chút đồng điệu nào, và giữa anh ta với cô là cả một khoảng cách không thể vượt qua."
+    "translation": "“Và đây là lời khẩn cầu cuối cùng của tôi; nói xong lời này, tôi sẽ giải thoát cho cô khỏi một vị khách mà tôi biết rõ cô chẳng có chút đồng điệu nào, và giữa anh ta với cô là cả một khoảng cách không thể vượt qua.",
+    "para": 34
   },
   {
     "start": 969.97,
     "end": 975.29,
     "text": "It is useless to say it, I know, but it rises out of my soul.",
-    "translation": "Tôi biết nói ra cũng vô ích thôi, nhưng nó trào dâng từ tận đáy tâm hồn tôi."
+    "translation": "Tôi biết nói ra cũng vô ích thôi, nhưng nó trào dâng từ tận đáy tâm hồn tôi.",
+    "para": 35
   },
   {
     "start": 975.29,
     "end": 981.81,
     "text": "For you, and for any dear to you, I would do anything.",
-    "translation": "Vì cô, và vì bất kỳ ai thân yêu đối với cô, tôi sẵn sàng làm tất cả."
+    "translation": "Vì cô, và vì bất kỳ ai thân yêu đối với cô, tôi sẵn sàng làm tất cả.",
+    "para": 35
   },
   {
     "start": 982.31,
     "end": 997.87,
     "text": "If my career were of that better kind that there was any opportunity or capacity of sacrifice in it, I would embrace any sacrifice for you and for those dear to you.",
-    "translation": "Nếu cuộc đời tôi thuộc về một con đường cao đẹp hơn, có cơ hội hay khả năng để hy sinh, tôi sẽ sẵn lòng đón nhận mọi sự hy sinh vì cô và vì những người cô yêu quý."
+    "translation": "Nếu cuộc đời tôi thuộc về một con đường cao đẹp hơn, có cơ hội hay khả năng để hy sinh, tôi sẽ sẵn lòng đón nhận mọi sự hy sinh vì cô và vì những người cô yêu quý.",
+    "para": 35
   },
   {
     "start": 998.07,
     "end": 1008.93,
     "text": "Try to hold me in your mind, at some quiet times, as ardent and sincere in this one thing.",
-    "translation": "Xin cô hãy cố nhớ tới tôi, vào những phút giây tĩnh lặng nào đó, như một con người tha thiết và chân thành ở duy nhất một điều này."
+    "translation": "Xin cô hãy cố nhớ tới tôi, vào những phút giây tĩnh lặng nào đó, như một con người tha thiết và chân thành ở duy nhất một điều này.",
+    "para": 35
   },
   {
     "start": 1009.97,
     "end": 1032.97,
     "text": "The time will come, the time will not be long in coming, when new ties will be formed about you — ties that will bind you yet more tenderly and strongly to the home you so adorn — the dearest ties that will ever grace and gladden you.",
-    "translation": "Thời khắc ấy sẽ tới, thời khắc ấy sẽ chẳng còn bao xa nữa, khi những mối dây tình thân mới sẽ đan kết quanh cô — những mối dây gắn bó cô càng thêm dịu dàng và bền chặt với mái ấm mà cô tô điểm rạng ngời đến thế — những mối dây thân thương nhất từng làm duyên và mang lại niềm vui cho đời cô."
+    "translation": "Thời khắc ấy sẽ tới, thời khắc ấy sẽ chẳng còn bao xa nữa, khi những mối dây tình thân mới sẽ đan kết quanh cô — những mối dây gắn bó cô càng thêm dịu dàng và bền chặt với mái ấm mà cô tô điểm rạng ngời đến thế — những mối dây thân thương nhất từng làm duyên và mang lại niềm vui cho đời cô.",
+    "para": 36
   },
   {
     "start": 1037.93,
     "end": 1063.41,
     "text": "O Miss Manette, when the little picture of a happy father’s face looks up in yours, when you see your own bright beauty springing up anew at your feet, think now and then that there is a man who would give his life, to keep a life you love beside you!”",
-    "translation": "Ôi tiểu thư Manette, khi bức họa thu nhỏ mang gương mặt người cha hạnh phúc ngước nhìn lên gương mặt cô, khi cô thấy vẻ đẹp rạng rỡ của chính mình đâm chồi nảy lộc dưới chân cô, xin đôi khi hãy nhớ rằng có một người đàn ông sẵn sàng hiến dâng mạng sống mình, để giữ lại một sinh mạng mà cô yêu thương ở bên cạnh cô!”"
+    "translation": "Ôi tiểu thư Manette, khi bức họa thu nhỏ mang gương mặt người cha hạnh phúc ngước nhìn lên gương mặt cô, khi cô thấy vẻ đẹp rạng rỡ của chính mình đâm chồi nảy lộc dưới chân cô, xin đôi khi hãy nhớ rằng có một người đàn ông sẵn sàng hiến dâng mạng sống mình, để giữ lại một sinh mạng mà cô yêu thương ở bên cạnh cô!”",
+    "para": 37
   },
   {
     "start": 1063.41,
     "end": 1073.31,
     "text": "He said, “Farewell!” said a last “God bless you!” and left her.",
-    "translation": "Anh nói “Vĩnh biệt!”, thốt lên lời “Chúa phù hộ cho cô!” cuối cùng, rồi rời khỏi phòng nàng."
+    "translation": "Anh nói “Vĩnh biệt!”, thốt lên lời “Chúa phù hộ cho cô!” cuối cùng, rồi rời khỏi phòng nàng.",
+    "para": 37
   }
 ]

@@ -3,684 +3,798 @@
     "start": 25.34,
     "end": 27.0,
     "text": "Book II, Chapter Ii: A Sight",
-    "translation": "Phần II, Chương II: Một cảnh tượng"
+    "translation": "Phần II, Chương II: Một cảnh tượng",
+    "para": 0
   },
   {
     "start": 29.56,
     "end": 36.26,
     "text": "“You know the Old Bailey well, no doubt?” said one of the oldest of clerks to Jerry the messenger.",
-    "translation": "“Anh hẳn rành tòa án Old Bailey lắm nhỉ?” một trong những viên thư ký già nhất nói với người chạy giấy Jerry."
+    "translation": "“Anh hẳn rành tòa án Old Bailey lắm nhỉ?” một trong những viên thư ký già nhất nói với người chạy giấy Jerry.",
+    "para": 1
   },
   {
     "start": 38.04,
     "end": 41.22,
     "text": "“Ye-es, sir,” returned Jerry, in something of a dogged manner.",
-    "translation": "“Vâ-âng, thưa ngài,” Jerry đáp bằng giọng hơi lầm lì."
+    "translation": "“Vâ-âng, thưa ngài,” Jerry đáp bằng giọng hơi lầm lì.",
+    "para": 2
   },
   {
     "start": 42.0,
     "end": 43.02,
     "text": "“I do know the Bailey.”",
-    "translation": "“Tôi có biết tòa Bailey.”"
+    "translation": "“Tôi có biết tòa Bailey.”",
+    "para": 2
   },
   {
     "start": 43.82,
     "end": 44.84,
     "text": "“Just so.",
-    "translation": "“Đúng rồi."
+    "translation": "“Đúng rồi.",
+    "para": 2
   },
   {
     "start": 45.12,
     "end": 46.52,
     "text": "And you know Mr. Lorry.”",
-    "translation": "Và anh cũng biết ông Lorry chứ.”"
+    "translation": "Và anh cũng biết ông Lorry chứ.”",
+    "para": 2
   },
   {
     "start": 47.78,
     "end": 51.04,
     "text": "“I know Mr. Lorry, sir, much better than I know the Bailey.",
-    "translation": "“Tôi biết ông Lorry, thưa ngài, rõ hơn nhiều so với biết tòa Bailey."
+    "translation": "“Tôi biết ông Lorry, thưa ngài, rõ hơn nhiều so với biết tòa Bailey.",
+    "para": 3
   },
   {
     "start": 51.04,
     "end": 59.8,
     "text": "Much better,” said Jerry, not unlike a reluctant witness at the establishment in question, “than I, as a honest tradesman, wish to know the Bailey.”",
-    "translation": "Rõ hơn nhiều,” Jerry nói, trông chẳng khác gì một nhân chứng bất đắc dĩ tại chính tòa án đang được nhắc tới, “so với mức mà tôi, một người buôn bán lương thiện, muốn biết về tòa Bailey.”"
+    "translation": "Rõ hơn nhiều,” Jerry nói, trông chẳng khác gì một nhân chứng bất đắc dĩ tại chính tòa án đang được nhắc tới, “so với mức mà tôi, một người buôn bán lương thiện, muốn biết về tòa Bailey.”",
+    "para": 3
   },
   {
     "start": 60.82,
     "end": 61.62,
     "text": "“Very well.",
-    "translation": "“Tốt lắm."
+    "translation": "“Tốt lắm.",
+    "para": 4
   },
   {
     "start": 62.34,
     "end": 67.68,
     "text": "Find the door where the witnesses go in, and show the door-keeper this note for Mr. Lorry.",
-    "translation": "Hãy tìm cửa dành cho nhân chứng đi vào, và đưa cho người gác cửa mảnh giấy này gửi ông Lorry."
+    "translation": "Hãy tìm cửa dành cho nhân chứng đi vào, và đưa cho người gác cửa mảnh giấy này gửi ông Lorry.",
+    "para": 4
   },
   {
     "start": 68.84,
     "end": 70.96,
     "text": "He will then let you in.”",
-    "translation": "Anh ta sẽ cho anh vào.”"
+    "translation": "Anh ta sẽ cho anh vào.”",
+    "para": 5
   },
   {
     "start": 71.38,
     "end": 72.76,
     "text": "“Into the court, sir?”",
-    "translation": "“Vào trong phòng xử án ạ, thưa ngài?”"
+    "translation": "“Vào trong phòng xử án ạ, thưa ngài?”",
+    "para": 5
   },
   {
     "start": 73.2,
     "end": 74.36,
     "text": "“Into the court.”",
-    "translation": "“Vào trong phòng xử án.”"
+    "translation": "“Vào trong phòng xử án.”",
+    "para": 5
   },
   {
     "start": 75.64,
     "end": 84.92,
     "text": "Mr. Cruncher’s eyes seemed to get a little closer to one another, and to interchange the inquiry, “What do you think of this?”",
-    "translation": "Đôi mắt ông Cruncher dường như xích lại gần nhau hơn một chút, trao đổi với nhau câu hỏi: “Cậu nghĩ sao về chuyện này?”"
+    "translation": "Đôi mắt ông Cruncher dường như xích lại gần nhau hơn một chút, trao đổi với nhau câu hỏi: “Cậu nghĩ sao về chuyện này?”",
+    "para": 6
   },
   {
     "start": 85.36,
     "end": 90.4,
     "text": "“Am I to wait in the court, sir?” he asked, as the result of that conference.",
-    "translation": "“Tôi phải đứng chờ trong phòng xử án sao, thưa ngài?” gã hỏi lại sau cuộc hội ý ấy."
+    "translation": "“Tôi phải đứng chờ trong phòng xử án sao, thưa ngài?” gã hỏi lại sau cuộc hội ý ấy.",
+    "para": 6
   },
   {
     "start": 91.24,
     "end": 92.86,
     "text": "“I am going to tell you.",
-    "translation": "“Tôi sắp nói cho anh biết đây."
+    "translation": "“Tôi sắp nói cho anh biết đây.",
+    "para": 6
   },
   {
     "start": 93.22,
     "end": 103.64,
     "text": "The door-keeper will pass the note to Mr. Lorry, and do you make any gesture that will attract Mr. Lorry’s attention, and show him where you stand.",
-    "translation": "Người gác cửa sẽ chuyển mảnh giấy cho ông Lorry, còn anh hãy làm một cử chỉ gì đó để thu hút sự chú ý của ông Lorry và cho ông ấy biết anh đang đứng ở đâu."
+    "translation": "Người gác cửa sẽ chuyển mảnh giấy cho ông Lorry, còn anh hãy làm một cử chỉ gì đó để thu hút sự chú ý của ông Lorry và cho ông ấy biết anh đang đứng ở đâu.",
+    "para": 6
   },
   {
     "start": 104.54,
     "end": 110.22,
     "text": "Then what you have to do, is, to remain there until he wants you.”",
-    "translation": "Rồi việc của anh chỉ là đứng yên ở đó cho đến khi ông ấy cần anh.”"
+    "translation": "Rồi việc của anh chỉ là đứng yên ở đó cho đến khi ông ấy cần anh.”",
+    "para": 7
   },
   {
     "start": 110.22,
     "end": 113.56,
     "text": "“Is that all, sir?”",
-    "translation": "“Chỉ thế thôi ạ, thưa ngài?”"
+    "translation": "“Chỉ thế thôi ạ, thưa ngài?”",
+    "para": 7
   },
   {
     "start": 113.56,
     "end": 114.12,
     "text": "“That’s all.",
-    "translation": "“Chỉ thế thôi."
+    "translation": "“Chỉ thế thôi.",
+    "para": 7
   },
   {
     "start": 114.12,
     "end": 116.7,
     "text": "He wishes to have a messenger at hand.",
-    "translation": "Ông ấy muốn có sẵn một người chạy giấy bên cạnh."
+    "translation": "Ông ấy muốn có sẵn một người chạy giấy bên cạnh.",
+    "para": 7
   },
   {
     "start": 117.14,
     "end": 119.94,
     "text": "This is to tell him you are there.”",
-    "translation": "Mảnh giấy này để báo cho ông ấy biết anh đã có mặt.”"
+    "translation": "Mảnh giấy này để báo cho ông ấy biết anh đã có mặt.”",
+    "para": 7
   },
   {
     "start": 121.22,
     "end": 132.08,
     "text": "As the ancient clerk deliberately folded and superscribed the note, Mr. Cruncher, after surveying him in silence until he came to the blotting-paper stage, remarked:",
-    "translation": "Trong lúc viên thư ký cổ lỗ thong thả gấp và đề địa chỉ lên mảnh giấy, ông Cruncher im lặng quan sát lão cho đến tận khâu thấm mực, rồi mới lên tiếng:"
+    "translation": "Trong lúc viên thư ký cổ lỗ thong thả gấp và đề địa chỉ lên mảnh giấy, ông Cruncher im lặng quan sát lão cho đến tận khâu thấm mực, rồi mới lên tiếng:",
+    "para": 8
   },
   {
     "start": 133.18,
     "end": 136.42,
     "text": "“I suppose they’ll be trying Forgeries this morning?”",
-    "translation": "“Chắc sáng nay họ xử mấy vụ Làm giả giấy tờ ạ?”"
+    "translation": "“Chắc sáng nay họ xử mấy vụ Làm giả giấy tờ ạ?”",
+    "para": 9
   },
   {
     "start": 136.42,
     "end": 137.58,
     "text": "“Treason!”",
-    "translation": "“Tội Phản quốc!”"
+    "translation": "“Tội Phản quốc!”",
+    "para": 9
   },
   {
     "start": 137.58,
     "end": 139.62,
     "text": "“That’s quartering,” said Jerry.",
-    "translation": "“Thế là phanh thây làm tư rồi,” Jerry nói."
+    "translation": "“Thế là phanh thây làm tư rồi,” Jerry nói.",
+    "para": 9
   },
   {
     "start": 139.62,
     "end": 141.24,
     "text": "“Barbarous!”",
-    "translation": "“Man rợ quá!”"
+    "translation": "“Man rợ quá!”",
+    "para": 9
   },
   {
     "start": 141.24,
     "end": 148.04,
     "text": "“It is the law,” remarked the ancient clerk, turning his surprised spectacles upon him.",
-    "translation": "“Đó là luật pháp,” viên thư ký già nhận xét, ngoái cặp kính đầy kinh ngạc nhìn gã."
+    "translation": "“Đó là luật pháp,” viên thư ký già nhận xét, ngoái cặp kính đầy kinh ngạc nhìn gã.",
+    "para": 9
   },
   {
     "start": 148.4,
     "end": 149.8,
     "text": "“It is the law.”",
-    "translation": "“Đó là luật pháp.”"
+    "translation": "“Đó là luật pháp.”",
+    "para": 9
   },
   {
     "start": 150.72,
     "end": 153.9,
     "text": "“It’s hard in the law to spile a man, I think.",
-    "translation": "“Tôi nghĩ luật pháp mà làm hỏng thân xác một con người thì ác quá."
+    "translation": "“Tôi nghĩ luật pháp mà làm hỏng thân xác một con người thì ác quá.",
+    "para": 10
   },
   {
     "start": 154.2,
     "end": 158.24,
     "text": "It’s hard enough to kill him, but it’s wery hard to spile him, sir.”",
-    "translation": "Giết người ta đã là ác lắm rồi, chứ còn làm hỏng xác người ta thì ác quá chừng, thưa ngài.”"
+    "translation": "Giết người ta đã là ác lắm rồi, chứ còn làm hỏng xác người ta thì ác quá chừng, thưa ngài.”",
+    "para": 10
   },
   {
     "start": 159.26,
     "end": 161.66,
     "text": "“Not at all,” retained the ancient clerk.",
-    "translation": "“Không hề,” viên thư ký già đáp."
+    "translation": "“Không hề,” viên thư ký già đáp.",
+    "para": 11
   },
   {
     "start": 162.1,
     "end": 164.14,
     "text": "“Speak well of the law.",
-    "translation": "“Hãy ăn nói cho phải phép về luật pháp."
+    "translation": "“Hãy ăn nói cho phải phép về luật pháp.",
+    "para": 11
   },
   {
     "start": 164.58,
     "end": 171.48,
     "text": "Take care of your chest and voice, my good friend, and leave the law to take care of itself.",
-    "translation": "Hãy giữ gìn ngực và giọng nói của anh đi, anh bạn tốt ạ, còn luật pháp thì cứ để nó tự lo liệu lấy."
+    "translation": "Hãy giữ gìn ngực và giọng nói của anh đi, anh bạn tốt ạ, còn luật pháp thì cứ để nó tự lo liệu lấy.",
+    "para": 11
   },
   {
     "start": 171.86,
     "end": 173.18,
     "text": "I give you that advice.”",
-    "translation": "Tôi khuyên anh thật lòng đấy.”"
+    "translation": "Tôi khuyên anh thật lòng đấy.”",
+    "para": 11
   },
   {
     "start": 173.94,
     "end": 177.82,
     "text": "“It’s the damp, sir, what settles on my chest and voice,” said Jerry.",
-    "translation": "“Tại hơi ẩm đấy, thưa ngài, nó cứ bám chặt lấy ngực và cổ họng tôi,” Jerry nói."
+    "translation": "“Tại hơi ẩm đấy, thưa ngài, nó cứ bám chặt lấy ngực và cổ họng tôi,” Jerry nói.",
+    "para": 12
   },
   {
     "start": 178.54,
     "end": 182.06,
     "text": "“I leave you to judge what a damp way of earning a living mine is.”",
-    "translation": "“Xin để ngài tự phán xét xem cái nghề kiếm ăn của tôi nó ẩm ướt đến mức nào.”"
+    "translation": "“Xin để ngài tự phán xét xem cái nghề kiếm ăn của tôi nó ẩm ướt đến mức nào.”",
+    "para": 12
   },
   {
     "start": 182.44,
     "end": 188.36,
     "text": "“Well, well,” said the old clerk; “we all have our various ways of gaining a livelihood.",
-    "translation": "“Thôi được rồi, được rồi,” lão thư ký nói; “chúng ta mỗi người đều có cách mưu sinh riêng."
+    "translation": "“Thôi được rồi, được rồi,” lão thư ký nói; “chúng ta mỗi người đều có cách mưu sinh riêng.",
+    "para": 12
   },
   {
     "start": 188.78,
     "end": 193.7,
     "text": "Some of us have damp ways, and some of us have dry ways.",
-    "translation": "Có người làm nghề ẩm ướt, có người làm nghề khô ráo."
+    "translation": "Có người làm nghề ẩm ướt, có người làm nghề khô ráo.",
+    "para": 12
   },
   {
     "start": 194.38,
     "end": 195.38,
     "text": "Here is the letter.",
-    "translation": "Thư đây."
+    "translation": "Thư đây.",
+    "para": 12
   },
   {
     "start": 195.66,
     "end": 196.34,
     "text": "Go along.”",
-    "translation": "Đi đi.”"
+    "translation": "Đi đi.”",
+    "para": 12
   },
   {
     "start": 198.42,
     "end": 214.48,
     "text": "Jerry took the letter, and, remarking to himself with less internal deference than he made an outward show of, “You are a lean old one, too,” made his bow, informed his son, in passing, of his destination, and went his way.",
-    "translation": "Jerry cầm lá thư, bụng thầm nhủ với vẻ cung kính kém xa vẻ ngoài gã thể hiện: “Lão cũng là một lão già khẳng khiu lắm đấy,” rồi cúi chào, tiện đường báo cho con trai biết nơi mình sắp tới, đoạn lên đường."
+    "translation": "Jerry cầm lá thư, bụng thầm nhủ với vẻ cung kính kém xa vẻ ngoài gã thể hiện: “Lão cũng là một lão già khẳng khiu lắm đấy,” rồi cúi chào, tiện đường báo cho con trai biết nơi mình sắp tới, đoạn lên đường.",
+    "para": 13
   },
   {
     "start": 216.44,
     "end": 226.44,
     "text": "They hanged at Tyburn, in those days, so the street outside Newgate had not obtained one infamous notoriety that has since attached to it.",
-    "translation": "Thời ấy người ta hành quyết bằng cách treo cổ ở Tyburn, nên con phố bên ngoài nhà tù Newgate chưa mang cái tai tiếng khét lẹt như về sau này."
+    "translation": "Thời ấy người ta hành quyết bằng cách treo cổ ở Tyburn, nên con phố bên ngoài nhà tù Newgate chưa mang cái tai tiếng khét lẹt như về sau này.",
+    "para": 14
   },
   {
     "start": 226.6,
     "end": 245.8,
     "text": "But, the gaol was a vile place, in which most kinds of debauchery and villainy were practised, and where dire diseases were bred, that came into court with the prisoners, and sometimes rushed straight from the dock at my Lord Chief Justice himself, and pulled him off the bench.",
-    "translation": "Thế nhưng, nhà ngục ấy là một chốn đê tiện, nơi diễn ra đủ mọi thứ trụy lạc và gian ác, và là ổ sinh sôi những thứ dịch bệnh khủng khiếp thường theo chân phạm nhân vào tận phòng xử án, đôi khi lao thẳng từ vành móng ngựa tới tận ngài Chánh án Tối cao và kéo ngài rời khỏi ghế quan tòa."
+    "translation": "Thế nhưng, nhà ngục ấy là một chốn đê tiện, nơi diễn ra đủ mọi thứ trụy lạc và gian ác, và là ổ sinh sôi những thứ dịch bệnh khủng khiếp thường theo chân phạm nhân vào tận phòng xử án, đôi khi lao thẳng từ vành móng ngựa tới tận ngài Chánh án Tối cao và kéo ngài rời khỏi ghế quan tòa.",
+    "para": 14
   },
   {
     "start": 246.32,
     "end": 256.1,
     "text": "It had more than once happened, that the Judge in the black cap pronounced his own doom as certainly as the prisoner’s, and even died before him.",
-    "translation": "Không chỉ một lần xảy ra chuyện vị Thẩm phán đội mũ đen tuyên án tử hình cho chính mình chắc chắn chẳng kém gì cho bị cáo, thậm chí còn chết trước cả bị cáo."
+    "translation": "Không chỉ một lần xảy ra chuyện vị Thẩm phán đội mũ đen tuyên án tử hình cho chính mình chắc chắn chẳng kém gì cho bị cáo, thậm chí còn chết trước cả bị cáo.",
+    "para": 14
   },
   {
     "start": 256.76,
     "end": 279.92,
     "text": "For the rest, the Old Bailey was famous as a kind of deadly inn-yard, from which pale travellers set out continually, in carts and coaches, on a violent passage into the other world: traversing some two miles and a half of public street and road, and shaming few good citizens, if any.",
-    "translation": "Ngoài ra, Old Bailey còn khét tiếng như một thứ sân quán trọ chết chóc, nơi những lữ khách mặt mày tái mét nối đuôi nhau khởi hành trên xe bò và xe ngựa cho một chuyến vượt cõi bạo liệt sang thế giới bên kia: đi dọc hơn hai dặm rưỡi đường phố công cộng mà chẳng làm mấy công dân lương thiện nào — nếu có — phải cảm thấy hổ thẹn."
+    "translation": "Ngoài ra, Old Bailey còn khét tiếng như một thứ sân quán trọ chết chóc, nơi những lữ khách mặt mày tái mét nối đuôi nhau khởi hành trên xe bò và xe ngựa cho một chuyến vượt cõi bạo liệt sang thế giới bên kia: đi dọc hơn hai dặm rưỡi đường phố công cộng mà chẳng làm mấy công dân lương thiện nào — nếu có — phải cảm thấy hổ thẹn.",
+    "para": 14
   },
   {
     "start": 280.8,
     "end": 285.94,
     "text": "So powerful is use, and so desirable to be good use in the beginning.",
-    "translation": "Thói quen quả có sức mạnh ghê gớm, và thật đáng mong ước sao nếu ngay từ đầu đó là một thói quen tốt."
+    "translation": "Thói quen quả có sức mạnh ghê gớm, và thật đáng mong ước sao nếu ngay từ đầu đó là một thói quen tốt.",
+    "para": 15
   },
   {
     "start": 286.52,
     "end": 318.5,
     "text": "It was famous, too, for the pillory, a wise old institution, that inflicted a punishment of which no one could foresee the extent; also, for the whipping-post, another dear old institution, very humanising and softening to behold in action; also, for extensive transactions in blood-money, another fragment of ancestral wisdom, systematically leading to the most frightful mercenary crimes that could be committed under Heaven.",
-    "translation": "Nơi đây còn nổi tiếng với chiếc gông bêu đầu, một định chế cổ xưa khôn ngoan giáng xuống thứ hình phạt mà chẳng ai lường trước được mức độ; ngoài ra còn có cột đánh roi, một định chế cổ xưa thân thương khác, trông thật nhân đạo và dịu dàng biết bao khi vận hành; thêm nữa là những vụ mua bán tiền máu quy mô lớn, một mảnh trí tuệ khác của tổ tiên, đẩy người ta một cách có hệ thống vào những tội ác vì tiền ghê rợn nhất từng tồn tại dưới gầm trời."
+    "translation": "Nơi đây còn nổi tiếng với chiếc gông bêu đầu, một định chế cổ xưa khôn ngoan giáng xuống thứ hình phạt mà chẳng ai lường trước được mức độ; ngoài ra còn có cột đánh roi, một định chế cổ xưa thân thương khác, trông thật nhân đạo và dịu dàng biết bao khi vận hành; thêm nữa là những vụ mua bán tiền máu quy mô lớn, một mảnh trí tuệ khác của tổ tiên, đẩy người ta một cách có hệ thống vào những tội ác vì tiền ghê rợn nhất từng tồn tại dưới gầm trời.",
+    "para": 15
   },
   {
     "start": 320.28,
     "end": 340.06,
     "text": "Altogether, the Old Bailey, at that date, was a choice illustration of the precept, that “Whatever is is right;” an aphorism that would be as final as it is lazy, did it not include the troublesome consequence, that nothing that ever was, was wrong.",
-    "translation": "Nói chung, Old Bailey vào thời điểm ấy là minh họa tuyệt hảo cho châm ngôn “Phàm cái gì đang tồn tại đều là đúng đắn” — một câu cách ngôn vừa dứt khoát vừa lười biếng, nếu không kéo theo hệ quả rắc rối là chẳng có gì từng tồn tại lại là sai trái cả."
+    "translation": "Nói chung, Old Bailey vào thời điểm ấy là minh họa tuyệt hảo cho châm ngôn “Phàm cái gì đang tồn tại đều là đúng đắn” — một câu cách ngôn vừa dứt khoát vừa lười biếng, nếu không kéo theo hệ quả rắc rối là chẳng có gì từng tồn tại lại là sai trái cả.",
+    "para": 16
   },
   {
     "start": 342.16,
     "end": 358.76,
     "text": "Making his way through the tainted crowd, dispersed up and down this hideous scene of action, with the skill of a man accustomed to make his way quietly, the messenger found out the door he sought, and handed in his letter through a trap in it.",
-    "translation": "Len lỏi qua đám đông nhơ nhuốc tụ tập khắp khung cảnh ghê tởm này với sự khéo léo của kẻ quen luồn lách lặng lẽ, người chạy giấy tìm ra cánh cửa mình cần và đưa lá thư qua ô cửa nhỏ trên đó."
+    "translation": "Len lỏi qua đám đông nhơ nhuốc tụ tập khắp khung cảnh ghê tởm này với sự khéo léo của kẻ quen luồn lách lặng lẽ, người chạy giấy tìm ra cánh cửa mình cần và đưa lá thư qua ô cửa nhỏ trên đó.",
+    "para": 17
   },
   {
     "start": 358.76,
     "end": 370.18,
     "text": "For, people then paid to see the play at the Old Bailey, just as they paid to see the play in Bedlam — only the former entertainment was much the dearer.",
-    "translation": "Bởi lẽ, thời ấy thiên hạ phải trả tiền để xem kịch ở Old Bailey, cũng như trả tiền để xem kịch ở nhà thương điên Bedlam — chỉ có điều trò tiêu khiển trước đắt đỏ hơn nhiều."
+    "translation": "Bởi lẽ, thời ấy thiên hạ phải trả tiền để xem kịch ở Old Bailey, cũng như trả tiền để xem kịch ở nhà thương điên Bedlam — chỉ có điều trò tiêu khiển trước đắt đỏ hơn nhiều.",
+    "para": 17
   },
   {
     "start": 370.98,
     "end": 383.76,
     "text": "Therefore, all the Old Bailey doors were well guarded — except, indeed, the social doors by which the criminals got there, and those were always left wide open.",
-    "translation": "Vì vậy, mọi cánh cửa của Old Bailey đều được canh gác cẩn mật — tất nhiên trừ những cánh cửa xã hội dẫn bọn tội phạm tới đó, vốn lúc nào cũng mở toang."
+    "translation": "Vì vậy, mọi cánh cửa của Old Bailey đều được canh gác cẩn mật — tất nhiên trừ những cánh cửa xã hội dẫn bọn tội phạm tới đó, vốn lúc nào cũng mở toang.",
+    "para": 17
   },
   {
     "start": 384.74,
     "end": 396.36,
     "text": "After some delay and demur, the door grudgingly turned on its hinges a very little way, and allowed Mr. Jerry Cruncher to squeeze himself into court.",
-    "translation": "Sau đôi chút chần chừ và do dự, cánh cửa miễn cưỡng xoay bản lề hé mở một khe rất hẹp, vừa đủ cho ông Jerry Cruncher lách mình vào phòng xử án."
+    "translation": "Sau đôi chút chần chừ và do dự, cánh cửa miễn cưỡng xoay bản lề hé mở một khe rất hẹp, vừa đủ cho ông Jerry Cruncher lách mình vào phòng xử án.",
+    "para": 17
   },
   {
     "start": 397.12,
     "end": 402.18,
     "text": "“What’s on?” he asked, in a whisper, of the man he found himself next to.",
-    "translation": "“Đang xử vụ gì thế?” gã thì thầm hỏi người đàn ông đứng ngay bên cạnh."
+    "translation": "“Đang xử vụ gì thế?” gã thì thầm hỏi người đàn ông đứng ngay bên cạnh.",
+    "para": 18
   },
   {
     "start": 402.74,
     "end": 403.52,
     "text": "“Nothing yet.”",
-    "translation": "“Chưa xử gì cả.”"
+    "translation": "“Chưa xử gì cả.”",
+    "para": 18
   },
   {
     "start": 404.36,
     "end": 405.44,
     "text": "“What’s coming on?”",
-    "translation": "“Sắp xử vụ gì?”"
+    "translation": "“Sắp xử vụ gì?”",
+    "para": 18
   },
   {
     "start": 405.82,
     "end": 407.02,
     "text": "“The Treason case.”",
-    "translation": "“Vụ Phản quốc.”"
+    "translation": "“Vụ Phản quốc.”",
+    "para": 18
   },
   {
     "start": 407.92,
     "end": 408.74,
     "text": "“The quartering one, eh?”",
-    "translation": "“Vụ phanh thây làm tư ấy hả?”"
+    "translation": "“Vụ phanh thây làm tư ấy hả?”",
+    "para": 19
   },
   {
     "start": 411.32,
     "end": 430.7,
     "text": "“Ah!” returned the man, with a relish; “he’ll be drawn on a hurdle to be half hanged, and then he’ll be taken down and sliced before his own face, and then his inside will be taken out and burnt while he looks on, and then his head will be chopped off, and he’ll be cut into quarters.",
-    "translation": "“Ừ!” người kia đáp đầy khoái trá; “hắn sẽ bị kéo trên tấm liếp ra treo cổ nửa chừng, rồi hạ xuống rạch bụng ngay trước mắt hắn, xong moi ruột gan đem đốt ngay lúc hắn còn đang nhìn, rồi chặt đầu, rồi phanh xác thành bốn mảnh."
+    "translation": "“Ừ!” người kia đáp đầy khoái trá; “hắn sẽ bị kéo trên tấm liếp ra treo cổ nửa chừng, rồi hạ xuống rạch bụng ngay trước mắt hắn, xong moi ruột gan đem đốt ngay lúc hắn còn đang nhìn, rồi chặt đầu, rồi phanh xác thành bốn mảnh.",
+    "para": 20
   },
   {
     "start": 430.86,
     "end": 432.3,
     "text": "That’s the sentence.”",
-    "translation": "Bản án là thế đấy.”"
+    "translation": "Bản án là thế đấy.”",
+    "para": 20
   },
   {
     "start": 433.44,
     "end": 435.6,
     "text": "“If he’s found Guilty, you mean to say?”",
-    "translation": "“Ý anh là nếu hắn bị tuyên Có tội chứ gì?”"
+    "translation": "“Ý anh là nếu hắn bị tuyên Có tội chứ gì?”",
+    "para": 21
   },
   {
     "start": 435.64,
     "end": 437.48,
     "text": "Jerry added, by way of proviso.",
-    "translation": "Jerry thêm vào một câu rào đón."
+    "translation": "Jerry thêm vào một câu rào đón.",
+    "para": 21
   },
   {
     "start": 438.18,
     "end": 441.32,
     "text": "“Oh! they’ll find him guilty,” said the other.",
-    "translation": "“Ồ! Họ sẽ tuyên hắn có tội thôi,” người kia nói."
+    "translation": "“Ồ! Họ sẽ tuyên hắn có tội thôi,” người kia nói.",
+    "para": 21
   },
   {
     "start": 441.32,
     "end": 445.98,
     "text": "“Don’t you be afraid of that.”",
-    "translation": "“Anh cứ yên tâm đi.”"
+    "translation": "“Anh cứ yên tâm đi.”",
+    "para": 21
   },
   {
     "start": 445.98,
     "end": 454.6,
     "text": "Mr. Cruncher’s attention was here diverted to the door-keeper, whom he saw making his way to Mr. Lorry, with the note in his hand.",
-    "translation": "Sự chú ý của ông Cruncher lúc này bị kéo về phía người gác cửa, kẻ đang len tới chỗ ông Lorry với mảnh giấy trên tay."
+    "translation": "Sự chú ý của ông Cruncher lúc này bị kéo về phía người gác cửa, kẻ đang len tới chỗ ông Lorry với mảnh giấy trên tay.",
+    "para": 21
   },
   {
     "start": 455.14,
     "end": 478.46,
     "text": "Mr. Lorry sat at a table, among the gentlemen in wigs: not far from a wigged gentleman, the prisoner’s counsel, who had a great bundle of papers before him: and nearly opposite another wigged gentleman with his hands in his pockets, whose whole attention, when Mr. Cruncher looked at him then or afterwards, seemed to be concentrated on the ceiling of the court.",
-    "translation": "Ông Lorry ngồi bên một chiếc bàn, giữa các quý ông đội tóc giả: không xa một quý ông đội tóc giả là luật sư bào chữa cho bị cáo, trước mặt chất một bó hồ sơ dày cộm; và gần như đối diện với một quý ông đội tóc giả khác đút tay vào túi quần, kẻ mà toàn bộ sự chú ý — dù ông Cruncher nhìn lúc đó hay về sau — dường như đều dồn cả lên trần nhà phòng xử án."
+    "translation": "Ông Lorry ngồi bên một chiếc bàn, giữa các quý ông đội tóc giả: không xa một quý ông đội tóc giả là luật sư bào chữa cho bị cáo, trước mặt chất một bó hồ sơ dày cộm; và gần như đối diện với một quý ông đội tóc giả khác đút tay vào túi quần, kẻ mà toàn bộ sự chú ý — dù ông Cruncher nhìn lúc đó hay về sau — dường như đều dồn cả lên trần nhà phòng xử án.",
+    "para": 21
   },
   {
     "start": 479.34,
     "end": 494.78,
     "text": "After some gruff coughing and rubbing of his chin and signing with his hand, Jerry attracted the notice of Mr. Lorry, who had stood up to look for him, and who quietly nodded and sat down again.",
-    "translation": "Sau mấy tiếng húng hắng ho khàn đặc, vuốt cằm và ra hiệu bằng tay, Jerry đã thu hút được sự chú ý của ông Lorry, người vừa đứng dậy ngó tìm gã, rồi khẽ gật đầu và ngồi xuống trở lại."
+    "translation": "Sau mấy tiếng húng hắng ho khàn đặc, vuốt cằm và ra hiệu bằng tay, Jerry đã thu hút được sự chú ý của ông Lorry, người vừa đứng dậy ngó tìm gã, rồi khẽ gật đầu và ngồi xuống trở lại.",
+    "para": 22
   },
   {
     "start": 495.4,
     "end": 499.94,
     "text": "“What’s he got to do with the case?” asked the man he had spoken with.",
-    "translation": "“Ông kia có dính dáng gì tới vụ án này thế?” người đàn ông đứng cạnh hỏi."
+    "translation": "“Ông kia có dính dáng gì tới vụ án này thế?” người đàn ông đứng cạnh hỏi.",
+    "para": 22
   },
   {
     "start": 500.98,
     "end": 502.0,
     "text": "“Blest if I know,” said Jerry.",
-    "translation": "“Tôi có biết chết liền,” Jerry đáp."
+    "translation": "“Tôi có biết chết liền,” Jerry đáp.",
+    "para": 23
   },
   {
     "start": 503.52,
     "end": 507.58,
     "text": "“What have you got to do with it, then, if a person may inquire?”",
-    "translation": "“Thế anh dính dáng gì tới nó, nếu tôi mạn phép hỏi?”"
+    "translation": "“Thế anh dính dáng gì tới nó, nếu tôi mạn phép hỏi?”",
+    "para": 24
   },
   {
     "start": 509.4,
     "end": 511.04,
     "text": "“Blest if I know that either,” said Jerry.",
-    "translation": "“Chuyện đó tôi cũng biết chết liền,” Jerry đáp."
+    "translation": "“Chuyện đó tôi cũng biết chết liền,” Jerry đáp.",
+    "para": 25
   },
   {
     "start": 512.12,
     "end": 518.88,
     "text": "The entrance of the Judge, and a consequent great stir and settling down in the court, stopped the dialogue.",
-    "translation": "Sự xuất hiện của vị Thẩm phán, kéo theo một hồi xôn xao lớn rồi lắng xuống khắp phòng xử án, đã cắt ngang cuộc đối thoại."
+    "translation": "Sự xuất hiện của vị Thẩm phán, kéo theo một hồi xôn xao lớn rồi lắng xuống khắp phòng xử án, đã cắt ngang cuộc đối thoại.",
+    "para": 25
   },
   {
     "start": 519.58,
     "end": 522.66,
     "text": "Presently, the dock became the central point of interest.",
-    "translation": "Chẳng mấy chốc, vành móng ngựa trở thành tâm điểm của mọi ánh nhìn."
+    "translation": "Chẳng mấy chốc, vành móng ngựa trở thành tâm điểm của mọi ánh nhìn.",
+    "para": 25
   },
   {
     "start": 523.12,
     "end": 530.02,
     "text": "Two gaolers, who had been standing there, went out, and the prisoner was brought in, and put to the bar.",
-    "translation": "Hai viên cai ngục đứng sẵn ở đó bước ra ngoài, rồi bị cáo được áp giải vào và đứng trước vành móng ngựa."
+    "translation": "Hai viên cai ngục đứng sẵn ở đó bước ra ngoài, rồi bị cáo được áp giải vào và đứng trước vành móng ngựa.",
+    "para": 25
   },
   {
     "start": 531.36,
     "end": 538.12,
     "text": "Everybody present, except the one wigged gentleman who looked at the ceiling, stared at him.",
-    "translation": "Mọi người có mặt, ngoại trừ duy nhất quý ông đội tóc giả đang nhìn lên trần nhà, đều chằm chằm ngó anh."
+    "translation": "Mọi người có mặt, ngoại trừ duy nhất quý ông đội tóc giả đang nhìn lên trần nhà, đều chằm chằm ngó anh.",
+    "para": 26
   },
   {
     "start": 538.56,
     "end": 545.58,
     "text": "All the human breath in the place, rolled at him, like a sea, or a wind, or a fire.",
-    "translation": "Tất cả hơi thở con người trong gian phòng cuộn trào về phía anh, như một đại dương, một cơn gió, hay một ngọn lửa."
+    "translation": "Tất cả hơi thở con người trong gian phòng cuộn trào về phía anh, như một đại dương, một cơn gió, hay một ngọn lửa.",
+    "para": 26
   },
   {
     "start": 546.32,
     "end": 575.88,
     "text": "Eager faces strained round pillars and corners, to get a sight of him; spectators in back rows stood up, not to miss a hair of him; people on the floor of the court, laid their hands on the shoulders of the people before them, to help themselves, at anybody’s cost, to a view of him — stood a-tiptoe, got upon ledges, stood upon next to nothing, to see every inch of him.",
-    "translation": "Những gương mặt háo hức vươn dài quanh các cây cột và góc tường để nhìn cho rõ anh; khán giả ở các hàng ghế sau đứng bật dậy để không bỏ lỡ một sợi tóc nào của anh; những người đứng dưới sàn phòng xử án tì tay lên vai người phía trước, bất chấp ai phiền hà, để tự giúp mình nhìn thấy anh — nhón gót, trèo lên gờ tường, đứng chênh vênh trên những chỗ hầu như chẳng có điểm tựa để ngắm từng tấc người anh."
+    "translation": "Những gương mặt háo hức vươn dài quanh các cây cột và góc tường để nhìn cho rõ anh; khán giả ở các hàng ghế sau đứng bật dậy để không bỏ lỡ một sợi tóc nào của anh; những người đứng dưới sàn phòng xử án tì tay lên vai người phía trước, bất chấp ai phiền hà, để tự giúp mình nhìn thấy anh — nhón gót, trèo lên gờ tường, đứng chênh vênh trên những chỗ hầu như chẳng có điểm tựa để ngắm từng tấc người anh.",
+    "para": 26
   },
   {
     "start": 576.58,
     "end": 605.32,
     "text": "Conspicuous among these latter, like an animated bit of the spiked wall of Newgate, Jerry stood: aiming at the prisoner the beery breath of a whet he had taken as he came along, and discharging it to mingle with the waves of other beer, and gin, and tea, and coffee, and what not, that flowed at him, and already broke upon the great windows behind him in an impure mist and rain.",
-    "translation": "Nổi bật giữa đám người sau cùng ấy, trông hệt như một mẩu tường có chông sắt sống động của nhà tù Newgate, Jerry đứng sừng sững: phả thẳng về phía bị cáo luồng hơi bia từ cốc rượu gã vừa uống lấy sức dọc đường, hòa lẫn vào những làn sóng hơi bia, rượu gin, trà, cà phê và đủ thứ tạp nham khác đang đổ dồn vào anh và đã kịp đọng lại trên những ô cửa sổ lớn phía sau anh thành một lớp sương mù và nước mưa nhơ bẩn."
+    "translation": "Nổi bật giữa đám người sau cùng ấy, trông hệt như một mẩu tường có chông sắt sống động của nhà tù Newgate, Jerry đứng sừng sững: phả thẳng về phía bị cáo luồng hơi bia từ cốc rượu gã vừa uống lấy sức dọc đường, hòa lẫn vào những làn sóng hơi bia, rượu gin, trà, cà phê và đủ thứ tạp nham khác đang đổ dồn vào anh và đã kịp đọng lại trên những ô cửa sổ lớn phía sau anh thành một lớp sương mù và nước mưa nhơ bẩn.",
+    "para": 26
   },
   {
     "start": 607.72,
     "end": 618.02,
     "text": "The object of all this staring and blaring, was a young man of about five-and-twenty, well-grown and well-looking, with a sunburnt cheek and a dark eye.",
-    "translation": "Đối tượng của tất cả những ánh mắt soi mói và tiếng ồn ào ấy là một chàng trai trẻ khoảng hai mươi lăm tuổi, vóc dáng cao ráo, tuấn tú, với đôi má rám nắng và đôi mắt sẫm màu."
+    "translation": "Đối tượng của tất cả những ánh mắt soi mói và tiếng ồn ào ấy là một chàng trai trẻ khoảng hai mươi lăm tuổi, vóc dáng cao ráo, tuấn tú, với đôi má rám nắng và đôi mắt sẫm màu.",
+    "para": 27
   },
   {
     "start": 618.48,
     "end": 620.14,
     "text": "His condition was that of a young gentleman.",
-    "translation": "Phong thái của anh toát lên vẻ một quý ông trẻ tuổi."
+    "translation": "Phong thái của anh toát lên vẻ một quý ông trẻ tuổi.",
+    "para": 27
   },
   {
     "start": 621.06,
     "end": 632.74,
     "text": "He was plainly dressed in black, or very dark grey, and his hair, which was long and dark, was gathered in a ribbon at the back of his neck; more to be out of his way than for ornament.",
-    "translation": "Anh ăn vận giản dị trong bộ đồ màu đen hoặc xám rất sẫm, mái tóc dài sẫm màu được buộc gọn bằng một dải ruy-băng sau gáy — cốt để khỏi vướng víu hơn là để làm dáng."
+    "translation": "Anh ăn vận giản dị trong bộ đồ màu đen hoặc xám rất sẫm, mái tóc dài sẫm màu được buộc gọn bằng một dải ruy-băng sau gáy — cốt để khỏi vướng víu hơn là để làm dáng.",
+    "para": 27
   },
   {
     "start": 632.74,
     "end": 647.86,
     "text": "As an emotion of the mind will express itself through any covering of the body, so the paleness which his situation engendered came through the brown upon his cheek, showing the soul to be stronger than the sun.",
-    "translation": "Cũng như cảm xúc trong tâm trí luôn tự bộc lộ qua mọi lớp vỏ bọc của cơ thể, vẻ tái nhợt do tình cảnh hiện tại gây ra vẫn lộ rõ qua làn da rám nắng trên má anh, chứng tỏ tâm hồn còn mạnh mẽ hơn cả ánh mặt trời."
+    "translation": "Cũng như cảm xúc trong tâm trí luôn tự bộc lộ qua mọi lớp vỏ bọc của cơ thể, vẻ tái nhợt do tình cảnh hiện tại gây ra vẫn lộ rõ qua làn da rám nắng trên má anh, chứng tỏ tâm hồn còn mạnh mẽ hơn cả ánh mặt trời.",
+    "para": 27
   },
   {
     "start": 648.4,
     "end": 654.9,
     "text": "He was otherwise quite self-possessed, bowed to the Judge, and stood quiet.",
-    "translation": "Ngoài ra, anh hoàn toàn điềm tĩnh tự chủ, cúi chào vị Thẩm phán và đứng lặng yên."
+    "translation": "Ngoài ra, anh hoàn toàn điềm tĩnh tự chủ, cúi chào vị Thẩm phán và đứng lặng yên.",
+    "para": 27
   },
   {
     "start": 656.16,
     "end": 663.3,
     "text": "The sort of interest with which this man was stared and breathed at, was not a sort that elevated humanity.",
-    "translation": "Thứ hứng thú khiến đám đông nhìn chằm chằm và phả hơi thở vào con người này chẳng phải là thứ nâng cao phẩm giá nhân loại."
+    "translation": "Thứ hứng thú khiến đám đông nhìn chằm chằm và phả hơi thở vào con người này chẳng phải là thứ nâng cao phẩm giá nhân loại.",
+    "para": 28
   },
   {
     "start": 664.36,
     "end": 676.34,
     "text": "Had he stood in peril of a less horrible sentence — had there been a chance of any one of its savage details being spared — by just so much would he have lost in his fascination.",
-    "translation": "Giả như anh chỉ phải đối mặt với một bản án ít ghê rợn hơn — giả như có hy vọng được miễn giảm dù chỉ một chi tiết man rợ nào trong đó — thì sức hấp dẫn của anh đối với họ cũng sẽ giảm đi tương ứng chừng ấy."
+    "translation": "Giả như anh chỉ phải đối mặt với một bản án ít ghê rợn hơn — giả như có hy vọng được miễn giảm dù chỉ một chi tiết man rợ nào trong đó — thì sức hấp dẫn của anh đối với họ cũng sẽ giảm đi tương ứng chừng ấy.",
+    "para": 28
   },
   {
     "start": 677.16,
     "end": 690.5,
     "text": "The form that was to be doomed to be so shamefully mangled, was the sight; the immortal creature that was to be so butchered and torn asunder, yielded the sensation.",
-    "translation": "Tấm thân sắp bị kết án chịu cảnh cắt xẻ nhục nhã kia chính là cảnh tượng để xem; sinh linh bất tử sắp bị mổ xẻ phanh thây kia mới là thứ tạo nên cảm giác giật gân."
+    "translation": "Tấm thân sắp bị kết án chịu cảnh cắt xẻ nhục nhã kia chính là cảnh tượng để xem; sinh linh bất tử sắp bị mổ xẻ phanh thây kia mới là thứ tạo nên cảm giác giật gân.",
+    "para": 28
   },
   {
     "start": 690.5,
     "end": 702.14,
     "text": "Whatever gloss the various spectators put upon the interest, according to their several arts and powers of self-deceit, the interest was, at the root of it, Ogreish.",
-    "translation": "Dù các khán giả có tô vẽ cho sự hiếu kỳ của mình bằng lớp vỏ bọc nào, tùy theo tài nghệ và khả năng tự lừa dối riêng của mỗi kẻ, thì tận gốc rễ, đó vẫn là thứ hiếu kỳ của loài Quỷ ăn thịt người."
+    "translation": "Dù các khán giả có tô vẽ cho sự hiếu kỳ của mình bằng lớp vỏ bọc nào, tùy theo tài nghệ và khả năng tự lừa dối riêng của mỗi kẻ, thì tận gốc rễ, đó vẫn là thứ hiếu kỳ của loài Quỷ ăn thịt người.",
+    "para": 28
   },
   {
     "start": 704.94,
     "end": 706.48,
     "text": "Silence in the court!",
-    "translation": "Giữ trật tự trong phòng xử án!"
+    "translation": "Giữ trật tự trong phòng xử án!",
+    "para": 29
   },
   {
     "start": 707.76,
     "end": 770.86,
     "text": "Charles Darnay had yesterday pleaded Not Guilty to an indictment denouncing him (with infinite jingle and jangle) for that he was a false traitor to our serene, illustrious, excellent, and so forth, prince, our Lord the King, by reason of his having, on divers occasions, and by divers means and ways, assisted Lewis, the French King, in his wars against our said serene, illustrious, excellent, and so forth; that was to say, by coming and going, between the dominions of our said serene, illustrious, excellent, and so forth, and those of the said French Lewis, and wickedly, falsely, traitorously, and otherwise evil-adverbiously, revealing to the said French Lewis what forces our said serene, illustrious, excellent, and so forth, had in preparation to send to Canada and North America.",
-    "translation": "Ngày hôm qua, Charles Darnay đã tuyên bố Không có tội trước bản cáo trạng buộc tội anh (bằng những lời lẽ dài dòng rổn rảng vô tận) rằng anh là một kẻ phản quốc gian trá chống lại đức vua thanh cao, hiển hách, anh minh, vân vân và vân vân của chúng ta, bởi lẽ trong nhiều dịp, và bằng nhiều phương tiện cùng cách thức, anh đã tiếp tay cho Lewis, Quốc vương nước Pháp, trong các cuộc chiến chống lại đức vua thanh cao, hiển hách, anh minh, vân vân nói trên của chúng ta; cụ thể là đi đi về về giữa lãnh thổ của đức vua thanh cao, hiển hách, anh minh, vân vân nói trên của chúng ta và lãnh thổ của gã Lewis người Pháp kia, và một cách tà ác, gian trá, phản bội cùng đủ thứ trạng từ xấu xa khác, tiết lộ cho gã Lewis người Pháp kia biết những lực lượng mà đức vua thanh cao, hiển hách, anh minh, vân vân nói trên của chúng ta đang chuẩn bị phái sang Canada và Bắc Mỹ."
+    "translation": "Ngày hôm qua, Charles Darnay đã tuyên bố Không có tội trước bản cáo trạng buộc tội anh (bằng những lời lẽ dài dòng rổn rảng vô tận) rằng anh là một kẻ phản quốc gian trá chống lại đức vua thanh cao, hiển hách, anh minh, vân vân và vân vân của chúng ta, bởi lẽ trong nhiều dịp, và bằng nhiều phương tiện cùng cách thức, anh đã tiếp tay cho Lewis, Quốc vương nước Pháp, trong các cuộc chiến chống lại đức vua thanh cao, hiển hách, anh minh, vân vân nói trên của chúng ta; cụ thể là đi đi về về giữa lãnh thổ của đức vua thanh cao, hiển hách, anh minh, vân vân nói trên của chúng ta và lãnh thổ của gã Lewis người Pháp kia, và một cách tà ác, gian trá, phản bội cùng đủ thứ trạng từ xấu xa khác, tiết lộ cho gã Lewis người Pháp kia biết những lực lượng mà đức vua thanh cao, hiển hách, anh minh, vân vân nói trên của chúng ta đang chuẩn bị phái sang Canada và Bắc Mỹ.",
+    "para": 30
   },
   {
     "start": 771.98,
     "end": 798.94,
     "text": "This much, Jerry, with his head becoming more and more spiky as the law terms bristled it, made out with huge satisfaction, and so arrived circuitously at the understanding that the aforesaid, and over and over again aforesaid, Charles Darnay, stood there before him upon his trial; that the jury were swearing in; and that Mr. Attorney-General was making ready to speak.",
-    "translation": "Đại khái chừng ấy điều, Jerry — với mái tóc ngày càng dựng ngược như gai trước hàng loạt thuật ngữ pháp lý tua tủa — cũng lờ mờ hiểu ra với niềm khoái chí lớn lao, và đi vòng vèo mãi rồi cũng nắm được rằng bị cáo Charles Darnay nói trên, và nhắc đi nhắc lại là nói trên, đang đứng trước mặt gã để chịu xét xử; rằng bồi thẩm đoàn đang tuyên thệ; và rằng ngài Tổng Chưởng lý đang sửa soạn phát biểu."
+    "translation": "Đại khái chừng ấy điều, Jerry — với mái tóc ngày càng dựng ngược như gai trước hàng loạt thuật ngữ pháp lý tua tủa — cũng lờ mờ hiểu ra với niềm khoái chí lớn lao, và đi vòng vèo mãi rồi cũng nắm được rằng bị cáo Charles Darnay nói trên, và nhắc đi nhắc lại là nói trên, đang đứng trước mặt gã để chịu xét xử; rằng bồi thẩm đoàn đang tuyên thệ; và rằng ngài Tổng Chưởng lý đang sửa soạn phát biểu.",
+    "para": 30
   },
   {
     "start": 800.24,
     "end": 814.98,
     "text": "The accused, who was (and who knew he was) being mentally hanged, beheaded, and quartered, by everybody there, neither flinched from the situation, nor assumed any theatrical air in it.",
-    "translation": "Bị cáo, kẻ đang (và biết rõ mình đang) bị mọi người ở đó đem ra treo cổ, chặt đầu và phanh thây trong tâm trí, chẳng hề nao núng trước tình cảnh ấy, cũng chẳng làm ra vẻ kịch tính nào."
+    "translation": "Bị cáo, kẻ đang (và biết rõ mình đang) bị mọi người ở đó đem ra treo cổ, chặt đầu và phanh thây trong tâm trí, chẳng hề nao núng trước tình cảnh ấy, cũng chẳng làm ra vẻ kịch tính nào.",
+    "para": 31
   },
   {
     "start": 815.52,
     "end": 832.48,
     "text": "He was quiet and attentive; watched the opening proceedings with a grave interest; and stood with his hands resting on the slab of wood before him, so composedly, that they had not displaced a leaf of the herbs with which it was strewn.",
-    "translation": "Anh giữ vẻ lặng lẽ và chăm chú; theo dõi phần mở đầu phiên tòa với sự quan tâm nghiêm cẩn; và đứng đặt tay lên tấm ván gỗ trước mặt điềm tĩnh đến mức bàn tay anh không làm xê dịch lấy một chiếc lá thảo mộc nào rải trên đó."
+    "translation": "Anh giữ vẻ lặng lẽ và chăm chú; theo dõi phần mở đầu phiên tòa với sự quan tâm nghiêm cẩn; và đứng đặt tay lên tấm ván gỗ trước mặt điềm tĩnh đến mức bàn tay anh không làm xê dịch lấy một chiếc lá thảo mộc nào rải trên đó.",
+    "para": 31
   },
   {
     "start": 833.46,
     "end": 842.14,
     "text": "The court was all bestrewn with herbs and sprinkled with vinegar, as a precaution against gaol air and gaol fever.",
-    "translation": "Khắp phòng xử án đều được rải thảo mộc và vẩy giấm để phòng ngừa chướng khí nhà tù và bệnh sốt ngục."
+    "translation": "Khắp phòng xử án đều được rải thảo mộc và vẩy giấm để phòng ngừa chướng khí nhà tù và bệnh sốt ngục.",
+    "para": 31
   },
   {
     "start": 843.64,
     "end": 848.7,
     "text": "Over the prisoner’s head there was a mirror, to throw the light down upon him.",
-    "translation": "Phía trên đầu bị cáo có treo một tấm gương để hắt ánh sáng xuống mặt anh."
+    "translation": "Phía trên đầu bị cáo có treo một tấm gương để hắt ánh sáng xuống mặt anh.",
+    "para": 32
   },
   {
     "start": 849.3,
     "end": 859.06,
     "text": "Crowds of the wicked and the wretched had been reflected in it, and had passed from its surface and this earth’s together.",
-    "translation": "Vô số kẻ gian ác lẫn khốn khổ đã từng soi bóng trong tấm gương ấy, rồi cùng nhau biến mất khỏi mặt gương lẫn khỏi cõi đời này."
+    "translation": "Vô số kẻ gian ác lẫn khốn khổ đã từng soi bóng trong tấm gương ấy, rồi cùng nhau biến mất khỏi mặt gương lẫn khỏi cõi đời này.",
+    "para": 32
   },
   {
     "start": 860.04,
     "end": 872.62,
     "text": "Haunted in a most ghastly manner that abominable place would have been, if the glass could ever have rendered back its reflections, as the ocean is one day to give up its dead.",
-    "translation": "Nơi chốn ghê tởm này hẳn sẽ bị ám ảnh một cách rùng rợn khôn cùng nếu tấm gương kia có ngày trả lại tất cả những hình bóng nó từng phản chiếu, như đại dương một ngày kia sẽ phải trả lại những người chết của nó."
+    "translation": "Nơi chốn ghê tởm này hẳn sẽ bị ám ảnh một cách rùng rợn khôn cùng nếu tấm gương kia có ngày trả lại tất cả những hình bóng nó từng phản chiếu, như đại dương một ngày kia sẽ phải trả lại những người chết của nó.",
+    "para": 32
   },
   {
     "start": 873.72,
     "end": 884.56,
     "text": "Some passing thought of the infamy and disgrace for which it had been reserved, may have struck the prisoner’s mind.",
-    "translation": "Có lẽ một ý nghĩ thoáng qua về nỗi ô nhục và điều tiếng mà tấm gương ấy từng chứng kiến đã vụt qua tâm trí bị cáo."
+    "translation": "Có lẽ một ý nghĩ thoáng qua về nỗi ô nhục và điều tiếng mà tấm gương ấy từng chứng kiến đã vụt qua tâm trí bị cáo.",
+    "para": 32
   },
   {
     "start": 884.56,
     "end": 897.62,
     "text": "Be that as it may, a change in his position making him conscious of a bar of light across his face, he looked up; and when he saw the glass his face flushed, and his right hand pushed the herbs away.",
-    "translation": "Dù thế nào đi nữa, một cử động đổi thế đứng khiến anh nhận ra vệt sáng vắt ngang mặt mình, anh liền ngước nhìn lên; và khi trông thấy tấm gương, mặt anh đỏ bừng lên, còn bàn tay phải gạt phăng mớ thảo mộc sang một bên."
+    "translation": "Dù thế nào đi nữa, một cử động đổi thế đứng khiến anh nhận ra vệt sáng vắt ngang mặt mình, anh liền ngước nhìn lên; và khi trông thấy tấm gương, mặt anh đỏ bừng lên, còn bàn tay phải gạt phăng mớ thảo mộc sang một bên.",
+    "para": 32
   },
   {
     "start": 898.84,
     "end": 905.16,
     "text": "It happened, that the action turned his face to that side of the court which was on his left.",
-    "translation": "Tình cờ thay, cử động ấy khiến anh quay mặt về phía bên trái phòng xử án."
+    "translation": "Tình cờ thay, cử động ấy khiến anh quay mặt về phía bên trái phòng xử án.",
+    "para": 33
   },
   {
     "start": 905.8,
     "end": 925.4,
     "text": "About on a level with his eyes, there sat, in that corner of the Judge’s bench, two persons upon whom his look immediately rested; so immediately, and so much to the changing of his aspect, that all the eyes that were turned upon him, turned to them.",
-    "translation": "Gần như ngang tầm mắt anh, ở góc ấy gần ghế Thẩm phán, có hai người mà ánh mắt anh lập tức dừng lại; lập tức đến nỗi, và khiến sắc mặt anh thay đổi rõ rệt đến nỗi, tất cả những ánh mắt đang đổ dồn vào anh đều đồng loạt quay sang nhìn họ."
+    "translation": "Gần như ngang tầm mắt anh, ở góc ấy gần ghế Thẩm phán, có hai người mà ánh mắt anh lập tức dừng lại; lập tức đến nỗi, và khiến sắc mặt anh thay đổi rõ rệt đến nỗi, tất cả những ánh mắt đang đổ dồn vào anh đều đồng loạt quay sang nhìn họ.",
+    "para": 33
   },
   {
     "start": 926.58,
     "end": 948.76,
     "text": "The spectators saw in the two figures, a young lady of little more than twenty, and a gentleman who was evidently her father; a man of a very remarkable appearance in respect of the absolute whiteness of his hair, and a certain indescribable intensity of face: not of an active kind, but pondering and self-communing.",
-    "translation": "Khán giả nhìn thấy trong hai dáng người ấy một thiếu nữ chừng hơn hai mươi tuổi và một quý ông hiển nhiên là cha cô — một người đàn ông có diện mạo hết sức đặc biệt bởi mái tóc trắng muốt tuyệt đối và một vẻ mãnh liệt khó tả trên gương mặt: không phải kiểu mãnh liệt năng động, mà là vẻ trầm tư, tự đối thoại với chính mình."
+    "translation": "Khán giả nhìn thấy trong hai dáng người ấy một thiếu nữ chừng hơn hai mươi tuổi và một quý ông hiển nhiên là cha cô — một người đàn ông có diện mạo hết sức đặc biệt bởi mái tóc trắng muốt tuyệt đối và một vẻ mãnh liệt khó tả trên gương mặt: không phải kiểu mãnh liệt năng động, mà là vẻ trầm tư, tự đối thoại với chính mình.",
+    "para": 34
   },
   {
     "start": 950.14,
     "end": 966.4,
     "text": "When this expression was upon him, he looked as if he were old; but when it was stirred and broken up — as it was now, in a moment, on his speaking to his daughter — he became a handsome man, not past the prime of life.",
-    "translation": "Khi vẻ mặt ấy bao phủ lên ông, ông trông như đã già; nhưng khi nó bị khuấy động và tan biến — như ngay lúc này, trong khoảnh khắc ông quay sang nói với con gái — ông lại trở thành một người đàn ông tuấn tú, vẫn chưa qua tuổi tráng niên."
+    "translation": "Khi vẻ mặt ấy bao phủ lên ông, ông trông như đã già; nhưng khi nó bị khuấy động và tan biến — như ngay lúc này, trong khoảnh khắc ông quay sang nói với con gái — ông lại trở thành một người đàn ông tuấn tú, vẫn chưa qua tuổi tráng niên.",
+    "para": 35
   },
   {
     "start": 967.36,
     "end": 975.34,
     "text": "His daughter had one of her hands drawn through his arm, as she sat by him, and the other pressed upon it.",
-    "translation": "Cô con gái luồn một tay qua cánh tay cha khi ngồi sát bên ông, còn tay kia đặt nhẹ lên đó."
+    "translation": "Cô con gái luồn một tay qua cánh tay cha khi ngồi sát bên ông, còn tay kia đặt nhẹ lên đó.",
+    "para": 35
   },
   {
     "start": 975.84,
     "end": 980.92,
     "text": "She had drawn close to him, in her dread of the scene, and in her pity for the prisoner.",
-    "translation": "Cô nép sát vào ông, trong nỗi kinh hãi trước cảnh tượng này và lòng thương cảm dành cho bị cáo."
+    "translation": "Cô nép sát vào ông, trong nỗi kinh hãi trước cảnh tượng này và lòng thương cảm dành cho bị cáo.",
+    "para": 35
   },
   {
     "start": 981.6,
     "end": 989.74,
     "text": "Her forehead had been strikingly expressive of an engrossing terror and compassion that saw nothing but the peril of the accused.",
-    "translation": "Vầng trán cô biểu lộ một cách đầy ấn tượng nỗi sợ hãi và lòng trắc ẩn sâu sắc đến mức dường như chẳng còn thấy gì ngoài hiểm nguy của người đang bị buộc tội."
+    "translation": "Vầng trán cô biểu lộ một cách đầy ấn tượng nỗi sợ hãi và lòng trắc ẩn sâu sắc đến mức dường như chẳng còn thấy gì ngoài hiểm nguy của người đang bị buộc tội.",
+    "para": 35
   },
   {
     "start": 990.46,
     "end": 1004.52,
     "text": "This had been so very noticeable, so very powerfully and naturally shown, that starers who had had no pity for him were touched by her; and the whisper went about, “Who are they?”",
-    "translation": "Điều đó hiển hiện rõ rệt, mạnh mẽ và tự nhiên đến nỗi ngay cả những kẻ hiếu kỳ vốn chẳng mảy may thương xót bị cáo cũng phải động lòng trước cô; và tiếng xì xào lan truyền khắp nơi: “Họ là ai vậy?”"
+    "translation": "Điều đó hiển hiện rõ rệt, mạnh mẽ và tự nhiên đến nỗi ngay cả những kẻ hiếu kỳ vốn chẳng mảy may thương xót bị cáo cũng phải động lòng trước cô; và tiếng xì xào lan truyền khắp nơi: “Họ là ai vậy?”",
+    "para": 36
   },
   {
     "start": 1006.66,
     "end": 1019.38,
     "text": "Jerry, the messenger, who had made his own observations, in his own manner, and who had been sucking the rust off his fingers in his absorption, stretched his neck to hear who they were.",
-    "translation": "Người chạy giấy Jerry, kẻ nãy giờ vẫn tự quan sát theo cách riêng của mình và mải mê mút lớp gỉ sắt trên ngón tay, liền vươn cổ lên nghe ngóng xem họ là ai."
+    "translation": "Người chạy giấy Jerry, kẻ nãy giờ vẫn tự quan sát theo cách riêng của mình và mải mê mút lớp gỉ sắt trên ngón tay, liền vươn cổ lên nghe ngóng xem họ là ai.",
+    "para": 37
   },
   {
     "start": 1020.02,
     "end": 1034.16,
     "text": "The crowd about him had pressed and passed the inquiry on to the nearest attendant, and from him it had been more slowly pressed and passed back; at last it got to Jerry:",
-    "translation": "Đám đông quanh gã chen chúc truyền câu hỏi tới người hầu tòa gần nhất, rồi câu trả lời lại chậm rãi len lỏi truyền ngược trở về; cuối cùng cũng tới tai Jerry:"
+    "translation": "Đám đông quanh gã chen chúc truyền câu hỏi tới người hầu tòa gần nhất, rồi câu trả lời lại chậm rãi len lỏi truyền ngược trở về; cuối cùng cũng tới tai Jerry:",
+    "para": 37
   },
   {
     "start": 1035.6,
     "end": 1035.75,
     "text": "“Witnesses.”",
-    "translation": "“Nhân chứng.”"
+    "translation": "“Nhân chứng.”",
+    "para": 38
   },
   {
     "start": 1036.32,
     "end": 1037.02,
     "text": "“For which side?”",
-    "translation": "“Cho bên nào?”"
+    "translation": "“Cho bên nào?”",
+    "para": 38
   },
   {
     "start": 1037.2,
     "end": 1037.74,
     "text": "“Against.”",
-    "translation": "“Chống lại.”"
+    "translation": "“Chống lại.”",
+    "para": 38
   },
   {
     "start": 1038.22,
     "end": 1039.6,
     "text": "“Against what side?”",
-    "translation": "“Chống lại bên nào?”"
+    "translation": "“Chống lại bên nào?”",
+    "para": 38
   },
   {
     "start": 1040.18,
     "end": 1040.38,
     "text": "“The prisoner’s.”",
-    "translation": "“Bên bị cáo.”"
+    "translation": "“Bên bị cáo.”",
+    "para": 38
   },
   {
     "start": 1042.48,
     "end": 1065.3,
     "text": "The Judge, whose eyes had gone in the general direction, recalled them, leaned back in his seat, and looked steadily at the man whose life was in his hand, as Mr. Attorney-General rose to spin the rope, grind the axe, and hammer the nails into the scaffold.",
-    "translation": "Vị Thẩm phán, người cũng vừa đưa mắt nhìn theo hướng chung, liền thu ánh nhìn về, ngả lưng vào ghế và nhìn chằm chằm vào con người mà sinh mạng đang nằm trong tay mình, đúng lúc ngài Tổng Chưởng lý đứng dậy để xe sợi dây thừng, mài lưỡi rìu và đóng đinh dựng giàn giáo."
+    "translation": "Vị Thẩm phán, người cũng vừa đưa mắt nhìn theo hướng chung, liền thu ánh nhìn về, ngả lưng vào ghế và nhìn chằm chằm vào con người mà sinh mạng đang nằm trong tay mình, đúng lúc ngài Tổng Chưởng lý đứng dậy để xe sợi dây thừng, mài lưỡi rìu và đóng đinh dựng giàn giáo.",
+    "para": 39
   }
 ]

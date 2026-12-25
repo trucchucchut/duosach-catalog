@@ -3,102 +3,119 @@
     "start": 9.54,
     "end": 11.02,
     "text": "On Children",
-    "translation": "Về Con Cái"
+    "translation": "Về Con Cái",
+    "para": 0
   },
   {
     "start": 12.3,
     "end": 17.1,
     "text": "And a woman who held a babe against her bosom said, Speak to us of Children.",
-    "translation": "Và một người phụ nữ đang ôm đứa trẻ thơ trước ngực thưa: Xin hãy nói với chúng tôi về Con Cái."
+    "translation": "Và một người phụ nữ đang ôm đứa trẻ thơ trước ngực thưa: Xin hãy nói với chúng tôi về Con Cái.",
+    "para": 1
   },
   {
     "start": 18.14,
     "end": 19.16,
     "text": "And he said:",
-    "translation": "Và người đáp rằng:"
+    "translation": "Và người đáp rằng:",
+    "para": 1
   },
   {
     "start": 20.3,
     "end": 22.32,
     "text": "Your children are not your children.",
-    "translation": "Con cái của các bạn không phải là con cái của các bạn."
+    "translation": "Con cái của các bạn không phải là con cái của các bạn.",
+    "para": 1
   },
   {
     "start": 23.04,
     "end": 26.62,
     "text": "They are the sons and daughters of Life’s longing for itself.",
-    "translation": "Chúng là những người con trai và con gái của niềm khát khao mà Sự Sống dành cho chính mình."
+    "translation": "Chúng là những người con trai và con gái của niềm khát khao mà Sự Sống dành cho chính mình.",
+    "para": 1
   },
   {
     "start": 26.62,
     "end": 29.82,
     "text": "They come through you but not from you,",
-    "translation": "Chúng đến qua các bạn nhưng không phải từ các bạn,"
+    "translation": "Chúng đến qua các bạn nhưng không phải từ các bạn,",
+    "para": 1
   },
   {
     "start": 30.12,
     "end": 33.44,
     "text": "And though they are with you yet they belong not to you.",
-    "translation": "Và tuy chúng ở bên các bạn nhưng chúng không thuộc về các bạn."
+    "translation": "Và tuy chúng ở bên các bạn nhưng chúng không thuộc về các bạn.",
+    "para": 1
   },
   {
     "start": 34.6,
     "end": 37.38,
     "text": "You may give them your love but not your thoughts,",
-    "translation": "Các bạn có thể trao cho chúng tình yêu thương nhưng đừng trao những suy nghĩ của mình,"
+    "translation": "Các bạn có thể trao cho chúng tình yêu thương nhưng đừng trao những suy nghĩ của mình,",
+    "para": 2
   },
   {
     "start": 37.72,
     "end": 39.08,
     "text": "For they have their own thoughts.",
-    "translation": "Bởi chúng có những suy nghĩ của riêng chúng."
+    "translation": "Bởi chúng có những suy nghĩ của riêng chúng.",
+    "para": 2
   },
   {
     "start": 39.94,
     "end": 42.86,
     "text": "You may house their bodies but not their souls,",
-    "translation": "Các bạn có thể che chở cho thân xác chúng nhưng không thể giam giữ tâm hồn chúng,"
+    "translation": "Các bạn có thể che chở cho thân xác chúng nhưng không thể giam giữ tâm hồn chúng,",
+    "para": 2
   },
   {
     "start": 43.24,
     "end": 48.48,
     "text": "For their souls dwell in the house of tomorrow, which you cannot visit, not even in your dreams.",
-    "translation": "Bởi tâm hồn chúng trú ngụ trong ngôi nhà của ngày mai, nơi các bạn không thể ghé thăm, ngay cả trong giấc mơ."
+    "translation": "Bởi tâm hồn chúng trú ngụ trong ngôi nhà của ngày mai, nơi các bạn không thể ghé thăm, ngay cả trong giấc mơ.",
+    "para": 2
   },
   {
     "start": 49.72,
     "end": 53.76,
     "text": "You may strive to be like them, but seek not to make them like you.",
-    "translation": "Các bạn có thể cố gắng để trở nên giống chúng, nhưng đừng tìm cách biến chúng thành giống mình."
+    "translation": "Các bạn có thể cố gắng để trở nên giống chúng, nhưng đừng tìm cách biến chúng thành giống mình.",
+    "para": 3
   },
   {
     "start": 53.76,
     "end": 57.44,
     "text": "For life goes not backward nor tarries with yesterday.",
-    "translation": "Bởi cuộc đời không bao giờ đi ngược lại và cũng chẳng nấn ná cùng ngày hôm qua."
+    "translation": "Bởi cuộc đời không bao giờ đi ngược lại và cũng chẳng nấn ná cùng ngày hôm qua.",
+    "para": 3
   },
   {
     "start": 58.6,
     "end": 62.72,
     "text": "You are the bows from which your children as living arrows are sent forth.",
-    "translation": "Các bạn là những cánh cung, từ đó con cái các bạn như những mũi tên sống động được bắn về phía trước."
+    "translation": "Các bạn là những cánh cung, từ đó con cái các bạn như những mũi tên sống động được bắn về phía trước.",
+    "para": 4
   },
   {
     "start": 63.64,
     "end": 71.02,
     "text": "The archer sees the mark upon the path of the infinite, and He bends you with His might that His arrows may go swift and far.",
-    "translation": "Đấng Cung Thủ nhìn thấy đích nhắm trên con đường vô tận, và Người dùng sức mạnh của mình uốn cong các bạn để những mũi tên của Người bay đi thật nhanh và thật xa."
+    "translation": "Đấng Cung Thủ nhìn thấy đích nhắm trên con đường vô tận, và Người dùng sức mạnh của mình uốn cong các bạn để những mũi tên của Người bay đi thật nhanh và thật xa.",
+    "para": 4
   },
   {
     "start": 72.34,
     "end": 75.62,
     "text": "Let your bending in the Archer’s hand be for gladness;",
-    "translation": "Hãy để sự uốn cong của các bạn trong bàn tay Đấng Cung Thủ trở thành niềm hoan hỉ;"
+    "translation": "Hãy để sự uốn cong của các bạn trong bàn tay Đấng Cung Thủ trở thành niềm hoan hỉ;",
+    "para": 5
   },
   {
     "start": 76.34,
     "end": 81.54,
     "text": "For even as he loves the arrow that flies, so He loves also the bow that is stable.",
-    "translation": "Bởi cũng như Người yêu mũi tên đang bay vút đi, Người cũng yêu cánh cung vững chãi."
+    "translation": "Bởi cũng như Người yêu mũi tên đang bay vút đi, Người cũng yêu cánh cung vững chãi.",
+    "para": 5
   }
 ]

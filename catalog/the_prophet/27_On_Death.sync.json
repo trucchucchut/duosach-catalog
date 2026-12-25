@@ -3,114 +3,133 @@
     "start": 9.16,
     "end": 10.62,
     "text": "On Death",
-    "translation": "Bàn về Cái Chết"
+    "translation": "Bàn về Cái Chết",
+    "para": 0
   },
   {
     "start": 11.98,
     "end": 16.82,
     "text": "Then Almitra spoke, saying, We would ask now of Death.",
-    "translation": "Bấy giờ Almitra lên tiếng: Giờ đây chúng tôi xin được hỏi về Cái Chết."
+    "translation": "Bấy giờ Almitra lên tiếng: Giờ đây chúng tôi xin được hỏi về Cái Chết.",
+    "para": 1
   },
   {
     "start": 16.82,
     "end": 18.6,
     "text": "And he said:",
-    "translation": "Và người nói:"
+    "translation": "Và người nói:",
+    "para": 1
   },
   {
     "start": 19.84,
     "end": 22.0,
     "text": "You would know the secret of death.",
-    "translation": "Các ngươi muốn biết bí mật của cái chết."
+    "translation": "Các ngươi muốn biết bí mật của cái chết.",
+    "para": 2
   },
   {
     "start": 22.74,
     "end": 26.78,
     "text": "But how shall you find it unless you seek it in the heart of life?",
-    "translation": "Nhưng làm sao các ngươi có thể tìm ra nó, nếu không tìm ngay trong trái tim của sự sống?"
+    "translation": "Nhưng làm sao các ngươi có thể tìm ra nó, nếu không tìm ngay trong trái tim của sự sống?",
+    "para": 2
   },
   {
     "start": 27.42,
     "end": 33.32,
     "text": "The owl whose night-bound eyes are blind unto the day cannot unveil the mystery of light.",
-    "translation": "Con cú với đôi mắt quen bóng đêm, mù lòa trước ban ngày, không thể vén mở điều huyền nhiệm của ánh sáng."
+    "translation": "Con cú với đôi mắt quen bóng đêm, mù lòa trước ban ngày, không thể vén mở điều huyền nhiệm của ánh sáng.",
+    "para": 2
   },
   {
     "start": 34.34,
     "end": 40.66,
     "text": "If you would indeed behold the spirit of death, open your heart wide unto the body of life.",
-    "translation": "Nếu các ngươi thực sự muốn chiêm ngưỡng linh hồn của cái chết, hãy rộng mở trái tim đón lấy hình hài của sự sống."
+    "translation": "Nếu các ngươi thực sự muốn chiêm ngưỡng linh hồn của cái chết, hãy rộng mở trái tim đón lấy hình hài của sự sống.",
+    "para": 2
   },
   {
     "start": 41.74,
     "end": 46.02,
     "text": "For life and death are one, even as the river and the sea are one.",
-    "translation": "Bởi sự sống và cái chết là một, cũng như dòng sông và biển cả là một."
+    "translation": "Bởi sự sống và cái chết là một, cũng như dòng sông và biển cả là một.",
+    "para": 3
   },
   {
     "start": 47.2,
     "end": 51.54,
     "text": "In the depth of your hopes and desires lies your silent knowledge of the beyond;",
-    "translation": "Nơi sâu thẳm của những hy vọng và khát khao trong các ngươi ẩn giấu sự thấu hiểu thầm lặng về cõi bên kia;"
+    "translation": "Nơi sâu thẳm của những hy vọng và khát khao trong các ngươi ẩn giấu sự thấu hiểu thầm lặng về cõi bên kia;",
+    "para": 4
   },
   {
     "start": 51.54,
     "end": 57.1,
     "text": "And like seeds dreaming beneath the snow your heart dreams of spring.",
-    "translation": "Và như những hạt giống mơ màng dưới lớp tuyết dày, trái tim các ngươi mơ về mùa xuân."
+    "translation": "Và như những hạt giống mơ màng dưới lớp tuyết dày, trái tim các ngươi mơ về mùa xuân.",
+    "para": 4
   },
   {
     "start": 58.24,
     "end": 62.2,
     "text": "Trust the dreams, for in them is hidden the gate to eternity.",
-    "translation": "Hãy tin vào những giấc mơ ấy, bởi trong đó ẩn giấu cánh cổng dẫn tới cõi vĩnh hằng."
+    "translation": "Hãy tin vào những giấc mơ ấy, bởi trong đó ẩn giấu cánh cổng dẫn tới cõi vĩnh hằng.",
+    "para": 4
   },
   {
     "start": 63.44,
     "end": 69.9,
     "text": "Your fear of death is but the trembling of the shepherd when he stands before the king whose hand is to be laid upon him in honour.",
-    "translation": "Nỗi sợ cái chết của các ngươi chẳng qua chỉ là sự run rẩy của người mục đồng khi đứng trước đức vua sắp đặt tay lên vai mình để ban vinh dự."
+    "translation": "Nỗi sợ cái chết của các ngươi chẳng qua chỉ là sự run rẩy của người mục đồng khi đứng trước đức vua sắp đặt tay lên vai mình để ban vinh dự.",
+    "para": 5
   },
   {
     "start": 71.48,
     "end": 76.42,
     "text": "Is the shepherd not joyful beneath his trembling, that he shall wear the mark of the king?",
-    "translation": "Chẳng phải ẩn sau cơn run rẩy kia, người mục đồng vẫn thấy vui sướng vì sắp được mang dấu ấn của đức vua sao?"
+    "translation": "Chẳng phải ẩn sau cơn run rẩy kia, người mục đồng vẫn thấy vui sướng vì sắp được mang dấu ấn của đức vua sao?",
+    "para": 6
   },
   {
     "start": 76.9,
     "end": 79.9,
     "text": "Yet is he not more mindful of his trembling?",
-    "translation": "Thế nhưng, chẳng phải y lại chỉ để tâm nhiều hơn đến nỗi run rẩy của mình đó sao?"
+    "translation": "Thế nhưng, chẳng phải y lại chỉ để tâm nhiều hơn đến nỗi run rẩy của mình đó sao?",
+    "para": 6
   },
   {
     "start": 81.38,
     "end": 87.3,
     "text": "For what is it to die but to stand naked in the wind and to melt into the sun?",
-    "translation": "Bởi chết đi là gì, nếu chẳng phải là đứng trần trụi giữa gió trời và tan chảy vào ánh mặt trời?"
+    "translation": "Bởi chết đi là gì, nếu chẳng phải là đứng trần trụi giữa gió trời và tan chảy vào ánh mặt trời?",
+    "para": 7
   },
   {
     "start": 88.18,
     "end": 95.84,
     "text": "And what is it to cease breathing, but to free the breath from its restless tides, that it may rise and expand and seek God unencumbered?",
-    "translation": "Và ngừng thở là gì, nếu chẳng phải là giải thoát hơi thở khỏi những con sóng triều bất an, để nó bay lên, lan tỏa và tìm về Thượng Đế chẳng chút vướng bận?"
+    "translation": "Và ngừng thở là gì, nếu chẳng phải là giải thoát hơi thở khỏi những con sóng triều bất an, để nó bay lên, lan tỏa và tìm về Thượng Đế chẳng chút vướng bận?",
+    "para": 7
   },
   {
     "start": 97.16,
     "end": 101.44,
     "text": "Only when you drink from the river of silence shall you indeed sing.",
-    "translation": "Chỉ khi uống nước từ dòng sông tĩnh lặng, các ngươi mới thực sự cất tiếng hát."
+    "translation": "Chỉ khi uống nước từ dòng sông tĩnh lặng, các ngươi mới thực sự cất tiếng hát.",
+    "para": 8
   },
   {
     "start": 101.94,
     "end": 105.66,
     "text": "And when you have reached the mountain top, then you shall begin to climb.",
-    "translation": "Và khi các ngươi đã lên đến đỉnh núi, ấy là lúc các ngươi mới bắt đầu leo lên."
+    "translation": "Và khi các ngươi đã lên đến đỉnh núi, ấy là lúc các ngươi mới bắt đầu leo lên.",
+    "para": 8
   },
   {
     "start": 105.66,
     "end": 111.08,
     "text": "And when the earth shall claim your limbs, then shall you truly dance.",
-    "translation": "Và khi lòng đất thu hồi tứ chi các ngươi, ấy là lúc các ngươi mới thực sự nhảy múa."
+    "translation": "Và khi lòng đất thu hồi tứ chi các ngươi, ấy là lúc các ngươi mới thực sự nhảy múa.",
+    "para": 8
   }
 ]
