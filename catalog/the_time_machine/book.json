@@ -154,7 +154,9 @@
       "sentenceCount": 155,
       "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_12_wells_64kb.mp3",
       "durationMs": 940954,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_time_machine/12_In_the_Darkness.vi.mp3",
+      "durationMsVi": 602184
     },
     {
       "index": 13,
