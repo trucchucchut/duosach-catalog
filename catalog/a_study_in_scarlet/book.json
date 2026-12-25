@@ -82,7 +82,9 @@
       "sentenceCount": 241,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_06_doyle_64kb.mp3",
       "durationMs": 1144000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_study_in_scarlet/06_Part1_Ch6_Tobias_Gregson_Shows_What_He_Can_Do.vi.mp3",
+      "durationMsVi": 786144
     },
     {
       "index": 7,
