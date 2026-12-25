@@ -17,7 +17,9 @@
       "sentenceCount": 10,
       "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_0_allen_64kb.mp3",
       "durationMs": 68000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/as_a_man_thinketh/01_Foreword.vi.mp3",
+      "durationMsVi": 33936
     },
     {
       "index": 2,
@@ -28,7 +30,9 @@
       "sentenceCount": 22,
       "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_1_allen_64kb.mp3",
       "durationMs": 311000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/as_a_man_thinketh/02_Thought_and_Character.vi.mp3",
+      "durationMsVi": 197352
     },
     {
       "index": 3,
@@ -39,7 +43,9 @@
       "sentenceCount": 91,
       "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_2_allen_64kb.mp3",
       "durationMs": 1153000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/as_a_man_thinketh/03_Effect_of_Thought_on_Circumstances.vi.mp3",
+      "durationMsVi": 801840
     },
     {
       "index": 4,
@@ -50,7 +56,9 @@
       "sentenceCount": 37,
       "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_3_allen_64kb.mp3",
       "durationMs": 270000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/as_a_man_thinketh/04_Effect_of_Thought_on_Health_and_the_Body.vi.mp3",
+      "durationMsVi": 191184
     },
     {
       "index": 5,
@@ -61,7 +69,9 @@
       "sentenceCount": 27,
       "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_4_allen_64kb.mp3",
       "durationMs": 303000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/as_a_man_thinketh/05_Thought_and_Purpose.vi.mp3",
+      "durationMsVi": 193032
     },
     {
       "index": 6,
@@ -72,7 +82,9 @@
       "sentenceCount": 38,
       "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_5_allen_64kb.mp3",
       "durationMs": 407000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/as_a_man_thinketh/06_The_Thought_Factor_in_Achievement.vi.mp3",
+      "durationMsVi": 258528
     },
     {
       "index": 7,
@@ -83,7 +95,9 @@
       "sentenceCount": 47,
       "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_6_allen_64kb.mp3",
       "durationMs": 495000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/as_a_man_thinketh/07_Visions_and_Ideals.vi.mp3",
+      "durationMsVi": 329112
     },
     {
       "index": 8,
@@ -94,7 +108,9 @@
       "sentenceCount": 24,
       "audioUrl": "https://archive.org/download/as_a_man_thinketh_mc_librivox/asamanthinketh_7_allen_64kb.mp3",
       "durationMs": 240000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/as_a_man_thinketh/08_Serenity.vi.mp3",
+      "durationMsVi": 152736
     }
   ],
   "librivoxId": 1968,
