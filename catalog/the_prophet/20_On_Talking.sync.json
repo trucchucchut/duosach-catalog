@@ -4,111 +4,143 @@
     "end": 10.56,
     "text": "On Talking",
     "translation": "Về Lời Nói",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 0.64
   },
   {
     "start": 13.1,
     "end": 15.82,
     "text": "And then a scholar said, Speak of Talking.",
     "translation": "Và rồi một học giả nói: Hãy nói về Lời Nói.",
-    "para": 1
+    "para": 1,
+    "viStart": 0.815,
+    "viEnd": 2.895
   },
   {
     "start": 16.96,
     "end": 18.3,
     "text": "And he answered, saying:",
     "translation": "Và người đáp lại rằng:",
-    "para": 1
+    "para": 1,
+    "viStart": 3.07,
+    "viEnd": 3.99
   },
   {
     "start": 19.08,
     "end": 22.1,
     "text": "You talk when you cease to be at peace with your thoughts;",
     "translation": "Các bạn nói năng khi các bạn không còn bình yên với những suy nghĩ của chính mình;",
-    "para": 1
+    "para": 1,
+    "viStart": 4.165,
+    "viEnd": 7.325
   },
   {
     "start": 22.32,
     "end": 29.38,
     "text": "And when you can no longer dwell in the solitude of your heart you live in your lips, and sound is a diversion and a pastime.",
     "translation": "Và khi không thể trụ lại trong nỗi cô tịch của trái tim, các bạn sống trên đôi môi mình, và âm thanh trở thành một trò tiêu khiển, một thú giải khuây.",
-    "para": 1
+    "para": 1,
+    "viStart": 7.5,
+    "viEnd": 13.06
   },
   {
     "start": 30.28,
     "end": 33.0,
     "text": "And in much of your talking, thinking is half murdered.",
     "translation": "Và trong phần lớn lời nói của các bạn, tư duy bị sát hại mất một nửa.",
-    "para": 2
+    "para": 2,
+    "viStart": 13.235,
+    "viEnd": 16.035
   },
   {
     "start": 34.2,
     "end": 41.2,
     "text": "For thought is a bird of space, that in a cage of words may indeed unfold its wings but cannot fly.",
     "translation": "Bởi tư tưởng là cánh chim của không gian, khi bị nhốt trong chiếc lồng ngôn từ tuy có thể giang rộng đôi cánh nhưng chẳng thể bay lên.",
-    "para": 3
+    "para": 3,
+    "viStart": 16.21,
+    "viEnd": 21.33
   },
   {
     "start": 42.5,
     "end": 46.54,
     "text": "There are those among you who seek the talkative through fear of being alone.",
     "translation": "Trong các bạn có những người tìm đến kẻ lắm lời chỉ vì sợ hãi sự cô đơn.",
-    "para": 4
+    "para": 4,
+    "viStart": 21.505,
+    "viEnd": 24.345
   },
   {
     "start": 47.34,
     "end": 52.72,
     "text": "The silence of aloneness reveals to their eyes their naked selves and they would escape.",
     "translation": "Sự im lặng của nỗi cô đơn phơi bày trước mắt họ bản thể trần trụi của chính mình, và họ muốn trốn chạy.",
-    "para": 4
+    "para": 4,
+    "viStart": 24.52,
+    "viEnd": 28.4
   },
   {
     "start": 53.9,
     "end": 60.2,
     "text": "And there are those who talk, and without knowledge or forethought reveal a truth which they themselves do not understand.",
     "translation": "Và có những người nói năng, nhưng không hay biết cũng chẳng chủ tâm, lại tiết lộ một chân lý mà ngay cả bản thân họ cũng không hiểu.",
-    "para": 5
+    "para": 5,
+    "viStart": 28.575,
+    "viEnd": 33.335
   },
   {
     "start": 61.34,
     "end": 65.74,
     "text": "And there are those who have the truth within them, but they tell it not in words.",
     "translation": "Và có những người mang chân lý trong lòng, nhưng họ không kể ra bằng lời.",
-    "para": 5
+    "para": 5,
+    "viStart": 33.51,
+    "viEnd": 36.15
   },
   {
     "start": 66.86,
     "end": 70.8,
     "text": "In the bosom of such as these the spirit dwells in rhythmic silence.",
     "translation": "Trong lồng ngực của những người như thế, tinh thần ngự trị trong sự tĩnh lặng đầy nhịp điệu.",
-    "para": 5
+    "para": 5,
+    "viStart": 36.325,
+    "viEnd": 39.525
   },
   {
     "start": 71.62,
     "end": 78.8,
     "text": "When you meet your friend on the roadside or in the market place, let the spirit in you move your lips and direct your tongue.",
     "translation": "Khi các bạn gặp bạn mình bên vệ đường hay nơi chợ búa, hãy để tinh thần trong các bạn lay động đôi môi và dẫn dắt đầu lưỡi các bạn.",
-    "para": 5
+    "para": 5,
+    "viStart": 39.7,
+    "viEnd": 44.74
   },
   {
     "start": 79.56,
     "end": 82.48,
     "text": "Let the voice within your voice speak to the ear of his ear;",
     "translation": "Hãy để tiếng nói bên trong tiếng nói của các bạn cất lời với đôi tai bên trong đôi tai người ấy;",
-    "para": 6
+    "para": 6,
+    "viStart": 44.915,
+    "viEnd": 48.475
   },
   {
     "start": 82.72,
     "end": 87.08,
     "text": "For his soul will keep the truth of your heart as the taste of the wine is remembered",
     "translation": "Bởi linh hồn người ấy sẽ lưu giữ chân lý trong trái tim các bạn, như dư vị của rượu vang vẫn còn đọng mãi trong ký ức",
-    "para": 6
+    "para": 6,
+    "viStart": 48.65,
+    "viEnd": 53.29
   },
   {
     "start": 87.08,
     "end": 90.92,
     "text": "When the colour is forgotten and the vessel is no more.",
     "translation": "Khi sắc rượu đã phai nhòa và chiếc bình chẳng còn nữa.",
-    "para": 6
+    "para": 6,
+    "viStart": 53.465,
+    "viEnd": 55.385
   }
 ]
