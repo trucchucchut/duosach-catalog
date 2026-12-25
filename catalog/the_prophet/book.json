@@ -319,5 +319,6 @@
   ],
   "librivoxId": 17033,
   "totalTime": "01:27:30",
-  "whisperAligned": true
+  "whisperAligned": true,
+  "coverFile": "cover.jpg"
 }
