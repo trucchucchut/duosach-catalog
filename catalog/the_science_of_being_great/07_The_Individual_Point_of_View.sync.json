@@ -4,223 +4,287 @@
     "end": 11.74,
     "text": "Chapter 7: The Individual Point of View",
     "translation": "Chương 7: Góc nhìn Cá nhân",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.2
   },
   {
     "start": 12.6,
     "end": 26.62,
     "text": "IMPORTANT as the matter of your point of view for the facts of social life is, it is of less moment than your viewpoint for your fellow men, for your acquaintances, friends, relatives, your immediate family, and, most of all, yourself.",
     "translation": "Góc nhìn của bạn về các hiện tượng xã hội tuy quan trọng, nhưng vẫn chưa hệ trọng bằng góc nhìn của bạn về đồng loại — về những người quen biết, bạn bè, họ hàng, gia đình thân cận, và trên hết là về chính bản thân bạn.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.34,
+    "viEnd": 9.18
   },
   {
     "start": 27.8,
     "end": 44.38,
     "text": "You must learn not to look upon the world as a lost and decaying thing but as a something perfect and glorious which is going on to a most beautiful completeness; and you must learn to see men and women not as lost and accursed things, but as perfect beings advancing to become complete.",
     "translation": "Bạn phải học cách không nhìn thế giới như một thực thể lạc lối đang suy tàn mà như một điều hoàn hảo, rạng ngời đang tiến tới sự hoàn thiện tuyệt mỹ; và bạn cũng phải học cách nhìn mỗi người đàn ông, phụ nữ không phải như những sinh linh hư hỏng, bị nguyền rủa, mà như những thực thể hoàn hảo đang tiến bước để trở nên trọn vẹn.",
-    "para": 1
+    "para": 1,
+    "viStart": 9.32,
+    "viEnd": 21.66
   },
   {
     "start": 45.38,
     "end": 47.34,
     "text": "There are no “bad” or “evil” people.",
     "translation": "Không hề có những con người “xấu xa” hay “độc ác”.",
-    "para": 1
+    "para": 1,
+    "viStart": 21.8,
+    "viEnd": 23.52
   },
   {
     "start": 47.74,
     "end": 53.6,
     "text": "An engine, which is on the rails pulling a heavy train, is perfect after its kind, and it is good.",
     "translation": "Một đầu máy xe lửa đang chạy trên đường ray kéo theo đoàn tàu nặng là hoàn hảo theo đúng bản chất của nó, và nó tốt đẹp.",
-    "para": 1
+    "para": 1,
+    "viStart": 23.66,
+    "viEnd": 28.34
   },
   {
     "start": 54.32,
     "end": 57.18,
     "text": "The power of steam, which drives it, is good.",
     "translation": "Sức mạnh của hơi nước đẩy nó tiến về phía trước cũng là sức mạnh tốt đẹp.",
-    "para": 1
+    "para": 1,
+    "viStart": 28.48,
+    "viEnd": 31.36
   },
   {
     "start": 57.18,
     "end": 67.52,
     "text": "Let a broken rail throw the engine into the ditch, and it does not become bad or evil by being so displaced; it is a perfectly good engine, but off the track.",
     "translation": "Nếu một thanh ray gãy khiến đầu máy lao xuống mương, nó chẳng vì bị trật bánh mà trở nên xấu xa hay độc ác; nó vẫn là một đầu máy hoàn toàn tốt, chỉ là đang đi chệch khỏi đường ray mà thôi.",
-    "para": 1
+    "para": 1,
+    "viStart": 31.5,
+    "viEnd": 38.94
   },
   {
     "start": 68.56,
     "end": 74.22,
     "text": "The power of steam that drives it into the ditch and wrecks it is not evil, but a perfectly good power.",
     "translation": "Sức mạnh hơi nước đẩy nó lao xuống mương và gây hư hại cũng không hề xấu xa, mà vẫn là một nguồn sức mạnh hoàn toàn tốt đẹp.",
-    "para": 2
+    "para": 2,
+    "viStart": 39.08,
+    "viEnd": 43.6
   },
   {
     "start": 75.06,
     "end": 80.1,
     "text": "So that which is misplaced or applied in an incomplete or partial way is not evil.",
     "translation": "Cũng thế, điều gì bị đặt nhầm chỗ hay vận dụng một cách phiến diện, chưa trọn vẹn thì không phải là cái ác.",
-    "para": 2
+    "para": 2,
+    "viStart": 43.74,
+    "viEnd": 47.74
   },
   {
     "start": 80.9,
     "end": 91.6,
     "text": "There are no evil people; there are perfectly good people who are off the track, but they do not need condemnation or punishment; they only need to get upon the rails again.",
     "translation": "Không hề có người xấu; chỉ có những con người vốn hoàn toàn tốt đẹp nhưng đang đi chệch đường ray — họ không cần bị kết án hay trừng phạt; họ chỉ cần được đưa trở lại đúng đường ray mà thôi.",
-    "para": 2
+    "para": 2,
+    "viStart": 47.88,
+    "viEnd": 54.84
   },
   {
     "start": 92.18,
     "end": 98.94,
     "text": "That which is undeveloped or incomplete often appears to us as evil because of the way we have trained ourselves to think.",
     "translation": "Những gì chưa phát triển hết hoặc còn dang dở thường hiện ra trước mắt ta như cái xấu, chỉ bởi cách ta đã tự rèn luyện lối suy nghĩ của mình.",
-    "para": 3
+    "para": 3,
+    "viStart": 54.98,
+    "viEnd": 60.06
   },
   {
     "start": 99.76,
     "end": 106.52,
     "text": "The root of a bulb that shall produce a white lily is an unsightly thing; one might look upon it with disgust.",
     "translation": "Bộ rễ của củ hoa sẽ nở ra đóa bách hợp trắng vốn có vẻ ngoài xấu xí; người ta có thể nhìn nó với ánh mắt chán ghét.",
-    "para": 3
+    "para": 3,
+    "viStart": 60.2,
+    "viEnd": 64.96
   },
   {
     "start": 107.22,
     "end": 113.42,
     "text": "But how foolish we should be to condemn the bulb for its appearance when we know the lily is within it.",
     "translation": "Nhưng ta sẽ thật ngớ ngẩn biết bao nếu chê trách củ hoa vì vẻ ngoài của nó khi đã biết đóa bách hợp rạng rỡ đang ẩn mình bên trong.",
-    "para": 3
+    "para": 3,
+    "viStart": 65.1,
+    "viEnd": 70.5
   },
   {
     "start": 113.74,
     "end": 128.86,
     "text": "The root is perfect after its kind; it is a perfect but incomplete lily, and so we must learn to look upon every man and woman, no matter how unlovely in outward manifestation; they are perfect in their stage of being and they are becoming complete.",
     "translation": "Củ hoa ấy hoàn hảo theo đúng bản chất của nó; nó là một đóa bách hợp hoàn hảo nhưng chưa nở trọn vẹn — và ta cũng phải học cách nhìn mọi người đàn ông, phụ nữ như thế, dù biểu hiện bên ngoài của họ có kém phần đáng mến đến đâu; họ đang hoàn hảo ở giai đoạn hiện tại của mình và đang tiến tới sự trọn vẹn.",
-    "para": 3
+    "para": 3,
+    "viStart": 70.64,
+    "viEnd": 82.3
   },
   {
     "start": 129.84,
     "end": 131.64,
     "text": "Behold, it is all very good.",
     "translation": "Hãy nhìn xem, tất cả đều hết sức tốt đẹp.",
-    "para": 4
+    "para": 4,
+    "viStart": 82.44,
+    "viEnd": 84.2
   },
   {
     "start": 132.46,
     "end": 143.56,
     "text": "Once we come into a comprehension of this fact and arrive at this point of view, we lose all desire to find fault with people, to judge them, criticize them, or condemn them.",
     "translation": "Một khi thấu hiểu chân lý này và đạt tới góc nhìn này, ta sẽ không còn chút mong muốn nào muốn bới móc lỗi lầm, phán xét, chỉ trích hay lên án người khác nữa.",
-    "para": 5
+    "para": 5,
+    "viStart": 84.34,
+    "viEnd": 90.18
   },
   {
     "start": 143.82,
     "end": 152.26,
     "text": "We no longer work as those who are saving lost souls, but as those who are among the angels, working out the completion of a glorious heaven.",
     "translation": "Ta không còn hành động như những kẻ đi cứu rỗi các linh hồn lạc lối, mà như những người đồng hành cùng các thiên thần, chung tay hoàn thiện một thiên đường rực rỡ.",
-    "para": 5
+    "para": 5,
+    "viStart": 90.32,
+    "viEnd": 96.28
   },
   {
     "start": 153.2,
     "end": 156.3,
     "text": "We are born of the spirit and we see the kingdom of God.",
     "translation": "Ta được sinh ra bởi tinh thần và nhìn thấy vương quốc của Thượng đế.",
-    "para": 5
+    "para": 5,
+    "viStart": 96.42,
+    "viEnd": 98.86
   },
   {
     "start": 157.2,
     "end": 161.32,
     "text": "We no longer see men as trees walking, but our vision is complete.",
     "translation": "Ta không còn nhìn con người mờ nhòa như những bóng cây biết đi, mà tầm nhìn của ta đã trở nên sáng rõ trọn vẹn.",
-    "para": 5
+    "para": 5,
+    "viStart": 99.0,
+    "viEnd": 103.2
   },
   {
     "start": 162.14,
     "end": 164.36,
     "text": "We have nothing but good words to say.",
     "translation": "Ta chỉ còn những lời tốt đẹp để trao đi.",
-    "para": 5
+    "para": 5,
+    "viStart": 103.34,
+    "viEnd": 104.94
   },
   {
     "start": 164.86,
     "end": 168.76,
     "text": "It is all good; a great and glorious humanity coming to completeness.",
     "translation": "Tất cả đều tốt đẹp: một nhân loại vĩ đại và rạng ngời đang tiến tới sự hoàn thiện.",
-    "para": 5
+    "para": 5,
+    "viStart": 105.08,
+    "viEnd": 108.44
   },
   {
     "start": 169.68,
     "end": 181.06,
     "text": "And in our association with men this puts us into an expansive and enlarging attitude of mind; we see them as great beings and we begin to deal with them and their affairs in a great way.",
     "translation": "Và trong mối giao tiếp với mọi người, điều đó đưa ta vào một tâm thế rộng mở và khoáng đạt; ta nhìn nhận họ như những thực thể vĩ đại và bắt đầu ứng xử với họ cùng công việc của họ theo một cách vĩ đại.",
-    "para": 5
+    "para": 5,
+    "viStart": 108.58,
+    "viEnd": 116.34
   },
   {
     "start": 181.4,
     "end": 193.8,
     "text": "But if we fall to the other point of view and see a lost and degenerate race we shrink into the contracting mind; and our dealings with men and their affairs will be in a small and contracted way.",
     "translation": "Trái lại, nếu ta rơi xuống góc nhìn đối lập và chỉ thấy một giống loài hư hỏng, suy đồi, tâm trí ta sẽ co rút lại; và cách ta đối đãi với con người cùng công việc của họ cũng sẽ trở nên nhỏ mọn, hạn hẹp.",
-    "para": 6
+    "para": 6,
+    "viStart": 116.48,
+    "viEnd": 124.84
   },
   {
     "start": 194.7,
     "end": 205.84,
     "text": "Remember to hold steadily to this point of view; if you do you cannot fail to begin at once to deal with your acquaintances and neighbors and with your own family as a great personality deals with men.",
     "translation": "Hãy nhớ giữ vững góc nhìn này không rời; nếu làm được như vậy, chắc chắn bạn sẽ lập tức bắt đầu ứng xử với người quen, láng giềng và chính gia đình mình theo phong thái của một nhân cách vĩ đại.",
-    "para": 6
+    "para": 6,
+    "viStart": 124.98,
+    "viEnd": 132.14
   },
   {
     "start": 206.66,
     "end": 209.9,
     "text": "This same viewpoint must be the one from which you regard yourself.",
     "translation": "Chính góc nhìn ấy cũng phải là lăng kính bạn dùng để nhìn nhận bản thân mình.",
-    "para": 6
+    "para": 6,
+    "viStart": 132.28,
+    "viEnd": 135.16
   },
   {
     "start": 210.54,
     "end": 213.66,
     "text": "You must always see yourself as a great advancing soul.",
     "translation": "Bạn phải luôn nhìn thấy mình như một tâm hồn vĩ đại đang không ngừng tiến bước.",
-    "para": 6
+    "para": 6,
+    "viStart": 135.3,
+    "viEnd": 138.22
   },
   {
     "start": 214.16,
     "end": 221.34,
     "text": "Learn to say: “There is THAT in me of which I am made, which knows no imperfection, weakness, or sickness.",
     "translation": "Hãy tập nói rằng: “Trong tôi có Bản Thể tạo nên tôi — Đấng không hề biết đến sự bất toàn, yếu đuối hay bệnh tật.",
-    "para": 6
+    "para": 6,
+    "viStart": 138.36,
+    "viEnd": 142.8
   },
   {
     "start": 222.26,
     "end": 227.34,
     "text": "The world is incomplete, but God in my own consciousness is both perfect and complete.",
     "translation": "Thế giới còn dang dở, nhưng Thượng đế trong chính ý thức của tôi thì vừa hoàn hảo vừa trọn vẹn.",
-    "para": 6
+    "para": 6,
+    "viStart": 142.94,
+    "viEnd": 146.46
   },
   {
     "start": 227.96,
     "end": 235.56,
     "text": "Nothing can be wrong but my own personal attitude, and my own personal attitude can be wrong only when I disobey THAT which is within.",
     "translation": "Không có gì có thể sai trái ngoài thái độ cá nhân của tôi, và thái độ cá nhân của tôi chỉ có thể sai trái khi tôi không vâng phục Bản Thể ấy bên trong mình.",
-    "para": 6
+    "para": 6,
+    "viStart": 146.6,
+    "viEnd": 152.44
   },
   {
     "start": 236.22,
     "end": 241.88,
     "text": "I am a perfect manifestation of God so far as I have gone, and I will press on to be complete.",
     "translation": "Tôi là một biểu hiện hoàn hảo của Thượng đế tính đến chặng đường tôi đã đi, và tôi sẽ tiếp tục tiến bước để trở nên trọn vẹn.",
-    "para": 6
+    "para": 6,
+    "viStart": 152.58,
+    "viEnd": 157.18
   },
   {
     "start": 241.88,
     "end": 244.34,
     "text": "I will trust and not be afraid.”",
     "translation": "Tôi sẽ tin tưởng và không hề sợ hãi.”",
-    "para": 6
+    "para": 6,
+    "viStart": 157.32,
+    "viEnd": 158.88
   },
   {
     "start": 245.66,
     "end": 255.14,
     "text": "When you are able to say this understandingly you will have lost all fear and you will be far advanced upon the road to the development of a great and powerful personality.",
     "translation": "Khi bạn có thể thốt lên những lời ấy với sự thấu hiểu sâu sắc, mọi nỗi sợ hãi trong bạn sẽ tan biến, và bạn sẽ tiến một bước rất dài trên con đường kiến tạo một nhân cách vĩ đại đầy sức mạnh.",
-    "para": 6
+    "para": 6,
+    "viStart": 159.02,
+    "viEnd": 166.18
   }
 ]

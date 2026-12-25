@@ -82,7 +82,9 @@
       "sentenceCount": 70,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_06_wattles_64kb.mp3",
       "durationMs": 527987,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/06_The_Social_Point_of_View.vi.mp3",
+      "durationMsVi": 336072
     },
     {
       "index": 7,
@@ -93,7 +95,9 @@
       "sentenceCount": 32,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_07_wattles_64kb.mp3",
       "durationMs": 263393,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/07_The_Individual_Point_of_View.vi.mp3",
+      "durationMsVi": 166344
     },
     {
       "index": 8,
@@ -213,7 +217,9 @@
       "sentenceCount": 70,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_17_wattles_64kb.mp3",
       "durationMs": 420885,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/17_More_About_Thought.vi.mp3",
+      "durationMsVi": 270720
     },
     {
       "index": 18,
