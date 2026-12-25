@@ -108,7 +108,9 @@
       "sentenceCount": 42,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_08_wattles_64kb.mp3",
       "durationMs": 329482,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/08_Consecration.vi.mp3",
+      "durationMsVi": 212352
     },
     {
       "index": 9,
@@ -119,7 +121,9 @@
       "sentenceCount": 40,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_09_wattles_64kb.mp3",
       "durationMs": 296751,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/09_Identification.vi.mp3",
+      "durationMsVi": 187080
     },
     {
       "index": 10,
@@ -230,7 +234,9 @@
       "sentenceCount": 50,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_18_wattles_64kb.mp3",
       "durationMs": 393012,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/18_Jesus_Idea_of_Greatness.vi.mp3",
+      "durationMsVi": 243456
     },
     {
       "index": 19,
