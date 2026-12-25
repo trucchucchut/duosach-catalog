@@ -4,566 +4,728 @@
     "end": 7.62,
     "text": "Chapter V: In the Golden Age",
     "translation": "Chương V: Trong Thời đại Hoàng kim",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.4
   },
   {
     "start": 13.8,
     "end": 15.72,
     "text": "In the Golden Age",
     "translation": "Trong Thời đại Hoàng kim",
-    "para": 1
+    "para": 1,
+    "viStart": 1.54,
+    "viEnd": 2.38
   },
   {
     "start": 16.92,
     "end": 22.92,
     "text": "“In another moment we were standing face to face, I and this fragile thing out of futurity.",
     "translation": "“Chỉ một khoảnh khắc sau, chúng tôi đã đứng đối diện nhau, tôi và sinh linh mong manh đến từ tương lai này.",
-    "para": 2
+    "para": 2,
+    "viStart": 2.52,
+    "viEnd": 6.28
   },
   {
     "start": 23.54,
     "end": 26.18,
     "text": "He came straight up to me and laughed into my eyes.",
     "translation": "Anh ta tiến thẳng đến trước mặt tôi và nhìn vào mắt tôi mà cười.",
-    "para": 2
+    "para": 2,
+    "viStart": 6.42,
+    "viEnd": 8.74
   },
   {
     "start": 26.18,
     "end": 30.8,
     "text": "The absence from his bearing of any sign of fear struck me at once.",
     "translation": "Việc trong dáng vẻ của anh ta hoàn toàn không có lấy một chút dấu hiệu sợ hãi lập tức khiến tôi kinh ngạc.",
-    "para": 2
+    "para": 2,
+    "viStart": 8.88,
+    "viEnd": 12.52
   },
   {
     "start": 31.46,
     "end": 37.48,
     "text": "Then he turned to the two others who were following him and spoke to them in a strange and very sweet and liquid tongue.",
     "translation": "Rồi anh ta quay sang hai người khác đang theo sau và nói chuyện với họ bằng một thứ ngôn ngữ kỳ lạ, vô cùng ngọt ngào và êm ái như suối chảy.",
-    "para": 2
+    "para": 2,
+    "viStart": 12.66,
+    "viEnd": 17.86
   },
   {
     "start": 38.76,
     "end": 44.5,
     "text": "“There were others coming, and presently a little group of perhaps eight or ten of these exquisite creatures were about me.",
     "translation": "“Những người khác cũng đang kéo đến, và chẳng mấy chốc một nhóm nhỏ chừng tám hay mười sinh linh thanh tú như thế đã vây quanh tôi.",
-    "para": 3
+    "para": 3,
+    "viStart": 18.0,
+    "viEnd": 22.8
   },
   {
     "start": 45.1,
     "end": 46.6,
     "text": "One of them addressed me.",
     "translation": "Một người trong số họ cất tiếng nói với tôi.",
-    "para": 3
+    "para": 3,
+    "viStart": 22.94,
+    "viEnd": 24.62
   },
   {
     "start": 47.02,
     "end": 51.74,
     "text": "It came into my head, oddly enough, that my voice was too harsh and deep for them.",
     "translation": "Thật kỳ lạ, trong đầu tôi chợt nảy ra ý nghĩ rằng giọng nói của mình quá trầm đục và thô ráp đối với họ.",
-    "para": 3
+    "para": 3,
+    "viStart": 24.76,
+    "viEnd": 29.2
   },
   {
     "start": 51.78,
     "end": 56.04,
     "text": "So I shook my head, and, pointing to my ears, shook it again.",
     "translation": "Thế nên tôi lắc đầu, rồi chỉ tay vào tai mình và lắc đầu thêm lần nữa.",
-    "para": 3
+    "para": 3,
+    "viStart": 29.34,
+    "viEnd": 32.26
   },
   {
     "start": 56.92,
     "end": 60.88,
     "text": "He came a step forward, hesitated, and then touched my hand.",
     "translation": "Anh ta bước tới một bước, thoáng ngập ngừng, rồi chạm nhẹ vào tay tôi.",
-    "para": 3
+    "para": 3,
+    "viStart": 32.4,
+    "viEnd": 35.08
   },
   {
     "start": 61.4,
     "end": 64.9,
     "text": "Then I felt other soft little tentacles upon my back and shoulders.",
     "translation": "Sau đó tôi cảm thấy những ngón tay nhỏ bé mềm mại khác khẽ chạm lên lưng và vai mình.",
-    "para": 3
+    "para": 3,
+    "viStart": 35.22,
+    "viEnd": 38.46
   },
   {
     "start": 65.68,
     "end": 68.24,
     "text": "They wanted to make sure I was real.",
     "translation": "Họ muốn chắc chắn rằng tôi là người thật.",
-    "para": 3
+    "para": 3,
+    "viStart": 38.6,
+    "viEnd": 40.2
   },
   {
     "start": 69.14,
     "end": 70.88,
     "text": "There was nothing in this at all alarming.",
     "translation": "Trong hành động ấy chẳng có gì đáng ngại cả.",
-    "para": 3
+    "para": 3,
+    "viStart": 40.34,
+    "viEnd": 42.1
   },
   {
     "start": 71.54,
     "end": 79.4,
     "text": "Indeed, there was something in these pretty little people that inspired confidence—a graceful gentleness, a certain childlike ease.",
     "translation": "Quả thực, ở những con người nhỏ nhắn xinh đẹp này có một nét gì đó khơi gợi sự tin cậy—một vẻ dịu dàng thanh thoát, một sự hồn nhiên vô tư như trẻ thơ.",
-    "para": 3
+    "para": 3,
+    "viStart": 42.24,
+    "viEnd": 48.36
   },
   {
     "start": 80.0,
     "end": 85.98,
     "text": "And besides, they looked so frail that I could fancy myself flinging the whole dozen of them about like ninepins.",
     "translation": "Vả lại, trông họ yếu ớt đến mức tôi có thể tưởng tượng mình dễ dàng hất văng cả tá người bọn họ như những con ky gỗ.",
-    "para": 3
+    "para": 3,
+    "viStart": 48.5,
+    "viEnd": 52.86
   },
   {
     "start": 87.36,
     "end": 93.3,
     "text": "But I made a sudden motion to warn them when I saw their little pink hands feeling at the Time Machine.",
     "translation": "Nhưng tôi chợt cử động mạnh để cảnh báo khi thấy những bàn tay nhỏ nhắn hồng hào của họ đang sờ soạng vào Cỗ Máy Thời Gian.",
-    "para": 3
+    "para": 3,
+    "viStart": 53.0,
+    "viEnd": 57.48
   },
   {
     "start": 94.1,
     "end": 106.64,
     "text": "Happily then, when it was not too late, I thought of a danger I had hitherto forgotten, and reaching over the bars of the machine I unscrewed the little levers that would set it in motion, and put these in my pocket.",
     "translation": "May thay lúc ấy vẫn chưa quá muộn, tôi chợt nhớ ra một mối nguy mà từ trước tới giờ mình đã quên bẵng; tôi vươn tay qua các thanh máy, tháo rời những chiếc cần nhỏ có thể khởi động nó rồi cất vào túi.",
-    "para": 3
+    "para": 3,
+    "viStart": 57.62,
+    "viEnd": 65.14
   },
   {
     "start": 107.34,
     "end": 111.7,
     "text": "Then I turned again to see what I could do in the way of communication.",
     "translation": "Xong xuôi, tôi quay lại xem mình có thể làm gì để giao tiếp với họ.",
-    "para": 3
+    "para": 3,
+    "viStart": 65.28,
+    "viEnd": 68.04
   },
   {
     "start": 113.02,
     "end": 120.96,
     "text": "“And then, looking more nearly into their features, I saw some further peculiarities in their Dresden china type of prettiness.",
     "translation": "“Rồi, khi nhìn kỹ hơn vào đường nét gương mặt họ, tôi nhận thấy thêm vài điểm dị biệt trong vẻ xinh xắn tựa tượng sứ Dresden ấy.",
-    "para": 4
+    "para": 4,
+    "viStart": 68.18,
+    "viEnd": 73.02
   },
   {
     "start": 121.84,
     "end": 132.68,
     "text": "Their hair, which was uniformly curly, came to a sharp end at the neck and cheek; there was not the faintest suggestion of it on the face, and their ears were singularly minute.",
     "translation": "Mái tóc xoăn đều của họ dừng lại gọn ghẽ ở cổ và má; trên mặt không hề có lấy một dấu vết nhỏ nhất của râu ria, và đôi tai họ nhỏ nhắn một cách kỳ lạ.",
-    "para": 4
+    "para": 4,
+    "viStart": 73.16,
+    "viEnd": 78.92
   },
   {
     "start": 132.68,
     "end": 138.98,
     "text": "The mouths were small, with bright red, rather thin lips, and the little chins ran to a point.",
     "translation": "Miệng họ nhỏ, đôi môi đỏ tươi và hơi mỏng, còn chiếc cằm nhỏ thì thon nhọn.",
-    "para": 4
+    "para": 4,
+    "viStart": 79.06,
+    "viEnd": 82.06
   },
   {
     "start": 139.74,
     "end": 150.28,
     "text": "The eyes were large and mild; and—this may seem egotism on my part—I fancied even that there was a certain lack of the interest I might have expected in them.",
     "translation": "Đôi mắt họ to và hiền dịu; và—nói ra điều này có vẻ hơi tự phụ về phần tôi—tôi thậm chí còn cảm thấy trong ánh mắt ấy thiếu đi chút tò mò mà lẽ ra tôi có thể trông đợi.",
-    "para": 4
+    "para": 4,
+    "viStart": 82.2,
+    "viEnd": 89.16
   },
   {
     "start": 151.08,
     "end": 159.76,
     "text": "“As they made no effort to communicate with me, but simply stood round me smiling and speaking in soft cooing notes to each other, I began the conversation.",
     "translation": "“Vì họ chẳng hề cố gắng giao tiếp với tôi mà chỉ đứng vây quanh mỉm cười và ríu rít trò chuyện với nhau bằng những âm thanh êm dịu, nên tôi đành mở lời trước.",
-    "para": 5
+    "para": 5,
+    "viStart": 89.3,
+    "viEnd": 95.5
   },
   {
     "start": 159.76,
     "end": 163.48,
     "text": "I pointed to the Time Machine and to myself.",
     "translation": "Tôi chỉ vào Cỗ Máy Thời Gian rồi chỉ vào chính mình.",
-    "para": 5
+    "para": 5,
+    "viStart": 95.64,
+    "viEnd": 97.76
   },
   {
     "start": 164.28,
     "end": 168.88,
     "text": "Then, hesitating for a moment how to express Time, I pointed to the sun.",
     "translation": "Sau đó, thoáng lúng túng không biết làm sao để diễn đạt khái niệm Thời gian, tôi bèn chỉ lên mặt trời.",
-    "para": 5
+    "para": 5,
+    "viStart": 97.9,
+    "viEnd": 101.66
   },
   {
     "start": 169.56,
     "end": 177.9,
     "text": "At once a quaintly pretty little figure in chequered purple and white followed my gesture, and then astonished me by imitating the sound of thunder.",
     "translation": "Ngay lập tức, một bóng người nhỏ nhắn xinh xắn kỳ lạ mặc bộ đồ ca-rô tím trắng làm theo cử chỉ của tôi, rồi khiến tôi sững sờ khi bắt chước tiếng sấm.",
-    "para": 5
+    "para": 5,
+    "viStart": 101.8,
+    "viEnd": 107.44
   },
   {
     "start": 179.04,
     "end": 183.54,
     "text": "“For a moment I was staggered, though the import of his gesture was plain enough.",
     "translation": "“Trong thoáng chốc tôi chết lặng, dù ý nghĩa cử chỉ của anh ta đã quá rõ ràng.",
-    "para": 6
+    "para": 6,
+    "viStart": 107.58,
+    "viEnd": 110.54
   },
   {
     "start": 184.42,
     "end": 188.72,
     "text": "The question had come into my mind abruptly: were these creatures fools?",
     "translation": "Một câu hỏi đột ngột lóe lên trong đầu tôi: phải chăng những sinh linh này là lũ ngốc?",
-    "para": 6
+    "para": 6,
+    "viStart": 110.68,
+    "viEnd": 113.88
   },
   {
     "start": 189.52,
     "end": 191.76,
     "text": "You may hardly understand how it took me.",
     "translation": "Các ông khó lòng hiểu nổi cảm giác ấy đã đánh vào tôi mạnh mẽ đến thế nào.",
-    "para": 6
+    "para": 6,
+    "viStart": 114.02,
+    "viEnd": 117.02
   },
   {
     "start": 192.08,
     "end": 201.44,
     "text": "You see, I had always anticipated that the people of the year Eight Hundred and Two Thousand odd would be incredibly in front of us in knowledge, art, everything.",
     "translation": "Các ông thấy đấy, tôi vốn luôn đinh ninh rằng con người của năm tám trăm linh hai nghìn lẻ kia sẽ vượt xa chúng ta một cách không tưởng về tri thức, nghệ thuật, và mọi phương diện.",
-    "para": 6
+    "para": 6,
+    "viStart": 117.16,
+    "viEnd": 123.8
   },
   {
     "start": 202.62,
     "end": 214.76,
     "text": "Then one of them suddenly asked me a question that showed him to be on the intellectual level of one of our five-year-old children—asked me, in fact, if I had come from the sun in a thunderstorm!",
     "translation": "Thế mà một kẻ trong số họ bỗng đặt cho tôi một câu hỏi chứng tỏ trình độ trí tuệ chỉ ngang hàng với một đứa trẻ năm tuổi thời chúng ta—thực chất là hỏi xem có phải tôi đã từ mặt trời rơi xuống trong cơn giông hay không!",
-    "para": 6
+    "para": 6,
+    "viStart": 123.94,
+    "viEnd": 131.7
   },
   {
     "start": 215.86,
     "end": 221.94,
     "text": "It let loose the judgment I had suspended upon their clothes, their frail light limbs, and fragile features.",
     "translation": "Điều đó phá tan sự dè dặt bấy lâu nay của tôi khi đánh giá về trang phục, chân tay mảnh dẻ yếu ớt và đường nét mong manh của họ.",
-    "para": 6
+    "para": 6,
+    "viStart": 131.84,
+    "viEnd": 137.16
   },
   {
     "start": 222.68,
     "end": 225.94,
     "text": "A flow of disappointment rushed across my mind.",
     "translation": "Một làn sóng thất vọng trào dâng khắp tâm trí tôi.",
-    "para": 6
+    "para": 6,
+    "viStart": 137.3,
+    "viEnd": 139.1
   },
   {
     "start": 226.54,
     "end": 230.0,
     "text": "For a moment I felt that I had built the Time Machine in vain.",
     "translation": "Trong thoáng chốc, tôi cảm thấy mình đã chế tạo Cỗ Máy Thời Gian thật uổng công.",
-    "para": 6
+    "para": 6,
+    "viStart": 139.24,
+    "viEnd": 141.96
   },
   {
     "start": 231.32,
     "end": 237.22,
     "text": "“I nodded, pointed to the sun, and gave them such a vivid rendering of a thunderclap as startled them.",
     "translation": "“Tôi gật đầu, chỉ lên mặt trời, rồi giả tiếng sấm nổ sống động đến mức khiến họ giật mình.",
-    "para": 7
+    "para": 7,
+    "viStart": 142.1,
+    "viEnd": 145.46
   },
   {
     "start": 237.46,
     "end": 239.94,
     "text": "They all withdrew a pace or so and bowed.",
     "translation": "Tất cả bọn họ đều lùi lại một hai bước rồi cúi chào.",
-    "para": 7
+    "para": 7,
+    "viStart": 145.6,
+    "viEnd": 147.72
   },
   {
     "start": 240.84,
     "end": 247.6,
     "text": "Then came one laughing towards me, carrying a chain of beautiful flowers altogether new to me, and put it about my neck.",
     "translation": "Rồi một người cười vang tiến lại phía tôi, mang theo một vòng hoa tuyệt đẹp hoàn toàn xa lạ với tôi, và quàng lên cổ tôi.",
-    "para": 7
+    "para": 7,
+    "viStart": 147.86,
+    "viEnd": 152.46
   },
   {
     "start": 248.58,
     "end": 258.6,
     "text": "The idea was received with melodious applause; and presently they were all running to and fro for flowers, and laughingly flinging them upon me until I was almost smothered with blossom.",
     "translation": "Ý tưởng ấy được đón nhận bằng những tiếng vỗ tay reo hò êm ái; và chẳng mấy chốc tất cả bọn họ chạy xuôi chạy ngược đi hái hoa, rồi vừa cười vừa tung lên người tôi cho đến khi tôi gần như bị vùi lấp trong hoa.",
-    "para": 7
+    "para": 7,
+    "viStart": 152.6,
+    "viEnd": 160.28
   },
   {
     "start": 259.38,
     "end": 267.34,
     "text": "You who have never seen the like can scarcely imagine what delicate and wonderful flowers countless years of culture had created.",
     "translation": "Các ông, những người chưa từng thấy cảnh tượng tương tự, khó lòng tưởng tượng nổi vô số năm tháng vun trồng đã tạo ra những loài hoa tinh tế và kỳ diệu đến nhường nào.",
-    "para": 7
+    "para": 7,
+    "viStart": 160.42,
+    "viEnd": 166.42
   },
   {
     "start": 268.46,
     "end": 283.88,
     "text": "Then someone suggested that their plaything should be exhibited in the nearest building, and so I was led past the sphinx of white marble, which had seemed to watch me all the while with a smile at my astonishment, towards a vast grey edifice of fretted stone.",
     "translation": "Rồi có người đề nghị mang món đồ chơi mới của họ vào trưng bày trong tòa nhà gần nhất, và thế là tôi được dẫn đi ngang qua tượng nhân sư bằng cẩm thạch trắng—bức tượng suốt từ nãy đến giờ vẫn dường như dõi theo tôi với nụ cười chế giễu nỗi kinh ngạc của tôi—hướng về một công trình đá xám đồ sộ chạm trổ hoa văn.",
-    "para": 7
+    "para": 7,
+    "viStart": 166.56,
+    "viEnd": 177.98
   },
   {
     "start": 285.04,
     "end": 296.1,
     "text": "As I went with them the memory of my confident anticipations of a profoundly grave and intellectual posterity came, with irresistible merriment, to my mind.",
     "translation": "Khi bước đi cùng họ, ký ức về những dự đoán đầy tự tin trước đây của tôi về một thế hệ hậu duệ thâm trầm và uyên bác bỗng ùa về, khiến tôi không sao nhịn được nỗi buồn cười.",
-    "para": 7
+    "para": 7,
+    "viStart": 178.12,
+    "viEnd": 184.68
   },
   {
     "start": 297.42,
     "end": 301.7,
     "text": "“The building had a huge entry, and was altogether of colossal dimensions.",
     "translation": "“Tòa nhà có một lối vào khổng lồ, và xét về tổng thể thì mang kích thước đồ sộ phi thường.",
-    "para": 8
+    "para": 8,
+    "viStart": 184.82,
+    "viEnd": 188.5
   },
   {
     "start": 302.5,
     "end": 311.5,
     "text": "I was naturally most occupied with the growing crowd of little people, and with the big open portals that yawned before me shadowy and mysterious.",
     "translation": "Tất nhiên lúc ấy tâm trí tôi chủ yếu dồn vào đám đông những con người nhỏ bé ngày một kéo đến đông hơn, và vào cánh cổng lớn mở toang đang há rộng trước mặt tôi, u tối và bí ẩn.",
-    "para": 8
+    "para": 8,
+    "viStart": 188.64,
+    "viEnd": 195.48
   },
   {
     "start": 311.5,
     "end": 322.02,
     "text": "My general impression of the world I saw over their heads was a tangled waste of beautiful bushes and flowers, a long neglected and yet weedless garden.",
     "translation": "Ấn tượng chung của tôi về thế giới nhìn qua đầu họ là một vùng hoang dại um tùm những bụi cây và hoa lá tuyệt đẹp, một khu vườn bị bỏ mặc đã lâu nhưng lại chẳng hề có cỏ dại.",
-    "para": 8
+    "para": 8,
+    "viStart": 195.62,
+    "viEnd": 202.26
   },
   {
     "start": 323.24,
     "end": 330.02,
     "text": "I saw a number of tall spikes of strange white flowers, measuring a foot perhaps across the spread of the waxen petals.",
     "translation": "Tôi thấy nhiều chùm hoa trắng kỳ lạ vươn cao, tán cánh hoa bóng như sáp xòe rộng có lẽ tới một foot.",
-    "para": 8
+    "para": 8,
+    "viStart": 202.4,
+    "viEnd": 206.08
   },
   {
     "start": 330.8,
     "end": 339.62,
     "text": "They grew scattered, as if wild, among the variegated shrubs, but, as I say, I did not examine them closely at this time.",
     "translation": "Chúng mọc rải rác như cây dại giữa những bụi cây nhiều màu sắc, nhưng như tôi đã nói, lúc này tôi chưa quan sát chúng kỹ lưỡng.",
-    "para": 8
+    "para": 8,
+    "viStart": 206.22,
+    "viEnd": 211.22
   },
   {
     "start": 340.2,
     "end": 344.16,
     "text": "The Time Machine was left deserted on the turf among the rhododendrons.",
     "translation": "Cỗ Máy Thời Gian bị bỏ lại trơ trọi trên bãi cỏ giữa những bụi đỗ quyên.",
-    "para": 8
+    "para": 8,
+    "viStart": 211.36,
+    "viEnd": 214.04
   },
   {
     "start": 346.58,
     "end": 361.44,
     "text": "“The arch of the doorway was richly carved, but naturally I did not observe the carving very narrowly, though I fancied I saw suggestions of old Phœnician decorations as I passed through, and it struck me that they were very badly broken and weather-worn.",
     "translation": "“Vòm cửa được chạm khắc rất cầu kỳ, nhưng tất nhiên tôi không quan sát kỹ những đường nét ấy, dù khi bước qua tôi thoáng thấy chúng gợi nhớ đến lối trang trí cổ Phoenicia, và tôi giật mình nhận ra chúng đã bị sứt mẻ và phong hóa rất nặng.",
-    "para": 9
+    "para": 9,
+    "viStart": 214.18,
+    "viEnd": 222.96
   },
   {
     "start": 363.08,
     "end": 382.94,
     "text": "Several more brightly clad people met me in the doorway, and so we entered, I, dressed in dingy nineteenth-century garments, looking grotesque enough, garlanded with flowers, and surrounded by an eddying mass of bright, soft-coloured robes and shining white limbs, in a melodious whirl of laughter and laughing speech.",
     "translation": "Thêm vài người mặc trang phục sặc sỡ nữa ra đón tôi ngay ngưỡng cửa, và thế là chúng tôi tiến vào trong—tôi, trong bộ quần áo thế kỷ mười chín xỉn màu, trông thật lố bịch với những vòng hoa quàng đầy người, bị vây quanh bởi một dòng xoáy những tà áo choàng màu sắc dịu tươi và những tay chân trắng muốt sáng ngời, giữa một cơn lốc êm ái của tiếng cười và giọng nói rộn rã.",
-    "para": 9
+    "para": 9,
+    "viStart": 223.1,
+    "viEnd": 237.0
   },
   {
     "start": 384.1,
     "end": 389.14,
     "text": "“The big doorway opened into a proportionately great hall hung with brown.",
     "translation": "“Cánh cửa lớn mở ra một đại sảnh đồ sộ tương xứng, xung quanh treo những tấm màn màu nâu.",
-    "para": 10
+    "para": 10,
+    "viStart": 237.14,
+    "viEnd": 240.58
   },
   {
     "start": 390.06,
     "end": 397.7,
     "text": "The roof was in shadow, and the windows, partially glazed with coloured glass and partially unglazed, admitted a tempered light.",
     "translation": "Mái nhà chìm trong bóng tối, còn những ô cửa sổ, chỗ lắp kính màu chỗ để trống, để lọt vào một thứ ánh sáng dịu nhẹ.",
-    "para": 10
+    "para": 10,
+    "viStart": 240.72,
+    "viEnd": 245.32
   },
   {
     "start": 398.5,
     "end": 414.78,
     "text": "The floor was made up of huge blocks of some very hard white metal, not plates nor slabs—blocks, and it was so much worn, as I judged by the going to and fro of past generations, as to be deeply channelled along the more frequented ways.",
     "translation": "Sàn nhà được lát bằng những khối khổng lồ làm từ một thứ kim loại trắng rất cứng—không phải tấm hay phiến mà là từng khối dày—và nó đã bị mài mòn nhiều đến mức, theo tôi đoán là do bước chân đi lại của bao thế hệ xưa kia, hằn sâu thành những rãnh dọc theo các lối đi đông người qua lại.",
-    "para": 10
+    "para": 10,
+    "viStart": 245.46,
+    "viEnd": 255.96
   },
   {
     "start": 415.9,
     "end": 426.1,
     "text": "Transverse to the length were innumerable tables made of slabs of polished stone, raised, perhaps, a foot from the floor, and upon these were heaps of fruits.",
     "translation": "Xếp ngang theo chiều dài đại sảnh là vô số chiếc bàn làm từ những phiến đá mài nhẵn, cao chừng một foot so với mặt sàn, và trên đó chất đầy những đống hoa quả.",
-    "para": 10
+    "para": 10,
+    "viStart": 256.1,
+    "viEnd": 262.06
   },
   {
     "start": 426.72,
     "end": 433.82,
     "text": "Some I recognised as a kind of hypertrophied raspberry and orange, but for the most part they were strange.",
     "translation": "Một số thứ tôi nhận ra như một giống mâm xôi và cam khổng lồ, nhưng phần lớn đều hết sức xa lạ.",
-    "para": 10
+    "para": 10,
+    "viStart": 262.2,
+    "viEnd": 265.88
   },
   {
     "start": 435.5,
     "end": 438.34,
     "text": "“Between the tables was scattered a great number of cushions.",
     "translation": "“Giữa các dãy bàn rải rác rất nhiều tấm đệm.",
-    "para": 11
+    "para": 11,
+    "viStart": 266.02,
+    "viEnd": 267.66
   },
   {
     "start": 438.76,
     "end": 443.06,
     "text": "Upon these my conductors seated themselves, signing for me to do likewise.",
     "translation": "Những người dẫn đường của tôi ngồi xuống đó và ra hiệu cho tôi làm theo.",
-    "para": 11
+    "para": 11,
+    "viStart": 267.8,
+    "viEnd": 270.64
   },
   {
     "start": 444.1,
     "end": 453.12,
     "text": "With a pretty absence of ceremony they began to eat the fruit with their hands, flinging peel and stalks, and so forth, into the round openings in the sides of the tables.",
     "translation": "Với vẻ tự nhiên duyên dáng không hề câu nệ, họ bắt đầu dùng tay ăn hoa quả, ném vỏ, cuống và những thứ bỏ đi vào các lỗ tròn ở thành bàn.",
-    "para": 11
+    "para": 11,
+    "viStart": 270.78,
+    "viEnd": 276.26
   },
   {
     "start": 454.0,
     "end": 458.48,
     "text": "I was not loath to follow their example, for I felt thirsty and hungry.",
     "translation": "Tôi chẳng hề ngần ngại làm theo họ, bởi tôi đang thấy vừa khát vừa đói.",
-    "para": 11
+    "para": 11,
+    "viStart": 276.4,
+    "viEnd": 279.16
   },
   {
     "start": 459.72,
     "end": 462.66,
     "text": "As I did so I surveyed the hall at my leisure.",
     "translation": "Vừa ăn, tôi vừa thong thả quan sát khắp đại sảnh.",
-    "para": 11
+    "para": 11,
+    "viStart": 279.3,
+    "viEnd": 281.3
   },
   {
     "start": 464.3,
     "end": 468.16,
     "text": "“And perhaps the thing that struck me most was its dilapidated look.",
     "translation": "“Và có lẽ điều khiến tôi ấn tượng nhất chính là vẻ hoang tàn đổ nát của nơi đây.",
-    "para": 12
+    "para": 12,
+    "viStart": 281.44,
+    "viEnd": 284.2
   },
   {
     "start": 468.88,
     "end": 478.38,
     "text": "The stained-glass windows, which displayed only a geometrical pattern, were broken in many places, and the curtains that hung across the lower end were thick with dust.",
     "translation": "Những ô cửa sổ kính màu, vốn chỉ mang các hoa văn hình học, đã vỡ nát ở nhiều chỗ, còn những tấm rèm treo ngang phía cuối sảnh thì phủ dày bụi bặm.",
-    "para": 12
+    "para": 12,
+    "viStart": 284.34,
+    "viEnd": 290.02
   },
   {
     "start": 479.68,
     "end": 484.52,
     "text": "And it caught my eye that the corner of the marble table near me was fractured.",
     "translation": "Mắt tôi cũng chú ý thấy góc chiếc bàn đá cẩm thạch gần chỗ tôi ngồi đã bị nứt vỡ.",
-    "para": 12
+    "para": 12,
+    "viStart": 290.16,
+    "viEnd": 293.6
   },
   {
     "start": 485.68,
     "end": 489.26,
     "text": "Nevertheless, the general effect was extremely rich and picturesque.",
     "translation": "Dẫu vậy, ấn tượng tổng thể vẫn vô cùng lộng lẫy và nên thơ.",
-    "para": 12
+    "para": 12,
+    "viStart": 293.74,
+    "viEnd": 296.06
   },
   {
     "start": 490.06,
     "end": 501.4,
     "text": "There were, perhaps, a couple of hundred people dining in the hall, and most of them, seated as near to me as they could come, were watching me with interest, their little eyes shining over the fruit they were eating.",
     "translation": "Trong đại sảnh có chừng vài trăm người đang dùng bữa, và phần đông trong số họ ngồi càng gần tôi càng tốt, chăm chú nhìn tôi đầy thích thú, những đôi mắt nhỏ sáng long lanh phía trên thứ trái cây họ đang ăn.",
-    "para": 12
+    "para": 12,
+    "viStart": 296.2,
+    "viEnd": 304.08
   },
   {
     "start": 502.04,
     "end": 505.92,
     "text": "All were clad in the same soft, and yet strong, silky material.",
     "translation": "Tất cả đều mặc cùng một thứ vải lụa vừa mềm mại lại vừa bền chắc.",
-    "para": 12
+    "para": 12,
+    "viStart": 304.22,
+    "viEnd": 306.66
   },
   {
     "start": 507.38,
     "end": 509.26,
     "text": "“Fruit, by the bye, was all their diet.",
     "translation": "“Nhân tiện nói thêm, trái cây là toàn bộ khẩu phần ăn của họ.",
-    "para": 13
+    "para": 13,
+    "viStart": 306.8,
+    "viEnd": 309.2
   },
   {
     "start": 509.94,
     "end": 518.7,
     "text": "These people of the remote future were strict vegetarians, and while I was with them, in spite of some carnal cravings, I had to be frugivorous also.",
     "translation": "Những con người của tương lai xa xôi này là những người ăn chay tuyệt đối, và trong suốt thời gian ở cùng họ, dù đôi lúc thèm thịt, tôi cũng đành phải ăn toàn hoa quả theo họ.",
-    "para": 13
+    "para": 13,
+    "viStart": 309.34,
+    "viEnd": 315.9
   },
   {
     "start": 519.62,
     "end": 526.14,
     "text": "Indeed, I found afterwards that horses, cattle, sheep, dogs, had followed the Ichthyosaurus into extinction.",
     "translation": "Quả thực, về sau tôi mới phát hiện ra rằng ngựa, gia súc, cừu, chó đều đã nối gót loài ngư long Ichthyosaurus đi vào tuyệt chủng.",
-    "para": 13
+    "para": 13,
+    "viStart": 316.04,
+    "viEnd": 321.24
   },
   {
     "start": 527.0,
     "end": 538.88,
     "text": "But the fruits were very delightful; one, in particular, that seemed to be in season all the time I was there—a floury thing in a three-sided husk—was especially good, and I made it my staple.",
     "translation": "Nhưng các loại trái cây ấy quả thật rất ngon; đặc biệt có một loại dường như lúc nào cũng vào mùa trong suốt thời gian tôi ở đó—một thứ quả có ruột bột nằm trong lớp vỏ ba cạnh—ăn ngon tuyệt vời, và tôi đã dùng nó làm món ăn chính của mình.",
-    "para": 13
+    "para": 13,
+    "viStart": 321.38,
+    "viEnd": 330.36
   },
   {
     "start": 540.12,
     "end": 548.2,
     "text": "At first I was puzzled by all these strange fruits, and by the strange flowers I saw, but later I began to perceive their import.",
     "translation": "Ban đầu tôi lấy làm lạ trước tất cả những loài quả lạ và những loài hoa lạ mà mình trông thấy, nhưng về sau tôi bắt đầu hiểu ra ý nghĩa của chúng.",
-    "para": 13
+    "para": 13,
+    "viStart": 330.5,
+    "viEnd": 335.98
   },
   {
     "start": 549.78,
     "end": 553.68,
     "text": "“However, I am telling you of my fruit dinner in the distant future now.",
     "translation": "“Tuy nhiên, bây giờ tôi đang kể cho các ông nghe về bữa tiệc trái cây của mình ở tương lai xa xôi.",
-    "para": 14
+    "para": 14,
+    "viStart": 336.12,
+    "viEnd": 339.76
   },
   {
     "start": 554.44,
     "end": 561.04,
     "text": "So soon as my appetite was a little checked, I determined to make a resolute attempt to learn the speech of these new men of mine.",
     "translation": "Ngay khi cơn đói đã dịu đi đôi chút, tôi quyết tâm nỗ lực học ngôn ngữ của những con người mới mẻ này.",
-    "para": 14
+    "para": 14,
+    "viStart": 339.9,
+    "viEnd": 343.74
   },
   {
     "start": 561.88,
     "end": 564.28,
     "text": "Clearly that was the next thing to do.",
     "translation": "Rõ ràng đó là việc tiếp theo cần làm.",
-    "para": 14
+    "para": 14,
+    "viStart": 343.88,
+    "viEnd": 345.32
   },
   {
     "start": 565.04,
     "end": 572.3,
     "text": "The fruits seemed a convenient thing to begin upon, and holding one of these up I began a series of interrogative sounds and gestures.",
     "translation": "Trái cây có vẻ là vật tiện lợi để bắt đầu, thế nên tôi giơ một quả lên và phát ra một loạt âm thanh cùng cử chỉ dò hỏi.",
-    "para": 14
+    "para": 14,
+    "viStart": 345.46,
+    "viEnd": 349.98
   },
   {
     "start": 573.32,
     "end": 576.94,
     "text": "I had some considerable difficulty in conveying my meaning.",
     "translation": "Tôi gặp không ít khó khăn trong việc truyền đạt ý định của mình.",
-    "para": 14
+    "para": 14,
+    "viStart": 350.12,
+    "viEnd": 352.36
   },
   {
     "start": 577.72,
     "end": 588.3,
     "text": "At first my efforts met with a stare of surprise or inextinguishable laughter, but presently a fair-haired little creature seemed to grasp my intention and repeated a name.",
     "translation": "Ban đầu, những nỗ lực của tôi chỉ nhận lại những cái nhìn trân trối đầy kinh ngạc hay những tràng cười không dứt, nhưng chẳng bao lâu sau, một sinh linh nhỏ bé tóc vàng dường như hiểu ra ý tôi và lặp lại một cái tên.",
-    "para": 14
+    "para": 14,
+    "viStart": 352.5,
+    "viEnd": 360.58
   },
   {
     "start": 589.14,
     "end": 600.78,
     "text": "They had to chatter and explain the business at great length to each other, and my first attempts to make the exquisite little sounds of their language caused an immense amount of genuine, if uncivil, amusement.",
     "translation": "Họ phải ríu rít giải thích chuyện này rất dài dòng cho nhau, còn những nỗ lực đầu tiên của tôi nhằm phát âm những tiếng nhỏ nhẹ thanh tao trong ngôn ngữ của họ lại gây ra một trận cười khoái chí thật sự, dù có phần thiếu lịch sự.",
-    "para": 14
+    "para": 14,
+    "viStart": 360.72,
+    "viEnd": 368.84
   },
   {
     "start": 601.88,
     "end": 616.58,
     "text": "However, I felt like a schoolmaster amidst children, and persisted, and presently I had a score of noun substantives at least at my command; and then I got to demonstrative pronouns, and even the verb ‘to eat.’",
     "translation": "Dẫu vậy, tôi cảm thấy mình như một ông giáo giữa bầy trẻ nhỏ và vẫn kiên trì theo đuổi, để rồi chẳng mấy chốc tôi đã nắm được ít nhất hai chục danh từ; rồi sau đó đến các đại từ chỉ định, và thậm chí cả động từ ‘ăn’.",
-    "para": 14
+    "para": 14,
+    "viStart": 368.98,
+    "viEnd": 377.42
   },
   {
     "start": 617.08,
     "end": 630.32,
     "text": "But it was slow work, and the little people soon tired and wanted to get away from my interrogations, so I determined, rather of necessity, to let them give their lessons in little doses when they felt inclined.",
     "translation": "Nhưng công việc tiến triển rất chậm, và những con người nhỏ bé ấy chẳng mấy chốc đã chán ngán và muốn trốn khỏi những câu hỏi dò của tôi, nên tôi đành quyết định—phần nhiều là vì bất đắc dĩ—để họ dạy cho mình từng chút một mỗi khi họ thấy hứng thú.",
-    "para": 14
+    "para": 14,
+    "viStart": 377.56,
+    "viEnd": 386.42
   },
   {
     "start": 631.36,
     "end": 639.5,
     "text": "And very little doses I found they were before long, for I never met people more indolent or more easily fatigued.",
     "translation": "Và chẳng bao lâu sau tôi nhận ra mỗi lần như thế quả thực chỉ là một chút xíu, bởi tôi chưa từng gặp những con người nào lười biếng và dễ mệt mỏi đến thế.",
-    "para": 14
+    "para": 14,
+    "viStart": 386.56,
+    "viEnd": 392.28
   }
 ]

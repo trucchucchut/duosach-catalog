@@ -69,7 +69,9 @@
       "sentenceCount": 81,
       "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_05_wells_64kb.mp3",
       "durationMs": 645944,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_time_machine/05_In_the_Golden_Age.vi.mp3",
+      "durationMsVi": 392448
     },
     {
       "index": 6,
