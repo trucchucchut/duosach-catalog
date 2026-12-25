@@ -1,0 +1,29 @@
+{
+  "id": "yesteryear",
+  "titleEn": "Yesteryear",
+  "titleVi": "Yesteryear — Năm Tháng Xưa",
+  "author": "Caro Claire Burke",
+  "narrator": "Sohee (Qwen3-TTS 1.7B · 1.35x) & Kim Thanh (VieNeu-TTS · 2.0x)",
+  "year": 2026,
+  "category": "Contemporary Fiction",
+  "level": "B2",
+  "source": "EPUB (Dual-Audio EN-VI)",
+  "chapters": [
+    {
+      "index": 1,
+      "slug": "01_Part_One_Part_1",
+      "titleEn": "Part One: The Past (Part 1/4)",
+      "titleVi": "Phần 1: Quá khứ (Phần 1/4)",
+      "syncFile": "01_Part_One_Part_1.sync.json",
+      "sentenceCount": 160,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/01_Part_One_Part_1.mp3",
+      "durationMs": 694872,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/01_Part_One_Part_1.vi.mp3",
+      "durationMsVi": 588552
+    }
+  ],
+  "totalTime": "0:11:34",
+  "whisperAligned": true,
+  "coverFile": "cover.jpg"
+}

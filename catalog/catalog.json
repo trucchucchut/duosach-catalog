@@ -1,6 +1,20 @@
 {
   "books": [
     {
+      "id": "yesteryear",
+      "titleEn": "Yesteryear",
+      "titleVi": "Yesteryear — Năm Tháng Xưa",
+      "author": "Caro Claire Burke",
+      "narrator": "Sohee (Qwen3-TTS 1.7B · 1.35x) & Kim Thanh (VieNeu-TTS · 2.0x)",
+      "year": 2026,
+      "category": "Contemporary Fiction",
+      "level": "B2",
+      "chapterCount": 1,
+      "sentenceCount": 160,
+      "totalDurationMs": 694872,
+      "coverFile": "cover.jpg"
+    },
+    {
       "id": "dat_minh_trong_cuoc",
       "titleEn": "Đặt Mình Trong Cuộc",
       "titleVi": "Chính Phủ Trung Quốc và Phát Triển Kinh Tế",
