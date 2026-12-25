@@ -210,7 +210,9 @@
       "sentenceCount": 128,
       "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_16_wells_64kb.mp3",
       "durationMs": 528985,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_time_machine/16_After_the_Story.vi.mp3",
+      "durationMsVi": 331776
     },
     {
       "index": 17,
@@ -221,7 +223,9 @@
       "sentenceCount": 12,
       "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_17_wells_64kb.mp3",
       "durationMs": 137381,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_time_machine/17_Epilogue.vi.mp3",
+      "durationMsVi": 72120
     }
   ]
 }
