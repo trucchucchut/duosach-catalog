@@ -200,7 +200,9 @@
       "sentenceCount": 37,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_16_wattles_64kb.mp3",
       "durationMs": 286511,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/16_Some_Further_Explanations.vi.mp3",
+      "durationMsVi": 184560
     },
     {
       "index": 17,
