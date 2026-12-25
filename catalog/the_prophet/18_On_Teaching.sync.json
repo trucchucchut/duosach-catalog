@@ -4,76 +4,98 @@
     "end": 11.5,
     "text": "On Teaching",
     "translation": "Về Việc Dạy Học",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 0.72
   },
   {
     "start": 13.62,
     "end": 16.4,
     "text": "Then said a teacher, Speak to us of Teaching.",
     "translation": "Bấy giờ một người thầy nói: Hãy nói cho chúng tôi nghe về Việc Dạy Học.",
-    "para": 1
+    "para": 1,
+    "viStart": 0.895,
+    "viEnd": 3.655
   },
   {
     "start": 17.14,
     "end": 17.92,
     "text": "And he said:",
     "translation": "Và người nói:",
-    "para": 1
+    "para": 1,
+    "viStart": 3.83,
+    "viEnd": 4.47
   },
   {
     "start": 18.78,
     "end": 24.58,
     "text": "“No man can reveal to you aught but that which already lies half asleep in the dawning of your knowledge.",
     "translation": "Không ai có thể mặc khải cho các bạn điều gì khác ngoài những gì vốn đã nằm mơ màng trong buổi rạng đông tri thức của chính các bạn.",
-    "para": 2
+    "para": 2,
+    "viStart": 4.645,
+    "viEnd": 9.165
   },
   {
     "start": 25.36,
     "end": 33.7,
     "text": "The teacher who walks in the shadow of the temple, among his followers, gives not of his wisdom but rather of his faith and his lovingness.",
     "translation": "Người thầy bước đi dưới bóng đền thờ, giữa các môn đồ của mình, không trao ban sự thông thái của ông, mà trao ban niềm tin và lòng yêu thương của ông.",
-    "para": 2
+    "para": 2,
+    "viStart": 9.34,
+    "viEnd": 14.9
   },
   {
     "start": 35.26,
     "end": 43.94,
     "text": "If he is indeed wise he does not bid you enter the house of his wisdom, but rather leads you to the threshold of your own mind.",
     "translation": "Nếu ông thực sự thông thái, ông sẽ không bảo các bạn bước vào ngôi nhà trí tuệ của ông, mà dẫn các bạn đến ngưỡng cửa tâm trí của chính các bạn.",
-    "para": 3
+    "para": 3,
+    "viStart": 15.075,
+    "viEnd": 20.435
   },
   {
     "start": 44.84,
     "end": 50.84,
     "text": "The astronomer may speak to you of his understanding of space, but he cannot give you his understanding.",
     "translation": "Nhà thiên văn có thể kể cho các bạn nghe hiểu biết của ông về vũ trụ, nhưng ông không thể trao cho các bạn sự hiểu biết ấy.",
-    "para": 3
+    "para": 3,
+    "viStart": 20.61,
+    "viEnd": 25.21
   },
   {
     "start": 51.74,
     "end": 60.96,
     "text": "The musician may sing to you of the rhythm which is in all space, but he cannot give you the ear which arrests the rhythm nor the voice that echoes it.",
     "translation": "Người nhạc sĩ có thể hát cho các bạn nghe về nhịp điệu hiện hữu trong khắp không gian, nhưng anh ta không thể trao cho các bạn đôi tai biết nắm bắt nhịp điệu ấy hay giọng hát biết ngân vang theo nó.",
-    "para": 3
+    "para": 3,
+    "viStart": 25.385,
+    "viEnd": 32.185
   },
   {
     "start": 61.32,
     "end": 68.36,
     "text": "And he who is versed in the science of numbers can tell of the regions of weight and measure, but he cannot conduct you thither.",
     "translation": "Và người tinh thông khoa học về những con số có thể nói về những miền đất của trọng lượng và đo lường, nhưng ông không thể dẫn các bạn tới đó.",
-    "para": 3
+    "para": 3,
+    "viStart": 32.36,
+    "viEnd": 37.36
   },
   {
     "start": 69.12,
     "end": 72.76,
     "text": "For the vision of one man lends not its wings to another man.",
     "translation": "Bởi tầm nhìn của một người chẳng thể cho người khác mượn đôi cánh của nó.",
-    "para": 4
+    "para": 4,
+    "viStart": 37.535,
+    "viEnd": 39.935
   },
   {
     "start": 73.38,
     "end": 84.36,
     "text": "And even as each one of you stands alone in God’s knowledge, so must each one of you be alone in his knowledge of God and in his understanding of the earth.",
     "translation": "Và cũng như mỗi người trong các bạn đứng một mình trong sự thấu biết của Thượng Đế, thì mỗi người trong các bạn cũng phải một mình trong sự hiểu biết về Thượng Đế và sự thấu hiểu về trần gian.",
-    "para": 4
+    "para": 4,
+    "viStart": 40.11,
+    "viEnd": 46.99
   }
 ]
