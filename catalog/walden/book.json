@@ -16,7 +16,8 @@
       "syncFile": "01_Economy_pt1.sync.json",
       "sentenceCount": 138,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c01_p01_64kb.mp3",
-      "durationMs": 1816000
+      "durationMs": 1816000,
+      "whisperAligned": true
     },
     {
       "index": 2,
@@ -26,7 +27,8 @@
       "syncFile": "01_Economy_pt2.sync.json",
       "sentenceCount": 175,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c01_p02_64kb.mp3",
-      "durationMs": 2315000
+      "durationMs": 2315000,
+      "whisperAligned": true
     },
     {
       "index": 3,
@@ -36,7 +38,8 @@
       "syncFile": "01_Economy_pt3.sync.json",
       "sentenceCount": 268,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c01_p03_64kb.mp3",
-      "durationMs": 3538000
+      "durationMs": 3538000,
+      "whisperAligned": true
     },
     {
       "index": 4,
@@ -46,7 +49,8 @@
       "syncFile": "01_Economy_pt4.sync.json",
       "sentenceCount": 211,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c01_p04_64kb.mp3",
-      "durationMs": 2785000
+      "durationMs": 2785000,
+      "whisperAligned": true
     },
     {
       "index": 5,
@@ -56,7 +60,8 @@
       "syncFile": "01_Economy_pt5.sync.json",
       "sentenceCount": 106,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c01_p05_64kb.mp3",
-      "durationMs": 1406000
+      "durationMs": 1406000,
+      "whisperAligned": true
     },
     {
       "index": 6,
@@ -66,7 +71,8 @@
       "syncFile": "02_Where_I_Lived_pt1.sync.json",
       "sentenceCount": 113,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c02_p01_64kb.mp3",
-      "durationMs": 1638000
+      "durationMs": 1638000,
+      "whisperAligned": true
     },
     {
       "index": 7,
@@ -76,7 +82,8 @@
       "syncFile": "02_Where_I_Lived_pt2.sync.json",
       "sentenceCount": 107,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c02_p02_64kb.mp3",
-      "durationMs": 1550000
+      "durationMs": 1550000,
+      "whisperAligned": true
     },
     {
       "index": 8,
@@ -86,7 +93,8 @@
       "syncFile": "03_Reading.sync.json",
       "sentenceCount": 130,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c03_64kb.mp3",
-      "durationMs": 2153000
+      "durationMs": 2153000,
+      "whisperAligned": true
     },
     {
       "index": 9,
@@ -96,7 +104,8 @@
       "syncFile": "04_Sounds.sync.json",
       "sentenceCount": 189,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c04_64kb.mp3",
-      "durationMs": 3024000
+      "durationMs": 3024000,
+      "whisperAligned": true
     },
     {
       "index": 10,
@@ -106,7 +115,8 @@
       "syncFile": "05_Solitude.sync.json",
       "sentenceCount": 129,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c05_64kb.mp3",
-      "durationMs": 1917000
+      "durationMs": 1917000,
+      "whisperAligned": true
     },
     {
       "index": 11,
@@ -116,7 +126,8 @@
       "syncFile": "06_Visitors.sync.json",
       "sentenceCount": 183,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c06_64kb.mp3",
-      "durationMs": 2005000
+      "durationMs": 2005000,
+      "whisperAligned": true
     },
     {
       "index": 12,
@@ -126,7 +137,8 @@
       "syncFile": "07_The_Bean_Field.sync.json",
       "sentenceCount": 129,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c07_64kb.mp3",
-      "durationMs": 1817000
+      "durationMs": 1817000,
+      "whisperAligned": true
     },
     {
       "index": 13,
@@ -136,7 +148,8 @@
       "syncFile": "08_The_Village.sync.json",
       "sentenceCount": 56,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c08_64kb.mp3",
-      "durationMs": 849000
+      "durationMs": 849000,
+      "whisperAligned": true
     },
     {
       "index": 14,
@@ -146,7 +159,8 @@
       "syncFile": "09_The_Ponds.sync.json",
       "sentenceCount": 283,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c09_64kb.mp3",
-      "durationMs": 4389000
+      "durationMs": 4389000,
+      "whisperAligned": true
     },
     {
       "index": 15,
@@ -156,7 +170,8 @@
       "syncFile": "10_Baker_Farm.sync.json",
       "sentenceCount": 77,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c10_64kb.mp3",
-      "durationMs": 1339000
+      "durationMs": 1339000,
+      "whisperAligned": true
     },
     {
       "index": 16,
@@ -166,7 +181,8 @@
       "syncFile": "11_Higher_Laws.sync.json",
       "sentenceCount": 189,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c11_64kb.mp3",
-      "durationMs": 2186000
+      "durationMs": 2186000,
+      "whisperAligned": true
     },
     {
       "index": 17,
@@ -176,7 +192,8 @@
       "syncFile": "12_Brute_Neighbors.sync.json",
       "sentenceCount": 194,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c12_64kb.mp3",
-      "durationMs": 2211000
+      "durationMs": 2211000,
+      "whisperAligned": true
     },
     {
       "index": 18,
@@ -186,7 +203,8 @@
       "syncFile": "13_House_Warming.sync.json",
       "sentenceCount": 174,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c13_64kb.mp3",
-      "durationMs": 2589000
+      "durationMs": 2589000,
+      "whisperAligned": true
     },
     {
       "index": 19,
@@ -196,7 +214,8 @@
       "syncFile": "14_Former_Inhabitants.sync.json",
       "sentenceCount": 157,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c14_64kb.mp3",
-      "durationMs": 2354000
+      "durationMs": 2354000,
+      "whisperAligned": true
     },
     {
       "index": 20,
@@ -206,7 +225,8 @@
       "syncFile": "15_Winter_Animals.sync.json",
       "sentenceCount": 101,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c15_64kb.mp3",
-      "durationMs": 1624000
+      "durationMs": 1624000,
+      "whisperAligned": true
     },
     {
       "index": 21,
@@ -216,7 +236,8 @@
       "syncFile": "16_The_Pond_in_Winter.sync.json",
       "sentenceCount": 156,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c16_64kb.mp3",
-      "durationMs": 2292000
+      "durationMs": 2292000,
+      "whisperAligned": true
     },
     {
       "index": 22,
@@ -226,7 +247,8 @@
       "syncFile": "17_Spring.sync.json",
       "sentenceCount": 235,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c17_64kb.mp3",
-      "durationMs": 3360000
+      "durationMs": 3360000,
+      "whisperAligned": true
     },
     {
       "index": 23,
@@ -236,9 +258,11 @@
       "syncFile": "18_Conclusion.sync.json",
       "sentenceCount": 227,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c18_64kb.mp3",
-      "durationMs": 2315000
+      "durationMs": 2315000,
+      "whisperAligned": true
     }
   ],
   "librivoxId": 549,
-  "totalTime": "14:17:52"
+  "totalTime": "14:17:52",
+  "whisperAligned": true
 }
