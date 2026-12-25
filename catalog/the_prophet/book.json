@@ -17,7 +17,9 @@
       "sentenceCount": 79,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_01_gibran_64kb.mp3",
       "durationMs": 484000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/01_The_Coming_of_the_Ship.vi.mp3",
+      "durationMsVi": 286440
     },
     {
       "index": 2,
@@ -28,7 +30,9 @@
       "sentenceCount": 39,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_02_gibran_64kb.mp3",
       "durationMs": 207000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/02_On_Love.vi.mp3",
+      "durationMsVi": 119688
     },
     {
       "index": 3,
@@ -39,7 +43,9 @@
       "sentenceCount": 19,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_03_gibran_64kb.mp3",
       "durationMs": 97000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/03_On_Marriage.vi.mp3",
+      "durationMsVi": 49824
     },
     {
       "index": 4,
@@ -50,7 +56,9 @@
       "sentenceCount": 17,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_04_gibran_64kb.mp3",
       "durationMs": 90000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/04_On_Children.vi.mp3",
+      "durationMsVi": 51288
     },
     {
       "index": 5,
@@ -61,7 +69,9 @@
       "sentenceCount": 34,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_05_gibran_64kb.mp3",
       "durationMs": 223000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/05_On_Giving.vi.mp3",
+      "durationMsVi": 139536
     },
     {
       "index": 6,
@@ -72,7 +82,9 @@
       "sentenceCount": 19,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_06_gibran_64kb.mp3",
       "durationMs": 123000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/06_On_Eating_and_Drinking.vi.mp3",
+      "durationMsVi": 65976
     },
     {
       "index": 7,
@@ -83,7 +95,9 @@
       "sentenceCount": 33,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_07_gibran_64kb.mp3",
       "durationMs": 231000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/07_On_Work.vi.mp3",
+      "durationMsVi": 136560
     },
     {
       "index": 8,
@@ -94,7 +108,9 @@
       "sentenceCount": 17,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_08_gibran_64kb.mp3",
       "durationMs": 118000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/08_On_Joy_and_Sorrow.vi.mp3",
+      "durationMsVi": 62088
     },
     {
       "index": 9,
@@ -105,7 +121,9 @@
       "sentenceCount": 33,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_09_gibran_64kb.mp3",
       "durationMs": 223000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/09_On_Houses.vi.mp3",
+      "durationMsVi": 130848
     },
     {
       "index": 10,
@@ -116,7 +134,9 @@
       "sentenceCount": 14,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_10_gibran_64kb.mp3",
       "durationMs": 88000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/10_On_Clothes.vi.mp3",
+      "durationMsVi": 46032
     },
     {
       "index": 11,
@@ -127,7 +147,9 @@
       "sentenceCount": 16,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_11_gibran_64kb.mp3",
       "durationMs": 118000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/11_On_Buying_and_Selling.vi.mp3",
+      "durationMsVi": 63264
     },
     {
       "index": 12,
@@ -138,7 +160,9 @@
       "sentenceCount": 51,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_12_gibran_64kb.mp3",
       "durationMs": 301000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/12_On_Crime_and_Punishment.vi.mp3",
+      "durationMsVi": 186840
     },
     {
       "index": 13,
@@ -149,7 +173,9 @@
       "sentenceCount": 25,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_13_gibran_64kb.mp3",
       "durationMs": 157000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/13_On_Laws.vi.mp3",
+      "durationMsVi": 89880
     },
     {
       "index": 14,
@@ -160,7 +186,9 @@
       "sentenceCount": 22,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_14_gibran_64kb.mp3",
       "durationMs": 183000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/14_On_Freedom.vi.mp3",
+      "durationMsVi": 110856
     },
     {
       "index": 15,
@@ -171,7 +199,9 @@
       "sentenceCount": 16,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_15_gibran_64kb.mp3",
       "durationMs": 150000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/15_On_Reason_and_Passion.vi.mp3",
+      "durationMsVi": 80784
     },
     {
       "index": 16,
@@ -182,7 +212,9 @@
       "sentenceCount": 11,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_16_gibran_64kb.mp3",
       "durationMs": 89000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/16_On_Pain.vi.mp3",
+      "durationMsVi": 47016
     },
     {
       "index": 17,
@@ -193,7 +225,9 @@
       "sentenceCount": 19,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_17_gibran_64kb.mp3",
       "durationMs": 99000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/17_On_Self_Knowledge.vi.mp3",
+      "durationMsVi": 47424
     },
     {
       "index": 18,
@@ -204,7 +238,9 @@
       "sentenceCount": 11,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_18_gibran_64kb.mp3",
       "durationMs": 93000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/18_On_Teaching.vi.mp3",
+      "durationMsVi": 47208
     },
     {
       "index": 19,
@@ -215,7 +251,9 @@
       "sentenceCount": 21,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_19_gibran_64kb.mp3",
       "durationMs": 125000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/19_On_Friendship.vi.mp3",
+      "durationMsVi": 70752
     },
     {
       "index": 20,
@@ -226,7 +264,9 @@
       "sentenceCount": 16,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_20_gibran_64kb.mp3",
       "durationMs": 100000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/20_On_Talking.vi.mp3",
+      "durationMsVi": 55584
     },
     {
       "index": 21,
@@ -237,7 +277,9 @@
       "sentenceCount": 14,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_21_gibran_64kb.mp3",
       "durationMs": 104000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/21_On_Time.vi.mp3",
+      "durationMsVi": 50664
     },
     {
       "index": 22,
@@ -248,7 +290,9 @@
       "sentenceCount": 30,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_22_gibran_64kb.mp3",
       "durationMs": 179000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/22_On_Good_and_Evil.vi.mp3",
+      "durationMsVi": 106776
     },
     {
       "index": 23,
@@ -259,7 +303,9 @@
       "sentenceCount": 23,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_23_gibran_64kb.mp3",
       "durationMs": 153000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/23_On_Prayer.vi.mp3",
+      "durationMsVi": 93096
     },
     {
       "index": 24,
@@ -270,7 +316,9 @@
       "sentenceCount": 43,
       "audioUrl": "https://archive.org/download/the_prophet_2109_librivox/theprophet_24_gibran_64kb.mp3",
       "durationMs": 220000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_prophet/24_On_Pleasure.vi.mp3",
+      "durationMsVi": 131856
     },
     {
       "index": 25,
@@ -320,5 +368,6 @@
   "librivoxId": 17033,
   "totalTime": "01:27:30",
   "whisperAligned": true,
-  "coverFile": "cover.jpg"
+  "coverFile": "cover.jpg",
+  "narratorVi": "Kim Thanh (VieNeu-TTS v3 Turbo · 2.0x)"
 }
