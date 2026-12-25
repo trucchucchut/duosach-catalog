@@ -17,7 +17,9 @@
       "sentenceCount": 184,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_01_doyle_64kb.mp3",
       "durationMs": 1095000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_study_in_scarlet/01_Part1_Ch1_Mr_Sherlock_Holmes.vi.mp3",
+      "durationMsVi": 622008
     },
     {
       "index": 2,
@@ -166,5 +168,6 @@
   "librivoxId": 1172,
   "totalTime": "4:16:56",
   "whisperAligned": true,
-  "coverFile": "cover.jpg"
+  "coverFile": "cover.jpg",
+  "narratorVi": "Kim Thanh (VieNeu-TTS v3 Turbo · 2.0x)"
 }
