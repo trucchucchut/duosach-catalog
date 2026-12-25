@@ -169,7 +169,9 @@
       "sentenceCount": 75,
       "audioUrl": "https://www.archive.org/download/thetimemachineversion_7_2105_librivox/timemachine7_13_wells_64kb.mp3",
       "durationMs": 434132,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_time_machine/13_The_Trap_of_the_White_Sphinx.vi.mp3",
+      "durationMsVi": 266472
     },
     {
       "index": 14,

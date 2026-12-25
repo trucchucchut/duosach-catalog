@@ -4,524 +4,674 @@
     "end": 18.22,
     "text": "Chapter XIII: The Trap of the White Sphinx",
     "translation": "Chương XIII: Cái bẫy của Nhân Sư Trắng",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.44
   },
   {
     "start": 18.22,
     "end": 19.7,
     "text": "The Trap of the White Sphinx",
     "translation": "Cái bẫy của Nhân Sư Trắng",
-    "para": 1
+    "para": 1,
+    "viStart": 1.58,
+    "viEnd": 2.58
   },
   {
     "start": 19.7,
     "end": 27.7,
     "text": "“About eight or nine in the morning I came to the same seat of yellow metal from which I had viewed the world upon the evening of my arrival.",
     "translation": "“Khoảng tám hoặc chín giờ sáng, tôi quay lại đúng chiếc ghế kim loại màu vàng nơi tôi từng phóng tầm mắt ngắm nhìn thế giới vào buổi tối ngày mới đặt chân đến.",
-    "para": 2
+    "para": 2,
+    "viStart": 2.72,
+    "viEnd": 8.4
   },
   {
     "start": 27.7,
     "end": 35.36,
     "text": "I thought of my hasty conclusions upon that evening and could not refrain from laughing bitterly at my confidence.",
     "translation": "Tôi nhớ lại những kết luận vội vã của mình vào buổi tối hôm ấy và không sao ngăn được một tiếng cười cay đắng trước sự tự tin của bản thân.",
-    "para": 2
+    "para": 2,
+    "viStart": 8.54,
+    "viEnd": 13.9
   },
   {
     "start": 36.38,
     "end": 46.98,
     "text": "Here was the same beautiful scene, the same abundant foliage, the same splendid palaces and magnificent ruins, the same silver river running between its fertile banks.",
     "translation": "Vẫn khung cảnh diễm lệ ấy, vẫn tán lá sum suê ấy, vẫn những cung điện tráng lệ và phế tích huy hoàng ấy, vẫn dòng sông bạc lững lờ trôi giữa đôi bờ trù phú ấy.",
-    "para": 2
+    "para": 2,
+    "viStart": 14.04,
+    "viEnd": 20.32
   },
   {
     "start": 47.98,
     "end": 52.32,
     "text": "The gay robes of the beautiful people moved hither and thither among the trees.",
     "translation": "Những tấm áo choàng sặc sỡ của những con người xinh đẹp ấy vẫn đi lại thấp thoáng giữa các tán cây.",
-    "para": 2
+    "para": 2,
+    "viStart": 20.46,
+    "viEnd": 23.98
   },
   {
     "start": 53.14,
     "end": 60.4,
     "text": "Some were bathing in exactly the place where I had saved Weena, and that suddenly gave me a keen stab of pain.",
     "translation": "Một vài người đang tắm ngay tại chính nơi tôi từng cứu Weena, và cảnh tượng ấy bất chợt đâm vào lòng tôi một nhát đau nhói.",
-    "para": 2
+    "para": 2,
+    "viStart": 24.12,
+    "viEnd": 28.8
   },
   {
     "start": 61.38,
     "end": 66.42,
     "text": "And like blots upon the landscape rose the cupolas above the ways to the Underworld.",
     "translation": "Và như những vết nhơ trên bức tranh phong cảnh, các mái vòm nhô lên phía trên những lối dẫn xuống Thế giới Ngầm.",
-    "para": 2
+    "para": 2,
+    "viStart": 28.94,
+    "viEnd": 33.1
   },
   {
     "start": 67.58,
     "end": 71.16,
     "text": "I understood now what all the beauty of the Overworld people covered.",
     "translation": "Giờ đây tôi đã hiểu tất cả vẻ đẹp của những con người trên mặt đất kia đang che đậy điều gì.",
-    "para": 2
+    "para": 2,
+    "viStart": 33.24,
+    "viEnd": 36.68
   },
   {
     "start": 72.16,
     "end": 76.64,
     "text": "Very pleasant was their day, as pleasant as the day of the cattle in the field.",
     "translation": "Ngày tháng của họ thật êm đềm, êm đềm như ngày tháng của đàn gia súc ngoài đồng cỏ.",
-    "para": 2
+    "para": 2,
+    "viStart": 36.82,
+    "viEnd": 39.86
   },
   {
     "start": 77.54,
     "end": 82.08,
     "text": "Like the cattle, they knew of no enemies and provided against no needs.",
     "translation": "Cũng như gia súc, họ không hay biết đến kẻ thù và chẳng lo toan phòng bị cho bất cứ nhu cầu nào.",
-    "para": 2
+    "para": 2,
+    "viStart": 40.0,
+    "viEnd": 43.96
   },
   {
     "start": 82.66,
     "end": 84.82,
     "text": "And their end was the same.",
     "translation": "Và kết cục của họ cũng giống hệt như vậy.",
-    "para": 2
+    "para": 2,
+    "viStart": 44.1,
+    "viEnd": 45.78
   },
   {
     "start": 85.66,
     "end": 90.22,
     "text": "“I grieved to think how brief the dream of the human intellect had been.",
     "translation": "“Tôi đau lòng khi nghĩ giấc mơ của trí tuệ nhân loại mới ngắn ngủi làm sao.",
-    "para": 3
+    "para": 3,
+    "viStart": 45.92,
+    "viEnd": 48.76
   },
   {
     "start": 91.04,
     "end": 92.36,
     "text": "It had committed suicide.",
     "translation": "Nó đã tự kết liễu chính mình.",
-    "para": 3
+    "para": 3,
+    "viStart": 48.9,
+    "viEnd": 50.18
   },
   {
     "start": 93.08,
     "end": 105.0,
     "text": "It had set itself steadfastly towards comfort and ease, a balanced society with security and permanency as its watchword, it had attained its hopes—to come to this at last.",
     "translation": "Nó kiên định hướng tới sự tiện nghi và nhàn hạ, tới một xã hội cân bằng lấy an toàn và vĩnh cửu làm phương châm, và nó đã đạt được ước nguyện—để rồi cuối cùng đi đến nông nỗi này.",
-    "para": 3
+    "para": 3,
+    "viStart": 50.32,
+    "viEnd": 57.28
   },
   {
     "start": 105.88,
     "end": 109.66,
     "text": "Once, life and property must have reached almost absolute safety.",
     "translation": "Từng có một thuở, sinh mạng và tài sản hẳn đã đạt tới sự an toàn gần như tuyệt đối.",
-    "para": 3
+    "para": 3,
+    "viStart": 57.42,
+    "viEnd": 60.54
   },
   {
     "start": 109.66,
     "end": 116.24,
     "text": "The rich had been assured of his wealth and comfort, the toiler assured of his life and work.",
     "translation": "Kẻ giàu được bảo đảm sự sung túc và nhàn nhã, còn người lao động được bảo đảm sinh kế và công việc.",
-    "para": 3
+    "para": 3,
+    "viStart": 60.68,
+    "viEnd": 64.4
   },
   {
     "start": 116.84,
     "end": 122.6,
     "text": "No doubt in that perfect world there had been no unemployed problem, no social question left unsolved.",
     "translation": "Chắc hẳn trong thế giới hoàn hảo ấy không còn nạn thất nghiệp, cũng chẳng còn vấn đề xã hội nào chưa được giải quyết.",
-    "para": 3
+    "para": 3,
+    "viStart": 64.54,
+    "viEnd": 68.78
   },
   {
     "start": 123.38,
     "end": 124.98,
     "text": "And a great quiet had followed.",
     "translation": "Và một sự tĩnh lặng bao la đã nối tiếp sau đó.",
-    "para": 3
+    "para": 3,
+    "viStart": 68.92,
+    "viEnd": 70.84
   },
   {
     "start": 126.78,
     "end": 134.2,
     "text": "“It is a law of nature we overlook, that intellectual versatility is the compensation for change, danger, and trouble.",
     "translation": "“Có một quy luật tự nhiên mà chúng ta thường bỏ qua: sự linh hoạt của trí tuệ chính là phần thưởng bù đắp cho biến động, hiểm nguy và gian truân.",
-    "para": 4
+    "para": 4,
+    "viStart": 70.98,
+    "viEnd": 76.1
   },
   {
     "start": 134.2,
     "end": 138.8,
     "text": "An animal perfectly in harmony with its environment is a perfect mechanism.",
     "translation": "Một loài vật hoàn toàn hòa hợp với môi trường sống của nó chỉ là một cỗ máy hoàn hảo.",
-    "para": 4
+    "para": 4,
+    "viStart": 76.24,
+    "viEnd": 79.6
   },
   {
     "start": 140.06,
     "end": 144.46,
     "text": "Nature never appeals to intelligence until habit and instinct are useless.",
     "translation": "Tự nhiên không bao giờ cần đến trí tuệ cho tới khi thói quen và bản năng trở nên vô dụng.",
-    "para": 4
+    "para": 4,
+    "viStart": 79.74,
+    "viEnd": 83.02
   },
   {
     "start": 145.32,
     "end": 148.96,
     "text": "There is no intelligence where there is no change and no need of change.",
     "translation": "Sẽ chẳng có trí tuệ ở nơi nào không có biến đổi và không có nhu cầu phải biến đổi.",
-    "para": 4
+    "para": 4,
+    "viStart": 83.16,
+    "viEnd": 86.4
   },
   {
     "start": 149.76,
     "end": 155.44,
     "text": "Only those animals partake of intelligence that have to meet a huge variety of needs and dangers.",
     "translation": "Chỉ những loài vật phải đối mặt với muôn vàn nhu cầu và hiểm nguy mới có được trí tuệ.",
-    "para": 4
+    "para": 4,
+    "viStart": 86.54,
+    "viEnd": 89.74
   },
   {
     "start": 156.94,
     "end": 165.14,
     "text": "“So, as I see it, the Upperworld man had drifted towards his feeble prettiness, and the Underworld to mere mechanical industry.",
     "translation": "“Vậy nên, theo cách tôi nhìn nhận, con người Thế giới Trên mặt đất đã trôi dạt dần về thứ vẻ đẹp yếu ớt, còn Thế giới Ngầm thì trượt xuống thành thứ lao động máy móc thuần túy.",
-    "para": 5
+    "para": 5,
+    "viStart": 89.88,
+    "viEnd": 96.24
   },
   {
     "start": 166.06,
     "end": 172.74,
     "text": "But that perfect state had lacked one thing even for mechanical perfection—absolute permanency.",
     "translation": "Nhưng trạng thái hoàn hảo đó vẫn thiếu một điều, ngay cả đối với sự hoàn hảo máy móc—đó là tính vĩnh cửu tuyệt đối.",
-    "para": 5
+    "para": 5,
+    "viStart": 96.38,
+    "viEnd": 100.78
   },
   {
     "start": 173.64,
     "end": 179.64,
     "text": "Apparently as time went on, the feeding of an Underworld, however it was effected, had become disjointed.",
     "translation": "Hiển nhiên là theo dòng thời gian, việc cung cấp lương thực cho Thế giới Ngầm, dù được vận hành bằng cách nào đi nữa, đã trở nên trục trặc.",
-    "para": 5
+    "para": 5,
+    "viStart": 100.92,
+    "viEnd": 105.92
   },
   {
     "start": 180.7,
     "end": 188.0,
     "text": "Mother Necessity, who had been staved off for a few thousand years, came back again, and she began below.",
     "translation": "Mẹ Nhu Cầu, kẻ từng bị đẩy lùi suốt mấy ngàn năm, nay đã quay trở lại, và bà bắt đầu từ bên dưới.",
-    "para": 5
+    "para": 5,
+    "viStart": 106.06,
+    "viEnd": 109.98
   },
   {
     "start": 188.64,
     "end": 202.3,
     "text": "The Underworld being in contact with machinery, which, however perfect, still needs some little thought outside habit, had probably retained perforce rather more initiative, if less of every other human character, than the Upper.",
     "translation": "Thế giới Ngầm, do thường xuyên tiếp xúc với máy móc—mà máy móc dù hoàn hảo đến đâu vẫn đòi hỏi đôi chút suy nghĩ vượt ra ngoài thói quen—hẳn đã buộc phải giữ lại phần nào óc chủ động, dù đánh mất nhiều hơn mọi phẩm chất nhân tính khác so với Thế giới Trên mặt đất.",
-    "para": 5
+    "para": 5,
+    "viStart": 110.12,
+    "viEnd": 120.06
   },
   {
     "start": 203.28,
     "end": 207.52,
     "text": "And when other meat failed them, they turned to what old habit had hitherto forbidden.",
     "translation": "Và khi các nguồn thịt khác cạn kiệt, chúng quay sang thứ mà tập tục xưa cũ trước đây từng ngăn cấm.",
-    "para": 5
+    "para": 5,
+    "viStart": 120.2,
+    "viEnd": 123.88
   },
   {
     "start": 208.7,
     "end": 214.5,
     "text": "So I say I saw it in my last view of the world of Eight Hundred and Two Thousand Seven Hundred and One.",
     "translation": "Tôi nói như vậy vì đó là những gì tôi nhìn thấy trong cái nhìn cuối cùng về thế giới năm tám trăm lẻ hai ngàn bảy trăm lẻ một.",
-    "para": 5
+    "para": 5,
+    "viStart": 124.02,
+    "viEnd": 128.86
   },
   {
     "start": 215.26,
     "end": 218.54,
     "text": "It may be as wrong an explanation as mortal wit could invent.",
     "translation": "Có thể đó là một lời giải thích sai lầm nhất mà trí óc phàm nhân có thể nghĩ ra.",
-    "para": 5
+    "para": 5,
+    "viStart": 129.0,
+    "viEnd": 131.96
   },
   {
     "start": 219.48,
     "end": 224.86,
     "text": "It is how the thing shaped itself to me, and as that I give it to you.",
     "translation": "Nhưng sự việc đã hiện hình trong tâm trí tôi đúng như thế, và tôi xin kể lại nguyên vẹn với các anh.",
-    "para": 5
+    "para": 5,
+    "viStart": 132.1,
+    "viEnd": 135.78
   },
   {
     "start": 225.94,
     "end": 236.1,
     "text": "“After the fatigues, excitements, and terrors of the past days, and in spite of my grief, this seat and the tranquil view and the warm sunlight were very pleasant.",
     "translation": "“Sau bao mệt mỏi, kích động và kinh hoàng của những ngày vừa qua, bất chấp nỗi đau buồn trong lòng, chiếc ghế này, khung cảnh thanh bình này và ánh nắng ấm áp này thật vô cùng dễ chịu.",
-    "para": 6
+    "para": 6,
+    "viStart": 135.92,
+    "viEnd": 142.64
   },
   {
     "start": 236.94,
     "end": 241.86,
     "text": "I was very tired and sleepy, and soon my theorising passed into dozing.",
     "translation": "Tôi mệt lử và buồn ngủ rũ rượi, chẳng mấy chốc những suy tư lý thuyết của tôi đã chuyển thành cơn mơ màng.",
-    "para": 6
+    "para": 6,
+    "viStart": 142.78,
+    "viEnd": 146.58
   },
   {
     "start": 242.8,
     "end": 249.68,
     "text": "Catching myself at that, I took my own hint, and spreading myself out upon the turf I had a long and refreshing sleep.",
     "translation": "Chợt nhận ra điều đó, tôi tự hiểu mình cần gì, bèn ngả lưng duỗi dài trên thảm cỏ và đánh một giấc ngủ dài thật sảng khoái.",
-    "para": 6
+    "para": 6,
+    "viStart": 146.72,
+    "viEnd": 151.44
   },
   {
     "start": 251.14,
     "end": 253.22,
     "text": "“I awoke a little before sunsetting.",
     "translation": "“Tôi tỉnh giấc ngay trước lúc hoàng hôn buông xuống.",
-    "para": 7
+    "para": 7,
+    "viStart": 151.58,
+    "viEnd": 153.3
   },
   {
     "start": 253.68,
     "end": 260.92,
     "text": "I now felt safe against being caught napping by the Morlocks, and, stretching myself, I came on down the hill towards the White Sphinx.",
     "translation": "Lúc này tôi cảm thấy yên tâm rằng mình sẽ không bị loài Morlock bắt gặp khi đang ngủ gật nữa, nên vươn vai đứng dậy rồi đi xuống sườn đồi hướng về phía Nhân Sư Trắng.",
-    "para": 7
+    "para": 7,
+    "viStart": 153.44,
+    "viEnd": 159.64
   },
   {
     "start": 261.96,
     "end": 266.54,
     "text": "I had my crowbar in one hand, and the other hand played with the matches in my pocket.",
     "translation": "Một tay tôi cầm thanh xà beng, tay kia nghịch mấy que diêm trong túi.",
-    "para": 7
+    "para": 7,
+    "viStart": 159.78,
+    "viEnd": 162.42
   },
   {
     "start": 267.74,
     "end": 271.18,
     "text": "“And now came a most unexpected thing.",
     "translation": "“Và lúc ấy xảy ra một chuyện hoàn toàn bất ngờ.",
-    "para": 8
+    "para": 8,
+    "viStart": 162.56,
+    "viEnd": 164.32
   },
   {
     "start": 271.84,
     "end": 276.46,
     "text": "As I approached the pedestal of the sphinx I found the bronze valves were open.",
     "translation": "Khi tiến lại gần bệ tượng Nhân Sư, tôi thấy hai cánh cửa đồng đang mở toang.",
-    "para": 8
+    "para": 8,
+    "viStart": 164.46,
+    "viEnd": 167.18
   },
   {
     "start": 277.02,
     "end": 279.0,
     "text": "They had slid down into grooves.",
     "translation": "Chúng đã trượt xuống nằm gọn trong các rãnh.",
-    "para": 8
+    "para": 8,
+    "viStart": 167.32,
+    "viEnd": 168.84
   },
   {
     "start": 279.68,
     "end": 283.58,
     "text": "“At that I stopped short before them, hesitating to enter.",
     "translation": "“Thấy vậy, tôi khựng lại ngay trước cửa, do dự không dám bước vào.",
-    "para": 9
+    "para": 9,
+    "viStart": 168.98,
+    "viEnd": 171.54
   },
   {
     "start": 284.56,
     "end": 290.56,
     "text": "“Within was a small apartment, and on a raised place in the corner of this was the Time Machine.",
     "translation": "“Bên trong là một căn phòng nhỏ, và trên một bục cao ở góc phòng chính là Cỗ Máy Thời Gian.",
-    "para": 10
+    "para": 10,
+    "viStart": 171.68,
+    "viEnd": 175.32
   },
   {
     "start": 291.28,
     "end": 293.04,
     "text": "I had the small levers in my pocket.",
     "translation": "Tôi đang giữ sẵn hai cần gạt nhỏ trong túi.",
-    "para": 10
+    "para": 10,
+    "viStart": 175.46,
+    "viEnd": 177.14
   },
   {
     "start": 293.58,
     "end": 300.18,
     "text": "So here, after all my elaborate preparations for the siege of the White Sphinx, was a meek surrender.",
     "translation": "Thế là, sau bao công phu chuẩn bị cho cuộc công thành tượng Nhân Sư Trắng, tôi lại gặp phải một sự đầu hàng ngoan ngoãn thế này đây.",
-    "para": 10
+    "para": 10,
+    "viStart": 177.28,
+    "viEnd": 182.04
   },
   {
     "start": 301.1,
     "end": 304.84,
     "text": "I threw my iron bar away, almost sorry not to use it.",
     "translation": "Tôi ném thanh sắt đi, thậm chí có phần tiếc nuối vì chẳng có dịp dùng đến nó.",
-    "para": 10
+    "para": 10,
+    "viStart": 182.18,
+    "viEnd": 185.38
   },
   {
     "start": 305.8,
     "end": 309.04,
     "text": "“A sudden thought came into my head as I stooped towards the portal.",
     "translation": "“Một ý nghĩ chợt lóe lên trong đầu tôi khi tôi cúi người bước về phía cửa.",
-    "para": 11
+    "para": 11,
+    "viStart": 185.52,
+    "viEnd": 188.28
   },
   {
     "start": 309.9,
     "end": 313.88,
     "text": "For once, at least, I grasped the mental operations of the Morlocks.",
     "translation": "Ít nhất là một lần này, tôi đã đọc thấu được mưu đồ trong đầu loài Morlock.",
-    "para": 11
+    "para": 11,
+    "viStart": 188.42,
+    "viEnd": 191.14
   },
   {
     "start": 315.02,
     "end": 320.48,
     "text": "Suppressing a strong inclination to laugh, I stepped through the bronze frame and up to the Time Machine.",
     "translation": "Nén lại cơn muốn bật cười, tôi bước qua khung cửa đồng tiến thẳng tới Cỗ Máy Thời Gian.",
-    "para": 11
+    "para": 11,
+    "viStart": 191.28,
+    "viEnd": 194.28
   },
   {
     "start": 321.32,
     "end": 324.96,
     "text": "I was surprised to find it had been carefully oiled and cleaned.",
     "translation": "Tôi ngạc nhiên khi thấy nó đã được tra dầu và lau chùi cẩn thận.",
-    "para": 11
+    "para": 11,
+    "viStart": 194.42,
+    "viEnd": 196.82
   },
   {
     "start": 325.64,
     "end": 333.54,
     "text": "I have suspected since that the Morlocks had even partially taken it to pieces while trying in their dim way to grasp its purpose.",
     "translation": "Từ đó tôi vẫn nghi ngờ rằng loài Morlock thậm chí đã tháo rời một phần cỗ máy trong lúc cố gắng dùng trí óc mù mờ của chúng để hiểu công dụng của nó.",
-    "para": 11
+    "para": 11,
+    "viStart": 196.96,
+    "viEnd": 202.68
   },
   {
     "start": 334.42,
     "end": 341.24,
     "text": "“Now as I stood and examined it, finding a pleasure in the mere touch of the contrivance, the thing I had expected happened.",
     "translation": "“Đúng lúc tôi đứng kiểm tra cỗ máy, tận hưởng niềm vui sướng chỉ từ việc chạm tay vào công trình của mình, điều tôi dự đoán đã xảy ra.",
-    "para": 12
+    "para": 12,
+    "viStart": 202.82,
+    "viEnd": 207.86
   },
   {
     "start": 341.88,
     "end": 345.66,
     "text": "The bronze panels suddenly slid up and struck the frame with a clang.",
     "translation": "Những tấm cửa đồng bất ngờ trượt vút lên và đập sầm vào khung cửa một tiếng chát chúa.",
-    "para": 12
+    "para": 12,
+    "viStart": 208.0,
+    "viEnd": 211.12
   },
   {
     "start": 346.46,
     "end": 348.38,
     "text": "I was in the dark—trapped.",
     "translation": "Tôi rơi vào bóng tối—bị mắc bẫy.",
-    "para": 12
+    "para": 12,
+    "viStart": 211.26,
+    "viEnd": 212.58
   },
   {
     "start": 349.06,
     "end": 350.1,
     "text": "So the Morlocks thought.",
     "translation": "Loài Morlock nghĩ vậy đấy.",
-    "para": 12
+    "para": 12,
+    "viStart": 212.72,
+    "viEnd": 213.76
   },
   {
     "start": 350.1,
     "end": 352.74,
     "text": "At that I chuckled gleefully.",
     "translation": "Nghe tiếng cửa sập, tôi bật cười khoái trá.",
-    "para": 12
+    "para": 12,
+    "viStart": 213.9,
+    "viEnd": 215.34
   },
   {
     "start": 353.98,
     "end": 357.42,
     "text": "“I could already hear their murmuring laughter as they came towards me.",
     "translation": "“Tôi đã có thể nghe thấy tiếng cười rì rầm của chúng khi chúng kéo đến gần mình.",
-    "para": 13
+    "para": 13,
+    "viStart": 215.48,
+    "viEnd": 218.24
   },
   {
     "start": 357.74,
     "end": 359.84,
     "text": "Very calmly I tried to strike the match.",
     "translation": "Rất bình tĩnh, tôi thử quẹt que diêm.",
-    "para": 13
+    "para": 13,
+    "viStart": 218.38,
+    "viEnd": 219.9
   },
   {
     "start": 360.44,
     "end": 363.58,
     "text": "I had only to fix on the levers and depart then like a ghost.",
     "translation": "Tôi chỉ việc lắp hai cần gạt vào rồi biến mất như một bóng ma.",
-    "para": 13
+    "para": 13,
+    "viStart": 220.04,
+    "viEnd": 222.44
   },
   {
     "start": 364.3,
     "end": 367.12,
     "text": "But I had overlooked one little thing.",
     "translation": "Nhưng tôi đã bỏ sót một chi tiết nhỏ.",
-    "para": 13
+    "para": 13,
+    "viStart": 222.58,
+    "viEnd": 224.06
   },
   {
     "start": 367.58,
     "end": 371.76,
     "text": "The matches were of that abominable kind that light only on the box.",
     "translation": "Những que diêm ấy thuộc cái loại đáng nguyền rủa chỉ cháy khi quẹt vào vỏ hộp.",
-    "para": 13
+    "para": 13,
+    "viStart": 224.2,
+    "viEnd": 227.0
   },
   {
     "start": 372.8,
     "end": 375.12,
     "text": "“You may imagine how all my calm vanished.",
     "translation": "“Các anh có thể tưởng tượng sự bình tĩnh của tôi tan biến nhanh đến mức nào.",
-    "para": 14
+    "para": 14,
+    "viStart": 227.14,
+    "viEnd": 229.9
   },
   {
     "start": 375.84,
     "end": 377.72,
     "text": "The little brutes were close upon me.",
     "translation": "Lũ súc vật nhỏ bé ấy đã áp sát ngay bên tôi.",
-    "para": 14
+    "para": 14,
+    "viStart": 230.04,
+    "viEnd": 231.96
   },
   {
     "start": 377.72,
     "end": 378.68,
     "text": "One touched me.",
     "translation": "Một con chạm vào người tôi.",
-    "para": 14
+    "para": 14,
+    "viStart": 232.1,
+    "viEnd": 233.18
   },
   {
     "start": 378.92,
     "end": 384.58,
     "text": "I made a sweeping blow in the dark at them with the levers, and began to scramble into the saddle of the machine.",
     "translation": "Tôi vung mấy chiếc cần gạt quét mạnh vào chúng trong bóng tối, rồi bắt đầu leo vội lên yên cỗ máy.",
-    "para": 14
+    "para": 14,
+    "viStart": 233.32,
+    "viEnd": 236.84
   },
   {
     "start": 385.22,
     "end": 387.54,
     "text": "Then came one hand upon me and then another.",
     "translation": "Rồi một bàn tay đặt lên người tôi, tiếp theo lại một bàn tay nữa.",
-    "para": 14
+    "para": 14,
+    "viStart": 236.98,
+    "viEnd": 239.54
   },
   {
     "start": 388.34,
     "end": 395.98,
     "text": "Then I had simply to fight against their persistent fingers for my levers, and at the same time feel for the studs over which these fitted.",
     "translation": "Lúc ấy tôi chỉ còn cách vừa giằng co với những ngón tay dai dẳng của chúng để giữ lấy hai cần gạt, vừa mò mẫm tìm những chốt trụ để lắp chúng vào.",
-    "para": 14
+    "para": 14,
+    "viStart": 239.68,
+    "viEnd": 245.4
   },
   {
     "start": 396.92,
     "end": 399.0,
     "text": "One, indeed, they almost got away from me.",
     "translation": "Thậm chí có một chiếc cần suýt chút nữa chúng đã giật mất khỏi tay tôi.",
-    "para": 14
+    "para": 14,
+    "viStart": 245.54,
+    "viEnd": 248.34
   },
   {
     "start": 399.32,
     "end": 406.74,
     "text": "As it slipped from my hand, I had to butt in the dark with my head—I could hear the Morlock’s skull ring—to recover it.",
     "translation": "Khi nó trượt khỏi tay, tôi buộc phải húc đầu thật mạnh trong bóng tối—tôi nghe rõ tiếng hộp sọ của con Morlock kêu vang—mới giành lại được nó.",
-    "para": 14
+    "para": 14,
+    "viStart": 248.48,
+    "viEnd": 253.28
   },
   {
     "start": 406.74,
     "end": 411.86,
     "text": "It was a nearer thing than the fight in the forest, I think, this last scramble.",
     "translation": "Cuộc vật lộn cuối cùng này, tôi nghĩ, còn ngàn cân treo sợi tóc hơn cả trận chiến trong rừng.",
-    "para": 14
+    "para": 14,
+    "viStart": 253.42,
+    "viEnd": 256.9
   },
   {
     "start": 412.98,
     "end": 415.52,
     "text": "“But at last the lever was fixed and pulled over.",
     "translation": "“Nhưng cuối cùng chiếc cần gạt cũng được lắp khớp và kéo xuống.",
-    "para": 15
+    "para": 15,
+    "viStart": 257.04,
+    "viEnd": 259.04
   },
   {
     "start": 416.02,
     "end": 417.86,
     "text": "The clinging hands slipped from me.",
     "translation": "Những bàn tay đang bám víu lập tức tuột khỏi người tôi.",
-    "para": 15
+    "para": 15,
+    "viStart": 259.18,
+    "viEnd": 261.02
   },
   {
     "start": 418.24,
     "end": 420.36,
     "text": "The darkness presently fell from my eyes.",
     "translation": "Bóng tối thoáng chốc rơi rụng khỏi mắt tôi.",
-    "para": 15
+    "para": 15,
+    "viStart": 261.16,
+    "viEnd": 262.68
   },
   {
     "start": 420.98,
     "end": 425.88,
     "text": "I found myself in the same grey light and tumult I have already described.",
     "translation": "Tôi lại thấy mình ở giữa thứ ánh sáng xám xịt và cơn hỗn loạn như tôi đã từng miêu tả.",
-    "para": 15
+    "para": 15,
+    "viStart": 262.82,
+    "viEnd": 266.3
   }
 ]
