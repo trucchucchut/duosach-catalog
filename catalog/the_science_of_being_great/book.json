@@ -17,7 +17,9 @@
       "sentenceCount": 65,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_01_wattles_64kb.mp3",
       "durationMs": 439223,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/01_Any_Person_May_Become_Great.vi.mp3",
+      "durationMsVi": 281352
     },
     {
       "index": 2,
@@ -138,7 +140,9 @@
       "sentenceCount": 53,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_12_wattles_64kb.mp3",
       "durationMs": 369293,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/12_Hurry_and_Habit.vi.mp3",
+      "durationMsVi": 247824
     },
     {
       "index": 13,
