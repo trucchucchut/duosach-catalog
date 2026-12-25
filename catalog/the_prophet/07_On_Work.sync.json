@@ -4,230 +4,296 @@
     "end": 10.82,
     "text": "On Work",
     "translation": "Về Lao Động",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 0.64
   },
   {
     "start": 12.28,
     "end": 15.66,
     "text": "Then a ploughman said, Speak to us of Work.",
     "translation": "Bấy giờ một người nông phu thưa: Xin hãy nói với chúng tôi về Lao Động.",
-    "para": 1
+    "para": 1,
+    "viStart": 0.815,
+    "viEnd": 3.415
   },
   {
     "start": 16.46,
     "end": 18.48,
     "text": "And he answered, saying:",
     "translation": "Và người đáp lời rằng:",
-    "para": 1
+    "para": 1,
+    "viStart": 3.59,
+    "viEnd": 4.47
   },
   {
     "start": 19.58,
     "end": 23.66,
     "text": "You work that you may keep pace with the earth and the soul of the earth.",
     "translation": "Các bạn lao động để bước cùng nhịp với mặt đất và linh hồn của mặt đất.",
-    "para": 1
+    "para": 1,
+    "viStart": 4.645,
+    "viEnd": 7.085
   },
   {
     "start": 23.84,
     "end": 32.64,
     "text": "For to be idle is to become a stranger unto the seasons, and to step out of life’s procession, that marches in majesty and proud submission towards the infinite.",
     "translation": "Bởi lười biếng là tự biến mình thành kẻ xa lạ với bốn mùa, và bước ra khỏi đoàn rước của sự sống đang tiến bước uy nghi trong niềm quy phục kiêu hãnh về phía vô biên.",
-    "para": 1
+    "para": 1,
+    "viStart": 7.26,
+    "viEnd": 12.98
   },
   {
     "start": 34.04,
     "end": 40.04,
     "text": "When you work you are a flute through whose heart the whispering of the hours turns to music.",
     "translation": "Khi lao động, các bạn là một ống sáo mà qua trái tim nó, tiếng thì thầm của thời gian hóa thành âm nhạc.",
-    "para": 2
+    "para": 2,
+    "viStart": 13.155,
+    "viEnd": 17.075
   },
   {
     "start": 41.08,
     "end": 46.44,
     "text": "Which of you would be a reed, dumb and silent, when all else sings together in unison?",
     "translation": "Nào ai trong các bạn lại muốn làm một thân sậy câm lặng, khi vạn vật quanh mình đều đang đồng thanh ca hát?",
-    "para": 2
+    "para": 2,
+    "viStart": 17.25,
+    "viEnd": 21.29
   },
   {
     "start": 47.62,
     "end": 51.06,
     "text": "Always you have been told that work is a curse and labour a misfortune.",
     "translation": "Người ta vẫn luôn bảo các bạn rằng lao động là một lời nguyền và làm lụng là một nỗi bất hạnh.",
-    "para": 3
+    "para": 3,
+    "viStart": 21.465,
+    "viEnd": 25.185
   },
   {
     "start": 52.84,
     "end": 61.46,
     "text": "But I say to you that when you work you fulfil a part of earth’s furthest dream, assigned to you when that dream was born,",
     "translation": "Nhưng ta nói với các bạn rằng khi lao động, các bạn đang hoàn thành một phần giấc mơ xa xăm nhất của trái đất, phần được trao phó cho các bạn từ thuở giấc mơ ấy mới chào đời,",
-    "para": 4
+    "para": 4,
+    "viStart": 25.36,
+    "viEnd": 31.8
   },
   {
     "start": 62.54,
     "end": 66.76,
     "text": "And in keeping yourself with labour you are in truth loving life,",
     "translation": "Và khi gắn mình với lao động, thực ra các bạn đang yêu thương cuộc sống,",
-    "para": 4
+    "para": 4,
+    "viStart": 31.975,
+    "viEnd": 34.535
   },
   {
     "start": 67.58,
     "end": 71.66,
     "text": "And to love life through labour is to be intimate with life’s inmost secret.",
     "translation": "Và yêu cuộc sống qua lao động chính là thân mật với bí mật sâu kín nhất của cuộc sống.",
-    "para": 4
+    "para": 4,
+    "viStart": 34.71,
+    "viEnd": 37.79
   },
   {
     "start": 72.7,
     "end": 83.72,
     "text": "But if you in your pain call birth an affliction and the support of the flesh a curse written upon your brow, then I answer that naught but the sweat of your brow shall wash away that which is written.",
     "translation": "Nhưng nếu trong nỗi đau, các bạn gọi sự chào đời là một nỗi thống khổ và việc nuôi dưỡng thân xác là một lời nguyền khắc trên vầng trán, thì ta xin đáp rằng chẳng gì ngoài mồ hôi trên trán các bạn có thể rửa sạch dòng chữ ấy.",
-    "para": 4
+    "para": 4,
+    "viStart": 37.965,
+    "viEnd": 46.525
   },
   {
     "start": 84.78,
     "end": 90.2,
     "text": "You have been told also that life is darkness, and in your weariness you echo what was said by the weary.",
     "translation": "Người ta cũng từng bảo các bạn rằng cuộc đời là bóng tối, và trong cơn mệt mỏi, các bạn lặp lại lời của những kẻ mệt mỏi.",
-    "para": 5
+    "para": 5,
+    "viStart": 46.7,
+    "viEnd": 51.3
   },
   {
     "start": 91.0,
     "end": 95.4,
     "text": "And I say that life is indeed darkness ‘save when there is urge,",
     "translation": "Còn ta nói rằng cuộc đời quả thật là bóng tối, trừ khi có niềm thôi thúc,",
-    "para": 5
+    "para": 5,
+    "viStart": 51.475,
+    "viEnd": 54.315
   },
   {
     "start": 95.4,
     "end": 99.5,
     "text": "And all urge is blind save when there is knowledge,",
     "translation": "Và mọi niềm thôi thúc đều mù quáng, trừ khi có tri thức,",
-    "para": 5
+    "para": 5,
+    "viStart": 54.49,
+    "viEnd": 56.69
   },
   {
     "start": 99.5,
     "end": 103.38,
     "text": "And all knowledge is vain save when there is work,",
     "translation": "Và mọi tri thức đều vô ích, trừ khi có lao động,",
-    "para": 5
+    "para": 5,
+    "viStart": 56.865,
+    "viEnd": 58.905
   },
   {
     "start": 103.94,
     "end": 106.82,
     "text": "And all work is empty save when there is love;",
     "translation": "Và mọi lao động đều trống rỗng, trừ khi có tình yêu;",
-    "para": 5
+    "para": 5,
+    "viStart": 59.08,
+    "viEnd": 61.16
   },
   {
     "start": 107.56,
     "end": 114.16,
     "text": "And when you work with love you bind yourself to yourself, and to one another, and to God.",
     "translation": "Và khi các bạn lao động bằng tình yêu, các bạn gắn kết mình với chính mình, với người khác, và với Thượng Đế.",
-    "para": 6
+    "para": 6,
+    "viStart": 61.335,
+    "viEnd": 65.415
   },
   {
     "start": 115.1,
     "end": 117.14,
     "text": "And what is it to work with love?",
     "translation": "Và lao động bằng tình yêu là thế nào?",
-    "para": 6
+    "para": 6,
+    "viStart": 65.59,
+    "viEnd": 67.11
   },
   {
     "start": 117.54,
     "end": 124.18,
     "text": "It is to weave the cloth with threads drawn from your heart, even as if your beloved were to wear that cloth.",
     "translation": "Ấy là dệt tấm vải bằng những sợi chỉ rút ra từ trái tim mình, tựa hồ người yêu dấu của các bạn sẽ mặc tấm vải ấy.",
-    "para": 6
+    "para": 6,
+    "viStart": 67.285,
+    "viEnd": 71.805
   },
   {
     "start": 125.14,
     "end": 130.16,
     "text": "It is to build a house with affection, even as if your beloved were to dwell in that house.",
     "translation": "Ấy là xây một ngôi nhà bằng cả tấm lòng trìu mến, tựa hồ người yêu dấu của các bạn sẽ trú ngụ trong ngôi nhà ấy.",
-    "para": 6
+    "para": 6,
+    "viStart": 71.98,
+    "viEnd": 76.18
   },
   {
     "start": 130.16,
     "end": 137.4,
     "text": "It is to sow seeds with tenderness and reap the harvest with joy, even as if your beloved were to eat the fruit.",
     "translation": "Ấy là gieo hạt với tất cả sự nâng niu và gặt hái mùa màng trong niềm hoan hỉ, tựa hồ người yêu dấu của các bạn sẽ thưởng thức trái ngọt ấy.",
-    "para": 6
+    "para": 6,
+    "viStart": 76.355,
+    "viEnd": 81.675
   },
   {
     "start": 138.6,
     "end": 143.1,
     "text": "It is to charge all things you fashion with a breath of your own spirit,",
     "translation": "Ấy là truyền vào mọi vật các bạn tạo tác một hơi thở từ chính tâm linh mình,",
-    "para": 7
+    "para": 7,
+    "viStart": 81.85,
+    "viEnd": 84.61
   },
   {
     "start": 143.1,
     "end": 147.7,
     "text": "And to know that all the blessed dead are standing about you and watching.",
     "translation": "Và biết rằng mọi linh hồn phúc lành đã khuất đang đứng quanh các bạn và lặng lẽ dõi nhìn.",
-    "para": 7
+    "para": 7,
+    "viStart": 84.785,
+    "viEnd": 87.945
   },
   {
     "start": 149.58,
     "end": 160.26,
     "text": "Often have I heard you say, as if speaking in sleep, “He who works in marble, and finds the shape of his own soul in the stone, is nobler than he who ploughs the soil.",
     "translation": "Đã nhiều lần ta nghe các bạn nói, như đang nói trong cơn mộng mị: \"Kẻ đẽo gọt đá cẩm thạch và tìm thấy dáng hình tâm hồn mình trong đá thì cao quý hơn người cày ruộng.",
-    "para": 8
+    "para": 8,
+    "viStart": 88.12,
+    "viEnd": 94.8
   },
   {
     "start": 160.98,
     "end": 168.9,
     "text": "And he who seizes the rainbow to lay it on a cloth in the likeness of man, is more than he who makes the sandals for our feet.”",
     "translation": "Và kẻ nắm bắt cầu vồng để trải lên tấm vải theo dáng hình con người thì cao trọng hơn người đóng đôi dép cho bàn chân ta.\"",
-    "para": 8
+    "para": 8,
+    "viStart": 94.975,
+    "viEnd": 99.415
   },
   {
     "start": 169.88,
     "end": 180.56,
     "text": "But I say, not in sleep but in the overwakefulness of noontide, that the wind speaks not more sweetly to the giant oaks than to the least of all the blades of grass;",
     "translation": "Nhưng ta nói, không phải trong cơn mê ngủ mà giữa sự tỉnh táo sáng ngời của buổi chính ngọ, rằng ngọn gió chẳng trò chuyện ngọt ngào với những cây sồi khổng lồ hơn là với ngọn cỏ bé nhỏ nhất;",
-    "para": 8
+    "para": 8,
+    "viStart": 99.59,
+    "viEnd": 106.95
   },
   {
     "start": 181.1,
     "end": 187.34,
     "text": "And he alone is great who turns the voice of the wind into a song made sweeter by his own loving.",
     "translation": "Và chỉ người nào biến tiếng gió thành khúc hát ngọt ngào hơn nhờ chính tình yêu của mình, người ấy mới thực sự vĩ đại.",
-    "para": 8
+    "para": 8,
+    "viStart": 107.125,
+    "viEnd": 111.725
   },
   {
     "start": 188.62,
     "end": 190.64,
     "text": "Work is love made visible.",
     "translation": "Lao động chính là tình yêu hiển hiện thành hình hài.",
-    "para": 9
+    "para": 9,
+    "viStart": 111.9,
+    "viEnd": 113.78
   },
   {
     "start": 191.52,
     "end": 200.44,
     "text": "And if you cannot work with love but only with distaste, it is better that you should leave your work and sit at the gate of the temple and take alms of those who work with joy.",
     "translation": "Và nếu các bạn không thể lao động bằng tình yêu mà chỉ bằng sự chán ghét, thì thà hãy bỏ công việc ấy đi, ra ngồi nơi cổng đền mà nhận của bố thí từ những người lao động trong niềm vui.",
-    "para": 9
+    "para": 9,
+    "viStart": 113.955,
+    "viEnd": 120.915
   },
   {
     "start": 200.94,
     "end": 206.7,
     "text": "For if you bake bread with indifference, you bake a bitter bread that feeds but half man’s hunger.",
     "translation": "Bởi nếu các bạn nướng bánh bằng sự hờ hững, các bạn đang nướng ra thứ bánh đắng cay chỉ làm vơi đi một nửa cơn đói của con người.",
-    "para": 9
+    "para": 9,
+    "viStart": 121.09,
+    "viEnd": 125.97
   },
   {
     "start": 207.58,
     "end": 213.24,
     "text": "And if you grudge the crushing of the grapes, your grudge distils a poison in the wine.",
     "translation": "Và nếu các bạn hậm hực khi ép nho, nỗi hậm hực ấy sẽ chưng cất nên chất độc trong rượu.",
-    "para": 9
+    "para": 9,
+    "viStart": 126.145,
+    "viEnd": 129.785
   },
   {
     "start": 213.88,
     "end": 223.06,
     "text": "And if you sing though as angels, and love not the singing, you muffle man’s ears to the voices of the day and the voices of the night.",
     "translation": "Và dẫu các bạn có hát hay như các thiên thần, nhưng lại chẳng yêu tiếng hát ấy, các bạn chỉ đang bịt tai nhân thế trước tiếng nói của ban ngày và tiếng nói của màn đêm.",
-    "para": 9
+    "para": 9,
+    "viStart": 129.96,
+    "viEnd": 136.36
   }
 ]
