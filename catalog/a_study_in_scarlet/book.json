@@ -43,7 +43,9 @@
       "sentenceCount": 262,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_03_doyle_64kb.mp3",
       "durationMs": 1588000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_study_in_scarlet/03_Part1_Ch3_The_Lauriston_Gardens_Mystery.vi.mp3",
+      "durationMsVi": 908160
     },
     {
       "index": 4,
