@@ -4,1700 +4,2186 @@
     "end": 26.52,
     "text": "The Devoted Friend",
     "translation": "Người bạn tận tụy",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 0.76
   },
   {
     "start": 26.52,
     "end": 27.76,
     "text": "[Picture: Hans and the Miller]",
     "translation": "[Minh họa: Hans và ông chủ cối xay]",
-    "para": 1
+    "para": 1,
+    "viStart": 0.9,
+    "viEnd": 2.38
   },
   {
     "start": 27.76,
     "end": 31.6,
     "text": "ONE morning the old Water-rat put his head out of his hole.",
     "translation": "Một buổi sáng nọ, lão Chuột Nước thò đầu ra khỏi hang.",
-    "para": 2
+    "para": 2,
+    "viStart": 2.52,
+    "viEnd": 4.52
   },
   {
     "start": 32.24,
     "end": 39.6,
     "text": "He had bright beady eyes and stiff grey whiskers and his tail was like a long bit of black india-rubber.",
     "translation": "Lão có đôi mắt tròn xoe sáng quắc, bộ ria xám cứng đơ, còn cái đuôi thì trông như một sợi cao su đen dài ngoẵng.",
-    "para": 2
+    "para": 2,
+    "viStart": 4.66,
+    "viEnd": 9.02
   },
   {
     "start": 40.64,
     "end": 52.88,
     "text": "The little ducks were swimming about in the pond, looking just like a lot of yellow canaries, and their mother, who was pure white with real red legs, was trying to teach them how to stand on their heads in the water.",
     "translation": "Đàn vịt con đang bơi lội tung tăng trong ao, trông hệt như một bầy chim hoàng yến vàng rực, còn vịt mẹ, mình trắng muốt với đôi chân đỏ au, đang cố dạy lũ con cách chúc đầu xuống nước.",
-    "para": 2
+    "para": 2,
+    "viStart": 9.16,
+    "viEnd": 15.92
   },
   {
     "start": 54.24,
     "end": 63.3,
     "text": "“You will never be in the best society unless you can stand on your heads,” she kept saying to them; and every now and then she showed them how it was done.",
     "translation": "“Các con sẽ chẳng bao giờ bước chân được vào giới thượng lưu nếu không biết chúc đầu xuống nước đâu,” vịt mẹ cứ nhắc đi nhắc lại; rồi thỉnh thoảng bà lại làm mẫu cho chúng xem.",
-    "para": 3
+    "para": 3,
+    "viStart": 16.06,
+    "viEnd": 22.26
   },
   {
     "start": 64.06,
     "end": 66.58,
     "text": "But the little ducks paid no attention to her.",
     "translation": "Nhưng lũ vịt con chẳng mảy may để ý.",
-    "para": 3
+    "para": 3,
+    "viStart": 22.4,
+    "viEnd": 23.88
   },
   {
     "start": 66.88,
     "end": 71.86,
     "text": "They were so young that they did not know what an advantage it is to be in society at all.",
     "translation": "Chúng còn quá nhỏ để hiểu được rằng bước chân vào giới thượng lưu có ích lợi gì.",
-    "para": 3
+    "para": 3,
+    "viStart": 24.02,
+    "viEnd": 26.98
   },
   {
     "start": 73.18,
     "end": 74.78,
     "text": "“What disobedient children!”",
     "translation": "“Đúng là một lũ con hư đốn!”",
-    "para": 4
+    "para": 4,
+    "viStart": 27.12,
+    "viEnd": 28.28
   },
   {
     "start": 74.78,
     "end": 78.4,
     "text": "cried the old Water-rat; “they really deserve to be drowned.”",
     "translation": "lão Chuột Nước kêu lên; “chúng đáng bị chết đuối hết đi cho rồi.”",
-    "para": 4
+    "para": 4,
+    "viStart": 28.42,
+    "viEnd": 30.78
   },
   {
     "start": 79.8,
     "end": 86.84,
     "text": "“Nothing of the kind,” answered the Duck, “every one must make a beginning, and parents cannot be too patient.”",
     "translation": "“Nào có phải thế đâu,” vịt mẹ đáp, “ai mà chẳng phải có lúc bắt đầu, làm cha mẹ thì không thể thiếu kiên nhẫn được.”",
-    "para": 5
+    "para": 5,
+    "viStart": 30.92,
+    "viEnd": 35.24
   },
   {
     "start": 90.1,
     "end": 90.66,
     "text": "“Ah!",
     "translation": "“À!",
-    "para": 6
+    "para": 6,
+    "viStart": 35.38,
+    "viEnd": 35.74
   },
   {
     "start": 90.68,
     "end": 96.24,
     "text": "I know nothing about the feelings of parents,” said the Water-rat; “I am not a family man.",
     "translation": "Tôi chẳng biết gì về tình cảm cha mẹ cả,” lão Chuột Nước nói; “tôi không phải hạng người của gia đình.",
-    "para": 6
+    "para": 6,
+    "viStart": 35.88,
+    "viEnd": 39.6
   },
   {
     "start": 96.58,
     "end": 100.02,
     "text": "In fact, I have never been married, and I never intend to be.",
     "translation": "Thực ra tôi chưa từng kết hôn, và cũng chẳng bao giờ có ý định đó.",
-    "para": 6
+    "para": 6,
+    "viStart": 39.74,
+    "viEnd": 42.3
   },
   {
     "start": 100.56,
     "end": 104.62,
     "text": "Love is all very well in its way, but friendship is much higher.",
     "translation": "Tình yêu kể ra cũng hay đấy, nhưng tình bạn còn cao quý hơn nhiều.",
-    "para": 6
+    "para": 6,
+    "viStart": 42.44,
+    "viEnd": 45.04
   },
   {
     "start": 105.4,
     "end": 110.86,
     "text": "Indeed, I know of nothing in the world that is either nobler or rarer than a devoted friendship.”",
     "translation": "Thật vậy, trên đời này tôi không biết có điều gì vừa cao thượng vừa hiếm hoi hơn một tình bạn tận tụy.”",
-    "para": 6
+    "para": 6,
+    "viStart": 45.18,
+    "viEnd": 48.9
   },
   {
     "start": 112.24,
     "end": 116.14,
     "text": "“And what, pray, is your idea of the duties of a devoted friend?”",
     "translation": "“Vậy xin mạn phép hỏi, theo ông thì bổn phận của một người bạn tận tụy là gì?”",
-    "para": 7
+    "para": 7,
+    "viStart": 49.04,
+    "viEnd": 52.16
   },
   {
     "start": 116.68,
     "end": 122.04,
     "text": "asked a Green Linnet, who was sitting in a willow-tree hard by, and had overheard the conversation.",
     "translation": "một chú chim Hồng Tước xanh đang đậu trên cành liễu gần đó, tình cờ nghe lỏm được câu chuyện, liền cất tiếng hỏi.",
-    "para": 7
+    "para": 7,
+    "viStart": 52.3,
+    "viEnd": 56.38
   },
   {
     "start": 123.56,
     "end": 132.72,
     "text": "“Yes, that is just what I want to know,” said the Duck; and she swam away to the end of the pond, and stood upon her head, in order to give her children a good example.",
     "translation": "“Đúng rồi, tôi cũng đang muốn biết đây,” vịt mẹ nói; rồi bà bơi ra tận cuối ao, chúc đầu xuống nước để làm gương cho đàn con.",
-    "para": 8
+    "para": 8,
+    "viStart": 56.52,
+    "viEnd": 61.24
   },
   {
     "start": 133.8,
     "end": 135.4,
     "text": "“What a silly question!”",
     "translation": "“Hỏi gì mà ngớ ngẩn thế!”",
-    "para": 9
+    "para": 9,
+    "viStart": 61.38,
+    "viEnd": 62.46
   },
   {
     "start": 135.4,
     "end": 136.18,
     "text": "cried the Water-rat.",
     "translation": "lão Chuột Nước kêu lên.",
-    "para": 9
+    "para": 9,
+    "viStart": 62.6,
+    "viEnd": 63.56
   },
   {
     "start": 137.14,
     "end": 141.52,
     "text": "“I should expect my devoted friend to be devoted to me, of course.”",
     "translation": "“Đương nhiên là tôi đòi hỏi người bạn tận tụy của mình phải hết lòng tận tụy với tôi rồi.”",
-    "para": 9
+    "para": 9,
+    "viStart": 63.7,
+    "viEnd": 66.98
   },
   {
     "start": 142.24,
     "end": 143.84,
     "text": "“And what would you do in return?”",
     "translation": "“Thế còn ông, ông sẽ làm gì để đáp lại?”",
-    "para": 10
+    "para": 10,
+    "viStart": 67.12,
+    "viEnd": 68.92
   },
   {
     "start": 143.94,
     "end": 148.54,
     "text": "said the little bird, swinging upon a silver spray, and flapping his tiny wings.",
     "translation": "chú chim nhỏ hỏi, đu đưa trên một cành liễu ánh bạc và vỗ nhẹ đôi cánh bé xíu.",
-    "para": 10
+    "para": 10,
+    "viStart": 69.06,
+    "viEnd": 72.14
   },
   {
     "start": 149.78,
     "end": 152.04,
     "text": "“I don’t understand you,” answered the Water-rat.",
     "translation": "“Tôi chẳng hiểu anh nói gì cả,” lão Chuột Nước đáp.",
-    "para": 11
+    "para": 11,
+    "viStart": 72.28,
+    "viEnd": 74.0
   },
   {
     "start": 153.74,
     "end": 156.78,
     "text": "“Let me tell you a story on the subject,” said the Linnet.",
     "translation": "“Để tôi kể cho ông nghe một câu chuyện về đề tài này nhé,” chim Hồng Tước nói.",
-    "para": 12
+    "para": 12,
+    "viStart": 74.14,
+    "viEnd": 76.94
   },
   {
     "start": 157.88,
     "end": 159.84,
     "text": "“Is the story about me?”",
     "translation": "“Chuyện có phải về tôi không?”",
-    "para": 13
+    "para": 13,
+    "viStart": 77.08,
+    "viEnd": 78.08
   },
   {
     "start": 159.84,
     "end": 160.3,
     "text": "asked the Water-rat.",
     "translation": "lão Chuột Nước hỏi.",
-    "para": 13
+    "para": 13,
+    "viStart": 78.22,
+    "viEnd": 79.06
   },
   {
     "start": 161.46,
     "end": 164.96,
     "text": "“If so, I will listen to it, for I am extremely fond of fiction.”",
     "translation": "“Nếu đúng thì tôi sẽ nghe, vì tôi cực kỳ mê truyện hư cấu.”",
-    "para": 13
+    "para": 13,
+    "viStart": 79.2,
+    "viEnd": 81.44
   },
   {
     "start": 166.64,
     "end": 175.8,
     "text": "“It is applicable to you,” answered the Linnet; and he flew down, and alighting upon the bank, he told the story of The Devoted Friend.",
     "translation": "“Chuyện này rất hợp với ông đấy,” chim Hồng Tước đáp; rồi chú bay xuống, đậu trên bờ ao và bắt đầu kể câu chuyện Người Bạn Tận Tụy.",
-    "para": 14
+    "para": 14,
+    "viStart": 81.58,
+    "viEnd": 86.74
   },
   {
     "start": 178.56,
     "end": 183.46,
     "text": "“Once upon a time,” said the Linnet, “there was an honest little fellow named Hans.”",
     "translation": "“Ngày xửa ngày xưa,” chim Hồng Tước cất giọng, “có một anh chàng nhỏ bé thật thà tên là Hans.”",
-    "para": 15
+    "para": 15,
+    "viStart": 86.88,
+    "viEnd": 90.36
   },
   {
     "start": 184.5,
     "end": 186.58,
     "text": "“Was he very distinguished?”",
     "translation": "“Anh ta có danh giá lắm không?”",
-    "para": 16
+    "para": 16,
+    "viStart": 90.5,
+    "viEnd": 91.7
   },
   {
     "start": 186.58,
     "end": 187.28,
     "text": "asked the Water-rat.",
     "translation": "lão Chuột Nước hỏi.",
-    "para": 16
+    "para": 16,
+    "viStart": 91.84,
+    "viEnd": 92.64
   },
   {
     "start": 188.86,
     "end": 197.5,
     "text": "“No,” answered the Linnet, “I don’t think he was distinguished at all, except for his kind heart, and his funny round good-humoured face.",
     "translation": "“Không,” chim Hồng Tước đáp, “tôi nghĩ anh ấy chẳng có gì danh giá cả, ngoại trừ tấm lòng nhân hậu và khuôn mặt tròn trĩnh vui tính dễ mến.",
-    "para": 17
+    "para": 17,
+    "viStart": 92.78,
+    "viEnd": 97.94
   },
   {
     "start": 198.28,
     "end": 203.06,
     "text": "He lived in a tiny cottage all by himself, and every day he worked in his garden.",
     "translation": "Anh sống một mình trong một túp lều nhỏ xíu, và ngày nào cũng cần mẫn làm việc trong khu vườn của mình.",
-    "para": 17
+    "para": 17,
+    "viStart": 98.08,
+    "viEnd": 101.84
   },
   {
     "start": 203.86,
     "end": 207.8,
     "text": "In all the country-side there was no garden so lovely as his.",
     "translation": "Khắp cả vùng quê ấy, không có khu vườn nào xinh đẹp bằng vườn của anh.",
-    "para": 17
+    "para": 17,
+    "viStart": 101.98,
+    "viEnd": 104.46
   },
   {
     "start": 207.8,
     "end": 213.94,
     "text": "Sweet-william grew there, and Gilly-flowers, and Shepherds’-purses, and Fair-maids of France.",
     "translation": "Nào là hoa cẩm chướng chùm, hoa cẩm chướng thơm, hoa túi mục đồng, lại thêm hoa cúc trắng Pháp đua nhau nở rộ.",
-    "para": 17
+    "para": 17,
+    "viStart": 104.6,
+    "viEnd": 108.88
   },
   {
     "start": 214.72,
     "end": 221.28,
     "text": "There were damask Roses, and yellow Roses, lilac Crocuses, and gold, purple Violets and white.",
     "translation": "Nào là hồng nhung thơm ngát, hồng vàng rực rỡ, hoa nghệ tây tím tử đinh hương và vàng óng, rồi hoa tử la lan sắc tím và sắc trắng.",
-    "para": 17
+    "para": 17,
+    "viStart": 109.02,
+    "viEnd": 114.18
   },
   {
     "start": 221.68,
     "end": 241.68,
     "text": "Columbine and Ladysmock, Marjoram and Wild Basil, the Cowslip and the Flower-de-luce, the Daffodil and the Clove-Pink bloomed or blossomed in their proper order as the months went by, one flower taking another flower’s place, so that there were always beautiful things to look at, and pleasant odours to smell.",
     "translation": "Hoa bồ câu và hoa cải đồng, kinh giới ngọt và húng quế dại, hoa anh thảo vàng và hoa diên vĩ, hoa thủy tiên vàng và cẩm chướng đinh hương cứ nối tiếp nhau bung nở theo đúng mùa tháng, loài hoa này tàn đi lại có loài hoa khác thế chỗ, thành thử lúc nào trong vườn cũng có cảnh đẹp để ngắm và hương thơm dịu dàng để thưởng thức.",
-    "para": 17
+    "para": 17,
+    "viStart": 114.32,
+    "viEnd": 126.38
   },
   {
     "start": 243.08,
     "end": 248.72,
     "text": "“Little Hans had a great many friends, but the most devoted friend of all was big Hugh the Miller.",
     "translation": "“Hans nhỏ có rất nhiều bạn bè, nhưng người bạn tận tụy nhất trong số đó lại là Hugh to lớn, ông chủ cối xay gió.",
-    "para": 18
+    "para": 18,
+    "viStart": 126.52,
+    "viEnd": 130.96
   },
   {
     "start": 249.58,
     "end": 264.32,
     "text": "Indeed, so devoted was the rich Miller to little Hans, that he would never go by his garden without leaning over the wall and plucking a large nosegay, or a handful of sweet herbs, or filling his pockets with plums and cherries if it was the fruit season.",
     "translation": "Quả thực, ông chủ cối xay giàu có ấy tận tụy với Hans nhỏ đến nỗi hễ đi ngang qua khu vườn là ông ta lại ghé sát hàng rào, vói tay hái một bó hoa thật to, hoặc một nắm thảo mộc thơm, hay nhét đầy túi những mận với anh đào nếu đang vào mùa quả chín.",
-    "para": 18
+    "para": 18,
+    "viStart": 131.1,
+    "viEnd": 140.76
   },
   {
     "start": 265.52,
     "end": 275.14,
     "text": "“‘Real friends should have everything in common,’ the Miller used to say, and little Hans nodded and smiled, and felt very proud of having a friend with such noble ideas.",
     "translation": "“‘Bạn bè đích thực là phải chia sẻ mọi thứ với nhau,’ ông chủ cối xay vẫn thường nói thế, còn Hans nhỏ thì gật gù mỉm cười, trong lòng hết sức tự hào vì có một người bạn mang tư tưởng cao đẹp đến vậy.",
-    "para": 19
+    "para": 19,
+    "viStart": 140.9,
+    "viEnd": 148.58
   },
   {
     "start": 276.7,
     "end": 302.78,
     "text": "“Sometimes, indeed, the neighbours thought it strange that the rich Miller never gave little Hans anything in return, though he had a hundred sacks of flour stored away in his mill, and six milch cows, and a large flock of woolly sheep; but Hans never troubled his head about these things, and nothing gave him greater pleasure than to listen to all the wonderful things the Miller used to say about the unselfishness of true friendship.",
     "translation": "“Đôi khi, hàng xóm cũng lấy làm lạ khi thấy ông chủ cối xay giàu sụ kia chẳng bao giờ cho lại Hans nhỏ thứ gì, dù trong cối xay của ông ta chất đầy cả trăm bao bột mì, lại có sáu con bò sữa và một đàn cừu lông dày đông đúc; nhưng Hans chẳng bao giờ bận tâm tới chuyện ấy, và đối với anh không gì vui sướng bằng việc ngồi nghe ông chủ cối xay nói những lời tuyệt mỹ về lòng vị tha của tình bạn chân chính.",
-    "para": 20
+    "para": 20,
+    "viStart": 148.72,
+    "viEnd": 164.62
   },
   {
     "start": 304.32,
     "end": 306.6,
     "text": "“So little Hans worked away in his garden.",
     "translation": "“Thế là Hans nhỏ cứ miệt mài làm lụng trong khu vườn của mình.",
-    "para": 21
+    "para": 21,
+    "viStart": 164.76,
+    "viEnd": 167.0
   },
   {
     "start": 307.6,
     "end": 325.42,
     "text": "During the spring, the summer, and the autumn he was very happy, but when the winter came, and he had no fruit or flowers to bring to the market, he suffered a good deal from cold and hunger, and often had to go to bed without any supper but a few dried pears or some hard nuts.",
     "translation": "Suốt mùa xuân, mùa hạ rồi mùa thu, anh sống rất vui vẻ; nhưng khi mùa đông kéo đến, chẳng còn hoa hay quả để mang ra chợ bán, anh phải chịu đủ nỗi đói rét, nhiều đêm đành đi ngủ mà bữa tối chỉ có vài quả lê khô hay mấy hạt dẻ cứng.",
-    "para": 21
+    "para": 21,
+    "viStart": 167.14,
+    "viEnd": 176.32
   },
   {
     "start": 326.38,
     "end": 331.68,
     "text": "In the winter, also, he was extremely lonely, as the Miller never came to see him then.",
     "translation": "Vào mùa đông, anh cũng vô cùng cô đơn, bởi ông chủ cối xay chẳng bao giờ ghé thăm anh trong mùa này cả.",
-    "para": 21
+    "para": 21,
+    "viStart": 176.46,
+    "viEnd": 180.42
   },
   {
     "start": 333.6,
     "end": 344.52,
     "text": "“‘There is no good in my going to see little Hans as long as the snow lasts,’ the Miller used to say to his wife, ‘for when people are in trouble they should be left alone, and not be bothered by visitors.",
     "translation": "“‘Mình có xuống thăm Hans nhỏ lúc tuyết còn rơi thì cũng chẳng ích gì,’ ông chủ cối xay thường bảo vợ như thế, ‘bởi khi người ta đang gặp khó khăn thì nên để họ yên, đừng làm phiền bằng chuyện thăm viếng.",
-    "para": 22
+    "para": 22,
+    "viStart": 180.56,
+    "viEnd": 188.2
   },
   {
     "start": 345.28,
     "end": 349.82,
     "text": "That at least is my idea about friendship, and I am sure I am right.",
     "translation": "Ít nhất đó là quan niệm của tôi về tình bạn, và tôi tin chắc mình hoàn toàn đúng.",
-    "para": 22
+    "para": 22,
+    "viStart": 188.34,
+    "viEnd": 191.46
   },
   {
     "start": 350.44,
     "end": 360.52,
     "text": "So I shall wait till the spring comes, and then I shall pay him a visit, and he will be able to give me a large basket of primroses and that will make him so happy.’",
     "translation": "Vậy nên tôi sẽ đợi đến mùa xuân rồi hãy xuống thăm cậu ta, lúc ấy cậu ta sẽ có thể biếu tôi một giỏ hoa anh thảo thật lớn, và điều đó hẳn sẽ làm cậu ta vui lắm đấy.’",
-    "para": 22
+    "para": 22,
+    "viStart": 191.6,
+    "viEnd": 198.28
   },
   {
     "start": 362.48,
     "end": 372.34,
     "text": "“‘You are certainly very thoughtful about others,’ answered the Wife, as she sat in her comfortable armchair by the big pinewood fire; ‘very thoughtful indeed.",
     "translation": "“‘Ông quả là người chu đáo với mọi người,’ bà vợ đáp khi đang ngồi thư thái trên chiếc ghế bành êm ái bên lò sưởi gỗ thông rực lửa; ‘chu đáo thật sự đấy.",
-    "para": 23
+    "para": 23,
+    "viStart": 198.42,
+    "viEnd": 203.82
   },
   {
     "start": 372.96,
     "end": 375.72,
     "text": "It is quite a treat to hear you talk about friendship.",
     "translation": "Được nghe ông bàn về tình bạn đúng là một niềm thú vị.",
-    "para": 23
+    "para": 23,
+    "viStart": 203.96,
+    "viEnd": 205.96
   },
   {
     "start": 376.38,
     "end": 385.4,
     "text": "I am sure the clergyman himself could not say such beautiful things as you do, though he does live in a three-storied house, and wear a gold ring on his little finger.’",
     "translation": "Tôi tin chắc ngay cả ông mục sư cũng chẳng thể nói được những lời hay ý đẹp như ông, dù ông ấy ở nhà ba tầng và đeo nhẫn vàng trên ngón út.’",
-    "para": 23
+    "para": 23,
+    "viStart": 206.1,
+    "viEnd": 211.46
   },
   {
     "start": 387.36,
     "end": 389.86,
     "text": "“‘But could we not ask little Hans up here?’",
     "translation": "“‘Nhưng sao nhà mình không mời chú Hans nhỏ lên đây chơi ạ?’",
-    "para": 24
+    "para": 24,
+    "viStart": 211.6,
+    "viEnd": 213.76
   },
   {
     "start": 389.88,
     "end": 391.46,
     "text": "said the Miller’s youngest son.",
     "translation": "cậu con trai út của ông chủ cối xay lên tiếng.",
-    "para": 24
+    "para": 24,
+    "viStart": 213.9,
+    "viEnd": 215.66
   },
   {
     "start": 391.98,
     "end": 397.34,
     "text": "‘If poor Hans is in trouble I will give him half my porridge, and show him my white rabbits.’",
     "translation": "‘Nếu chú Hans tội nghiệp đang gặp khó khăn, con sẽ chia cho chú nửa bát cháo của con, và cho chú xem mấy con thỏ trắng nữa.’",
-    "para": 24
+    "para": 24,
+    "viStart": 215.8,
+    "viEnd": 220.76
   },
   {
     "start": 399.0,
     "end": 400.7,
     "text": "“‘What a silly boy you are!’",
     "translation": "“‘Thằng bé này sao mà ngốc thế!’",
-    "para": 25
+    "para": 25,
+    "viStart": 220.9,
+    "viEnd": 222.14
   },
   {
     "start": 400.7,
     "end": 405.16,
     "text": "cried the Miller; ‘I really don’t know what is the use of sending you to school.",
     "translation": "ông chủ cối xay quát lên; ‘ta thật chẳng hiểu cho con đi học để làm gì nữa.",
-    "para": 25
+    "para": 25,
+    "viStart": 222.28,
+    "viEnd": 225.36
   },
   {
     "start": 405.64,
     "end": 407.46,
     "text": "You seem not to learn anything.",
     "translation": "Hình như con chẳng học được chữ nào vào đầu cả.",
-    "para": 25
+    "para": 25,
+    "viStart": 225.5,
+    "viEnd": 227.26
   },
   {
     "start": 408.0,
     "end": 422.64,
     "text": "Why, if little Hans came up here, and saw our warm fire, and our good supper, and our great cask of red wine, he might get envious, and envy is a most terrible thing, and would spoil anybody’s nature.",
     "translation": "Con nghĩ xem, nếu Hans nhỏ lên đây, thấy lò sưởi ấm áp, bữa tối thịnh soạn và thùng rượu vang đỏ lớn của nhà mình, cậu ta có thể sẽ sinh lòng đố kỵ; mà đố kỵ là thứ khủng khiếp nhất đời, nó sẽ làm hỏng bản chất của bất kỳ ai.",
-    "para": 25
+    "para": 25,
+    "viStart": 227.4,
+    "viEnd": 236.52
   },
   {
     "start": 423.3,
     "end": 426.48,
     "text": "I certainly will not allow Hans’ nature to be spoiled.",
     "translation": "Ta quyết không để bản tính tốt đẹp của Hans bị hủy hoại.",
-    "para": 25
+    "para": 25,
+    "viStart": 236.66,
+    "viEnd": 238.74
   },
   {
     "start": 427.28,
     "end": 434.2,
     "text": "I am his best friend, and I will always watch over him, and see that he is not led into any temptations.",
     "translation": "Ta là bạn thân nhất của cậu ta, ta phải luôn trông nom để cậu ta không sa vào bất kỳ cám dỗ nào.",
-    "para": 25
+    "para": 25,
+    "viStart": 238.88,
+    "viEnd": 242.48
   },
   {
     "start": 434.98,
     "end": 441.88,
     "text": "Besides, if Hans came here, he might ask me to let him have some flour on credit, and that I could not do.",
     "translation": "Vả lại, nếu Hans lên đây, biết đâu cậu ta lại hỏi mua chịu bột mì, mà chuyện ấy thì ta không thể nào đồng ý được.",
-    "para": 25
+    "para": 25,
+    "viStart": 242.62,
+    "viEnd": 247.34
   },
   {
     "start": 442.66,
     "end": 447.22,
     "text": "Flour is one thing, and friendship is another, and they should not be confused.",
     "translation": "Bột mì là một chuyện, còn tình bạn là chuyện khác, không thể đánh đồng với nhau được.",
-    "para": 25
+    "para": 25,
+    "viStart": 247.48,
+    "viEnd": 250.48
   },
   {
     "start": 447.8,
     "end": 452.02,
     "text": "Why, the words are spelt differently, and mean quite different things.",
     "translation": "Ngay cả cách viết hai từ đó cũng khác nhau, và nghĩa của chúng lại càng khác xa.",
-    "para": 25
+    "para": 25,
+    "viStart": 250.62,
+    "viEnd": 253.66
   },
   {
     "start": 452.34,
     "end": 454.28,
     "text": "Everybody can see that.’",
     "translation": "Ai mà chẳng nhìn thấy điều đó.’",
-    "para": 25
+    "para": 25,
+    "viStart": 253.8,
+    "viEnd": 254.96
   },
   {
     "start": 455.1,
     "end": 456.44,
     "text": "“‘How well you talk!’",
     "translation": "“‘Ông nói hay quá đi mất!’",
-    "para": 26
+    "para": 26,
+    "viStart": 255.1,
+    "viEnd": 256.14
   },
   {
     "start": 456.46,
     "end": 463.02,
     "text": "said the Miller’s Wife, pouring herself out a large glass of warm ale; ‘really I feel quite drowsy.",
     "translation": "bà vợ ông chủ cối xay trầm trồ, vừa rót cho mình một ly bia ấm thật đầy; ‘thật lòng tôi nghe mà cứ thấy buồn ngủ ríu cả mắt.",
-    "para": 26
+    "para": 26,
+    "viStart": 256.28,
+    "viEnd": 260.96
   },
   {
     "start": 463.58,
     "end": 465.26,
     "text": "It is just like being in church.’",
     "translation": "Cảm giác y hệt như đang ngồi trong nhà thờ vậy.’",
-    "para": 26
+    "para": 26,
+    "viStart": 261.1,
+    "viEnd": 262.9
   },
   {
     "start": 467.2,
     "end": 490.64,
     "text": "“‘Lots of people act well,’ answered the Miller; ‘but very few people talk well, which shows that talking is much the more difficult thing of the two, and much the finer thing also’; and he looked sternly across the table at his little son, who felt so ashamed of himself that he hung his head down, and grew quite scarlet, and began to cry into his tea.",
     "translation": "“‘Nhiều người làm việc tốt lắm,’ ông chủ cối xay đáp; ‘nhưng rất ít người biết nói lời hay, điều đó chứng tỏ rằng trong hai việc thì nói khó hơn nhiều, và cũng cao quý hơn nhiều’; rồi ông nghiêm khắc liếc ngang bàn nhìn cậu con trai nhỏ, khiến thằng bé xấu hổ quá đỗi, cúi gằm mặt đỏ bừng và bắt đầu rơi nước mắt lã chã xuống tách trà.",
-    "para": 27
+    "para": 27,
+    "viStart": 263.04,
+    "viEnd": 275.62
   },
   {
     "start": 491.46,
     "end": 495.04,
     "text": "However, he was so young that you must excuse him.”",
     "translation": "Dẫu sao thằng bé cũng còn quá nhỏ nên ông hãy bỏ qua cho nó nhé.”",
-    "para": 27
+    "para": 27,
+    "viStart": 275.76,
+    "viEnd": 278.4
   },
   {
     "start": 496.14,
     "end": 498.16,
     "text": "“Is that the end of the story?”",
     "translation": "“Chuyện hết rồi đấy à?”",
-    "para": 28
+    "para": 28,
+    "viStart": 278.54,
+    "viEnd": 279.38
   },
   {
     "start": 498.16,
     "end": 499.42,
     "text": "asked the Water-rat.",
     "translation": "lão Chuột Nước hỏi.",
-    "para": 28
+    "para": 28,
+    "viStart": 279.52,
+    "viEnd": 280.32
   },
   {
     "start": 500.38,
     "end": 503.62,
     "text": "“Certainly not,” answered the Linnet, “that is the beginning.”",
     "translation": "“Đương nhiên là chưa,” chim Hồng Tước đáp, “đó mới chỉ là khúc mở đầu thôi.”",
-    "para": 29
+    "para": 29,
+    "viStart": 280.46,
+    "viEnd": 283.34
   },
   {
     "start": 505.5,
     "end": 508.06,
     "text": "“Then you are quite behind the age,” said the Water-rat.",
     "translation": "“Thế thì anh quá lỗi thời rồi,” lão Chuột Nước phán.",
-    "para": 30
+    "para": 30,
+    "viStart": 283.48,
+    "viEnd": 285.44
   },
   {
     "start": 508.52,
     "end": 515.38,
     "text": "“Every good story-teller nowadays starts with the end, and then goes on to the beginning, and concludes with the middle.",
     "translation": "“Mọi người kể chuyện giỏi thời nay đều bắt đầu từ đoạn kết, rồi mới quay lại phần mở đầu, và kết thúc bằng khúc giữa.",
-    "para": 30
+    "para": 30,
+    "viStart": 285.58,
+    "viEnd": 290.06
   },
   {
     "start": 516.12,
     "end": 517.42,
     "text": "That is the new method.",
     "translation": "Đó là phương pháp mới đấy.",
-    "para": 30
+    "para": 30,
+    "viStart": 290.2,
+    "viEnd": 291.32
   },
   {
     "start": 517.42,
     "end": 522.72,
     "text": "I heard all about it the other day from a critic who was walking round the pond with a young man.",
     "translation": "Hôm nọ tôi nghe tất tật chuyện này từ một nhà phê bình đi dạo quanh ao cùng một thanh niên.",
-    "para": 30
+    "para": 30,
+    "viStart": 291.46,
+    "viEnd": 294.58
   },
   {
     "start": 523.32,
     "end": 533.66,
     "text": "He spoke of the matter at great length, and I am sure he must have been right, for he had blue spectacles and a bald head, and whenever the young man made any remark, he always answered ‘Pooh!’",
     "translation": "Ông ta bàn luận vấn đề ấy rất dài dòng, và tôi tin chắc ông ta phải đúng, vì ông ta đeo kính xanh, đầu hói, và hễ anh thanh niên kia nhận xét câu gì là ông ta lại đáp ngay một tiếng ‘Xì!’",
-    "para": 30
+    "para": 30,
+    "viStart": 294.72,
+    "viEnd": 302.24
   },
   {
     "start": 536.36,
     "end": 537.52,
     "text": "But pray go on with your story.",
     "translation": "Nhưng anh cứ kể tiếp đi.",
-    "para": 30
+    "para": 30,
+    "viStart": 302.38,
+    "viEnd": 303.42
   },
   {
     "start": 537.98,
     "end": 539.32,
     "text": "I like the Miller immensely.",
     "translation": "Tôi cực kỳ có cảm tình với ông chủ cối xay đấy.",
-    "para": 30
+    "para": 30,
+    "viStart": 303.56,
+    "viEnd": 305.36
   },
   {
     "start": 539.72,
     "end": 544.62,
     "text": "I have all kinds of beautiful sentiments myself, so there is a great sympathy between us.”",
     "translation": "Bản thân tôi cũng có đủ thứ tâm tình cao đẹp, nên giữa chúng tôi có một sự đồng cảm sâu sắc.”",
-    "para": 30
+    "para": 30,
+    "viStart": 305.5,
+    "viEnd": 309.18
   },
   {
     "start": 547.2,
     "end": 560.32,
     "text": "“Well,” said the Linnet, hopping now on one leg and now on the other, “as soon as the winter was over, and the primroses began to open their pale yellow stars, the Miller said to his wife that he would go down and see little Hans.",
     "translation": "“Thế rồi,” chim Hồng Tước vừa nhảy lò cò từ chân này sang chân kia vừa kể tiếp, “ngay khi mùa đông vừa qua, và những bông hoa anh thảo bắt đầu hé mở những ngôi sao vàng nhạt, ông chủ cối xay bảo vợ rằng ông sẽ xuống thăm Hans nhỏ.",
-    "para": 31
+    "para": 31,
+    "viStart": 309.32,
+    "viEnd": 317.96
   },
   {
     "start": 561.92,
     "end": 563.52,
     "text": "“‘Why, what a good heart you have!’",
     "translation": "“‘Ôi, ông đúng là có tấm lòng vàng!’",
-    "para": 32
+    "para": 32,
+    "viStart": 318.1,
+    "viEnd": 319.62
   },
   {
     "start": 563.52,
     "end": 566.4,
     "text": "cried his Wife; ‘you are always thinking of others.",
     "translation": "bà vợ thốt lên; ‘ông lúc nào cũng chỉ nghĩ đến người khác.",
-    "para": 32
+    "para": 32,
+    "viStart": 319.76,
+    "viEnd": 322.0
   },
   {
     "start": 566.88,
     "end": 569.48,
     "text": "And mind you take the big basket with you for the flowers.’",
     "translation": "Mà nhớ mang theo cái giỏ thật to để đựng hoa nhé.’",
-    "para": 32
+    "para": 32,
+    "viStart": 322.14,
+    "viEnd": 324.06
   },
   {
     "start": 570.48,
     "end": 577.62,
     "text": "“So the Miller tied the sails of the windmill together with a strong iron chain, and went down the hill with the basket on his arm.",
     "translation": "“Thế là ông chủ cối xay lấy dây xích sắt chắc chắn buộc chặt cánh quạt cối xay lại, rồi khoác chiếc giỏ lên cánh tay đi xuống đồi.",
-    "para": 33
+    "para": 33,
+    "viStart": 324.2,
+    "viEnd": 329.08
   },
   {
     "start": 578.44,
     "end": 580.44,
     "text": "“‘Good morning, little Hans,’ said the Miller.",
     "translation": "“‘Chào buổi sáng, Hans nhỏ,’ ông chủ cối xay lên tiếng.",
-    "para": 34
+    "para": 34,
+    "viStart": 329.22,
+    "viEnd": 331.38
   },
   {
     "start": 581.54,
     "end": 585.6,
     "text": "“‘Good morning,’ said Hans, leaning on his spade, and smiling from ear to ear.",
     "translation": "“‘Chào buổi sáng,’ Hans đáp, tay tựa lên chiếc mai đào đất, miệng cười toe toét tận mang tai.",
-    "para": 35
+    "para": 35,
+    "viStart": 331.52,
+    "viEnd": 334.96
   },
   {
     "start": 586.64,
     "end": 588.56,
     "text": "“‘And how have you been all the winter?’",
     "translation": "“‘Suốt mùa đông vừa rồi cậu sống thế nào?’",
-    "para": 36
+    "para": 36,
+    "viStart": 335.1,
+    "viEnd": 336.66
   },
   {
     "start": 588.56,
     "end": 589.38,
     "text": "said the Miller.",
     "translation": "ông chủ cối xay hỏi.",
-    "para": 36
+    "para": 36,
+    "viStart": 336.8,
+    "viEnd": 337.8
   },
   {
     "start": 590.34,
     "end": 595.62,
     "text": "“‘Well, really,’ cried Hans, ‘it is very good of you to ask, very good indeed.",
     "translation": "“‘Ôi, thật tình,’ Hans reo lên, ‘ông hỏi thăm thế này thật quý hóa quá, quý hóa lắm ấy.",
-    "para": 37
+    "para": 37,
+    "viStart": 337.94,
+    "viEnd": 341.34
   },
   {
     "start": 596.1,
     "end": 604.7,
     "text": "I am afraid I had rather a hard time of it, but now the spring has come, and I am quite happy, and all my flowers are doing well.’",
     "translation": "Thú thực mùa đông vừa rồi tôi cũng hơi chật vật, nhưng giờ mùa xuân đã về, tôi lại thấy vô cùng hạnh phúc, mà hoa trong vườn tôi cũng đang nở rất đẹp.’",
-    "para": 37
+    "para": 37,
+    "viStart": 341.48,
+    "viEnd": 347.32
   },
   {
     "start": 606.26,
     "end": 611.54,
     "text": "“‘We often talked of you during the winter, Hans,’ said the Miller, ‘and wondered how you were getting on.’",
     "translation": "“‘Suốt mùa đông nhà tôi vẫn thường nhắc đến cậu đấy, Hans ạ,’ ông chủ cối xay nói, ‘cứ thắc mắc không biết cậu xoay xở ra sao.’",
-    "para": 38
+    "para": 38,
+    "viStart": 347.46,
+    "viEnd": 352.54
   },
   {
     "start": 612.46,
     "end": 617.52,
     "text": "“‘That was kind of you,’ said Hans; ‘I was half afraid you had forgotten me.’",
     "translation": "“‘Ông thật tốt bụng,’ Hans cảm động nói; ‘tôi cứ hơi lo là ông đã quên mất tôi rồi.’",
-    "para": 39
+    "para": 39,
+    "viStart": 352.68,
+    "viEnd": 355.8
   },
   {
     "start": 618.48,
     "end": 622.98,
     "text": "“‘Hans, I am surprised at you,’ said the Miller; ‘friendship never forgets.",
     "translation": "“‘Hans à, cậu làm tôi ngạc nhiên quá đấy,’ ông chủ cối xay bảo; ‘tình bạn không bao giờ quên lãng.",
-    "para": 40
+    "para": 40,
+    "viStart": 355.94,
+    "viEnd": 359.66
   },
   {
     "start": 623.44,
     "end": 628.94,
     "text": "That is the wonderful thing about it, but I am afraid you don’t understand the poetry of life.",
     "translation": "Đó mới là điều kỳ diệu của tình bạn, chỉ e là cậu chẳng hiểu được chất thơ của cuộc sống đâu.",
-    "para": 40
+    "para": 40,
+    "viStart": 359.8,
+    "viEnd": 363.16
   },
   {
     "start": 629.58,
     "end": 631.58,
     "text": "How lovely your primroses are looking, by-the-bye!”",
     "translation": "Nhân tiện, mấy khóm hoa anh thảo của cậu trông xinh xắn làm sao!”",
-    "para": 40
+    "para": 40,
+    "viStart": 363.3,
+    "viEnd": 365.74
   },
   {
     "start": 633.26,
     "end": 639.34,
     "text": "“‘They are certainly very lovely,’ said Hans, ‘and it is a most lucky thing for me that I have so many.",
     "translation": "“‘Chúng đẹp thật đấy,’ Hans nói, ‘và may mắn cho tôi biết bao khi năm nay hoa nở nhiều thế này.",
-    "para": 41
+    "para": 41,
+    "viStart": 365.88,
+    "viEnd": 369.4
   },
   {
     "start": 639.82,
     "end": 646.26,
     "text": "I am going to bring them into the market and sell them to the Burgomaster’s daughter, and buy back my wheelbarrow with the money.’",
     "translation": "Tôi định mang chúng ra chợ bán cho con gái ông Thị trưởng, lấy tiền chuộc lại chiếc xe cút kít của mình.’",
-    "para": 41
+    "para": 41,
+    "viStart": 369.54,
+    "viEnd": 373.14
   },
   {
     "start": 647.9,
     "end": 649.08,
     "text": "“‘Buy back your wheelbarrow?",
     "translation": "“‘Chuộc lại chiếc xe cút kít ư?",
-    "para": 42
+    "para": 42,
+    "viStart": 373.28,
+    "viEnd": 374.44
   },
   {
     "start": 649.34,
     "end": 651.36,
     "text": "You don’t mean to say you have sold it?",
     "translation": "Ý cậu là cậu đã bán nó rồi sao?",
-    "para": 42
+    "para": 42,
+    "viStart": 374.58,
+    "viEnd": 376.06
   },
   {
     "start": 651.56,
     "end": 653.96,
     "text": "What a very stupid thing to do!’",
     "translation": "Sao lại làm chuyện dại dột đến thế!’",
-    "para": 42
+    "para": 42,
+    "viStart": 376.2,
+    "viEnd": 377.56
   },
   {
     "start": 655.56,
     "end": 659.62,
     "text": "“‘Well, the fact is,’ said Hans, ‘that I was obliged to.",
     "translation": "“‘Thú thật là,’ Hans phân trần, ‘tôi chẳng còn cách nào khác.",
-    "para": 43
+    "para": 43,
+    "viStart": 377.7,
+    "viEnd": 379.9
   },
   {
     "start": 660.12,
     "end": 666.2,
     "text": "You see the winter was a very bad time for me, and I really had no money at all to buy bread with.",
     "translation": "Ông thấy đấy, mùa đông vừa qua với tôi thật quá khắc nghiệt, tôi chẳng còn lấy một đồng xu dính túi để mua bánh mì.",
-    "para": 43
+    "para": 43,
+    "viStart": 380.04,
+    "viEnd": 384.56
   },
   {
     "start": 666.98,
     "end": 677.5,
     "text": "So I first sold the silver buttons off my Sunday coat, and then I sold my silver chain, and then I sold my big pipe, and at last I sold my wheelbarrow.",
     "translation": "Thế nên thoạt tiên tôi bán mấy chiếc khuy bạc trên áo mặc ngày Chủ nhật, rồi bán sợi dây chuyền bạc, tiếp đó bán luôn chiếc tẩu lớn, và cuối cùng đành bán cả chiếc xe cút kít.",
-    "para": 43
+    "para": 43,
+    "viStart": 384.7,
+    "viEnd": 391.1
   },
   {
     "start": 677.94,
     "end": 681.04,
     "text": "But I am going to buy them all back again now.’",
     "translation": "Nhưng bây giờ tôi sắp mua chuộc lại tất cả rồi.’",
-    "para": 43
+    "para": 43,
+    "viStart": 391.24,
+    "viEnd": 393.04
   },
   {
     "start": 682.66,
     "end": 685.94,
     "text": "“‘Hans,’ said the Miller, ‘I will give you my wheelbarrow.",
     "translation": "“‘Hans này,’ ông chủ cối xay nói, ‘tôi sẽ cho cậu chiếc xe cút kít của tôi.",
-    "para": 44
+    "para": 44,
+    "viStart": 393.18,
+    "viEnd": 396.22
   },
   {
     "start": 686.76,
     "end": 695.28,
     "text": "It is not in very good repair; indeed, one side is gone, and there is something wrong with the wheel-spokes; but in spite of that I will give it to you.",
     "translation": "Nó cũng không còn lành lặn lắm đâu; thực ra thì mất hẳn một bên thành, mà nan hoa bánh xe cũng hơi có vấn đề; nhưng mặc kệ, tôi vẫn cứ tặng cậu.",
-    "para": 44
+    "para": 44,
+    "viStart": 396.36,
+    "viEnd": 402.04
   },
   {
     "start": 695.5,
     "end": 704.04,
     "text": "I know it is very generous of me, and a great many people would think me extremely foolish for parting with it, but I am not like the rest of the world.",
     "translation": "Tôi biết làm thế là quá hào phóng, và khối kẻ sẽ cho rằng tôi thật điên rồ khi đem cho không nó, nhưng tôi đâu có giống thiên hạ.",
-    "para": 44
+    "para": 44,
+    "viStart": 402.18,
+    "viEnd": 407.18
   },
   {
     "start": 704.7,
     "end": 711.18,
     "text": "I think that generosity is the essence of friendship, and, besides, I have got a new wheelbarrow for myself.",
     "translation": "Tôi nghĩ rằng sự hào phóng chính là tinh túy của tình bạn, vả lại tôi cũng mới sắm một chiếc xe cút kít mới rồi.",
-    "para": 44
+    "para": 44,
+    "viStart": 407.32,
+    "viEnd": 411.56
   },
   {
     "start": 711.94,
     "end": 715.98,
     "text": "Yes, you may set your mind at ease, I will give you my wheelbarrow.’",
     "translation": "Ừ, cậu cứ yên tâm đi, tôi nhất định sẽ tặng cậu chiếc xe cút kít của tôi.’",
-    "para": 44
+    "para": 44,
+    "viStart": 411.7,
+    "viEnd": 414.86
   },
   {
     "start": 717.74,
     "end": 723.56,
     "text": "“‘Well, really, that is generous of you,’ said little Hans, and his funny round face glowed all over with pleasure.",
     "translation": "“‘Ôi, ông thật hào phóng quá đỗi,’ Hans nhỏ thốt lên, khuôn mặt tròn trĩnh vui tính của anh rạng rỡ niềm hân hoan.",
-    "para": 45
+    "para": 45,
+    "viStart": 415.0,
+    "viEnd": 419.24
   },
   {
     "start": 724.42,
     "end": 728.22,
     "text": "‘I can easily put it in repair, as I have a plank of wood in the house.’",
     "translation": "‘Tôi sửa nó dễ ợt ấy mà, trong nhà tôi đang sẵn có một tấm ván gỗ.’",
-    "para": 45
+    "para": 45,
+    "viStart": 419.38,
+    "viEnd": 422.34
   },
   {
     "start": 729.42,
     "end": 730.7,
     "text": "“‘A plank of wood!’",
     "translation": "“‘Một tấm ván gỗ ư!’",
-    "para": 46
+    "para": 46,
+    "viStart": 422.48,
+    "viEnd": 423.44
   },
   {
     "start": 730.7,
     "end": 734.82,
     "text": "said the Miller; ‘why, that is just what I want for the roof of my barn.",
     "translation": "ông chủ cối xay kêu lên; ‘trời ơi, đó đúng là thứ tôi đang cần để vá mái nhà kho đây.",
-    "para": 46
+    "para": 46,
+    "viStart": 423.58,
+    "viEnd": 426.98
   },
   {
     "start": 735.36,
     "end": 739.88,
     "text": "There is a very large hole in it, and the corn will all get damp if I don’t stop it up.",
     "translation": "Trên mái có một lỗ thủng to tướng, nếu không bít lại thì lúa mì của tôi sẽ ẩm mốc hết mất.",
-    "para": 46
+    "para": 46,
+    "viStart": 427.12,
+    "viEnd": 430.44
   },
   {
     "start": 740.68,
     "end": 742.14,
     "text": "How lucky you mentioned it!",
     "translation": "May quá là cậu nhắc đến nó!",
-    "para": 46
+    "para": 46,
+    "viStart": 430.58,
+    "viEnd": 431.86
   },
   {
     "start": 742.5,
     "end": 745.84,
     "text": "It is quite remarkable how one good action always breeds another.",
     "translation": "Thật kỳ diệu làm sao khi một nghĩa cử tốt đẹp bao giờ cũng sinh ra một nghĩa cử khác.",
-    "para": 46
+    "para": 46,
+    "viStart": 432.0,
+    "viEnd": 435.2
   },
   {
     "start": 746.62,
     "end": 750.7,
     "text": "I have given you my wheelbarrow, and now you are going to give me your plank.",
     "translation": "Tôi đã tặng cậu chiếc xe cút kít, còn bây giờ cậu lại tặng tôi tấm ván gỗ của cậu.",
-    "para": 46
+    "para": 46,
+    "viStart": 435.34,
+    "viEnd": 438.66
   },
   {
     "start": 751.32,
     "end": 758.3,
     "text": "Of course, the wheelbarrow is worth far more than the plank, but true, friendship never notices things like that.",
     "translation": "Dĩ nhiên chiếc xe cút kít đáng giá hơn tấm ván nhiều, nhưng tình bạn đích thực đâu bao giờ so đo mấy chuyện vặt vãnh ấy.",
-    "para": 46
+    "para": 46,
+    "viStart": 438.8,
+    "viEnd": 443.16
   },
   {
     "start": 758.88,
     "end": 762.76,
     "text": "Pray get it at once, and I will set to work at my barn this very day.’",
     "translation": "Cậu mau vào lấy ra đi, để ngay hôm nay tôi bắt tay vào sửa nhà kho luôn.’",
-    "para": 46
+    "para": 46,
+    "viStart": 443.3,
+    "viEnd": 446.06
   },
   {
     "start": 763.24,
     "end": 767.52,
     "text": "“‘Certainly,’ cried little Hans, and he ran into the shed and dragged the plank out.",
     "translation": "“‘Vâng, ngay đây ạ,’ Hans nhỏ reo lên, rồi chạy vụt vào nhà kho nhỏ lôi tấm ván gỗ ra.",
-    "para": 47
+    "para": 47,
+    "viStart": 446.2,
+    "viEnd": 449.92
   },
   {
     "start": 768.82,
     "end": 780.68,
     "text": "“‘It is not a very big plank,’ said the Miller, looking at it, ‘and I am afraid that after I have mended my barn-roof there won’t be any left for you to mend the wheelbarrow with; but, of course, that is not my fault.",
     "translation": "“‘Tấm ván này không được lớn lắm nhỉ,’ ông chủ cối xay ngắm nghía rồi bảo, ‘tôi e là sau khi tôi vá xong mái nhà kho thì chẳng còn thừa mẩu nào để cậu sửa xe cút kít đâu; nhưng tất nhiên, đó đâu phải lỗi của tôi.",
-    "para": 48
+    "para": 48,
+    "viStart": 450.06,
+    "viEnd": 458.26
   },
   {
     "start": 781.58,
     "end": 786.94,
     "text": "And now, as I have given you my wheelbarrow, I am sure you would like to give me some flowers in return.",
     "translation": "Còn bây giờ, vì tôi đã tặng cậu chiếc xe cút kít rồi, tôi chắc chắn cậu cũng muốn biếu lại tôi ít hoa chứ.",
-    "para": 48
+    "para": 48,
+    "viStart": 458.4,
+    "viEnd": 462.44
   },
   {
     "start": 787.4,
     "end": 790.68,
     "text": "Here is the basket, and mind you fill it quite full.’",
     "translation": "Giỏ đây này, cậu nhớ hái cho thật đầy vào nhé.’",
-    "para": 48
+    "para": 48,
+    "viStart": 462.58,
+    "viEnd": 464.34
   },
   {
     "start": 791.58,
     "end": 792.62,
     "text": "“‘Quite full?’",
     "translation": "“‘Đầy ắp luôn sao ạ?’",
-    "para": 49
+    "para": 49,
+    "viStart": 464.48,
+    "viEnd": 465.48
   },
   {
     "start": 792.98,
     "end": 805.32,
     "text": "said little Hans, rather sorrowfully, for it was really a very big basket, and he knew that if he filled it he would have no flowers left for the market and he was very anxious to get his silver buttons back.",
     "translation": "Hans nhỏ hỏi lại, giọng thoáng chút buồn bã, bởi chiếc giỏ thực sự quá lớn, và anh biết nếu hái đầy giỏ thì sẽ chẳng còn bông hoa nào để mang ra chợ, trong khi anh lại đang nóng lòng muốn chuộc lại mấy chiếc khuy bạc.",
-    "para": 49
+    "para": 49,
+    "viStart": 465.62,
+    "viEnd": 473.98
   },
   {
     "start": 806.74,
     "end": 814.06,
     "text": "“‘Well, really,’ answered the Miller, ‘as I have given you my wheelbarrow, I don’t think that it is much to ask you for a few flowers.",
     "translation": "“‘Nào, thật tình,’ ông chủ cối xay đáp, ‘tôi đã tặng cậu cả một chiếc xe cút kít, xin cậu vài bông hoa đâu có phải chuyện quá đáng.",
-    "para": 50
+    "para": 50,
+    "viStart": 474.12,
+    "viEnd": 479.08
   },
   {
     "start": 814.68,
     "end": 821.74,
     "text": "I may be wrong, but I should have thought that friendship, true friendship, was quite free from selfishness of any kind.’",
     "translation": "Có thể tôi lầm, nhưng tôi cứ tưởng tình bạn, một tình bạn đích thực, phải hoàn toàn trong sạch, không gợn chút ích kỷ nào chứ.’",
-    "para": 50
+    "para": 50,
+    "viStart": 479.22,
+    "viEnd": 483.94
   },
   {
     "start": 822.94,
     "end": 829.44,
     "text": "“‘My dear friend, my best friend,’ cried little Hans, ‘you are welcome to all the flowers in my garden.",
     "translation": "“‘Người bạn quý mến, người bạn tốt nhất của tôi ơi,’ Hans nhỏ vội kêu lên, ‘ông cứ việc lấy hết cả vườn hoa của tôi cũng được.",
-    "para": 51
+    "para": 51,
+    "viStart": 484.08,
+    "viEnd": 488.76
   },
   {
     "start": 829.98,
     "end": 840.04,
     "text": "I would much sooner have your good opinion than my silver buttons, any day’; and he ran and plucked all his pretty primroses, and filled the Miller’s basket.",
     "translation": "Đối với tôi, được ông yêu quý vẫn đáng giá hơn mấy chiếc khuy bạc gấp vạn lần’; nói rồi anh chạy đi hái sạch những bông hoa anh thảo xinh đẹp của mình, chất đầy ắp chiếc giỏ của ông chủ cối xay.",
-    "para": 51
+    "para": 51,
+    "viStart": 488.9,
+    "viEnd": 496.3
   },
   {
     "start": 842.96,
     "end": 849.66,
     "text": "“‘Good-bye, little Hans,’ said the Miller, as he went up the hill with the plank on his shoulder, and the big basket in his hand.",
     "translation": "“‘Tạm biệt nhé, Hans nhỏ,’ ông chủ cối xay nói, vai vác tấm ván gỗ, tay xách chiếc giỏ lớn, ung dung bước lên đồi.",
-    "para": 52
+    "para": 52,
+    "viStart": 496.44,
+    "viEnd": 501.04
   },
   {
     "start": 850.56,
     "end": 857.76,
     "text": "“‘Good-bye,’ said little Hans, and he began to dig away quite merrily, he was so pleased about the wheelbarrow.",
     "translation": "“‘Tạm biệt ông,’ Hans nhỏ đáp, rồi lại bắt đầu vui vẻ cuốc đất, lòng phơi phới nghĩ tới chiếc xe cút kít.",
-    "para": 53
+    "para": 53,
+    "viStart": 501.18,
+    "viEnd": 505.22
   },
   {
     "start": 858.98,
     "end": 866.12,
     "text": "“The next day he was nailing up some honeysuckle against the porch, when he heard the Miller’s voice calling to him from the road.",
     "translation": "“Hôm sau, khi Hans đang đóng đinh buộc mấy dây kim ngân lên mái hiên thì nghe thấy tiếng ông chủ cối xay gọi vọng vào từ ngoài đường.",
-    "para": 54
+    "para": 54,
+    "viStart": 505.36,
+    "viEnd": 510.24
   },
   {
     "start": 866.84,
     "end": 871.04,
     "text": "So he jumped off the ladder, and ran down the garden, and looked over the wall.",
     "translation": "Anh liền nhảy phắt khỏi thang, chạy ra cuối vườn và nhô đầu nhìn qua bờ tường.",
-    "para": 54
+    "para": 54,
+    "viStart": 510.38,
+    "viEnd": 512.94
   },
   {
     "start": 872.58,
     "end": 875.48,
     "text": "“There was the Miller with a large sack of flour on his back.",
     "translation": "“Ngoài kia là ông chủ cối xay đang vác trên lưng một bao bột mì to tướng.",
-    "para": 55
+    "para": 55,
+    "viStart": 513.08,
+    "viEnd": 515.8
   },
   {
     "start": 876.24,
     "end": 880.98,
     "text": "“‘Dear little Hans,’ said the Miller, ‘would you mind carrying this sack of flour for me to market?’",
     "translation": "“‘Hans nhỏ thân mến,’ ông chủ cối xay gọi, ‘cậu có phiền vác hộ tôi bao bột mì này ra chợ bán không?’",
-    "para": 56
+    "para": 56,
+    "viStart": 515.94,
+    "viEnd": 519.82
   },
   {
     "start": 882.14,
     "end": 886.44,
     "text": "“‘Oh, I am so sorry,’ said Hans, ‘but I am really very busy to-day.",
     "translation": "“‘Ôi, tôi thật xin lỗi,’ Hans đáp, ‘nhưng hôm nay tôi bận tối mắt tối mũi mất rồi.",
-    "para": 57
+    "para": 57,
+    "viStart": 519.96,
+    "viEnd": 523.36
   },
   {
     "start": 887.48,
     "end": 894.86,
     "text": "I have got all my creepers to nail up, and all my flowers to water, and all my grass to roll.’",
     "translation": "Tôi còn phải buộc hết đám dây leo, tưới sạch cả vườn hoa, lại phải lăn phẳng bãi cỏ nữa.’",
-    "para": 57
+    "para": 57,
+    "viStart": 523.5,
+    "viEnd": 527.06
   },
   {
     "start": 894.86,
     "end": 903.92,
     "text": "“‘Well, really,’ said the Miller, ‘I think that, considering that I am going to give you my wheelbarrow, it is rather unfriendly of you to refuse.’",
     "translation": "“‘Chà, thật tình đấy,’ ông chủ cối xay nói, ‘xét chuyện tôi sắp tặng cậu chiếc xe cút kít, tôi thấy cậu từ chối thế này có phần hơi thiếu tình bạn đấy.’",
-    "para": 58
+    "para": 58,
+    "viStart": 527.2,
+    "viEnd": 533.0
   },
   {
     "start": 905.0,
     "end": 914.3,
     "text": "“‘Oh, don’t say that,’ cried little Hans, ‘I wouldn’t be unfriendly for the whole world’; and he ran in for his cap, and trudged off with the big sack on his shoulders.",
     "translation": "“‘Ôi, xin ông đừng nói thế,’ Hans nhỏ kêu lên, ‘có cho cả thế giới tôi cũng chẳng bao giờ muốn làm người thiếu tình bạn đâu’; thế là anh chạy vào lấy mũ, rồi lếch thếch vác bao bột to nặng lên vai đi ra chợ.",
-    "para": 59
+    "para": 59,
+    "viStart": 533.14,
+    "viEnd": 541.1
   },
   {
     "start": 915.44,
     "end": 926.24,
     "text": "“It was a very hot day, and the road was terribly dusty, and before Hans had reached the sixth milestone he was so tired that he had to sit down and rest.",
     "translation": "“Hôm ấy trời nắng như đổ lửa, con đường lại bụi mù mịt, chưa đi tới cột mốc thứ sáu mà Hans đã mệt lả đến nỗi phải ngồi bệt xuống nghỉ.",
-    "para": 60
+    "para": 60,
+    "viStart": 541.24,
+    "viEnd": 546.6
   },
   {
     "start": 927.1,
     "end": 931.4,
     "text": "However, he went on bravely, and as last he reached the market.",
     "translation": "Tuy nhiên, anh vẫn gắng gượng bước tiếp, và cuối cùng cũng tới được chợ.",
-    "para": 60
+    "para": 60,
+    "viStart": 546.74,
+    "viEnd": 549.38
   },
   {
     "start": 932.58,
     "end": 943.86,
     "text": "After he had waited there some time, he sold the sack of flour for a very good price, and then he returned home at once, for he was afraid that if he stopped too late he might meet some robbers on the way.",
     "translation": "Đợi một lúc lâu, anh bán được bao bột với giá rất hời, rồi vội vã quay về ngay vì sợ về muộn quá sẽ gặp cướp dọc đường.",
-    "para": 60
+    "para": 60,
+    "viStart": 549.52,
+    "viEnd": 554.04
   },
   {
     "start": 945.66,
     "end": 958.16,
     "text": "“‘It has certainly been a hard day,’ said little Hans to himself as he was going to bed, ‘but I am glad I did not refuse the Miller, for he is my best friend, and, besides, he is going to give me his wheelbarrow.’",
     "translation": "“‘Hôm nay quả là một ngày vất vả,’ Hans nhỏ tự nhủ khi leo lên giường, ‘nhưng may mà mình đã không từ chối ông chủ cối xay, bởi ông ấy là bạn thân nhất của mình, vả lại ông ấy còn sắp tặng mình chiếc xe cút kít nữa chứ.’",
-    "para": 61
+    "para": 61,
+    "viStart": 554.18,
+    "viEnd": 562.34
   },
   {
     "start": 961.98,
     "end": 970.0,
     "text": "“Early the next morning the Miller came down to get the money for his sack of flour, but little Hans was so tired that he was still in bed.",
     "translation": "“Sáng sớm hôm sau, ông chủ cối xay xuống lấy tiền bán bao bột, nhưng Hans nhỏ mệt quá nên vẫn còn nằm trên giường.",
-    "para": 62
+    "para": 62,
+    "viStart": 562.48,
+    "viEnd": 567.08
   },
   {
     "start": 971.36,
     "end": 974.9,
     "text": "“‘Upon my word,’ said the Miller, ‘you are very lazy.",
     "translation": "“‘Thật không thể tin nổi,’ ông chủ cối xay nói, ‘cậu lười biếng quá thể.",
-    "para": 63
+    "para": 63,
+    "viStart": 567.22,
+    "viEnd": 569.9
   },
   {
     "start": 976.08,
     "end": 981.06,
     "text": "Really, considering that I am going to give you my wheelbarrow, I think you might work harder.",
     "translation": "Nói thật lòng, xét chuyện tôi sắp tặng cậu chiếc xe cút kít, tôi nghĩ cậu nên chăm chỉ hơn mới phải.",
-    "para": 63
+    "para": 63,
+    "viStart": 570.04,
+    "viEnd": 573.92
   },
   {
     "start": 982.26,
     "end": 987.12,
     "text": "Idleness is a great sin, and I certainly don’t like any of my friends to be idle or sluggish.",
     "translation": "Lười nhác là một trọng tội, và tôi nhất quyết không thích bất kỳ người bạn nào của mình lại lười biếng hay ù lì cả.",
-    "para": 63
+    "para": 63,
+    "viStart": 574.06,
+    "viEnd": 578.26
   },
   {
     "start": 988.18,
     "end": 991.36,
     "text": "You must not mind my speaking quite plainly to you.",
     "translation": "Cậu đừng giận vì tôi nói thẳng toẹt ra như thế.",
-    "para": 63
+    "para": 63,
+    "viStart": 578.4,
+    "viEnd": 580.28
   },
   {
     "start": 991.7,
     "end": 994.52,
     "text": "Of course I should not dream of doing so if I were not your friend.",
     "translation": "Dĩ nhiên nếu không phải bạn cậu thì tôi chẳng đời nào thèm nói làm gì.",
-    "para": 63
+    "para": 63,
+    "viStart": 580.42,
+    "viEnd": 582.98
   },
   {
     "start": 994.52,
     "end": 999.1,
     "text": "But what is the good of friendship if one cannot say exactly what one means?",
     "translation": "Nhưng tình bạn còn có nghĩa lý gì nếu người ta không thể nói thẳng điều mình nghĩ?",
-    "para": 63
+    "para": 63,
+    "viStart": 583.12,
+    "viEnd": 586.0
   },
   {
     "start": 999.9,
     "end": 1008.4,
     "text": "Anybody can say charming things and try to please and to flatter, but a true friend always says unpleasant things, and does not mind giving pain.",
     "translation": "Kẻ nào mà chẳng biết nói lời đường mật để lấy lòng và nịnh bợ, chỉ có người bạn chân chính mới luôn nói những điều khó nghe, chẳng ngại làm ta đau lòng.",
-    "para": 63
+    "para": 63,
+    "viStart": 586.14,
+    "viEnd": 591.54
   },
   {
     "start": 1009.18,
     "end": 1015.5,
     "text": "Indeed, if he is a really true friend he prefers it, for he knows that then he is doing good.’",
     "translation": "Thật vậy, nếu là một người bạn thực sự chân chính, người ấy còn thích làm thế hơn, vì họ biết mình đang làm điều tốt cho bạn.’",
-    "para": 63
+    "para": 63,
+    "viStart": 591.68,
+    "viEnd": 596.24
   },
   {
     "start": 1017.3,
     "end": 1028.38,
     "text": "“‘I am very sorry,’ said little Hans, rubbing his eyes and pulling off his night-cap, ‘but I was so tired that I thought I would lie in bed for a little time, and listen to the birds singing.",
     "translation": "“‘Tôi thành thật xin lỗi,’ Hans nhỏ vừa dụi mắt vừa kéo chiếc mũ ngủ ra nói, ‘nhưng tôi mệt quá nên định nằm thêm một lát để nghe chim hót.",
-    "para": 64
+    "para": 64,
+    "viStart": 596.38,
+    "viEnd": 601.7
   },
   {
     "start": 1029.3,
     "end": 1032.68,
     "text": "Do you know that I always work better after hearing the birds sing?’",
     "translation": "Ông có biết là hễ nghe chim hót xong thì tôi làm việc năng suất hơn hẳn không?’",
-    "para": 64
+    "para": 64,
+    "viStart": 601.84,
+    "viEnd": 604.76
   },
   {
     "start": 1034.06,
     "end": 1043.22,
     "text": "“‘Well, I am glad of that,’ said the Miller, clapping little Hans on the back, ‘for I want you to come up to the mill as soon as you are dressed, and mend my barn-roof for me.’",
     "translation": "“‘Ồ, nghe thế tôi mừng quá,’ ông chủ cối xay vỗ bồm bộp lên lưng Hans nhỏ nói, ‘bởi vì tôi muốn cậu mặc quần áo xong thì lên ngay cối xay vá lại mái nhà kho giúp tôi.’",
-    "para": 65
+    "para": 65,
+    "viStart": 604.9,
+    "viEnd": 611.7
   },
   {
     "start": 1044.64,
     "end": 1057.24,
     "text": "“Poor little Hans was very anxious to go and work in his garden, for his flowers had not been watered for two days, but he did not like to refuse the Miller, as he was such a good friend to him.",
     "translation": "“Hans nhỏ tội nghiệp sốt ruột muốn ra chăm sóc khu vườn lắm, vì đã hai ngày rồi hoa của anh chưa được tưới nước, nhưng anh lại chẳng nỡ từ chối ông chủ cối xay, bởi ông ấy đối xử quá tốt với mình.",
-    "para": 66
+    "para": 66,
+    "viStart": 611.84,
+    "viEnd": 619.32
   },
   {
     "start": 1058.64,
     "end": 1061.86,
     "text": "“‘Do you think it would be unfriendly of me if I said I was busy?’",
     "translation": "“‘Ông có cho là tôi thiếu tình bạn không nếu tôi bảo hôm nay tôi bận?’",
-    "para": 67
+    "para": 67,
+    "viStart": 619.46,
+    "viEnd": 622.02
   },
   {
     "start": 1062.44,
     "end": 1064.74,
     "text": "he inquired in a shy and timid voice.",
     "translation": "anh rụt rè, e ngại hỏi.",
-    "para": 67
+    "para": 67,
+    "viStart": 622.16,
+    "viEnd": 623.44
   },
   {
     "start": 1066.12,
     "end": 1077.78,
     "text": "“‘Well, really,’ answered the Miller, ‘I do not think it is much to ask of you, considering that I am going to give you my wheelbarrow; but of course if you refuse I will go and do it myself.’",
     "translation": "“‘Chà, nói thật nhé,’ ông chủ cối xay đáp, ‘tôi chẳng thấy nhờ cậu việc này có gì là quá đáng, xét chuyện tôi sắp tặng cậu chiếc xe cút kít; nhưng tất nhiên, nếu cậu từ chối thì tôi đành tự làm lấy vậy.’",
-    "para": 68
+    "para": 68,
+    "viStart": 623.58,
+    "viEnd": 631.74
   },
   {
     "start": 1078.62,
     "end": 1079.1,
     "text": "“‘Oh!",
     "translation": "“‘Ôi!",
-    "para": 69
+    "para": 69,
+    "viStart": 631.88,
+    "viEnd": 632.24
   },
   {
     "start": 1079.3,
     "end": 1084.9,
     "text": "on no account,’ cried little Hans and he jumped out of bed, and dressed himself, and went up to the barn.",
     "translation": "Tuyệt đối không được đâu ạ,’ Hans nhỏ vội kêu lên, rồi nhảy phắt khỏi giường, mặc quần áo và đi thẳng lên nhà kho.",
-    "para": 69
+    "para": 69,
+    "viStart": 632.38,
+    "viEnd": 636.9
   },
   {
     "start": 1086.14,
     "end": 1092.4,
     "text": "“He worked there all day long, till sunset, and at sunset the Miller came to see how he was getting on.",
     "translation": "“Anh làm việc quần quật ở đó suốt cả ngày dài cho tới tận hoàng hôn, và khi mặt trời lặn, ông chủ cối xay mới ra xem anh làm ăn ra sao.",
-    "para": 70
+    "para": 70,
+    "viStart": 637.04,
+    "viEnd": 642.48
   },
   {
     "start": 1094.24,
     "end": 1096.76,
     "text": "“‘Have you mended the hole in the roof yet, little Hans?’",
     "translation": "“‘Cậu đã vá xong lỗ thủng trên mái chưa, Hans nhỏ?’",
-    "para": 71
+    "para": 71,
+    "viStart": 642.62,
+    "viEnd": 644.58
   },
   {
     "start": 1097.04,
     "end": 1098.8,
     "text": "cried the Miller in a cheery voice.",
     "translation": "ông chủ cối xay cất giọng vui vẻ hỏi.",
-    "para": 71
+    "para": 71,
+    "viStart": 644.72,
+    "viEnd": 646.36
   },
   {
     "start": 1099.68,
     "end": 1103.22,
     "text": "“‘It is quite mended,’ answered little Hans, coming down the ladder.",
     "translation": "“‘Xong xuôi cả rồi ạ,’ Hans nhỏ đáp trong lúc trèo xuống thang.",
-    "para": 72
+    "para": 72,
+    "viStart": 646.5,
+    "viEnd": 648.98
   },
   {
     "start": 1104.18,
     "end": 1104.66,
     "text": "“‘Ah!’",
     "translation": "“‘À!’",
-    "para": 73
+    "para": 73,
+    "viStart": 649.12,
+    "viEnd": 649.52
   },
   {
     "start": 1104.72,
     "end": 1109.68,
     "text": "said the Miller, ‘there is no work so delightful as the work one does for others.’",
     "translation": "ông chủ cối xay nói, ‘chẳng có công việc nào thú vị bằng công việc mình làm giúp người khác.’",
-    "para": 73
+    "para": 73,
+    "viStart": 649.66,
+    "viEnd": 652.94
   },
   {
     "start": 1111.18,
     "end": 1119.06,
     "text": "“‘It is certainly a great privilege to hear you talk,’ answered little Hans, sitting down, and wiping his forehead, ‘a very great privilege.",
     "translation": "“‘Được nghe ông trò chuyện quả là một đặc ân lớn,’ Hans nhỏ vừa ngồi xuống lau mồ hôi trán vừa đáp, ‘một đặc ân vô cùng to lớn.",
-    "para": 74
+    "para": 74,
+    "viStart": 653.08,
+    "viEnd": 658.08
   },
   {
     "start": 1119.22,
     "end": 1123.44,
     "text": "But I am afraid I shall never have such beautiful ideas as you have.’",
     "translation": "Chỉ e là cả đời này tôi cũng chẳng bao giờ nghĩ ra được những ý tưởng tuyệt đẹp như ông.’",
-    "para": 74
+    "para": 74,
+    "viStart": 658.22,
+    "viEnd": 661.42
   },
   {
     "start": 1124.62,
     "end": 1124.84,
     "text": "“‘Oh!",
     "translation": "“‘Ồ!",
-    "para": 75
+    "para": 75,
+    "viStart": 661.56,
+    "viEnd": 661.92
   },
   {
     "start": 1124.88,
     "end": 1128.2,
     "text": "they will come to you,’ said the Miller, ‘but you must take more pains.",
     "translation": "Rồi cậu sẽ nghĩ ra thôi,’ ông chủ cối xay bảo, ‘nhưng cậu phải chịu khó rèn luyện thêm.",
-    "para": 75
+    "para": 75,
+    "viStart": 662.06,
+    "viEnd": 665.54
   },
   {
     "start": 1128.76,
     "end": 1134.42,
     "text": "At present you have only the practice of friendship; some day you will have the theory also.’",
     "translation": "Hiện tại cậu mới chỉ biết thực hành tình bạn thôi; một ngày nào đó cậu sẽ nắm vững cả lý thuyết nữa.’",
-    "para": 75
+    "para": 75,
+    "viStart": 665.68,
+    "viEnd": 669.36
   },
   {
     "start": 1135.66,
     "end": 1137.14,
     "text": "“‘Do you really think I shall?’",
     "translation": "“‘Ông thực sự nghĩ tôi sẽ làm được sao?’",
-    "para": 76
+    "para": 76,
+    "viStart": 669.5,
+    "viEnd": 670.98
   },
   {
     "start": 1137.46,
     "end": 1137.72,
     "text": "asked little Hans.",
     "translation": "Hans nhỏ hỏi.",
-    "para": 76
+    "para": 76,
+    "viStart": 671.12,
+    "viEnd": 671.88
   },
   {
     "start": 1139.28,
     "end": 1148.14,
     "text": "“‘I have no doubt of it,’ answered the Miller, ‘but now that you have mended the roof, you had better go home and rest, for I want you to drive my sheep to the mountain to-morrow.’",
     "translation": "“‘Tôi tin chắc là thế,’ ông chủ cối xay đáp, ‘nhưng giờ cậu đã vá xong mái rồi thì về nhà nghỉ ngơi đi nhé, vì ngày mai tôi muốn cậu lùa đàn cừu của tôi lên núi đấy.’",
-    "para": 77
+    "para": 77,
+    "viStart": 672.02,
+    "viEnd": 678.06
   },
   {
     "start": 1150.84,
     "end": 1160.7,
     "text": "“Poor little Hans was afraid to say anything to this, and early the next morning the Miller brought his sheep round to the cottage, and Hans started off with them to the mountain.",
     "translation": "“Hans nhỏ tội nghiệp chẳng dám hé răng nửa lời, và sáng sớm hôm sau ông chủ cối xay lùa đàn cừu đến tận túp lều, thế là Hans lại lên đường dẫn chúng lên núi.",
-    "para": 78
+    "para": 78,
+    "viStart": 678.2,
+    "viEnd": 684.52
   },
   {
     "start": 1161.88,
     "end": 1172.38,
     "text": "It took him the whole day to get there and back; and when he returned he was so tired that he went off to sleep in his chair, and did not wake up till it was broad daylight.",
     "translation": "Anh mất trọn cả một ngày trời mới đi tới nơi rồi quay về được; lúc về đến nhà, anh kiệt sức đến nỗi ngủ thiếp luôn trên ghế, mãi tới lúc trời sáng rõ mới tỉnh dậy.",
-    "para": 78
+    "para": 78,
+    "viStart": 684.66,
+    "viEnd": 690.82
   },
   {
     "start": 1174.64,
     "end": 1179.7,
     "text": "“‘What a delightful time I shall have in my garden,’ he said, and he went to work at once.",
     "translation": "“‘Hôm nay mình sẽ có một ngày thật tuyệt vời trong khu vườn đây,’ anh reo lên, rồi lập tức bắt tay vào làm việc.",
-    "para": 79
+    "para": 79,
+    "viStart": 690.96,
+    "viEnd": 695.0
   },
   {
     "start": 1181.7,
     "end": 1192.2,
     "text": "“But somehow he was never able to look after his flowers at all, for his friend the Miller was always coming round and sending him off on long errands, or getting him to help at the mill.",
     "translation": "“Thế nhưng chẳng hiểu sao anh chẳng bao giờ có lúc nào rảnh để chăm sóc hoa cỏ cả, bởi người bạn chủ cối xay cứ liên tục ghé qua sai anh đi việc vặt đường xa, hoặc gọi anh lên phụ việc ở cối xay.",
-    "para": 80
+    "para": 80,
+    "viStart": 695.14,
+    "viEnd": 702.62
   },
   {
     "start": 1193.66,
     "end": 1203.8,
     "text": "Little Hans was very much distressed at times, as he was afraid his flowers would think he had forgotten them, but he consoled himself by the reflection that the Miller was his best friend.",
     "translation": "Nhiều lúc Hans nhỏ buồn bã lắm, vì anh sợ đám hoa sẽ tưởng mình đã bỏ quên chúng, nhưng anh lại tự an ủi bằng ý nghĩ rằng ông chủ cối xay là người bạn tốt nhất của mình.",
-    "para": 80
+    "para": 80,
+    "viStart": 702.76,
+    "viEnd": 709.6
   },
   {
     "start": 1204.68,
     "end": 1210.72,
     "text": "‘Besides,’ he used to say, ‘he is going to give me his wheelbarrow, and that is an act of pure generosity.’",
     "translation": "‘Vả lại,’ anh vẫn tự nhủ, ‘ông ấy sắp tặng mình chiếc xe cút kít, đó là một nghĩa cử hoàn toàn hào phóng.’",
-    "para": 80
+    "para": 80,
+    "viStart": 709.74,
+    "viEnd": 713.74
   },
   {
     "start": 1212.52,
     "end": 1224.12,
     "text": "“So little Hans worked away for the Miller, and the Miller said all kinds of beautiful things about friendship, which Hans took down in a note-book, and used to read over at night, for he was a very good scholar.",
     "translation": "“Cứ thế, Hans nhỏ miệt mài làm lụng cho ông chủ cối xay, còn ông chủ cối xay thì thao thao bất tuyệt đủ thứ lời hoa mỹ về tình bạn, để Hans chép hết vào một cuốn sổ tay rồi tối tối mang ra đọc lại, vì anh vốn là người rất ham học hỏi.",
-    "para": 81
+    "para": 81,
+    "viStart": 713.88,
+    "viEnd": 723.82
   },
   {
     "start": 1226.06,
     "end": 1232.3,
     "text": "“Now it happened that one evening little Hans was sitting by his fireside when a loud rap came at the door.",
     "translation": "“Rồi một buổi tối nọ, khi Hans nhỏ đang ngồi bên bếp lửa thì có tiếng gõ cửa dồn dập vang lên.",
-    "para": 82
+    "para": 82,
+    "viStart": 723.96,
+    "viEnd": 727.72
   },
   {
     "start": 1233.08,
     "end": 1241.5,
     "text": "It was a very wild night, and the wind was blowing and roaring round the house so terribly that at first he thought it was merely the storm.",
     "translation": "Đó là một đêm mưa bão dữ dội, gió thổi gào rít quanh nhà kinh khủng đến nỗi thoạt tiên anh cứ tưởng chỉ là tiếng bão.",
-    "para": 82
+    "para": 82,
+    "viStart": 727.86,
+    "viEnd": 732.26
   },
   {
     "start": 1242.2,
     "end": 1246.68,
     "text": "But a second rap came, and then a third, louder than any of the others.",
     "translation": "Nhưng rồi tiếng gõ thứ hai lại vang lên, tiếp theo là tiếng thứ ba, còn mạnh hơn cả hai lần trước.",
-    "para": 82
+    "para": 82,
+    "viStart": 732.4,
+    "viEnd": 736.0
   },
   {
     "start": 1247.84,
     "end": 1252.38,
     "text": "“‘It is some poor traveller,’ said little Hans to himself, and he ran to the door.",
     "translation": "“‘Chắc là người lữ hành tội nghiệp nào đó,’ Hans nhỏ tự nhủ, rồi vội chạy ra mở cửa.",
-    "para": 83
+    "para": 83,
+    "viStart": 736.14,
+    "viEnd": 739.46
   },
   {
     "start": 1254.14,
     "end": 1258.26,
     "text": "“There stood the Miller with a lantern in one hand and a big stick in the other.",
     "translation": "“Đứng ngoài cửa chính là ông chủ cối xay, một tay cầm đèn lồng, một tay cầm cây gậy lớn.",
-    "para": 84
+    "para": 84,
+    "viStart": 739.6,
+    "viEnd": 743.0
   },
   {
     "start": 1259.24,
     "end": 1262.62,
     "text": "“‘Dear little Hans,’ cried the Miller, ‘I am in great trouble.",
     "translation": "“‘Hans nhỏ thân mến ơi,’ ông chủ cối xay kêu lên, ‘tôi đang gặp chuyện khốn đốn quá.",
-    "para": 85
+    "para": 85,
+    "viStart": 743.14,
+    "viEnd": 746.26
   },
   {
     "start": 1263.14,
     "end": 1267.84,
     "text": "My little boy has fallen off a ladder and hurt himself, and I am going for the Doctor.",
     "translation": "Thằng con trai nhỏ của tôi bị ngã từ trên thang xuống bị thương rồi, tôi đang phải đi mời bác sĩ.",
-    "para": 85
+    "para": 85,
+    "viStart": 746.4,
+    "viEnd": 749.84
   },
   {
     "start": 1268.3,
     "end": 1277.18,
     "text": "But he lives so far away, and it is such a bad night, that it has just occurred to me that it would be much better if you went instead of me.",
     "translation": "Nhưng nhà bác sĩ xa quá, mà đêm nay trời lại xấu thế này, nên tôi chợt nảy ra ý nghĩ rằng cậu đi thay tôi thì tốt hơn nhiều.",
-    "para": 85
+    "para": 85,
+    "viStart": 749.98,
+    "viEnd": 754.98
   },
   {
     "start": 1277.88,
     "end": 1284.84,
     "text": "You know I am going to give you my wheelbarrow, and so, it is only fair that you should do something for me in return.’",
     "translation": "Cậu biết đấy, tôi sắp tặng cậu chiếc xe cút kít, vậy nên cậu làm giúp tôi chút việc để đáp lại cũng là lẽ công bằng thôi.’",
-    "para": 85
+    "para": 85,
+    "viStart": 755.12,
+    "viEnd": 760.0
   },
   {
     "start": 1286.62,
     "end": 1293.0,
     "text": "“‘Certainly,’ cried little Hans, ‘I take it quite as a compliment your coming to me, and I will start off at once.",
     "translation": "“‘Tất nhiên rồi,’ Hans nhỏ vội đáp, ‘ông tìm đến tôi thế này là nể trọng tôi lắm, tôi sẽ đi ngay lập tức.",
-    "para": 86
+    "para": 86,
+    "viStart": 760.14,
+    "viEnd": 764.46
   },
   {
     "start": 1293.0,
     "end": 1298.76,
     "text": "But you must lend me your lantern, as the night is so dark that I am afraid I might fall into the ditch.’",
     "translation": "Nhưng ông cho tôi mượn chiếc đèn lồng nhé, đêm tối đen như mực, tôi sợ mình sẩy chân ngã xuống mương mất.’",
-    "para": 86
+    "para": 86,
+    "viStart": 764.6,
+    "viEnd": 768.44
   },
   {
     "start": 1300.58,
     "end": 1308.68,
     "text": "“‘I am very sorry,’ answered the Miller, ‘but it is my new lantern, and it would be a great loss to me if anything happened to it.’",
     "translation": "“‘Tôi rất lấy làm tiếc,’ ông chủ cối xay đáp, ‘nhưng đây là chiếc đèn lồng mới tinh của tôi, nhỡ có mệnh hệ gì thì tôi thiệt hại nặng lắm.’",
-    "para": 87
+    "para": 87,
+    "viStart": 768.58,
+    "viEnd": 773.86
   },
   {
     "start": 1311.8,
     "end": 1322.7,
     "text": "“‘Well, never mind, I will do without it,’ cried little Hans, and he took down his great fur coat, and his warm scarlet cap, and tied a muffler round his throat, and started off.",
     "translation": "“‘Thôi không sao đâu, tôi đi không cần đèn cũng được,’ Hans nhỏ nói, rồi với lấy chiếc áo khoác lông dày, đội chiếc mũ đỏ ấm áp, quấn khăn kín cổ và lao ra khỏi nhà.",
-    "para": 88
+    "para": 88,
+    "viStart": 774.0,
+    "viEnd": 780.32
   },
   {
     "start": 1323.68,
     "end": 1325.96,
     "text": "“What a dreadful storm it was!",
     "translation": "“Cơn bão mới khủng khiếp làm sao!",
-    "para": 89
+    "para": 89,
+    "viStart": 780.46,
+    "viEnd": 781.7
   },
   {
     "start": 1326.28,
     "end": 1333.5,
     "text": "The night was so black that little Hans could hardly see, and the wind was so strong that he could scarcely stand.",
     "translation": "Đêm tối mịt mùng đến nỗi Hans nhỏ hầu như chẳng nhìn thấy gì, còn gió thì quật mạnh đến mức anh gần như không đứng vững nổi.",
-    "para": 89
+    "para": 89,
+    "viStart": 781.84,
+    "viEnd": 786.52
   },
   {
     "start": 1334.22,
     "end": 1342.48,
     "text": "However, he was very courageous, and after he had been walking about three hours, he arrived at the Doctor’s house, and knocked at the door.",
     "translation": "Dẫu vậy, anh vẫn vô cùng can đảm, và sau khi lặn lội suốt chừng ba tiếng đồng hồ, cuối cùng anh cũng tới được nhà bác sĩ và gõ cửa.",
-    "para": 89
+    "para": 89,
+    "viStart": 786.66,
+    "viEnd": 792.02
   },
   {
     "start": 1343.78,
     "end": 1344.74,
     "text": "“‘Who is there?’",
     "translation": "“‘Ai ngoài đó?’",
-    "para": 90
+    "para": 90,
+    "viStart": 792.16,
+    "viEnd": 792.76
   },
   {
     "start": 1344.76,
     "end": 1347.94,
     "text": "cried the Doctor, putting his head out of his bedroom window.",
     "translation": "ông bác sĩ thò đầu ra khỏi cửa sổ phòng ngủ hỏi vọng xuống.",
-    "para": 90
+    "para": 90,
+    "viStart": 792.9,
+    "viEnd": 795.22
   },
   {
     "start": 1348.8,
     "end": 1350.28,
     "text": "“‘Little Hans, Doctor.’",
     "translation": "“‘Cháu là Hans nhỏ đây, thưa bác sĩ.’",
-    "para": 91
+    "para": 91,
+    "viStart": 795.36,
+    "viEnd": 796.88
   },
   {
     "start": 1351.32,
     "end": 1352.68,
     "text": "“’What do you want, little Hans?’",
     "translation": "“‘Có chuyện gì thế, Hans nhỏ?’",
-    "para": 92
+    "para": 92,
+    "viStart": 797.02,
+    "viEnd": 798.42
   },
   {
     "start": 1353.92,
     "end": 1359.84,
     "text": "“‘The Miller’s son has fallen from a ladder, and has hurt himself, and the Miller wants you to come at once.’",
     "translation": "“‘Con trai ông chủ cối xay bị ngã thang bị thương rồi, ông ấy nhờ bác sĩ đến ngay lập tức ạ.’",
-    "para": 93
+    "para": 93,
+    "viStart": 798.56,
+    "viEnd": 802.2
   },
   {
     "start": 1359.84,
     "end": 1361.52,
     "text": "“‘All right!’",
     "translation": "“‘Được rồi!’",
-    "para": 94
+    "para": 94,
+    "viStart": 802.34,
+    "viEnd": 802.86
   },
   {
     "start": 1361.52,
     "end": 1372.8,
     "text": "said the Doctor; and he ordered his horse, and his big boots, and his lantern, and came downstairs, and rode off in the direction of the Miller’s house, little Hans trudging behind him.",
     "translation": "bác sĩ nói; rồi ông sai người dắt ngựa, mang đôi ủng lớn và chiếc đèn lồng ra, bước xuống nhà, phi ngựa thẳng hướng nhà ông chủ cối xay, còn Hans nhỏ thì lội bộ lếch thếch theo sau.",
-    "para": 94
+    "para": 94,
+    "viStart": 803.0,
+    "viEnd": 810.32
   },
   {
     "start": 1373.62,
     "end": 1382.68,
     "text": "“But the storm grew worse and worse, and the rain fell in torrents, and little Hans could not see where he was going, or keep up with the horse.",
     "translation": "“Nhưng cơn bão mỗi lúc một dữ dội hơn, mưa trút xuống như thác đổ, khiến Hans nhỏ chẳng thể thấy đường đi, cũng không sao theo kịp bước ngựa.",
-    "para": 95
+    "para": 95,
+    "viStart": 810.46,
+    "viEnd": 815.66
   },
   {
     "start": 1383.46,
     "end": 1393.54,
     "text": "At last he lost his way, and wandered off on the moor, which was a very dangerous place, as it was full of deep holes, and there poor little Hans was drowned.",
     "translation": "Cuối cùng anh bị lạc lối, đi nhầm vào vùng đầm lầy hoang vắng, một nơi cực kỳ nguy hiểm vì đầy những hố sâu, và thế là Hans nhỏ tội nghiệp đã chết đuối ở đó.",
-    "para": 95
+    "para": 95,
+    "viStart": 815.8,
+    "viEnd": 821.92
   },
   {
     "start": 1394.32,
     "end": 1402.54,
     "text": "His body was found the next day by some goatherds, floating in a great pool of water, and was brought back by them to the cottage.",
     "translation": "Hôm sau, mấy người chăn dê tìm thấy thi thể anh nổi lên trong một vũng nước lớn, liền khiêng anh về túp lều.",
-    "para": 95
+    "para": 95,
+    "viStart": 822.06,
+    "viEnd": 826.14
   },
   {
     "start": 1404.32,
     "end": 1410.52,
     "text": "“Everybody went to little Hans’ funeral, as he was so popular, and the Miller was the chief mourner.",
     "translation": "“Mọi người đều tới dự đám tang của Hans nhỏ vì anh vốn được lòng tất cả, còn ông chủ cối xay thì đứng ở vị trí người để tang chính.",
-    "para": 96
+    "para": 96,
+    "viStart": 826.28,
+    "viEnd": 831.48
   },
   {
     "start": 1412.18,
     "end": 1425.28,
     "text": "“‘As I was his best friend,’ said the Miller, ‘it is only fair that I should have the best place’; so he walked at the head of the procession in a long black cloak, and every now and then he wiped his eyes with a big pocket-handkerchief.",
     "translation": "“‘Vì tôi là bạn thân nhất của cậu ấy,’ ông chủ cối xay nói, ‘nên tôi đứng ở vị trí trang trọng nhất cũng là lẽ công bằng’; thế là ông ta khoác tấm áo choàng đen dài bước dẫn đầu đoàn tang lễ, thỉnh thoảng lại rút chiếc khăn tay lớn ra chấm chấm nước mắt.",
-    "para": 97
+    "para": 97,
+    "viStart": 831.62,
+    "viEnd": 840.92
   },
   {
     "start": 1428.22,
     "end": 1439.4,
     "text": "“‘Little Hans is certainly a great loss to every one,’ said the Blacksmith, when the funeral was over, and they were all seated comfortably in the inn, drinking spiced wine and eating sweet cakes.",
     "translation": "“‘Hans nhỏ ra đi thực sự là một mất mát lớn cho tất cả mọi người,’ anh thợ rèn nói khi tang lễ đã xong xuôi, và mọi người đang ngồi ấm cúng trong quán rượu, nhâm nhi rượu vang pha gia vị và ăn bánh ngọt.",
-    "para": 98
+    "para": 98,
+    "viStart": 841.06,
+    "viEnd": 848.54
   },
   {
     "start": 1440.62,
     "end": 1448.88,
     "text": "“‘A great loss to me at any rate,’ answered the Miller; ‘why, I had as good as given him my wheelbarrow, and now I really don’t know what to do with it.",
     "translation": "“‘Ít nhất thì đó là một mất mát lớn đối với tôi,’ ông chủ cối xay đáp lời; ‘thử nghĩ xem, tôi gần như đã tặng đứt cho cậu ta chiếc xe cút kít của mình rồi, giờ thì tôi thật chẳng biết phải xử lý nó ra sao nữa.",
-    "para": 99
+    "para": 99,
+    "viStart": 848.68,
+    "viEnd": 856.8
   },
   {
     "start": 1449.18,
     "end": 1456.62,
     "text": "It is very much in my way at home, and it is in such bad repair that I could not get anything for it if I sold it.",
     "translation": "Để ở nhà thì chật chỗ vướng víu, mà nó lại hư hỏng nặng đến mức đem bán cũng chẳng ai thèm mua.",
-    "para": 99
+    "para": 99,
+    "viStart": 856.94,
+    "viEnd": 860.7
   },
   {
     "start": 1456.64,
     "end": 1459.82,
     "text": "I will certainly take care not to give away anything again.",
     "translation": "Từ nay về sau tôi nhất định phải cẩn thận, không bao giờ cho không ai thứ gì nữa.",
-    "para": 99
+    "para": 99,
+    "viStart": 860.84,
+    "viEnd": 863.92
   },
   {
     "start": 1460.16,
     "end": 1462.46,
     "text": "One always suffers for being generous.’”",
     "translation": "Ở đời hễ cứ hào phóng là thế nào cũng chịu thiệt.’”",
-    "para": 99
+    "para": 99,
+    "viStart": 864.06,
+    "viEnd": 866.02
   },
   {
     "start": 1464.8,
     "end": 1465.32,
     "text": "“Well?”",
     "translation": "“Sao nữa?”",
-    "para": 100
+    "para": 100,
+    "viStart": 866.16,
+    "viEnd": 866.76
   },
   {
     "start": 1465.6,
     "end": 1468.2,
     "text": "said the Water-rat, after a long pause.",
     "translation": "lão Chuột Nước hỏi sau một hồi im lặng khá lâu.",
-    "para": 100
+    "para": 100,
+    "viStart": 866.9,
+    "viEnd": 868.58
   },
   {
     "start": 1469.98,
     "end": 1471.4,
     "text": "“Well, that is the end,” said the Linnet.",
     "translation": "“Thì hết chuyện rồi đấy,” chim Hồng Tước đáp.",
-    "para": 101
+    "para": 101,
+    "viStart": 868.72,
+    "viEnd": 870.2
   },
   {
     "start": 1473.04,
     "end": 1474.52,
     "text": "“But what became of the Miller?”",
     "translation": "“Nhưng ông chủ cối xay sau đó ra sao?”",
-    "para": 102
+    "para": 102,
+    "viStart": 870.34,
+    "viEnd": 871.78
   },
   {
     "start": 1474.52,
     "end": 1475.78,
     "text": "asked the Water-rat.",
     "translation": "lão Chuột Nước gặng hỏi.",
-    "para": 102
+    "para": 102,
+    "viStart": 871.92,
+    "viEnd": 872.88
   },
   {
     "start": 1476.7,
     "end": 1477.02,
     "text": "“Oh!",
     "translation": "“Ồ!",
-    "para": 103
+    "para": 103,
+    "viStart": 873.02,
+    "viEnd": 873.38
   },
   {
     "start": 1477.2,
     "end": 1481.8,
     "text": "I really don’t know,” replied the Linnet; “and I am sure that I don’t care.”",
     "translation": "Tôi thật sự chẳng biết,” chim Hồng Tước đáp; “mà tôi cũng chẳng hơi đâu bận tâm.”",
-    "para": 103
+    "para": 103,
+    "viStart": 873.52,
+    "viEnd": 876.56
   },
   {
     "start": 1481.8,
     "end": 1486.86,
     "text": "“It is quite evident then that you have no sympathy in your nature,” said the Water-rat.",
     "translation": "“Vậy thì rõ ràng bản tính anh chẳng có lấy một chút đồng cảm nào cả,” lão Chuột Nước kết luận.",
-    "para": 104
+    "para": 104,
+    "viStart": 876.7,
+    "viEnd": 880.42
   },
   {
     "start": 1488.42,
     "end": 1492.24,
     "text": "“I am afraid you don’t quite see the moral of the story,” remarked the Linnet.",
     "translation": "“Tôi e là ông chưa hiểu rõ bài học luân lý của câu chuyện rồi,” chim Hồng Tước nhận xét.",
-    "para": 105
+    "para": 105,
+    "viStart": 880.56,
+    "viEnd": 883.72
   },
   {
     "start": 1493.18,
     "end": 1493.86,
     "text": "“The what?”",
     "translation": "“Cái gì cơ?”",
-    "para": 106
+    "para": 106,
+    "viStart": 883.86,
+    "viEnd": 884.46
   },
   {
     "start": 1494.46,
     "end": 1495.64,
     "text": "screamed the Water-rat.",
     "translation": "lão Chuột Nước rít lên.",
-    "para": 106
+    "para": 106,
+    "viStart": 884.6,
+    "viEnd": 885.6
   },
   {
     "start": 1496.42,
     "end": 1497.1,
     "text": "“The moral.”",
     "translation": "“Bài học luân lý ấy.”",
-    "para": 107
+    "para": 107,
+    "viStart": 885.74,
+    "viEnd": 886.66
   },
   {
     "start": 1498.26,
     "end": 1501.4,
     "text": "“Do you mean to say that the story has a moral?”",
     "translation": "“Ý anh muốn nói câu chuyện này có bài học luân lý sao?”",
-    "para": 108
+    "para": 108,
+    "viStart": 886.8,
+    "viEnd": 888.84
   },
   {
     "start": 1502.18,
     "end": 1503.08,
     "text": "“Certainly,” said the Linnet.",
     "translation": "“Tất nhiên rồi,” chim Hồng Tước đáp.",
-    "para": 109
+    "para": 109,
+    "viStart": 888.98,
+    "viEnd": 890.22
   },
   {
     "start": 1505.88,
     "end": 1512.22,
     "text": "“Well, really,” said the Water-rat, in a very angry manner, “I think you should have told me that before you began.",
     "translation": "“Chà, thật quá đáng,” lão Chuột Nước tức giận nói, “lẽ ra anh phải báo trước cho tôi điều đó trước khi bắt đầu kể mới phải.",
-    "para": 110
+    "para": 110,
+    "viStart": 890.36,
+    "viEnd": 894.68
   },
   {
     "start": 1512.7,
     "end": 1518.42,
     "text": "If you had done so, I certainly would not have listened to you; in fact, I should have said ‘Pooh,’ like the critic.",
     "translation": "Nếu anh nói trước, tôi nhất định đã chẳng thèm nghe anh kể đâu; thậm chí tôi đã kêu lên ‘Xì!’ giống như ông nhà phê bình kia rồi.",
-    "para": 110
+    "para": 110,
+    "viStart": 894.82,
+    "viEnd": 899.66
   },
   {
     "start": 1519.2,
     "end": 1528.6,
     "text": "However, I can say it now”; so he shouted out “Pooh” at the top of his voice, gave a whisk with his tail, and went back into his hole.",
     "translation": "Nhưng thôi, giờ nói cũng chẳng muộn”; thế là lão hét toáng lên một tiếng “Xì!” hết cỡ, vẫy đuôi một cái rồi chui tọt trở vào hang.",
-    "para": 110
+    "para": 110,
+    "viStart": 899.8,
+    "viEnd": 904.92
   },
   {
     "start": 1530.38,
     "end": 1532.0,
     "text": "“And how do you like the Water-rat?”",
     "translation": "“Anh thấy lão Chuột Nước thế nào?”",
-    "para": 111
+    "para": 111,
+    "viStart": 905.06,
+    "viEnd": 906.3
   },
   {
     "start": 1532.0,
     "end": 1535.42,
     "text": "asked the Duck, who came paddling up some minutes afterwards.",
     "translation": "vịt mẹ hỏi khi bơi lại gần vài phút sau đó.",
-    "para": 111
+    "para": 111,
+    "viStart": 906.44,
+    "viEnd": 908.12
   },
   {
     "start": 1535.42,
     "end": 1546.28,
     "text": "“He has a great many good points, but for my own part I have a mother’s feelings, and I can never look at a confirmed bachelor without the tears coming into my eyes.”",
     "translation": "“Lão cũng có nhiều điểm tốt đấy, nhưng riêng phần tôi thì tôi mang tấm lòng của một người mẹ, và tôi chẳng bao giờ nhìn thấy một gã độc thân cố hữu mà không rưng rưng nước mắt.”",
-    "para": 111
+    "para": 111,
+    "viStart": 908.26,
+    "viEnd": 914.5
   },
   {
     "start": 1547.6,
     "end": 1550.12,
     "text": "“I am rather afraid that I have annoyed him,” answered the Linnet.",
     "translation": "“Tôi hơi lo là mình đã làm lão phật ý rồi,” chim Hồng Tước đáp.",
-    "para": 112
+    "para": 112,
+    "viStart": 914.64,
+    "viEnd": 916.96
   },
   {
     "start": 1551.46,
     "end": 1554.78,
     "text": "“The fact is, that I told him a story with a moral.”",
     "translation": "“Thực ra là tôi vừa kể cho lão nghe một câu chuyện có bài học luân lý.”",
-    "para": 112
+    "para": 112,
+    "viStart": 917.1,
+    "viEnd": 919.82
   },
   {
     "start": 1554.78,
     "end": 1556.02,
     "text": "“Ah!",
     "translation": "“Chao ôi!",
-    "para": 113
+    "para": 113,
+    "viStart": 919.96,
+    "viEnd": 920.48
   },
   {
     "start": 1556.02,
     "end": 1560.68,
     "text": "that is always a very dangerous thing to do,” said the Duck.",
     "translation": "Làm thế lúc nào cũng vô cùng nguy hiểm đấy,” vịt mẹ nói.",
-    "para": 113
+    "para": 113,
+    "viStart": 920.62,
+    "viEnd": 922.94
   },
   {
     "start": 1561.5,
     "end": 1564.7,
     "text": "And I quite agree with her.",
     "translation": "Và tôi hoàn toàn đồng ý với bà ấy.",
-    "para": 114
+    "para": 114,
+    "viStart": 923.08,
+    "viEnd": 924.56
   },
   {
     "start": 1564.7,
     "end": 1565.68,
     "text": "[Picture: Decorative graphic of windmill and overturned barrow]",
     "translation": "[Minh họa: Tranh trang trí hình cối xay gió và chiếc xe cút kít bị lật ngửa]",
-    "para": 115
+    "para": 115,
+    "viStart": 924.7,
+    "viEnd": 927.82
   }
 ]

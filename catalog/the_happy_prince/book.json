@@ -52,7 +52,9 @@
       "sentenceCount": 243,
       "audioUrl": "https://www.archive.org/download/hpot_librivox/hpot_04_devoted_friend_64kb.mp3",
       "durationMs": 1567695,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_happy_prince/04_The_Devoted_Friend.vi.mp3",
+      "durationMsVi": 927984
     },
     {
       "index": 5,
