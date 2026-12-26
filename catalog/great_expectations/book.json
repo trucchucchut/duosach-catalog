@@ -43,7 +43,9 @@
       "sentenceCount": 121,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_03_dickens_64kb.mp3",
       "durationMs": 768000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/03_Chapter_III.vi.mp3",
+      "durationMsVi": 451920
     },
     {
       "index": 4,
@@ -350,8 +352,8 @@
       "syncFile": "31_Chapter_XXXI.sync.json",
       "sentenceCount": 94,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_31_dickens_64kb.mp3",
-      "durationMs": 874000,
-      "whisperAligned": false
+      "durationMs": 876016,
+      "whisperAligned": true
     },
     {
       "index": 32,
@@ -361,8 +363,8 @@
       "syncFile": "32_Chapter_XXXII.sync.json",
       "sentenceCount": 126,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_32_dickens_64kb.mp3",
-      "durationMs": 869000,
-      "whisperAligned": false
+      "durationMs": 871862,
+      "whisperAligned": true
     },
     {
       "index": 33,
@@ -372,8 +374,8 @@
       "syncFile": "33_Chapter_XXXIII.sync.json",
       "sentenceCount": 140,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_33_dickens_64kb.mp3",
-      "durationMs": 1093000,
-      "whisperAligned": false
+      "durationMs": 1096150,
+      "whisperAligned": true
     },
     {
       "index": 34,
@@ -383,8 +385,8 @@
       "syncFile": "34_Chapter_XXXIV.sync.json",
       "sentenceCount": 90,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_34_dickens_64kb.mp3",
-      "durationMs": 924000,
-      "whisperAligned": false
+      "durationMs": 927007,
+      "whisperAligned": true
     },
     {
       "index": 35,
@@ -394,8 +396,8 @@
       "syncFile": "35_Chapter_XXXV.sync.json",
       "sentenceCount": 146,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_35_dickens_64kb.mp3",
-      "durationMs": 1223000,
-      "whisperAligned": false
+      "durationMs": 1226318,
+      "whisperAligned": true
     },
     {
       "index": 36,
@@ -405,8 +407,8 @@
       "syncFile": "36_Chapter_XXXVI.sync.json",
       "sentenceCount": 152,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_36_dickens_64kb.mp3",
-      "durationMs": 1043000,
-      "whisperAligned": false
+      "durationMs": 1046282,
+      "whisperAligned": true
     },
     {
       "index": 37,
@@ -416,8 +418,8 @@
       "syncFile": "37_Chapter_XXXVII.sync.json",
       "sentenceCount": 111,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_37_dickens_64kb.mp3",
-      "durationMs": 1120000,
-      "whisperAligned": false
+      "durationMs": 1122899,
+      "whisperAligned": true
     },
     {
       "index": 38,
@@ -427,8 +429,8 @@
       "syncFile": "38_Chapter_XXXVIII.sync.json",
       "sentenceCount": 258,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_38_dickens_64kb.mp3",
-      "durationMs": 1989000,
-      "whisperAligned": false
+      "durationMs": 1992124,
+      "whisperAligned": true
     },
     {
       "index": 39,
