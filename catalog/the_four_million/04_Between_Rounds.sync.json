@@ -4,1119 +4,1439 @@
     "end": 22.7,
     "text": "Between Rounds",
     "translation": "Giữa hai hiệp đấu",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 0.8
   },
   {
     "start": 24.84,
     "end": 29.28,
     "text": "The May moon shone bright upon the private boarding-house of Mrs. Murphy.",
     "translation": "Ánh trăng tháng Năm tỏa sáng rực rỡ xuống khu nhà trọ tư nhân của bà Murphy.",
-    "para": 1
+    "para": 1,
+    "viStart": 0.94,
+    "viEnd": 3.9
   },
   {
     "start": 30.02,
     "end": 36.36,
     "text": "By reference to the almanac a large amount of territory will be discovered upon which its rays also fell.",
     "translation": "Nếu tra cuốn niên lịch, người ta sẽ thấy ánh trăng ấy còn chiếu rọi xuống một vùng lãnh thổ rộng lớn khác nữa.",
-    "para": 1
+    "para": 1,
+    "viStart": 4.04,
+    "viEnd": 7.84
   },
   {
     "start": 37.0,
     "end": 39.92,
     "text": "Spring was in its heydey, with hay fever soon to follow.",
     "translation": "Mùa xuân đang vào độ rực rỡ nhất, và mùa dị ứng phấn hoa cũng sắp nối gót theo sau.",
-    "para": 1
+    "para": 1,
+    "viStart": 7.98,
+    "viEnd": 11.22
   },
   {
     "start": 40.66,
     "end": 45.16,
     "text": "The parks were green with new leaves and buyers for the Western and Southern trade.",
     "translation": "Các công viên xanh mướt chồi non và đầy rẫy những tay thương lái từ miền Tây cùng miền Nam lên nhập hàng.",
-    "para": 1
+    "para": 1,
+    "viStart": 11.36,
+    "viEnd": 15.08
   },
   {
     "start": 46.0,
     "end": 56.62,
     "text": "Flowers and summer-resort agents were blowing; the air and answers to Lawson were growing milder; hand-organs, fountains and pinochle were playing everywhere.",
     "translation": "Hoa cỏ và cánh cò khu nghỉ dưỡng mùa hè thi nhau nở rộ; bầu không khí cùng những lời đáp trả ông Lawson đều dịu hẳn xuống; đàn ống quay tay, đài phun nước và bài pinochle vang lên khắp chốn.",
-    "para": 1
+    "para": 1,
+    "viStart": 15.22,
+    "viEnd": 22.54
   },
   {
     "start": 57.78,
     "end": 60.66,
     "text": "The windows of Mrs. Murphy’s boarding-house were open.",
     "translation": "Các ô cửa sổ khu nhà trọ bà Murphy đều mở toang.",
-    "para": 2
+    "para": 2,
+    "viStart": 22.68,
+    "viEnd": 24.88
   },
   {
     "start": 61.12,
     "end": 67.04,
     "text": "A group of boarders were seated on the high stoop upon round, flat mats like German pancakes.",
     "translation": "Một nhóm khách trọ đang ngồi trên bậc thềm cao, lót dưới mông những tấm đệm tròn dẹt trông như bánh kếp Đức.",
-    "para": 2
+    "para": 2,
+    "viStart": 25.02,
+    "viEnd": 28.62
   },
   {
     "start": 68.1,
     "end": 72.5,
     "text": "In one of the second-floor front windows Mrs. McCaskey awaited her husband.",
     "translation": "Bên một ô cửa sổ mặt tiền tầng hai, bà McCaskey đang chờ chồng về.",
-    "para": 3
+    "para": 3,
+    "viStart": 28.76,
+    "viEnd": 31.72
   },
   {
     "start": 73.24,
     "end": 74.84,
     "text": "Supper was cooling on the table.",
     "translation": "Bữa tối đang nguội dần trên bàn.",
-    "para": 3
+    "para": 3,
+    "viStart": 31.86,
+    "viEnd": 33.02
   },
   {
     "start": 75.46,
     "end": 77.14,
     "text": "Its heat went into Mrs. McCaskey.",
     "translation": "Hơi nóng của nó truyền hết sang người bà McCaskey.",
-    "para": 3
+    "para": 3,
+    "viStart": 33.16,
+    "viEnd": 35.24
   },
   {
     "start": 77.92,
     "end": 80.86,
     "text": "At nine Mr. McCaskey came.",
     "translation": "Đúng chín giờ, ông McCaskey về tới.",
-    "para": 4
+    "para": 4,
+    "viStart": 35.38,
+    "viEnd": 37.3
   },
   {
     "start": 81.22,
     "end": 92.12,
     "text": "He carried his coat on his arm and his pipe in his teeth; and he apologised for disturbing the boarders on the steps as he selected spots of stone between them on which to set his size 9, width Ds.",
     "translation": "Ông vắt áo khoác trên cánh tay, miệng ngậm tẩu thuốc; vừa chọn từng khoảng đá trống giữa đám khách trọ trên bậc thềm để đặt đôi giày cỡ chín mũi rộng xuống, ông vừa lên tiếng xin lỗi vì đã làm phiền họ.",
-    "para": 4
+    "para": 4,
+    "viStart": 37.44,
+    "viEnd": 44.88
   },
   {
     "start": 94.72,
     "end": 97.88,
     "text": "As he opened the door of his room he received a surprise.",
     "translation": "Khi mở cửa phòng mình, ông đón nhận một bất ngờ.",
-    "para": 5
+    "para": 5,
+    "viStart": 45.02,
+    "viEnd": 46.98
   },
   {
     "start": 98.54,
     "end": 104.24,
     "text": "Instead of the usual stove-lid or potato-masher for him to dodge, came only words.",
     "translation": "Thay vì nắp bếp lò hay chày nghiền khoai tây bay tới cho ông né như mọi bận, lần này chỉ có lời nói.",
-    "para": 5
+    "para": 5,
+    "viStart": 47.12,
+    "viEnd": 51.04
   },
   {
     "start": 104.92,
     "end": 110.3,
     "text": "Mr. McCaskey reckoned that the benign May moon had softened the breast of his spouse.",
     "translation": "Ông McCaskey đoán chừng vầng trăng tháng Năm hiền hòa đã làm dịu đi tấm lòng của hiền thê.",
-    "para": 6
+    "para": 6,
+    "viStart": 51.18,
+    "viEnd": 54.78
   },
   {
     "start": 111.12,
     "end": 114.06,
     "text": "“I heard ye,” came the oral substitutes for kitchenware.",
     "translation": "“Tôi nghe hết rồi nhé,” những lời nói thay thế cho xoong nồi cất lên.",
-    "para": 7
+    "para": 7,
+    "viStart": 54.92,
+    "viEnd": 57.56
   },
   {
     "start": 114.86,
     "end": 139.26,
     "text": "“Ye can apollygise to riff-raff of the streets for settin’ yer unhandy feet on the tails of their frocks, but ye’d walk on the neck of yer wife the length of a clothes-line without so much as a ‘Kiss me fut,’ and I’m sure it’s that long from rubberin’ out the windy for ye and the victuals cold such as there’s money to buy after drinkin’ up yer wages at Gallegher’s every Saturday evenin’, and the gas man here twice to-day for his.”",
     "translation": "“Ông thì giỏi xin lỗi lũ đầu đường xó chợ vì lỡ đặt đôi chân vụng về lên gấu váy chúng nó, chứ còn vợ mình thì ông sẵn sàng giẫm lên cổ dài bằng cả dây phơi quần áo mà chẳng thèm mở miệng xin lỗi lấy một câu; tôi cá là cổ tôi cũng dài bằng từng ấy rồi vì cứ phải ngóng ra cửa sổ chờ ông, còn cơm canh thì nguội ngắt—cơm canh mua bằng chút tiền còm còn sót lại sau khi ông nốc sạch tiền lương ở quán Gallegher mỗi tối thứ Bảy, trong khi hôm nay gã thu tiền gas đã mò tới tận hai lần đòi nợ rồi đấy.”",
-    "para": 7
+    "para": 7,
+    "viStart": 57.7,
+    "viEnd": 77.5
   },
   {
     "start": 140.1,
     "end": 140.4,
     "text": "“Woman!”",
     "translation": "“Đàn bà với chả đàn bướm!”",
-    "para": 8
+    "para": 8,
+    "viStart": 77.64,
+    "viEnd": 78.72
   },
   {
     "start": 140.88,
     "end": 147.36,
     "text": "said Mr. McCaskey, dashing his coat and hat upon a chair, “the noise of ye is an insult to me appetite.",
     "translation": "ông McCaskey quát, ném phịch áo khoác và mũ lên ghế, “cái tiếng ồn ào của bà đúng là xúc phạm đến khẩu vị của tôi.",
-    "para": 8
+    "para": 8,
+    "viStart": 78.86,
+    "viEnd": 83.9
   },
   {
     "start": 147.88,
     "end": 152.88,
     "text": "When ye run down politeness ye take the mortar from between the bricks of the foundations of society.",
     "translation": "Khi bà coi thường phép lịch sự, bà đang móc hết vữa giữa những viên gạch nền móng của xã hội đấy.",
-    "para": 8
+    "para": 8,
+    "viStart": 84.04,
+    "viEnd": 87.56
   },
   {
     "start": 153.56,
     "end": 160.7,
     "text": "’Tis no more than exercisin’ the acrimony of a gentleman when ye ask the dissent of ladies blockin’ the way for steppin’ between them.",
     "translation": "Xin phép các quý cô đang chắn lối để bước chen qua giữa họ chẳng qua chỉ là thể hiện phong thái lịch lãm của một quý ông thôi.",
-    "para": 8
+    "para": 8,
+    "viStart": 87.7,
+    "viEnd": 92.22
   },
   {
     "start": 160.7,
     "end": 165.22,
     "text": "Will ye bring the pig’s face of ye out of the windy and see to the food?”",
     "translation": "Bà có chịu rụt cái mặt lợn của bà khỏi cửa sổ mà lo dọn cơm lên không hả?”",
-    "para": 8
+    "para": 8,
+    "viStart": 92.36,
+    "viEnd": 95.44
   },
   {
     "start": 166.26,
     "end": 169.04,
     "text": "Mrs. McCaskey arose heavily and went to the stove.",
     "translation": "Bà McCaskey nặng nề đứng dậy, đi về phía bếp lò.",
-    "para": 9
+    "para": 9,
+    "viStart": 95.58,
+    "viEnd": 98.1
   },
   {
     "start": 169.4,
     "end": 171.68,
     "text": "There was something in her manner that warned Mr. McCaskey.",
     "translation": "Trong điệu bộ của bà có điều gì đó khiến ông McCaskey cảnh giác.",
-    "para": 9
+    "para": 9,
+    "viStart": 98.24,
+    "viEnd": 101.0
   },
   {
     "start": 172.56,
     "end": 179.8,
     "text": "When the corners of her mouth went down suddenly like a barometer it usually foretold a fall of crockery and tinware.",
     "translation": "Mỗi khi khóe miệng bà đột ngột trễ xuống như kim phong vũ biểu, đó thường là điềm báo sắp có một trận mưa sành sứ và đồ thiếc đổ xuống.",
-    "para": 9
+    "para": 9,
+    "viStart": 101.14,
+    "viEnd": 106.22
   },
   {
     "start": 180.66,
     "end": 182.0,
     "text": "“Pig’s face, is it?”",
     "translation": "“Mặt lợn cơ đấy à?”",
-    "para": 10
+    "para": 10,
+    "viStart": 106.36,
+    "viEnd": 107.16
   },
   {
     "start": 182.0,
     "end": 186.88,
     "text": "said Mrs. McCaskey, and hurled a stewpan full of bacon and turnips at her lord.",
     "translation": "bà McCaskey gằn giọng, rồi quăng nguyên cả cái nồi hầm đầy thịt xông khói và củ cải thẳng về phía đức lang quân.",
-    "para": 10
+    "para": 10,
+    "viStart": 107.3,
+    "viEnd": 111.9
   },
   {
     "start": 186.88,
     "end": 189.38,
     "text": "Mr. McCaskey was no novice at repartee.",
     "translation": "Ông McCaskey đâu phải tay mơ trong nghệ thuật đối đáp.",
-    "para": 11
+    "para": 11,
+    "viStart": 112.04,
+    "viEnd": 114.2
   },
   {
     "start": 190.82,
     "end": 192.06,
     "text": "He knew what should follow the entrée.",
     "translation": "Ông biết rõ sau món khai vị thì phải đến món gì.",
-    "para": 11
+    "para": 11,
+    "viStart": 114.34,
+    "viEnd": 116.34
   },
   {
     "start": 193.12,
     "end": 197.02,
     "text": "On the table was a roast sirloin of pork, garnished with shamrocks.",
     "translation": "Trên bàn có đĩa thăn lợn quay, trang trí thêm vài cọng cỏ ba lá.",
-    "para": 11
+    "para": 11,
+    "viStart": 116.48,
+    "viEnd": 119.0
   },
   {
     "start": 197.58,
     "end": 202.22,
     "text": "He retorted with this, and drew the appropriate return of a bread pudding in an earthen dish.",
     "translation": "Ông đáp lễ ngay bằng món đó, và lập tức nhận lại đòn hồi mã thương vô cùng hợp lý là đĩa bánh pudding bánh mì đựng trong bát đất nung.",
-    "para": 11
+    "para": 11,
+    "viStart": 119.14,
+    "viEnd": 124.06
   },
   {
     "start": 202.9,
     "end": 208.18,
     "text": "A hunk of Swiss cheese accurately thrown by her husband struck Mrs. McCaskey below one eye.",
     "translation": "Một tảng phô mai Thụy Sĩ do ông chồng ném đi đầy chuẩn xác trúng ngay dưới một bên mắt bà McCaskey.",
-    "para": 11
+    "para": 11,
+    "viStart": 124.2,
+    "viEnd": 128.24
   },
   {
     "start": 208.52,
     "end": 216.32,
     "text": "When she replied with a well-aimed coffee-pot full of a hot, black, semi-fragrant liquid the battle, according to courses, should have ended.",
     "translation": "Khi bà đáp trả bằng một cú ném ấm cà phê đầy ắp thứ nước đen nóng hổi hơi có mùi thơm đi trúng đích, xét theo đúng trình tự thực đơn thì trận chiến lẽ ra đã nên kết thúc tại đây.",
-    "para": 11
+    "para": 11,
+    "viStart": 128.38,
+    "viEnd": 135.18
   },
   {
     "start": 217.28,
     "end": 220.08,
     "text": "But Mr. McCaskey was no 50-cent table d’hôter.",
     "translation": "Nhưng ông McCaskey đâu phải hạng ăn thực đơn bình dân năm mươi xu.",
-    "para": 12
+    "para": 12,
+    "viStart": 135.32,
+    "viEnd": 137.96
   },
   {
     "start": 221.7,
     "end": 224.86,
     "text": "Let cheap Bohemians consider coffee the end, if they would.",
     "translation": "Cứ để bọn nghệ sĩ nghèo kiết xác coi cà phê là món chốt hạ nếu chúng muốn.",
-    "para": 12
+    "para": 12,
+    "viStart": 138.1,
+    "viEnd": 141.1
   },
   {
     "start": 225.24,
     "end": 226.72,
     "text": "Let them make that faux pas.",
     "translation": "Cứ để chúng mắc cái lỗi sơ đẳng đó.",
-    "para": 12
+    "para": 12,
+    "viStart": 141.24,
+    "viEnd": 142.64
   },
   {
     "start": 227.16,
     "end": 228.66,
     "text": "He was foxier still.",
     "translation": "Ông sành sỏi hơn nhiều.",
-    "para": 12
+    "para": 12,
+    "viStart": 142.78,
+    "viEnd": 143.74
   },
   {
     "start": 229.22,
     "end": 231.84,
     "text": "Finger-bowls were not beyond the compass of his experience.",
     "translation": "Chén nước rửa tay sau bữa ăn đâu có nằm ngoài tầm hiểu biết của ông.",
-    "para": 12
+    "para": 12,
+    "viStart": 143.88,
+    "viEnd": 146.4
   },
   {
     "start": 232.46,
     "end": 236.58,
     "text": "They were not to be had in the Pension Murphy; but their equivalent was at hand.",
     "translation": "Ở nhà trọ Pension Murphy làm gì có thứ đó; nhưng vật thay thế thì sẵn ngay trong tầm tay.",
-    "para": 12
+    "para": 12,
+    "viStart": 146.54,
+    "viEnd": 150.34
   },
   {
     "start": 237.62,
     "end": 242.46,
     "text": "Triumphantly he sent the granite-ware wash basin at the head of his matrimonial adversary.",
     "translation": "Đầy đắc thắng, ông ném phăng chiếc chậu rửa mặt bằng sắt tráng men thẳng vào đầu đối thủ hôn nhân của mình.",
-    "para": 12
+    "para": 12,
+    "viStart": 150.48,
+    "viEnd": 154.2
   },
   {
     "start": 243.2,
     "end": 244.88,
     "text": "Mrs. McCaskey dodged in time.",
     "translation": "Bà McCaskey né kịp thời.",
-    "para": 12
+    "para": 12,
+    "viStart": 154.34,
+    "viEnd": 155.74
   },
   {
     "start": 244.88,
     "end": 252.06,
     "text": "She reached for a flatiron, with which, as a sort of cordial, she hoped to bring the gastronomical duel to a close.",
     "translation": "Bà với lấy chiếc bàn là, hy vọng dùng nó như một ly rượu mạnh tráng miệng để khép lại cuộc quyết đấu ẩm thực này.",
-    "para": 12
+    "para": 12,
+    "viStart": 155.88,
+    "viEnd": 160.12
   },
   {
     "start": 252.56,
     "end": 259.06,
     "text": "But a loud, wailing scream downstairs caused both her and Mr. McCaskey to pause in a sort of involuntary armistice.",
     "translation": "Nhưng một tiếng thét ai oán vang dội từ dưới nhà khiến cả bà lẫn ông McCaskey phải khựng lại trong một cuộc đình chiến bất đắc dĩ.",
-    "para": 12
+    "para": 12,
+    "viStart": 160.26,
+    "viEnd": 165.38
   },
   {
     "start": 260.82,
     "end": 268.52,
     "text": "On the sidewalk at the corner of the house Policeman Cleary was standing with one ear upturned, listening to the crash of household utensils.",
     "translation": "Ngoài vỉa hè ngay góc nhà, viên cảnh sát Cleary đang đứng nghiêng một bên tai lắng nghe tiếng đồ đạc trong nhà vỡ choang choang.",
-    "para": 13
+    "para": 13,
+    "viStart": 165.52,
+    "viEnd": 170.04
   },
   {
     "start": 270.26,
     "end": 272.8,
     "text": "“’Tis Jawn McCaskey and his missis at it again,” meditated the policeman.",
     "translation": "“Lại là Jawn McCaskey với mụ vợ giở trò nữa đây mà,” viên cảnh sát thầm nghĩ.",
-    "para": 14
+    "para": 14,
+    "viStart": 170.18,
+    "viEnd": 173.62
   },
   {
     "start": 273.24,
     "end": 275.72,
     "text": "“I wonder shall I go up and stop the row.",
     "translation": "“Không biết mình có nên lên can ngăn vụ ẩu đả này không nhỉ.",
-    "para": 14
+    "para": 14,
+    "viStart": 173.76,
+    "viEnd": 175.88
   },
   {
     "start": 276.28,
     "end": 277.28,
     "text": "I will not.",
     "translation": "Thôi khỏi.",
-    "para": 14
+    "para": 14,
+    "viStart": 176.02,
+    "viEnd": 176.54
   },
   {
     "start": 277.58,
     "end": 280.18,
     "text": "Married folks they are; and few pleasures they have.",
     "translation": "Họ là vợ chồng mà; đời họ có mấy thú vui đâu.",
-    "para": 14
+    "para": 14,
+    "viStart": 176.68,
+    "viEnd": 178.8
   },
   {
     "start": 280.78,
     "end": 281.68,
     "text": "’Twill not last long.",
     "translation": "Cũng chẳng kéo dài được lâu đâu.",
-    "para": 14
+    "para": 14,
+    "viStart": 178.94,
+    "viEnd": 180.22
   },
   {
     "start": 282.2,
     "end": 285.12,
     "text": "Sure, they’ll have to borrow more dishes to keep it up with.”",
     "translation": "Chắc chắn lát nữa họ sẽ phải đi mượn thêm bát đĩa mới đánh tiếp được.”",
-    "para": 14
+    "para": 14,
+    "viStart": 180.36,
+    "viEnd": 182.96
   },
   {
     "start": 285.66,
     "end": 290.56,
     "text": "And just then came the loud scream below-stairs, betokening fear or dire extremity.",
     "translation": "Và đúng lúc ấy vang lên tiếng thét kinh hoàng từ tầng dưới, báo hiệu nỗi khiếp sợ hay tai họa khôn cùng.",
-    "para": 15
+    "para": 15,
+    "viStart": 183.1,
+    "viEnd": 186.74
   },
   {
     "start": 291.26,
     "end": 295.76,
     "text": "“’Tis probably the cat,” said Policeman Cleary, and walked hastily in the other direction.",
     "translation": "“Chắc là con mèo thôi,” viên cảnh sát Cleary nói, rồi rảo bước thật nhanh sang hướng khác.",
-    "para": 15
+    "para": 15,
+    "viStart": 186.88,
+    "viEnd": 190.24
   },
   {
     "start": 296.8,
     "end": 298.64,
     "text": "The boarders on the steps were fluttered.",
     "translation": "Đám khách trọ ngồi trên bậc thềm nhốn nháo cả lên.",
-    "para": 16
+    "para": 16,
+    "viStart": 190.38,
+    "viEnd": 192.14
   },
   {
     "start": 299.08,
     "end": 306.1,
     "text": "Mr. Toomey, an insurance solicitor by birth and an investigator by profession, went inside to analyse the scream.",
     "translation": "Ông Toomey, một tay chào bán bảo hiểm từ trong trứng nước và là nhà điều tra theo nghề nghiệp, bước vào trong để phân tích tiếng thét ấy.",
-    "para": 16
+    "para": 16,
+    "viStart": 192.28,
+    "viEnd": 197.12
   },
   {
     "start": 306.82,
     "end": 310.72,
     "text": "He returned with the news that Mrs. Murphy’s little boy, Mike, was lost.",
     "translation": "Ông quay ra báo tin rằng cậu bé Mike, con trai nhỏ của bà Murphy, bị lạc mất rồi.",
-    "para": 16
+    "para": 16,
+    "viStart": 197.26,
+    "viEnd": 200.58
   },
   {
     "start": 311.4,
     "end": 321.82,
     "text": "Following the messenger, out bounced Mrs. Murphy—two hundred pounds in tears and hysterics, clutching the air and howling to the sky for the loss of thirty pounds of freckles and mischief.",
     "translation": "Theo sát người đưa tin, bà Murphy lao ra ngoài—hai trăm cân thịt ngập trong nước mắt và cơn cuồng loạn, hai tay cào cấu khoảng không mà gào lên tận trời xanh vì để lạc mất ba mươi cân tàn nhang và nghịch ngợm.",
-    "para": 16
+    "para": 16,
+    "viStart": 200.72,
+    "viEnd": 208.32
   },
   {
     "start": 322.9,
     "end": 330.18,
     "text": "Bathos, truly; but Mr. Toomey sat down at the side of Miss Purdy, millinery, and their hands came together in sympathy.",
     "translation": "Cảnh tượng quả hơi quá lố; nhưng ông Toomey ngồi xuống bên cạnh cô Purdy làm nghề mũ nón, và hai bàn tay họ nắm lấy nhau đầy cảm thông.",
-    "para": 16
+    "para": 16,
+    "viStart": 208.46,
+    "viEnd": 214.14
   },
   {
     "start": 330.76,
     "end": 338.86,
     "text": "The two old maids, Misses Walsh, who complained every day about the noise in the halls, inquired immediately if anybody had looked behind the clock.",
     "translation": "Hai bà cô già nhà Walsh, những người ngày nào cũng phàn nàn về tiếng ồn ngoài hành lang, lập tức hỏi xem đã có ai tìm đằng sau chiếc đồng hồ chưa.",
-    "para": 16
+    "para": 16,
+    "viStart": 214.28,
+    "viEnd": 219.6
   },
   {
     "start": 340.64,
     "end": 345.74,
     "text": "Major Grigg, who sat by his fat wife on the top step, arose and buttoned his coat.",
     "translation": "Thiếu tá Grigg, vốn ngồi cạnh bà vợ béo trên bậc thềm cao nhất, đứng dậy cài khuy áo khoác.",
-    "para": 17
+    "para": 17,
+    "viStart": 219.74,
+    "viEnd": 223.42
   },
   {
     "start": 346.18,
     "end": 347.3,
     "text": "“The little one lost?”",
     "translation": "“Thằng bé bị lạc sao?”",
-    "para": 17
+    "para": 17,
+    "viStart": 223.56,
+    "viEnd": 224.6
   },
   {
     "start": 347.46,
     "end": 348.1,
     "text": "he exclaimed.",
     "translation": "ông thốt lên.",
-    "para": 17
+    "para": 17,
+    "viStart": 224.74,
+    "viEnd": 225.38
   },
   {
     "start": 348.3,
     "end": 349.56,
     "text": "“I will scour the city.”",
     "translation": "“Tôi sẽ sục sạo khắp thành phố này.”",
-    "para": 17
+    "para": 17,
+    "viStart": 225.52,
+    "viEnd": 226.88
   },
   {
     "start": 350.26,
     "end": 352.48,
     "text": "His wife never allowed him out after dark.",
     "translation": "Bà vợ chẳng bao giờ cho ông ra khỏi nhà sau khi trời tối.",
-    "para": 17
+    "para": 17,
+    "viStart": 227.02,
+    "viEnd": 229.22
   },
   {
     "start": 352.96,
     "end": 354.5,
     "text": "But now she said: “Go, Ludovic!”",
     "translation": "Nhưng lúc này bà cất giọng nam trung vang rền: “Đi đi, Ludovic!”",
-    "para": 17
+    "para": 17,
+    "viStart": 229.36,
+    "viEnd": 231.92
   },
   {
     "start": 355.32,
     "end": 356.54,
     "text": "in a baritone voice.",
     "translation": "bà nói với chất giọng trầm hùng ấy.",
-    "para": 17
+    "para": 17,
+    "viStart": 232.06,
+    "viEnd": 233.42
   },
   {
     "start": 356.98,
     "end": 361.84,
     "text": "“Whoever can look upon that mother’s grief without springing to her relief has a heart of stone.”",
     "translation": "“Kẻ nào chứng kiến nỗi đau của người mẹ kia mà không lập tức lao đi giúp đỡ thì đúng là có trái tim bằng đá.”",
-    "para": 17
+    "para": 17,
+    "viStart": 233.56,
+    "viEnd": 237.68
   },
   {
     "start": 362.56,
     "end": 365.68,
     "text": "“Give me some thirty or—sixty cents, my love,” said the Major.",
     "translation": "“Cho anh xin độ ba mươi hay—sáu mươi xu đi, em yêu,” vị Thiếu tá nói.",
-    "para": 17
+    "para": 17,
+    "viStart": 237.82,
+    "viEnd": 240.78
   },
   {
     "start": 366.06,
     "end": 368.12,
     "text": "“Lost children sometimes stray far.",
     "translation": "“Trẻ con đi lạc nhiều khi chạy xa lắm.",
-    "para": 17
+    "para": 17,
+    "viStart": 240.92,
+    "viEnd": 242.28
   },
   {
     "start": 368.6,
     "end": 369.78,
     "text": "I may need carfares.”",
     "translation": "Có khi anh cần tiền đi xe điện.”",
-    "para": 17
+    "para": 17,
+    "viStart": 242.42,
+    "viEnd": 243.66
   },
   {
     "start": 371.02,
     "end": 382.04,
     "text": "Old man Denny, hall room, fourth floor back, who sat on the lowest step, trying to read a paper by the street lamp, turned over a page to follow up the article about the carpenters’ strike.",
     "translation": "Ông già Denny, thuê phòng hành lang tầng bốn phía sau, đang ngồi trên bậc thấp nhất cố đọc tờ báo dưới ánh đèn đường, liền lật sang trang sau để theo dõi tiếp bài viết về cuộc đình công của thợ mộc.",
-    "para": 18
+    "para": 18,
+    "viStart": 243.8,
+    "viEnd": 250.8
   },
   {
     "start": 382.58,
     "end": 389.7,
     "text": "Mrs. Murphy shrieked to the moon: “Oh, ar-r-Mike, f’r Gawd’s sake, where is me little bit av a boy?”",
     "translation": "Bà Murphy gào lên với vầng trăng: “Ôi trời ơi, Mike ơi, vì Chúa, thằng bé con của mẹ đang ở đâu thế này?”",
-    "para": 18
+    "para": 18,
+    "viStart": 250.94,
+    "viEnd": 255.62
   },
   {
     "start": 390.24,
     "end": 391.52,
     "text": "“When’d ye see him last?”",
     "translation": "“Bà nhìn thấy nó lần cuối khi nào?”",
-    "para": 19
+    "para": 19,
+    "viStart": 255.76,
+    "viEnd": 257.04
   },
   {
     "start": 392.46,
     "end": 395.84,
     "text": "asked old man Denny, with one eye on the report of the Building Trades League.",
     "translation": "ông già Denny hỏi, một mắt vẫn dán vào bản tin của Liên đoàn Ngành Xây dựng.",
-    "para": 19
+    "para": 19,
+    "viStart": 257.18,
+    "viEnd": 260.1
   },
   {
     "start": 396.52,
     "end": 400.34,
     "text": "“Oh,” wailed Mrs. Murphy, “’twas yisterday, or maybe four hours ago!",
     "translation": "“Ôi,” bà Murphy nức nở, “hôm qua, hay khoảng bốn tiếng trước gì đó!",
-    "para": 20
+    "para": 20,
+    "viStart": 260.24,
+    "viEnd": 262.96
   },
   {
     "start": 400.62,
     "end": 400.77,
     "text": "I dunno.",
     "translation": "Tôi cũng chẳng biết nữa.",
-    "para": 20
+    "para": 20,
+    "viStart": 263.1,
+    "viEnd": 264.06
   },
   {
     "start": 401.4,
     "end": 403.54,
     "text": "But it’s lost he is, me little boy Mike.",
     "translation": "Nhưng nó mất tích rồi, thằng Mike bé bỏng của tôi.",
-    "para": 20
+    "para": 20,
+    "viStart": 264.2,
+    "viEnd": 266.0
   },
   {
     "start": 404.06,
     "end": 407.86,
     "text": "He was playin’ on the sidewalk only this mornin’—or was it Wednesday?",
     "translation": "Mới sáng nay nó còn chơi ngoài vỉa hè—hay là hôm thứ Tư nhỉ?",
-    "para": 20
+    "para": 20,
+    "viStart": 266.14,
+    "viEnd": 268.78
   },
   {
     "start": 408.64,
     "end": 411.64,
     "text": "I’m that busy with work, ’tis hard to keep up with dates.",
     "translation": "Tôi bận tối mắt tối mũi với công việc, nhớ sao xuể ngày tháng.",
-    "para": 20
+    "para": 20,
+    "viStart": 268.92,
+    "viEnd": 271.24
   },
   {
     "start": 411.82,
     "end": 416.1,
     "text": "But I’ve looked the house over from top to cellar, and it’s gone he is.",
     "translation": "Nhưng tôi đã lục tung cả ngôi nhà từ mái xuống tầng hầm rồi, nó biến mất thật rồi.",
-    "para": 20
+    "para": 20,
+    "viStart": 271.38,
+    "viEnd": 274.46
   },
   {
     "start": 416.52,
     "end": 417.06,
     "text": "Oh, for the love av Hiven—”",
     "translation": "Ôi, lạy Trời lạy Đất—”",
-    "para": 20
+    "para": 20,
+    "viStart": 274.6,
+    "viEnd": 275.56
   },
   {
     "start": 417.96,
     "end": 423.5,
     "text": "Silent, grim, colossal, the big city has ever stood against its revilers.",
     "translation": "Thầm lặng, khắc nghiệt và khổng lồ, thành phố lớn ấy xưa nay vẫn hiên ngang đứng vững trước những lời gièm pha.",
-    "para": 21
+    "para": 21,
+    "viStart": 275.7,
+    "viEnd": 279.7
   },
   {
     "start": 424.72,
     "end": 433.98,
     "text": "They call it hard as iron; they say that no pulse of pity beats in its bosom; they compare its streets with lonely forests and deserts of lava.",
     "translation": "Người ta gọi nó lạnh lùng như sắt đá; họ bảo trong lồng ngực nó chẳng có lấy một nhịp đập của lòng trắc ẩn; họ ví những con phố của nó với rừng sâu cô quạnh và sa mạc dung nham.",
-    "para": 21
+    "para": 21,
+    "viStart": 279.84,
+    "viEnd": 286.84
   },
   {
     "start": 434.92,
     "end": 439.92,
     "text": "But beneath the hard crust of the lobster is found a delectable and luscious food.",
     "translation": "Nhưng bên dưới lớp vỏ cứng của con tôm hùm lại ẩn chứa thứ thịt ngon lành và ngọt lịm.",
-    "para": 21
+    "para": 21,
+    "viStart": 286.98,
+    "viEnd": 290.14
   },
   {
     "start": 440.3,
     "end": 442.58,
     "text": "Perhaps a different simile would have been wiser.",
     "translation": "Có lẽ dùng một phép so sánh khác thì khôn ngoan hơn.",
-    "para": 21
+    "para": 21,
+    "viStart": 290.28,
+    "viEnd": 292.2
   },
   {
     "start": 442.58,
     "end": 444.72,
     "text": "Still, nobody should take offence.",
     "translation": "Dẫu vậy, chẳng ai nên phật lòng cả.",
-    "para": 21
+    "para": 21,
+    "viStart": 292.34,
+    "viEnd": 293.9
   },
   {
     "start": 445.92,
     "end": 449.54,
     "text": "We would call no one a lobster without good and sufficient claws.",
     "translation": "Chúng ta sẽ chẳng bao giờ gọi ai là tôm hùm nếu không có những lý do—hay đúng hơn là những chiếc càng—thật xác đáng.",
-    "para": 21
+    "para": 21,
+    "viStart": 294.04,
+    "viEnd": 298.84
   },
   {
     "start": 450.76,
     "end": 456.0,
     "text": "No calamity so touches the common heart of humanity as does the straying of a little child.",
     "translation": "Không có tai họa nào dễ chạm tới trái tim chung của nhân loại hơn chuyện một đứa trẻ nhỏ đi lạc.",
-    "para": 22
+    "para": 22,
+    "viStart": 298.98,
+    "viEnd": 302.54
   },
   {
     "start": 456.54,
     "end": 461.04,
     "text": "Their feet are so uncertain and feeble; the ways are so steep and strange.",
     "translation": "Đôi chân chúng còn quá non nớt và chập chững; còn đường đời thì quá dốc và xa lạ.",
-    "para": 22
+    "para": 22,
+    "viStart": 302.68,
+    "viEnd": 305.8
   },
   {
     "start": 462.36,
     "end": 466.5,
     "text": "Major Griggs hurried down to the corner, and up the avenue into Billy’s place.",
     "translation": "Thiếu tá Griggs vội vã đi xuống góc phố, rồi rẽ lên đại lộ bước thẳng vào quán của Billy.",
-    "para": 23
+    "para": 23,
+    "viStart": 305.94,
+    "viEnd": 309.26
   },
   {
     "start": 467.5,
     "end": 469.38,
     "text": "“Gimme a rye-high,” he said to the servitor.",
     "translation": "“Cho tôi một ly whiskey pha soda,” ông bảo anh bồi quầy.",
-    "para": 23
+    "para": 23,
+    "viStart": 309.4,
+    "viEnd": 311.8
   },
   {
     "start": 469.92,
     "end": 475.88,
     "text": "“Haven’t seen a bow-legged, dirty-faced little devil of a six-year-old lost kid around here anywhere, have you?”",
     "translation": "“Cậu có thấy thằng nhóc sáu tuổi chân vòng kiềng, mặt mũi lem luốc đi lạc nào lảng vảng quanh đây không?”",
-    "para": 23
+    "para": 23,
+    "viStart": 311.94,
+    "viEnd": 315.58
   },
   {
     "start": 476.44,
     "end": 479.06,
     "text": "Mr. Toomey retained Miss Purdy’s hand on the steps.",
     "translation": "Ông Toomey vẫn nắm chặt tay cô Purdy trên bậc thềm.",
-    "para": 24
+    "para": 24,
+    "viStart": 315.72,
+    "viEnd": 317.68
   },
   {
     "start": 479.58,
     "end": 489.48,
     "text": "“Think of that dear little babe,” said Miss Purdy, “lost from his mother’s side—perhaps already fallen beneath the iron hoofs of galloping steeds—oh, isn’t it dreadful?”",
     "translation": "“Nghĩ mà thương đứa bé tội nghiệp ấy,” cô Purdy nói, “lạc mất vòng tay mẹ—biết đâu đã ngã xuống dưới vó sắt của đàn ngựa phi nước đại rồi—ôi, thật kinh khủng quá!”",
-    "para": 24
+    "para": 24,
+    "viStart": 317.82,
+    "viEnd": 323.94
   },
   {
     "start": 490.36,
     "end": 491.3,
     "text": "“Ain’t that right?”",
     "translation": "“Chứ còn gì nữa?”",
-    "para": 25
+    "para": 25,
+    "viStart": 324.08,
+    "viEnd": 324.88
   },
   {
     "start": 491.38,
     "end": 493.52,
     "text": "agreed Mr. Toomey, squeezing her hand.",
     "translation": "ông Toomey đồng tình, siết nhẹ tay cô.",
-    "para": 25
+    "para": 25,
+    "viStart": 325.02,
+    "viEnd": 326.74
   },
   {
     "start": 494.3,
     "end": 495.74,
     "text": "“Say I start out and help look for um!”",
     "translation": "“Hay là tôi đi ra ngoài phụ tìm thằng bé nhé!”",
-    "para": 25
+    "para": 25,
+    "viStart": 326.88,
+    "viEnd": 328.48
   },
   {
     "start": 496.86,
     "end": 498.9,
     "text": "“Perhaps,” said Miss Purdy, “you should.",
     "translation": "“Có lẽ,” cô Purdy đáp, “ông nên đi thật.",
-    "para": 26
+    "para": 26,
+    "viStart": 328.62,
+    "viEnd": 330.38
   },
   {
     "start": 499.16,
     "end": 507.14,
     "text": "But, oh, Mr. Toomey, you are so dashing—so reckless—suppose in your enthusiasm some accident should befall you, then what—”",
     "translation": "Nhưng, ôi, ông Toomey ơi, ông vốn hăng hái quá—liều lĩnh quá—nhỡ trong lúc nhiệt tình quá đà mà ông gặp tai nạn gì thì sao đây—”",
-    "para": 26
+    "para": 26,
+    "viStart": 330.52,
+    "viEnd": 335.68
   },
   {
     "start": 508.02,
     "end": 512.56,
     "text": "Old man Denny read on about the arbitration agreement, with one finger on the lines.",
     "translation": "Ông già Denny vẫn tiếp tục đọc bài về thỏa thuận trọng tài, một ngón tay dò theo từng dòng chữ.",
-    "para": 27
+    "para": 27,
+    "viStart": 335.82,
+    "viEnd": 339.46
   },
   {
     "start": 514.54,
     "end": 520.42,
     "text": "In the second floor front Mr. and Mrs. McCaskey came to the window to recover their second wind.",
     "translation": "Ở gian phòng mặt tiền tầng hai, ông bà McCaskey bước lại bên cửa sổ để lấy lại hơi sức.",
-    "para": 28
+    "para": 28,
+    "viStart": 339.6,
+    "viEnd": 343.48
   },
   {
     "start": 520.98,
     "end": 530.08,
     "text": "Mr. McCaskey was scooping turnips out of his vest with a crooked forefinger, and his lady was wiping an eye that the salt of the roast pork had not benefited.",
     "translation": "Ông McCaskey lấy ngón trỏ cong cong móc mấy miếng củ cải ra khỏi áo gile, còn bà vợ thì lau bên mắt vốn chẳng được lợi lộc gì từ muối của món thịt lợn quay.",
-    "para": 28
+    "para": 28,
+    "viStart": 343.62,
+    "viEnd": 350.1
   },
   {
     "start": 530.96,
     "end": 534.08,
     "text": "They heard the outcry below, and thrust their heads out of the window.",
     "translation": "Họ nghe thấy tiếng kêu khóc bên dưới liền thò đầu ra ngoài cửa sổ.",
-    "para": 28
+    "para": 28,
+    "viStart": 350.24,
+    "viEnd": 352.72
   },
   {
     "start": 535.24,
     "end": 541.78,
     "text": "“’Tis little Mike is lost,” said Mrs. McCaskey, in a hushed voice, “the beautiful, little, trouble-making angel of a gossoon!”",
     "translation": "“Thằng bé Mike bị lạc rồi,” bà McCaskey nói bằng giọng trầm xuống, “cái thằng nhóc thiên thần bé nhỏ xinh xắn mà nghịch như quỷ sứ ấy!”",
-    "para": 29
+    "para": 29,
+    "viStart": 352.86,
+    "viEnd": 358.1
   },
   {
     "start": 543.02,
     "end": 544.54,
     "text": "“The bit of a boy mislaid?”",
     "translation": "“Thằng nhóc bị thất lạc rồi sao?”",
-    "para": 30
+    "para": 30,
+    "viStart": 358.24,
+    "viEnd": 359.44
   },
   {
     "start": 545.04,
     "end": 547.2,
     "text": "said Mr. McCaskey, leaning out of the window.",
     "translation": "ông McCaskey nói, nhoài người ra cửa sổ.",
-    "para": 30
+    "para": 30,
+    "viStart": 359.58,
+    "viEnd": 361.66
   },
   {
     "start": 547.76,
     "end": 549.6,
     "text": "“Why, now, that’s bad enough, entirely.",
     "translation": "“Chà, chuyện đó thì tệ thật đấy.",
-    "para": 30
+    "para": 30,
+    "viStart": 361.8,
+    "viEnd": 363.2
   },
   {
     "start": 550.2,
     "end": 551.68,
     "text": "The childer, they be different.",
     "translation": "Trẻ con thì khác.",
-    "para": 30
+    "para": 30,
+    "viStart": 363.34,
+    "viEnd": 364.18
   },
   {
     "start": 552.12,
     "end": 556.18,
     "text": "If ’twas a woman I’d be willin’, for they leave peace behind ’em when they go.”",
     "translation": "Chứ nếu là đàn bà đi lạc thì tôi mừng rơn, vì họ đi đâu là để lại sự bình yên ở đó.”",
-    "para": 30
+    "para": 30,
+    "viStart": 364.32,
+    "viEnd": 367.8
   },
   {
     "start": 557.1,
     "end": 560.48,
     "text": "Disregarding the thrust, Mrs. McCaskey caught her husband’s arm.",
     "translation": "Phớt lờ câu châm chọc ấy, bà McCaskey nắm lấy cánh tay chồng.",
-    "para": 31
+    "para": 31,
+    "viStart": 367.94,
+    "viEnd": 370.94
   },
   {
     "start": 561.5,
     "end": 565.1,
     "text": "“Jawn,” she said, sentimentally, “Missis Murphy’s little bye is lost.",
     "translation": "“Jawn à,” bà nói đầy xúc động, “thằng con trai nhỏ của bà Murphy lạc mất rồi.",
-    "para": 32
+    "para": 32,
+    "viStart": 371.08,
+    "viEnd": 374.16
   },
   {
     "start": 565.84,
     "end": 567.58,
     "text": "’Tis a great city for losing little boys.",
     "translation": "Cái thành phố này thật dễ làm lạc mất mấy đứa trẻ con.",
-    "para": 32
+    "para": 32,
+    "viStart": 374.3,
+    "viEnd": 376.46
   },
   {
     "start": 568.04,
     "end": 569.42,
     "text": "Six years old he was.",
     "translation": "Nó mới có sáu tuổi.",
-    "para": 32
+    "para": 32,
+    "viStart": 376.6,
+    "viEnd": 377.52
   },
   {
     "start": 570.4,
     "end": 574.06,
     "text": "Jawn, ’tis the same age our little bye would have been if we had had one six years ago.”",
     "translation": "Jawn này, đúng bằng tuổi thằng bé nhà mình nếu sáu năm trước vợ chồng mình có con đấy.”",
-    "para": 32
+    "para": 32,
+    "viStart": 377.66,
+    "viEnd": 380.86
   },
   {
     "start": 574.58,
     "end": 577.64,
     "text": "“We never did,” said Mr. McCaskey, lingering with the fact.",
     "translation": "“Mình có bao giờ có đâu,” ông McCaskey nói, chậm rãi nhắc lại sự thật.",
-    "para": 33
+    "para": 33,
+    "viStart": 381.0,
+    "viEnd": 384.2
   },
   {
     "start": 578.26,
     "end": 586.32,
     "text": "“But if we had, Jawn, think what sorrow would be in our hearts this night, with our little Phelan run away and stolen in the city nowheres at all.”",
     "translation": "“Nhưng giá như mình có, Jawn ạ, ông thử nghĩ xem đêm nay lòng mình sẽ đau đớn biết nhường nào khi thằng bé Phelan nhà mình chạy mất hay bị bắt cóc biệt tích đâu đó giữa thành phố này.”",
-    "para": 34
+    "para": 34,
+    "viStart": 384.34,
+    "viEnd": 390.94
   },
   {
     "start": 586.84,
     "end": 588.34,
     "text": "“Ye talk foolishness,” said Mr. McCaskey.",
     "translation": "“Bà nói chuyện ngớ ngẩn,” ông McCaskey gắt.",
-    "para": 35
+    "para": 35,
+    "viStart": 391.08,
+    "viEnd": 393.0
   },
   {
     "start": 589.1,
     "end": 592.02,
     "text": "“’Tis Pat he would be named, after me old father in Cantrim.”",
     "translation": "“Nó phải được đặt tên là Pat chứ, theo tên ông bố già của tôi ở Cantrim.”",
-    "para": 35
+    "para": 35,
+    "viStart": 393.14,
+    "viEnd": 396.18
   },
   {
     "start": 592.02,
     "end": 594.14,
     "text": "“Ye lie!”",
     "translation": "“Ông nói láo!”",
-    "para": 36
+    "para": 36,
+    "viStart": 396.32,
+    "viEnd": 397.0
   },
   {
     "start": 594.14,
     "end": 595.94,
     "text": "said Mrs. McCaskey, without anger.",
     "translation": "bà McCaskey đáp, nhưng chẳng hề giận dữ.",
-    "para": 36
+    "para": 36,
+    "viStart": 397.14,
+    "viEnd": 399.18
   },
   {
     "start": 596.42,
     "end": 598.72,
     "text": "“Me brother was worth tin dozen bog-trotting McCaskeys.",
     "translation": "“Anh trai tôi đáng giá hơn cả chục tá lũ nhà McCaskey chân lấm tay bùn.",
-    "para": 36
+    "para": 36,
+    "viStart": 399.32,
+    "viEnd": 402.24
   },
   {
     "start": 599.8,
     "end": 601.46,
     "text": "After him would the bye be named.”",
     "translation": "Thằng bé phải được đặt theo tên anh tôi.”",
-    "para": 36
+    "para": 36,
+    "viStart": 402.38,
+    "viEnd": 403.82
   },
   {
     "start": 602.16,
     "end": 605.88,
     "text": "She leaned over the window-sill and looked down at the hurrying and bustle below.",
     "translation": "Bà tựa người lên bậu cửa sổ, nhìn xuống cảnh tất bật nhốn nháo bên dưới.",
-    "para": 36
+    "para": 36,
+    "viStart": 403.96,
+    "viEnd": 406.6
   },
   {
     "start": 607.68,
     "end": 612.9,
     "text": "“Jawn,” said Mrs. McCaskey, softly, “I’m sorry I was hasty wid ye.”",
     "translation": "“Jawn à,” bà McCaskey dịu giọng, “tôi xin lỗi vì lúc nãy đã nóng vội với ông.”",
-    "para": 37
+    "para": 37,
+    "viStart": 406.74,
+    "viEnd": 410.18
   },
   {
     "start": 613.3,
     "end": 617.68,
     "text": "“’Twas hasty puddin’, as ye say,” said her husband, “and hurry-up turnips and get-a-move-on-ye coffee.",
     "translation": "“Đúng là bánh pudding nóng vội như bà nói đấy,” ông chồng đáp, “thêm cả củ cải hối hả với cà phê cấp tốc nữa.",
-    "para": 38
+    "para": 38,
+    "viStart": 410.32,
+    "viEnd": 414.52
   },
   {
     "start": 618.6,
     "end": 621.8,
     "text": "’Twas what ye could call a quick lunch, all right, and tell no lie.”",
     "translation": "Đúng chuẩn cái người ta gọi là bữa ăn nhanh luôn, không sai một chữ.”",
-    "para": 38
+    "para": 38,
+    "viStart": 414.66,
+    "viEnd": 417.14
   },
   {
     "start": 622.32,
     "end": 627.2,
     "text": "Mrs. McCaskey slipped her arm inside her husband’s and took his rough hand in hers.",
     "translation": "Bà McCaskey luồn tay qua cánh tay chồng rồi nắm lấy bàn tay thô ráp của ông.",
-    "para": 39
+    "para": 39,
+    "viStart": 417.28,
+    "viEnd": 420.68
   },
   {
     "start": 628.38,
     "end": 631.2,
     "text": "“Listen at the cryin’ of poor Mrs. Murphy,” she said.",
     "translation": "“Nghe tiếng bà Murphy tội nghiệp khóc kìa,” bà nói.",
-    "para": 40
+    "para": 40,
+    "viStart": 420.82,
+    "viEnd": 422.62
   },
   {
     "start": 631.38,
     "end": 634.9,
     "text": "“’Tis an awful thing for a bit of a bye to be lost in this great big city.",
     "translation": "“Thật khủng khiếp khi một thằng bé con đi lạc giữa thành phố rộng lớn này.",
-    "para": 40
+    "para": 40,
+    "viStart": 422.76,
+    "viEnd": 425.24
   },
   {
     "start": 635.26,
     "end": 639.12,
     "text": "If ’twas our little Phelan, Jawn, I’d be breakin’ me heart.”",
     "translation": "Nếu là thằng bé Phelan nhà mình, Jawn ạ, chắc tim tôi vỡ nát mất.”",
-    "para": 40
+    "para": 40,
+    "viStart": 425.38,
+    "viEnd": 428.06
   },
   {
     "start": 639.12,
     "end": 641.72,
     "text": "Awkwardly Mr. McCaskey withdrew his hand.",
     "translation": "Ông McCaskey lúng túng rút tay ra.",
-    "para": 41
+    "para": 41,
+    "viStart": 428.2,
+    "viEnd": 429.92
   },
   {
     "start": 642.0,
     "end": 644.54,
     "text": "But he laid it around the nearing shoulder of his wife.",
     "translation": "Nhưng rồi ông lại vòng tay ôm lấy bờ vai đang áp sát của vợ.",
-    "para": 41
+    "para": 41,
+    "viStart": 430.06,
+    "viEnd": 432.54
   },
   {
     "start": 645.1,
     "end": 651.0,
     "text": "“’Tis foolishness, of course,” said he, roughly, “but I’d be cut up some meself if our little Pat was kidnapped or anything.",
     "translation": "“Dĩ nhiên là chuyện vớ vẩn thôi,” ông càu nhàu, “nhưng chính tôi cũng sẽ xót ruột lắm nếu thằng bé Pat nhà mình bị bắt cóc hay gặp chuyện gì.",
-    "para": 42
+    "para": 42,
+    "viStart": 432.68,
+    "viEnd": 438.08
   },
   {
     "start": 651.26,
     "end": 653.3,
     "text": "But there never was any childer for us.",
     "translation": "Nhưng vợ chồng mình nào có đứa con nào đâu.",
-    "para": 42
+    "para": 42,
+    "viStart": 438.22,
+    "viEnd": 439.82
   },
   {
     "start": 653.48,
     "end": 655.68,
     "text": "Sometimes I’ve been ugly and hard with ye, Judy.",
     "translation": "Đôi khi tôi cũng cục cằn, thô lỗ với bà, Judy ạ.",
-    "para": 42
+    "para": 42,
+    "viStart": 439.96,
+    "viEnd": 442.08
   },
   {
     "start": 656.16,
     "end": 656.78,
     "text": "Forget it.”",
     "translation": "Bỏ qua nhé.”",
-    "para": 42
+    "para": 42,
+    "viStart": 442.22,
+    "viEnd": 442.82
   },
   {
     "start": 657.24,
     "end": 661.28,
     "text": "They leaned together, and looked down at the heart-drama being acted below.",
     "translation": "Hai người tựa vào nhau, nhìn xuống màn kịch đầy cảm động đang diễn ra bên dưới.",
-    "para": 43
+    "para": 43,
+    "viStart": 442.96,
+    "viEnd": 445.76
   },
   {
     "start": 662.44,
     "end": 663.7,
     "text": "Long they sat thus.",
     "translation": "Họ ngồi như thế hồi lâu.",
-    "para": 44
+    "para": 44,
+    "viStart": 445.9,
+    "viEnd": 446.9
   },
   {
     "start": 664.0,
     "end": 671.34,
     "text": "People surged along the sidewalk, crowding, questioning, filling the air with rumours, and inconsequent surmises.",
     "translation": "Người qua lại đổ xô dọc vỉa hè, tụ tập, hỏi han, khiến không khí đặc quánh những lời đồn đại và phỏng đoán vu vơ.",
-    "para": 44
+    "para": 44,
+    "viStart": 447.04,
+    "viEnd": 451.44
   },
   {
     "start": 672.36,
     "end": 678.88,
     "text": "Mrs. Murphy ploughed back and forth in their midst, like a soft mountain down which plunged an audible cataract of tears.",
     "translation": "Bà Murphy lao tới lao lui giữa đám đông như một ngọn núi mềm mại mà từ đó đổ xuống một thác nước mắt ồn ào.",
-    "para": 44
+    "para": 44,
+    "viStart": 451.58,
+    "viEnd": 455.78
   },
   {
     "start": 679.92,
     "end": 680.78,
     "text": "Couriers came and went.",
     "translation": "Người đưa tin chạy đi chạy lại liên tục.",
-    "para": 44
+    "para": 44,
+    "viStart": 455.92,
+    "viEnd": 457.36
   },
   {
     "start": 681.52,
     "end": 685.1,
     "text": "Loud voices and a renewed uproar were raised in front of the boarding-house.",
     "translation": "Rồi những tiếng nói ồn ào cùng một làn sóng náo động mới lại dấy lên trước cửa khu nhà trọ.",
-    "para": 45
+    "para": 45,
+    "viStart": 457.5,
+    "viEnd": 460.86
   },
   {
     "start": 685.1,
     "end": 686.92,
     "text": "“What’s up now, Judy?”",
     "translation": "“Có chuyện gì nữa thế, Judy?”",
-    "para": 46
+    "para": 46,
+    "viStart": 461.0,
+    "viEnd": 462.2
   },
   {
     "start": 686.92,
     "end": 687.58,
     "text": "asked Mr. McCaskey.",
     "translation": "ông McCaskey hỏi.",
-    "para": 46
+    "para": 46,
+    "viStart": 462.34,
+    "viEnd": 463.5
   },
   {
     "start": 688.58,
     "end": 692.16,
     "text": "“’Tis Missis Murphy’s voice,” said Mrs. McCaskey, harking.",
     "translation": "“Tiếng bà Murphy đấy,” bà McCaskey dỏng tai nghe.",
-    "para": 47
+    "para": 47,
+    "viStart": 463.64,
+    "viEnd": 465.92
   },
   {
     "start": 692.28,
     "end": 698.78,
     "text": "“She says she’s after finding little Mike asleep behind the roll of old linoleum under the bed in her room.”",
     "translation": "“Bà ấy bảo vừa tìm thấy thằng bé Mike đang ngủ say sau cuộn vải trải sàn cũ dưới gầm giường trong phòng bà ấy rồi.”",
-    "para": 47
+    "para": 47,
+    "viStart": 466.06,
+    "viEnd": 470.42
   },
   {
     "start": 698.78,
     "end": 700.64,
     "text": "Mr. McCaskey laughed loudly.",
     "translation": "Ông McCaskey bật cười ha hả.",
-    "para": 48
+    "para": 48,
+    "viStart": 470.56,
+    "viEnd": 472.16
   },
   {
     "start": 702.04,
     "end": 704.38,
     "text": "“That’s yer Phelan,” he shouted, sardonically.",
     "translation": "“Đấy, thằng Phelan của bà đấy,” ông hét lên đầy châm chọc.",
-    "para": 49
+    "para": 49,
+    "viStart": 472.3,
+    "viEnd": 474.54
   },
   {
     "start": 705.16,
     "end": 706.9,
     "text": "“Divil a bit would a Pat have done that trick.",
     "translation": "“Đời nào một thằng Pat lại làm cái trò đó.",
-    "para": 49
+    "para": 49,
+    "viStart": 474.68,
+    "viEnd": 476.32
   },
   {
     "start": 707.24,
     "end": 714.3,
     "text": "If the bye we never had is strayed and stole, by the powers, call him Phelan, and see him hide out under the bed like a mangy pup.”",
     "translation": "Nếu đứa con mà vợ chồng mình chẳng bao giờ có ấy bị lạc hay bị bắt cóc, thề có trời, cứ gọi nó là Phelan đi, rồi xem nó chui rúc dưới gầm giường như một con cún ghẻ.”",
-    "para": 49
+    "para": 49,
+    "viStart": 476.46,
+    "viEnd": 482.98
   },
   {
     "start": 715.24,
     "end": 721.02,
     "text": "Mrs. McCaskey arose heavily, and went toward the dish closet, with the corners of her mouth drawn down.",
     "translation": "Bà McCaskey nặng nề đứng dậy, tiến về phía tủ bát đĩa, hai khóe miệng trễ hẳn xuống.",
-    "para": 50
+    "para": 50,
+    "viStart": 483.12,
+    "viEnd": 486.92
   },
   {
     "start": 721.56,
     "end": 724.88,
     "text": "Policeman Cleary came back around the corner as the crowd dispersed.",
     "translation": "Viên cảnh sát Cleary quay lại góc phố khi đám đông đang giải tán.",
-    "para": 51
+    "para": 51,
+    "viStart": 487.06,
+    "viEnd": 489.58
   },
   {
     "start": 725.54,
     "end": 735.18,
     "text": "Surprised, he upturned an ear toward the McCaskey apartment, where the crash of irons and chinaware and the ring of hurled kitchen utensils seemed as loud as before.",
     "translation": "Đầy kinh ngạc, ông nghiêng tai hướng về phía căn hộ nhà McCaskey, nơi tiếng bàn là, đồ sứ vỡ choang choang và tiếng xoong nồi bay loảng xoảng vẫn vang dội chẳng kém gì lúc trước.",
-    "para": 51
+    "para": 51,
+    "viStart": 489.72,
+    "viEnd": 496.6
   },
   {
     "start": 735.8,
     "end": 737.86,
     "text": "Policeman Cleary took out his timepiece.",
     "translation": "Viên cảnh sát Cleary rút đồng hồ quả quýt ra xem.",
-    "para": 51
+    "para": 51,
+    "viStart": 496.74,
+    "viEnd": 498.7
   },
   {
     "start": 738.32,
     "end": 739.56,
     "text": "“By the deported snakes!”",
     "translation": "“Lạy mấy con rắn bị trục xuất!”",
-    "para": 52
+    "para": 52,
+    "viStart": 498.84,
+    "viEnd": 500.08
   },
   {
     "start": 739.56,
     "end": 744.74,
     "text": "he exclaimed, “Jawn McCaskey and his lady have been fightin’ for an hour and a quarter by the watch.",
     "translation": "ông thốt lên, “Jawn McCaskey với mụ vợ đã choảng nhau suốt một tiếng mười lăm phút đúng theo đồng hồ rồi đấy.",
-    "para": 52
+    "para": 52,
+    "viStart": 500.22,
+    "viEnd": 504.5
   },
   {
     "start": 745.42,
     "end": 747.84,
     "text": "The missis could give him forty pounds weight.",
     "translation": "Mụ vợ nặng hơn gã những bốn mươi cân.",
-    "para": 52
+    "para": 52,
+    "viStart": 504.64,
+    "viEnd": 506.24
   },
   {
     "start": 747.94,
     "end": 749.16,
     "text": "Strength to his arm.”",
     "translation": "Cầu trời tiếp sức cho cánh tay gã.”",
-    "para": 52
+    "para": 52,
+    "viStart": 506.38,
+    "viEnd": 507.66
   },
   {
     "start": 749.88,
     "end": 752.08,
     "text": "Policeman Cleary strolled back around the corner.",
     "translation": "Viên cảnh sát Cleary thong thả dạo bước vòng lại góc phố.",
-    "para": 53
+    "para": 53,
+    "viStart": 507.8,
+    "viEnd": 509.84
   },
   {
     "start": 753.02,
     "end": 760.68,
     "text": "Old man Denny folded his paper and hurried up the steps just as Mrs. Murphy was about to lock the door for the night.",
     "translation": "Ông già Denny gấp tờ báo lại rồi vội vã bước lên bậc thềm, vừa đúng lúc bà Murphy chuẩn bị khóa cửa đi ngủ.",
-    "para": 54
+    "para": 54,
+    "viStart": 509.98,
+    "viEnd": 514.3
   }
 ]

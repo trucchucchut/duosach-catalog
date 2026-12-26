@@ -56,7 +56,9 @@
       "sentenceCount": 160,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_04_ohenry_64kb.mp3",
       "durationMs": 769672,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/04_Between_Rounds.vi.mp3",
+      "durationMsVi": 514464
     },
     {
       "index": 5,
@@ -181,7 +183,9 @@
       "sentenceCount": 165,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_15_ohenry_64kb.mp3",
       "durationMs": 1032420,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/15_The_Green_Door.vi.mp3",
+      "durationMsVi": 656160
     },
     {
       "index": 16,
