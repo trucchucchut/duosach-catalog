@@ -134,7 +134,9 @@
       "sentenceCount": 125,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_10_ohenry_64kb.mp3",
       "durationMs": 725368,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/10_An_Adjustment_of_Nature.vi.mp3",
+      "durationMsVi": 486840
     },
     {
       "index": 11,
@@ -284,7 +286,9 @@
       "sentenceCount": 141,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_22_ohenry_64kb.mp3",
       "durationMs": 909398,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/22_Lost_on_Dress_Parade.vi.mp3",
+      "durationMsVi": 546432
     },
     {
       "index": 23,

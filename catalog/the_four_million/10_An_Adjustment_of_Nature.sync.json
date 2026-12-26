@@ -4,874 +4,1124 @@
     "end": 23.18,
     "text": "An Adjustment of Nature",
     "translation": "Sự điều chỉnh của tạo hóa",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.04
   },
   {
     "start": 24.68,
     "end": 30.32,
     "text": "In an art exhibition the other day I saw a painting that had been sold for $5,000.",
     "translation": "Hôm nọ tại một cuộc triển lãm mỹ thuật, tôi nhìn thấy một bức tranh vừa được bán với giá năm nghìn đô la.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.18,
+    "viEnd": 4.82
   },
   {
     "start": 31.26,
     "end": 37.08,
     "text": "The painter was a young scrub out of the West named Kraft, who had a favourite food and a pet theory.",
     "translation": "Người vẽ bức tranh là một chàng họa sĩ trẻ xuất thân từ miền Tây tên là Kraft, kẻ có một món ăn khoái khẩu và một học thuyết tâm đắc.",
-    "para": 1
+    "para": 1,
+    "viStart": 4.96,
+    "viEnd": 10.2
   },
   {
     "start": 37.84,
     "end": 43.64,
     "text": "His pabulum was an unquenchable belief in the Unerring Artistic Adjustment of Nature.",
     "translation": "Nguồn dinh dưỡng tinh thần của anh là niềm tin bất diệt vào Sự Điều Chỉnh Nghệ Thuật Tuyệt Đối Chính Xác của Tạo Hóa.",
-    "para": 1
+    "para": 1,
+    "viStart": 10.34,
+    "viEnd": 14.26
   },
   {
     "start": 44.5,
     "end": 48.36,
     "text": "His theory was fixed around corned-beef hash with poached egg.",
     "translation": "Còn học thuyết của anh lại xoay quanh món thịt bò muối băm chiên ăn kèm trứng chần.",
-    "para": 1
+    "para": 1,
+    "viStart": 14.4,
+    "viEnd": 17.28
   },
   {
     "start": 48.36,
     "end": 53.64,
     "text": "There was a story behind the picture, so I went home and let it drip out of a fountain-pen.",
     "translation": "Đằng sau bức tranh ấy có cả một câu chuyện, thế nên tôi về nhà và để nó nhỏ giọt ra từ ngòi bút máy.",
-    "para": 1
+    "para": 1,
+    "viStart": 17.42,
+    "viEnd": 21.38
   },
   {
     "start": 54.38,
     "end": 58.22,
     "text": "The idea of Kraft—but that is not the beginning of the story.",
     "translation": "Ý tưởng của Kraft — nhưng đó chưa phải là phần mở đầu câu chuyện.",
-    "para": 1
+    "para": 1,
+    "viStart": 21.52,
+    "viEnd": 23.84
   },
   {
     "start": 58.98,
     "end": 64.92,
     "text": "Three years ago Kraft, Bill Judkins (a poet), and I took our meals at Cypher’s, on Eighth Avenue.",
     "translation": "Ba năm trước, Kraft, Bill Judkins (một nhà thơ), và tôi thường ăn uống ở quán Cypher trên Đại lộ Số Tám.",
-    "para": 2
+    "para": 2,
+    "viStart": 23.98,
+    "viEnd": 28.34
   },
   {
     "start": 65.52,
     "end": 66.38,
     "text": "I say “took.”",
     "translation": "Tôi nói \"ăn uống\" thôi.",
-    "para": 2
+    "para": 2,
+    "viStart": 28.48,
+    "viEnd": 29.4
   },
   {
     "start": 66.82,
     "end": 70.88,
     "text": "When we had money, Cypher got it “off of” us, as he expressed it.",
     "translation": "Khi nào có tiền, ông Cypher lại \"thu hồi\" nó từ túi chúng tôi, như cách ông vẫn nói.",
-    "para": 2
+    "para": 2,
+    "viStart": 29.54,
+    "viEnd": 33.1
   },
   {
     "start": 71.06,
     "end": 74.96,
     "text": "We had no credit; we went in, called for food and ate it.",
     "translation": "Chúng tôi chẳng có sổ nợ gì cả; cứ bước vào, gọi đồ ăn rồi đánh chén.",
-    "para": 2
+    "para": 2,
+    "viStart": 33.24,
+    "viEnd": 36.04
   },
   {
     "start": 75.24,
     "end": 77.02,
     "text": "We paid or we did not pay.",
     "translation": "Có lúc chúng tôi trả tiền, có lúc thì không.",
-    "para": 2
+    "para": 2,
+    "viStart": 36.18,
+    "viEnd": 37.94
   },
   {
     "start": 77.02,
     "end": 82.14,
     "text": "We had confidence in Cypher’s sullenness and smouldering ferocity.",
     "translation": "Chúng tôi đặt trọn niềm tin vào vẻ lầm lì và sự hung dữ âm ỉ của ông Cypher.",
-    "para": 2
+    "para": 2,
+    "viStart": 38.08,
+    "viEnd": 41.16
   },
   {
     "start": 83.1,
     "end": 87.2,
     "text": "Deep down in his sunless soul he was either a prince, a fool or an artist.",
     "translation": "Sâu thẳm trong tâm hồn u ám không ánh nắng của ông, hẳn ông là một ông hoàng, một kẻ khờ hoặc một nghệ sĩ.",
-    "para": 2
+    "para": 2,
+    "viStart": 41.3,
+    "viEnd": 45.5
   },
   {
     "start": 87.96,
     "end": 98.16,
     "text": "He sat at a worm-eaten desk, covered with files of waiters’ checks so old that I was sure the bottomest one was for clams that Hendrik Hudson had eaten and paid for.",
     "translation": "Ông ngồi sau chiếc bàn gỗ bị mọt đục lỗ chỗ, chất đầy những xấp hóa đơn bồi bàn cũ kỹ đến mức tôi tin chắc tờ nằm dưới cùng là hóa đơn món nghêu mà nhà thám hiểm Hendrik Hudson từng ăn và trả tiền.",
-    "para": 2
+    "para": 2,
+    "viStart": 45.64,
+    "viEnd": 53.76
   },
   {
     "start": 98.98,
     "end": 101.96,
     "text": "Cypher had the power, in common with Napoleon III.",
     "translation": "Cypher có một khả năng chung với hoàng đế Napoleon Đệ Tam",
-    "para": 2
+    "para": 2,
+    "viStart": 53.9,
+    "viEnd": 56.22
   },
   {
     "start": 101.96,
     "end": 108.0,
     "text": "and the goggle-eyed perch, of throwing a film over his eyes, rendering opaque the windows of his soul.",
     "translation": "và loài cá rô mắt lồi, đó là kéo một lớp màng phủ lên mắt, khiến cửa sổ tâm hồn mình trở nên đục ngầu.",
-    "para": 2
+    "para": 2,
+    "viStart": 56.36,
+    "viEnd": 60.52
   },
   {
     "start": 108.74,
     "end": 117.28,
     "text": "Once when we left him unpaid, with egregious excuses, I looked back and saw him shaking with inaudible laughter behind his film.",
     "translation": "Có lần khi chúng tôi rời quán mà chưa trả tiền kèm theo những lời bào chữa trơ trẽn, tôi ngoái lại và thấy ông đang rung người lên vì cười thầm không thành tiếng sau lớp màng mắt ấy.",
-    "para": 2
+    "para": 2,
+    "viStart": 60.66,
+    "viEnd": 67.02
   },
   {
     "start": 117.84,
     "end": 119.3,
     "text": "Now and then we paid up back scores.",
     "translation": "Thỉnh thoảng chúng tôi cũng thanh toán hết những khoản nợ cũ.",
-    "para": 2
+    "para": 2,
+    "viStart": 67.16,
+    "viEnd": 69.2
   },
   {
     "start": 121.42,
     "end": 123.14,
     "text": "But the chief thing at Cypher’s was Milly.",
     "translation": "Nhưng điểm sáng lớn nhất ở quán Cypher chính là Milly.",
-    "para": 3
+    "para": 3,
+    "viStart": 69.34,
+    "viEnd": 71.54
   },
   {
     "start": 124.4,
     "end": 125.16,
     "text": "Milly was a waitress.",
     "translation": "Milly là cô hầu bàn.",
-    "para": 3
+    "para": 3,
+    "viStart": 71.68,
+    "viEnd": 72.72
   },
   {
     "start": 125.72,
     "end": 130.26,
     "text": "She was a grand example of Kraft’s theory of the artistic adjustment of nature.",
     "translation": "Cô là một minh chứng vĩ đại cho học thuyết của Kraft về sự điều chỉnh nghệ thuật của tạo hóa.",
-    "para": 3
+    "para": 3,
+    "viStart": 72.86,
+    "viEnd": 76.22
   },
   {
     "start": 130.9,
     "end": 139.0,
     "text": "She belonged, largely, to waiting, as Minerva did to the art of scrapping, or Venus to the science of serious flirtation.",
     "translation": "Cô sinh ra để thuộc về nghề hầu bàn, cũng như nữ thần Minerva thuộc về nghệ thuật đánh lộn, hay thần Vệ Nữ thuộc về khoa học tán tỉnh nghiêm túc vậy.",
-    "para": 3
+    "para": 3,
+    "viStart": 76.36,
+    "viEnd": 81.92
   },
   {
     "start": 140.34,
     "end": 147.56,
     "text": "Pedestalled and in bronze she might have stood with the noblest of her heroic sisters as “Liver-and-Bacon Enlivening the World.”",
     "translation": "Nếu được đúc tượng đồng đặt trên bệ cao, cô hẳn xứng đáng đứng sánh vai cùng những vị nữ anh hùng cao quý nhất với danh hiệu \"Món Gan Xào Thịt Xông Khói Soi Sáng Thế Gian\".",
-    "para": 3
+    "para": 3,
+    "viStart": 82.06,
+    "viEnd": 88.18
   },
   {
     "start": 148.26,
     "end": 149.32,
     "text": "She belonged to Cypher’s.",
     "translation": "Cô thuộc về quán Cypher.",
-    "para": 3
+    "para": 3,
+    "viStart": 88.32,
+    "viEnd": 89.44
   },
   {
     "start": 150.72,
     "end": 162.06,
     "text": "You expected to see her colossal figure loom through that reeking blue cloud of smoke from frying fat just as you expect the Palisades to appear through a drifting Hudson River fog.",
     "translation": "Bạn luôn trông đợi thấy dáng hình đồ sộ của cô hiện ra giữa đám khói xanh nồng nặc mùi mỡ chiên, cũng hệt như trông đợi dãy vách đá Palisades hiện ra giữa màn sương trôi trên sông Hudson.",
-    "para": 3
+    "para": 3,
+    "viStart": 89.58,
+    "viEnd": 96.78
   },
   {
     "start": 162.06,
     "end": 187.38,
     "text": "There amid the steam of vegetables and the vapours of acres of “ham and,” the crash of crockery, the clatter of steel, the screaming of “short orders,” the cries of the hungering and all the horrid tumult of feeding man, surrounded by swarms of the buzzing winged beasts bequeathed us by Pharaoh, Milly steered her magnificent way like some great liner cleaving among the canoes of howling savages.",
     "translation": "Ở đó, giữa làn hơi nghi ngút của rau củ và mùi bốc lên từ cả mẫu giăm bông trứng ốp la, giữa tiếng bát đĩa va loảng xoảng, tiếng dao nĩa lách cách, tiếng gào gọi món nhanh, tiếng kêu gào của những cái bụng đói cùng đủ thứ hỗn loạn kinh hoàng của việc cho loài người ăn, bao quanh bởi bầy ruồi nhặng vo ve do vua Pharaoh để lại, Milly vẫn oai phong rẽ sóng tiến bước như một con tàu viễn dương vĩ đại lướt giữa bầy xuồng độc mộc của đám thổ dân hò hét.",
-    "para": 3
+    "para": 3,
+    "viStart": 96.92,
+    "viEnd": 113.72
   },
   {
     "start": 188.26,
     "end": 194.56,
     "text": "Our Goddess of Grub was built on lines so majestic that they could be followed only with awe.",
     "translation": "Nữ thần Đồ Ăn của chúng tôi sở hữu những đường nét hùng vĩ đến nỗi người ta chỉ có thể dõi theo bằng lòng kính sợ.",
-    "para": 4
+    "para": 4,
+    "viStart": 113.86,
+    "viEnd": 118.18
   },
   {
     "start": 194.94,
     "end": 197.22,
     "text": "Her sleeves were always rolled above her elbows.",
     "translation": "Tay áo cô lúc nào cũng xắn quá khuỷu.",
-    "para": 4
+    "para": 4,
+    "viStart": 118.32,
+    "viEnd": 119.76
   },
   {
     "start": 197.5,
     "end": 201.72,
     "text": "She could have taken us three musketeers in her two hands and dropped us out of the window.",
     "translation": "Cô có thể dùng hai tay nhấc bổng ba chàng lính ngự lâm chúng tôi lên rồi thả tọt ra ngoài cửa sổ.",
-    "para": 4
+    "para": 4,
+    "viStart": 119.9,
+    "viEnd": 123.46
   },
   {
     "start": 202.7,
     "end": 209.8,
     "text": "She had seen fewer years than any of us, but she was of such superb Evehood and simplicity that she mothered us from the beginning.",
     "translation": "Cô ít tuổi hơn bất kỳ ai trong chúng tôi, nhưng cô lại mang vẻ nguyên sơ tuyệt mỹ và giản dị của nàng Eva đến mức ngay từ đầu cô đã chăm lo cho chúng tôi như một người mẹ.",
-    "para": 4
+    "para": 4,
+    "viStart": 123.6,
+    "viEnd": 130.6
   },
   {
     "start": 210.6,
     "end": 219.4,
     "text": "Cypher’s store of eatables she poured out upon us with royal indifference to price and quantity, as from a cornucopia that knew no exhaustion.",
     "translation": "Kho đồ ăn của ông Cypher được cô rót ra cho chúng tôi với thái độ vương giả chẳng màng giá cả hay số lượng, tựa như tuôn ra từ chiếc sừng trù phú không bao giờ vơi cạn.",
-    "para": 4
+    "para": 4,
+    "viStart": 130.74,
+    "viEnd": 137.26
   },
   {
     "start": 220.26,
     "end": 228.96,
     "text": "Her voice rang like a great silver bell; her smile was many-toothed and frequent; she seemed like a yellow sunrise on mountain tops.",
     "translation": "Giọng cô ngân vang như một quả chuông bạc lớn; nụ cười cô thường trực để lộ hàm răng đều tăm tắp; trông cô tựa như ánh bình minh vàng rực trên những đỉnh núi cao.",
-    "para": 4
+    "para": 4,
+    "viStart": 137.4,
+    "viEnd": 143.08
   },
   {
     "start": 229.52,
     "end": 231.9,
     "text": "I never saw her but I thought of the Yosemite.",
     "translation": "Chưa bao giờ tôi nhìn thấy cô mà lại không liên tưởng tới thung lũng Yosemite.",
-    "para": 4
+    "para": 4,
+    "viStart": 143.22,
+    "viEnd": 146.14
   },
   {
     "start": 233.0,
     "end": 236.74,
     "text": "And yet, somehow, I could never think of her as existing outside of Cypher’s.",
     "translation": "Thế nhưng, chẳng hiểu sao, tôi chưa từng hình dung nổi cảnh cô tồn tại ở bên ngoài quán Cypher.",
-    "para": 4
+    "para": 4,
+    "viStart": 146.28,
+    "viEnd": 149.8
   },
   {
     "start": 238.14,
     "end": 242.2,
     "text": "There nature had placed her, and she had taken root and grown mightily.",
     "translation": "Tạo hóa đã đặt cô vào nơi đó, và cô đã bén rễ, vươn lên đầy mãnh liệt.",
-    "para": 4
+    "para": 4,
+    "viStart": 149.94,
+    "viEnd": 152.94
   },
   {
     "start": 242.8,
     "end": 250.24,
     "text": "She seemed happy, and took her few poor dollars on Saturday nights with the flushed pleasure of a child that receives an unexpected donation.",
     "translation": "Cô có vẻ hạnh phúc, và nhận lấy vài đồng đô la ít ỏi vào tối thứ Bảy với niềm vui ửng hồng trên má như một đứa trẻ bất ngờ nhận được món quà.",
-    "para": 4
+    "para": 4,
+    "viStart": 153.08,
+    "viEnd": 158.76
   },
   {
     "start": 251.32,
     "end": 255.24,
     "text": "It was Kraft who first voiced the fear that each of us must have held latently.",
     "translation": "Chính Kraft là người đầu tiên nói lên nỗi lo sợ mà hẳn mỗi người chúng tôi đều âm thầm giữ trong lòng.",
-    "para": 5
+    "para": 5,
+    "viStart": 158.9,
+    "viEnd": 162.7
   },
   {
     "start": 256.38,
     "end": 261.8,
     "text": "It came up apropos, of course, of certain questions of art at which we were hammering.",
     "translation": "Tất nhiên chuyện ấy nảy ra nhân lúc chúng tôi đang mổ xẻ vài vấn đề nghệ thuật.",
-    "para": 5
+    "para": 5,
+    "viStart": 162.84,
+    "viEnd": 165.68
   },
   {
     "start": 262.34,
     "end": 271.62,
     "text": "One of us compared the harmony existing between a Haydn symphony and pistache ice cream to the exquisite congruity between Milly and Cypher’s.",
     "translation": "Một người trong nhóm so sánh sự hài hòa giữa một bản giao hưởng của Haydn và món kem hạt dẻ cười với sự ăn khớp tuyệt mỹ giữa Milly và quán Cypher.",
-    "para": 5
+    "para": 5,
+    "viStart": 165.82,
+    "viEnd": 171.7
   },
   {
     "start": 273.12,
     "end": 281.72,
     "text": "“There is a certain fate hanging over Milly,” said Kraft, “and if it overtakes her she is lost to Cypher’s and to us.”",
     "translation": "\"Có một định mệnh nhất định đang lơ lửng trên đầu Milly,\" Kraft nói, \"và nếu nó ập xuống, quán Cypher và cả chúng ta sẽ mất cô ấy.\"",
-    "para": 6
+    "para": 6,
+    "viStart": 171.84,
+    "viEnd": 176.96
   },
   {
     "start": 282.24,
     "end": 283.26,
     "text": "“She will grow fat?”",
     "translation": "\"Cô ấy sẽ béo lên ư?\"",
-    "para": 7
+    "para": 7,
+    "viStart": 177.1,
+    "viEnd": 178.14
   },
   {
     "start": 284.54,
     "end": 285.32,
     "text": "asked Judkins, fearsomely.",
     "translation": "Judkins hoảng hốt hỏi.",
-    "para": 7
+    "para": 7,
+    "viStart": 178.28,
+    "viEnd": 179.28
   },
   {
     "start": 286.16,
     "end": 288.4,
     "text": "“She will go to night school and become refined?”",
     "translation": "\"Cô ấy sẽ đi học lớp bổ túc ban đêm rồi trở nên đài các ư?\"",
-    "para": 8
+    "para": 8,
+    "viStart": 179.42,
+    "viEnd": 181.98
   },
   {
     "start": 289.04,
     "end": 290.16,
     "text": "I ventured anxiously.",
     "translation": "tôi lo âu đánh liều đoán.",
-    "para": 8
+    "para": 8,
+    "viStart": 182.12,
+    "viEnd": 183.2
   },
   {
     "start": 290.86,
     "end": 296.92,
     "text": "“It is this,” said Kraft, punctuating in a puddle of spilled coffee with a stiff forefinger.",
     "translation": "\"Chính là chuyện này,\" Kraft nói, dùng ngón trỏ cứng đờ chấm chấm vào vũng cà phê đổ trên bàn để nhấn mạnh từng ý.",
-    "para": 9
+    "para": 9,
+    "viStart": 183.34,
+    "viEnd": 187.86
   },
   {
     "start": 296.92,
     "end": 313.56,
     "text": "“Caesar had his Brutus—the cotton has its bollworm, the chorus girl has her Pittsburger, the summer boarder has his poison ivy, the hero has his Carnegie medal, art has its Morgan, the rose has its—”",
     "translation": "\"Caesar có Brutus của mình — cây bông có sâu đục quả, cô gái hợp xướng có gã đại gia từ Pittsburgh, khách trọ mùa hè có cây thường xuân độc, người anh hùng có huy chương Carnegie, nghệ thuật có nhà tài phiệt Morgan, hoa hồng có—\"",
-    "para": 9
+    "para": 9,
+    "viStart": 188.0,
+    "viEnd": 196.56
   },
   {
     "start": 313.56,
     "end": 315.58,
     "text": "“Speak,” I interrupted, much perturbed.",
     "translation": "\"Nói mau đi,\" tôi ngắt lời, lòng đầy bất an.",
-    "para": 10
+    "para": 10,
+    "viStart": 196.7,
+    "viEnd": 198.54
   },
   {
     "start": 316.22,
     "end": 318.9,
     "text": "“You do not think that Milly will begin to lace?”",
     "translation": "\"Cậu không nghĩ Milly sẽ bắt đầu mặc áo nịt eo đấy chứ?\"",
-    "para": 10
+    "para": 10,
+    "viStart": 198.68,
+    "viEnd": 200.96
   },
   {
     "start": 319.84,
     "end": 329.4,
     "text": "“One day,” concluded Kraft, solemnly, “there will come to Cypher’s for a plate of beans a millionaire lumberman from Wisconsin, and he will marry Milly.”",
     "translation": "\"Một ngày nào đó,\" Kraft trang trọng kết luận, \"sẽ có một gã triệu phú buôn gỗ từ Wisconsin ghé vào quán Cypher ăn một đĩa đậu, và gã sẽ cưới Milly.\"",
-    "para": 11
+    "para": 11,
+    "viStart": 201.1,
+    "viEnd": 207.06
   },
   {
     "start": 330.68,
     "end": 331.0,
     "text": "“Never!”",
     "translation": "\"Không đời nào!\"",
-    "para": 12
+    "para": 12,
+    "viStart": 207.2,
+    "viEnd": 207.92
   },
   {
     "start": 331.0,
     "end": 332.94,
     "text": "exclaimed Judkins and I, in horror.",
     "translation": "Judkins và tôi kinh hoàng thốt lên.",
-    "para": 12
+    "para": 12,
+    "viStart": 208.06,
+    "viEnd": 209.62
   },
   {
     "start": 333.28,
     "end": 334.58,
     "text": "“A lumberman,” repeated Kraft, hoarsely.",
     "translation": "\"Một gã buôn gỗ,\" Kraft khàn giọng nhắc lại.",
-    "para": 13
+    "para": 13,
+    "viStart": 209.76,
+    "viEnd": 211.52
   },
   {
     "start": 336.0,
     "end": 337.56,
     "text": "“And a millionaire lumberman!”",
     "translation": "\"Lại còn là triệu phú buôn gỗ nữa!\"",
-    "para": 14
+    "para": 14,
+    "viStart": 211.66,
+    "viEnd": 212.98
   },
   {
     "start": 337.78,
     "end": 338.98,
     "text": "I sighed, despairingly.",
     "translation": "tôi thở dài tuyệt vọng.",
-    "para": 14
+    "para": 14,
+    "viStart": 213.12,
+    "viEnd": 214.12
   },
   {
     "start": 338.98,
     "end": 340.08,
     "text": "“From Wisconsin!”",
     "translation": "\"Từ tận Wisconsin cơ đấy!\"",
-    "para": 15
+    "para": 15,
+    "viStart": 214.26,
+    "viEnd": 215.42
   },
   {
     "start": 340.8,
     "end": 341.4,
     "text": "groaned Judkins.",
     "translation": "Judkins rên rỉ.",
-    "para": 15
+    "para": 15,
+    "viStart": 215.56,
+    "viEnd": 216.4
   },
   {
     "start": 342.36,
     "end": 345.34,
     "text": "We agreed that the awful fate seemed to menace her.",
     "translation": "Chúng tôi đều đồng ý rằng số phận khủng khiếp ấy dường như đang đe dọa cô.",
-    "para": 16
+    "para": 16,
+    "viStart": 216.54,
+    "viEnd": 219.46
   },
   {
     "start": 345.6,
     "end": 347.16,
     "text": "Few things were less improbable.",
     "translation": "Chẳng có mấy chuyện lại dễ xảy ra đến thế.",
-    "para": 16
+    "para": 16,
+    "viStart": 219.6,
+    "viEnd": 221.16
   },
   {
     "start": 348.54,
     "end": 354.16,
     "text": "Milly, like some vast virgin stretch of pine woods, was made to catch the lumberman’s eye.",
     "translation": "Milly, tựa như một cánh rừng thông nguyên sinh bao la, sinh ra là để lọt vào mắt xanh của gã tiều phu.",
-    "para": 16
+    "para": 16,
+    "viStart": 221.3,
+    "viEnd": 225.34
   },
   {
     "start": 354.16,
     "end": 359.38,
     "text": "And well we knew the habits of the Badgers, once fortune smiled upon them.",
     "translation": "Và chúng tôi quá rõ thói quen của đám người xứ Wisconsin hễ khi vận may mỉm cười với họ.",
-    "para": 16
+    "para": 16,
+    "viStart": 225.48,
+    "viEnd": 229.12
   },
   {
     "start": 359.9,
     "end": 365.54,
     "text": "Straight to New York they hie, and lay their goods at the feet of the girl who serves them beans in a beanery.",
     "translation": "Họ phi thẳng tới New York, rồi đem toàn bộ gia sản đặt dưới chân cô gái bưng cho họ đĩa đậu trong một quán ăn bình dân.",
-    "para": 16
+    "para": 16,
+    "viStart": 229.26,
+    "viEnd": 234.1
   },
   {
     "start": 366.36,
     "end": 368.18,
     "text": "Why, the alphabet itself connives.",
     "translation": "Chà, ngay cả bảng chữ cái cũng thông đồng trong chuyện này.",
-    "para": 16
+    "para": 16,
+    "viStart": 234.24,
+    "viEnd": 236.44
   },
   {
     "start": 368.58,
     "end": 372.2,
     "text": "The Sunday newspaper’s headliner’s work is cut for him.",
     "translation": "Công việc của tay đặt tít báo Chủ nhật coi như đã dọn sẵn cho hắn rồi:",
-    "para": 16
+    "para": 16,
+    "viStart": 236.58,
+    "viEnd": 239.22
   },
   {
     "start": 373.1,
     "end": 376.1,
     "text": "“Winsome Waitress Wins Wealthy Wisconsin Woodsman.”",
     "translation": "\"Cô Bồi Bàn Duyên Dáng Chinh Phục Chàng Tiều Phu Triệu Phú Xứ Wisconsin.\"",
-    "para": 17
+    "para": 17,
+    "viStart": 239.36,
+    "viEnd": 242.0
   },
   {
     "start": 376.78,
     "end": 380.54,
     "text": "For a while we felt that Milly was on the verge of being lost to us.",
     "translation": "Suốt một lúc, chúng tôi có cảm giác như mình sắp sửa mất Milly tới nơi.",
-    "para": 18
+    "para": 18,
+    "viStart": 242.14,
+    "viEnd": 245.02
   },
   {
     "start": 380.54,
     "end": 386.52,
     "text": "It was our love of the Unerring Artistic Adjustment of Nature that inspired us.",
     "translation": "Chính tình yêu dành cho Sự Điều Chỉnh Nghệ Thuật Tuyệt Đối Chính Xác của Tạo Hóa đã thôi thúc chúng tôi.",
-    "para": 19
+    "para": 19,
+    "viStart": 245.16,
+    "viEnd": 248.64
   },
   {
     "start": 387.12,
     "end": 391.9,
     "text": "We could not give her over to a lumberman, doubly accursed by wealth and provincialism.",
     "translation": "Chúng tôi không thể giao cô vào tay một gã buôn gỗ, kẻ mang hai lời nguyền kép là sự giàu có và tính quê mùa.",
-    "para": 19
+    "para": 19,
+    "viStart": 248.78,
+    "viEnd": 253.1
   },
   {
     "start": 392.54,
     "end": 400.26,
     "text": "We shuddered to think of Milly, with her voice modulated and her elbows covered, pouring tea in the marble teepee of a tree murderer.",
     "translation": "Chúng tôi rùng mình khi nghĩ đến cảnh Milly, với giọng nói bị uốn nắn nhỏ nhẹ và khuỷu tay bị che kín, ngồi rót trà trong tòa lều cẩm thạch của một kẻ sát hại rừng cây.",
-    "para": 19
+    "para": 19,
+    "viStart": 253.24,
+    "viEnd": 259.56
   },
   {
     "start": 401.14,
     "end": 401.56,
     "text": "No!",
     "translation": "Không!",
-    "para": 19
+    "para": 19,
+    "viStart": 259.7,
+    "viEnd": 260.06
   },
   {
     "start": 401.78,
     "end": 411.6,
     "text": "In Cypher’s she belonged—in the bacon smoke, the cabbage perfume, the grand, Wagnerian chorus of hurled ironstone china and rattling casters.",
     "translation": "Cô thuộc về quán Cypher — giữa làn khói thịt xông khói, hương bắp cải, và bản hợp xướng Wagner hoành tráng của bát đĩa sứ quăng quật cùng những bộ lọ gia vị lách cách.",
-    "para": 19
+    "para": 19,
+    "viStart": 260.2,
+    "viEnd": 266.32
   },
   {
     "start": 412.68,
     "end": 422.42,
     "text": "Our fears must have been prophetic, for on that same evening the wildwood discharged upon us Milly’s preordained confiscator—our fee to adjustment and order.",
     "translation": "Nỗi sợ của chúng tôi hẳn là có tính tiên tri, bởi ngay tối hôm đó rừng hoang đã tung xuống cho chúng tôi kẻ tịch thu định mệnh của Milly — cái giá chúng tôi phải trả cho sự điều chỉnh và trật tự.",
-    "para": 20
+    "para": 20,
+    "viStart": 266.46,
+    "viEnd": 273.74
   },
   {
     "start": 422.98,
     "end": 426.84,
     "text": "But Alaska and not Wisconsin bore the burden of the visitation.",
     "translation": "Chỉ có điều lần này là Alaska chứ không phải Wisconsin gánh trách nhiệm cho chuyến viếng thăm này.",
-    "para": 20
+    "para": 20,
+    "viStart": 273.88,
+    "viEnd": 277.52
   },
   {
     "start": 428.5,
     "end": 437.72,
     "text": "We were at our supper of beef stew and dried apples when he trotted in as if on the heels of a dog team, and made one of the mess at our table.",
     "translation": "Chúng tôi đang ăn bữa tối gồm thịt bò hầm và táo khô thì gã xộc vào như vừa theo gót một đàn chó kéo xe, rồi ngồi nhập bọn luôn vào bàn chúng tôi.",
-    "para": 21
+    "para": 21,
+    "viStart": 277.66,
+    "viEnd": 283.54
   },
   {
     "start": 437.72,
     "end": 443.84,
     "text": "With the freedom of the camps he assaulted our ears and claimed the fellowship of men lost in the wilds of a hash house.",
     "translation": "Với lối tự nhiên phóng khoáng của dân trại mỏ, gã tấn công màng nhĩ chúng tôi và tự nhận tình huynh đệ giữa những kẻ lạc bước nơi chốn hoang dã của quán ăn bình dân.",
-    "para": 21
+    "para": 21,
+    "viStart": 283.68,
+    "viEnd": 289.52
   },
   {
     "start": 444.42,
     "end": 450.28,
     "text": "We embraced him as a specimen, and in three minutes we had all but died for one another as friends.",
     "translation": "Chúng tôi đón nhận gã như một mẫu vật quý, và chỉ trong ba phút, cả bọn đã thân thiết đến mức suýt sống chết có nhau.",
-    "para": 21
+    "para": 21,
+    "viStart": 289.66,
+    "viEnd": 294.18
   },
   {
     "start": 451.18,
     "end": 453.76,
     "text": "He was rugged and bearded and wind-dried.",
     "translation": "Gã vạm vỡ, râu ria xồm xoàm và da dẻ khô sạm vì gió sương.",
-    "para": 22
+    "para": 22,
+    "viStart": 294.32,
+    "viEnd": 297.0
   },
   {
     "start": 454.14,
     "end": 457.92,
     "text": "He had just come off the “trail,” he said, at one of the North River ferries.",
     "translation": "Gã bảo mình vừa mới rời khỏi \"con đường mòn\" tại một trong những bến phà sông North River.",
-    "para": 22
+    "para": 22,
+    "viStart": 297.14,
+    "viEnd": 300.5
   },
   {
     "start": 459.02,
     "end": 463.12,
     "text": "I fancied I could see the snow dust of Chilcoot yet powdering his shoulders.",
     "translation": "Tôi cứ tưởng tượng như vẫn thấy bụi tuyết đèo Chilcoot còn phủ trắng trên vai gã.",
-    "para": 22
+    "para": 22,
+    "viStart": 300.64,
+    "viEnd": 303.64
   },
   {
     "start": 463.62,
     "end": 473.68,
     "text": "And then he strewed the table with the nuggets, stuffed ptarmigans, bead work and seal pelts of the returned Klondiker, and began to prate to us of his millions.",
     "translation": "Rồi gã rải đầy mặt bàn nào là vàng cốm, gà gô tuyết nhồi bông, đồ kết cườm và da hải cẩu của một tay đào vàng vùng Klondike mới hồi hương, và bắt đầu ba hoa với chúng tôi về mấy triệu đô la của gã.",
-    "para": 22
+    "para": 22,
+    "viStart": 303.78,
+    "viEnd": 311.46
   },
   {
     "start": 474.46,
     "end": 479.8,
     "text": "“Bank drafts for two millions,” was his summing up, “and a thousand a day piling up from my claims.",
     "translation": "\"Hối phiếu ngân hàng trị giá hai triệu đô la,\" gã chốt lại, \"và mỗi ngày thêm một nghìn đô nữa cứ đổ về từ các mỏ của tôi.",
-    "para": 23
+    "para": 23,
+    "viStart": 311.6,
+    "viEnd": 316.4
   },
   {
     "start": 480.4,
     "end": 482.82,
     "text": "And now I want some beef stew and canned peaches.",
     "translation": "Còn bây giờ tôi muốn ăn ít thịt bò hầm và đào đóng hộp.",
-    "para": 23
+    "para": 23,
+    "viStart": 316.54,
+    "viEnd": 318.66
   },
   {
     "start": 483.42,
     "end": 486.96,
     "text": "I never got off the train since I mushed out of Seattle, and I’m hungry.",
     "translation": "Từ lúc rời Seattle tôi chưa bước xuống khỏi tàu lần nào, đói meo rồi.",
-    "para": 23
+    "para": 23,
+    "viStart": 318.8,
+    "viEnd": 321.68
   },
   {
     "start": 488.3,
     "end": 491.02,
     "text": "The stuff the niggers feed you on Pullmans don’t count.",
     "translation": "Mấy món đám bồi tàu trên toa Pullman cho ăn chẳng tính làm gì.",
-    "para": 23
+    "para": 23,
+    "viStart": 321.82,
+    "viEnd": 324.14
   },
   {
     "start": 491.28,
     "end": 493.14,
     "text": "You gentlemen order what you want.”",
     "translation": "Các quý ông cứ gọi bất cứ thứ gì mình thích.\"",
-    "para": 23
+    "para": 23,
+    "viStart": 324.28,
+    "viEnd": 325.88
   },
   {
     "start": 493.7,
     "end": 504.52,
     "text": "And then Milly loomed up with a thousand dishes on her bare arm—loomed up big and white and pink and awful as Mount Saint Elias—with a smile like day breaking in a gulch.",
     "translation": "Và rồi Milly sừng sững bước tới với cả nghìn đĩa thức ăn trên cánh tay trần — hiện ra to lớn, trắng hồng và uy nghi như đỉnh núi Saint Elias — kèm nụ cười rạng rỡ như bình minh bừng sáng trong hẻm núi.",
-    "para": 24
+    "para": 24,
+    "viStart": 326.02,
+    "viEnd": 333.46
   },
   {
     "start": 505.12,
     "end": 511.14,
     "text": "And the Klondiker threw down his pelts and nuggets as dross, and let his jaw fall half-way, and stared at her.",
     "translation": "Thế là tay đào vàng vùng Klondike quăng phăng đám da thú và vàng cốm như đồ bỏ đi, há hốc mồm và nhìn chằm chằm vào cô.",
-    "para": 24
+    "para": 24,
+    "viStart": 333.6,
+    "viEnd": 338.28
   },
   {
     "start": 511.58,
     "end": 518.54,
     "text": "You could almost see the diamond tiaras on Milly’s brow and the hand-embroidered silk Paris gowns that he meant to buy for her.",
     "translation": "Bạn gần như có thể nhìn thấy những chiếc vương miện kim cương trên trán Milly cùng những bộ váy lụa Paris thêu tay mà gã dự định mua cho cô.",
-    "para": 24
+    "para": 24,
+    "viStart": 338.42,
+    "viEnd": 343.66
   },
   {
     "start": 519.42,
     "end": 534.46,
     "text": "At last the bollworm had attacked the cotton—the poison ivy was reaching out its tendrils to entwine the summer boarder—the millionaire lumberman, thinly disguised as the Alaskan miner, was about to engulf our Milly and upset Nature’s adjustment.",
     "translation": "Cuối cùng thì sâu đục quả cũng đã tấn công cây bông — cây thường xuân độc đang vươn tua quấn lấy vị khách trọ mùa hè — gã triệu phú buôn gỗ, cải trang sơ sài trong lốt tay thợ mỏ Alaska, sắp sửa nuốt chửng nàng Milly của chúng tôi và phá vỡ sự điều chỉnh của Tạo hóa.",
-    "para": 25
+    "para": 25,
+    "viStart": 343.8,
+    "viEnd": 354.22
   },
   {
     "start": 535.92,
     "end": 537.08,
     "text": "Kraft was the first to act.",
     "translation": "Kraft là người ra tay trước tiên.",
-    "para": 26
+    "para": 26,
+    "viStart": 354.36,
+    "viEnd": 355.6
   },
   {
     "start": 537.44,
     "end": 539.66,
     "text": "He leaped up and pounded the Klondiker’s back.",
     "translation": "Anh bật dậy và vỗ bốp vào lưng tay đào vàng Klondike.",
-    "para": 26
+    "para": 26,
+    "viStart": 355.74,
+    "viEnd": 357.78
   },
   {
     "start": 539.92,
     "end": 541.16,
     "text": "“Come out and drink,” he shouted.",
     "translation": "\"Ra ngoài làm vài ly nào,\" anh hét lên.",
-    "para": 26
+    "para": 26,
+    "viStart": 357.92,
+    "viEnd": 359.6
   },
   {
     "start": 541.7,
     "end": 543.1,
     "text": "“Drink first and eat afterward.”",
     "translation": "\"Uống trước rồi ăn sau.\"",
-    "para": 26
+    "para": 26,
+    "viStart": 359.74,
+    "viEnd": 360.7
   },
   {
     "start": 544.34,
     "end": 545.68,
     "text": "Judkins seized one arm and I the other.",
     "translation": "Judkins túm một bên tay còn tôi túm bên kia.",
-    "para": 26
+    "para": 26,
+    "viStart": 360.84,
+    "viEnd": 362.72
   },
   {
     "start": 546.62,
     "end": 556.64,
     "text": "Gaily, roaringly, irresistibly, in jolly-good-fellow style, we dragged him from the restaurant to a café, stuffing his pockets with his embalmed birds and indigestible nuggets.",
     "translation": "Tưng bừng, ầm ĩ, không thể cưỡng lại theo đúng kiểu chiến hữu vui vẻ, chúng tôi lôi xềnh xệch gã ra khỏi quán ăn sang một quán rượu, nhét đầy túi gã mấy con chim nhồi bông và đống vàng cốm khó tiêu.",
-    "para": 26
+    "para": 26,
+    "viStart": 362.86,
+    "viEnd": 370.62
   },
   {
     "start": 557.66,
     "end": 560.2,
     "text": "There he rumbled a roughly good-humoured protest.",
     "translation": "Sang tới nơi, gã ầm ừ phản đối một cách đầy thiện chí và thô ráp.",
-    "para": 27
+    "para": 27,
+    "viStart": 370.76,
+    "viEnd": 373.48
   },
   {
     "start": 560.68,
     "end": 562.56,
     "text": "“That’s the girl for my money,” he declared.",
     "translation": "\"Đúng là cô gái tôi tìm kiếm rồi,\" gã tuyên bố.",
-    "para": 27
+    "para": 27,
+    "viStart": 373.62,
+    "viEnd": 375.58
   },
   {
     "start": 563.34,
     "end": 566.12,
     "text": "“She can eat out of my skillet the rest of her life.",
     "translation": "\"Cô ấy có thể ăn chung chảo với tôi suốt phần đời còn lại.",
-    "para": 27
+    "para": 27,
+    "viStart": 375.72,
+    "viEnd": 377.76
   },
   {
     "start": 566.54,
     "end": 568.6,
     "text": "Why, I never see such a fine girl.",
     "translation": "Chà, tôi chưa từng thấy cô gái nào tuyệt vời đến thế.",
-    "para": 27
+    "para": 27,
+    "viStart": 377.9,
+    "viEnd": 379.82
   },
   {
     "start": 568.84,
     "end": 570.86,
     "text": "I’m going back there and ask her to marry me.",
     "translation": "Tôi sẽ quay lại đó và cầu hôn cô ấy ngay.",
-    "para": 27
+    "para": 27,
+    "viStart": 379.96,
+    "viEnd": 382.0
   },
   {
     "start": 571.18,
     "end": 575.28,
     "text": "I guess she won’t want to sling hash any more when she sees the pile of dust I’ve got.”",
     "translation": "Tôi đoán cô ấy sẽ chẳng muốn bưng bê thịt băm nữa đâu khi nhìn thấy đống vàng bột tôi đang có.\"",
-    "para": 27
+    "para": 27,
+    "viStart": 382.14,
+    "viEnd": 385.46
   },
   {
     "start": 576.26,
     "end": 580.14,
     "text": "“You’ll take another whiskey and milk now,” Kraft persuaded, with Satan’s smile.",
     "translation": "\"Bây giờ anh làm thêm một ly whisky pha sữa nữa đi,\" Kraft thuyết phục với nụ cười của quỷ Satan.",
-    "para": 28
+    "para": 28,
+    "viStart": 385.6,
+    "viEnd": 389.32
   },
   {
     "start": 580.62,
     "end": 583.16,
     "text": "“I thought you up-country fellows were better sports.”",
     "translation": "\"Tôi cứ tưởng cánh miền ngược các anh chịu chơi hơn thế chứ.\"",
-    "para": 28
+    "para": 28,
+    "viStart": 389.46,
+    "viEnd": 391.38
   },
   {
     "start": 584.8,
     "end": 593.34,
     "text": "Kraft spent his puny store of coin at the bar and then gave Judkins and me such an appealing look that we went down to the last dime we had in toasting our guest.",
     "translation": "Kraft dốc sạch số tiền còm của mình tại quầy bar rồi trao cho Judkins và tôi cái nhìn cầu khẩn đến nỗi chúng tôi cũng vét sạch đến đồng mười xu cuối cùng để nâng ly chúc mừng vị khách quý.",
-    "para": 29
+    "para": 29,
+    "viStart": 391.52,
+    "viEnd": 398.6
   },
   {
     "start": 594.24,
     "end": 614.06,
     "text": "Then, when our ammunition was gone and the Klondiker, still somewhat sober, began to babble again of Milly, Kraft whispered into his ear such a polite, barbed insult relating to people who were miserly with their funds, that the miner crashed down handful after handful of silver and notes, calling for all the fluids in the world to drown the imputation.",
     "translation": "Rồi khi đạn dược của chúng tôi đã cạn sạch mà tay đào vàng Klondike, vẫn còn hơi tỉnh táo, lại bắt đầu lảm nhảm về Milly, Kraft liền ghé tai gã thì thầm một câu khích bác lịch sự nhưng sắc như dao về những kẻ keo kiệt giữ tiền, khiến tay thợ mỏ đập rầm từng nắm bạc và tiền giấy xuống bàn, gọi tất cả các loại rượu trên đời để dìm chết lời vu cáo ấy.",
-    "para": 30
+    "para": 30,
+    "viStart": 398.74,
+    "viEnd": 412.36
   },
   {
     "start": 615.12,
     "end": 616.56,
     "text": "Thus the work was accomplished.",
     "translation": "Thế là công việc đã hoàn thành mỹ mãn.",
-    "para": 31
+    "para": 31,
+    "viStart": 412.5,
+    "viEnd": 414.02
   },
   {
     "start": 617.26,
     "end": 619.54,
     "text": "With his own guns we drove him from the field.",
     "translation": "Bằng chính súng đạn của gã, chúng tôi đã đánh bật gã khỏi chiến trường.",
-    "para": 31
+    "para": 31,
+    "viStart": 414.16,
+    "viEnd": 416.72
   },
   {
     "start": 619.9,
     "end": 627.22,
     "text": "And then we had him carted to a distant small hotel and put to bed with his nuggets and baby seal-skins stuffed around him.",
     "translation": "Rồi chúng tôi tống gã lên xe đưa tới một khách sạn nhỏ xa tít tắp và đặt gã lên giường với đám vàng cốm cùng da hải cẩu con nhét kín xung quanh.",
-    "para": 31
+    "para": 31,
+    "viStart": 416.86,
+    "viEnd": 422.5
   },
   {
     "start": 627.66,
     "end": 628.72,
     "text": "“He will never find Cypher’s again,” said Kraft.",
     "translation": "\"Gã sẽ chẳng bao giờ tìm lại được quán Cypher nữa đâu,\" Kraft nói.",
-    "para": 32
+    "para": 32,
+    "viStart": 422.64,
+    "viEnd": 425.16
   },
   {
     "start": 630.36,
     "end": 633.76,
     "text": "“He will propose to the first white apron he sees in a dairy restaurant to-morrow.",
     "translation": "\"Ngày mai gã sẽ cầu hôn chiếc tạp dề trắng đầu tiên gã trông thấy trong một quán sữa nào đó.",
-    "para": 32
+    "para": 32,
+    "viStart": 425.3,
+    "viEnd": 428.82
   },
   {
     "start": 635.28,
     "end": 638.22,
     "text": "And Milly—I mean the Natural Adjustment—is saved!”",
     "translation": "Và Milly — ý tôi là Sự Điều Chỉnh Tự Nhiên — đã được cứu!\"",
-    "para": 32
+    "para": 32,
+    "viStart": 428.96,
+    "viEnd": 431.48
   },
   {
     "start": 639.14,
     "end": 646.16,
     "text": "And back to Cypher’s went we three, and, finding customers scarce, we joined hands and did an Indian dance with Milly in the centre.",
     "translation": "Rồi ba chúng tôi quay trở lại quán Cypher, thấy khách khứa đã vắng hoe, bèn nắm tay nhau nhảy một điệu múa da đỏ quanh Milly đứng ở chính giữa.",
-    "para": 33
+    "para": 33,
+    "viStart": 431.62,
+    "viEnd": 437.14
   },
   {
     "start": 648.62,
     "end": 650.78,
     "text": "This, I say, happened three years ago.",
     "translation": "Chuyện này, như tôi đã nói, xảy ra cách đây ba năm.",
-    "para": 34
+    "para": 34,
+    "viStart": 437.28,
+    "viEnd": 439.64
   },
   {
     "start": 650.98,
     "end": 658.56,
     "text": "And about that time a little luck descended upon us three, and we were enabled to buy costlier and less wholesome food than Cypher’s.",
     "translation": "Và vào khoảng thời gian đó, chút vận may cũng mỉm cười với ba chúng tôi, giúp chúng tôi đủ tiền mua những món ăn đắt đỏ hơn và kém bổ dưỡng hơn quán Cypher.",
-    "para": 34
+    "para": 34,
+    "viStart": 439.78,
+    "viEnd": 445.66
   },
   {
     "start": 659.34,
     "end": 661.94,
     "text": "Our paths separated, and I saw Kraft no more and Judkins seldom.",
     "translation": "Đường đời mỗi đứa một ngả, tôi chẳng còn gặp Kraft nữa còn Judkins thì họa hoằn lắm mới gặp.",
-    "para": 34
+    "para": 34,
+    "viStart": 445.8,
+    "viEnd": 449.44
   },
   {
     "start": 664.68,
     "end": 668.96,
     "text": "But, as I said, I saw a painting the other day that was sold for $5,000.",
     "translation": "Nhưng, như tôi đã kể, hôm nọ tôi thấy một bức tranh được bán với giá năm nghìn đô la.",
-    "para": 35
+    "para": 35,
+    "viStart": 449.58,
+    "viEnd": 452.78
   },
   {
     "start": 669.98,
     "end": 675.34,
     "text": "The title was “Boadicea,” and the figure seemed to fill all out-of-doors.",
     "translation": "Bức tranh mang tên \"Boadicea\", và hình dáng nhân vật dường như choán kín cả không gian ngoài trời.",
-    "para": 35
+    "para": 35,
+    "viStart": 452.92,
+    "viEnd": 456.36
   },
   {
     "start": 675.98,
     "end": 687.1,
     "text": "But of all the picture’s admirers who stood before it, I believe I was the only one who longed for Boadicea to stalk from her frame, bringing me corned-beef hash with poached egg.",
     "translation": "Nhưng trong tất cả những người ngưỡng mộ đứng trước bức tranh ấy, tôi tin mình là người duy nhất khao khát thấy nữ hoàng Boadicea bước ra khỏi khung tranh, bưng cho tôi một đĩa thịt bò muối băm chiên ăn kèm trứng chần.",
-    "para": 35
+    "para": 35,
+    "viStart": 456.5,
+    "viEnd": 464.14
   },
   {
     "start": 687.86,
     "end": 689.32,
     "text": "I hurried away to see Kraft.",
     "translation": "Tôi vội vã tìm đến gặp Kraft.",
-    "para": 36
+    "para": 36,
+    "viStart": 464.28,
+    "viEnd": 465.56
   },
   {
     "start": 690.22,
     "end": 696.16,
     "text": "His satanic eyes were the same, his hair was worse tangled, but his clothes had been made by a tailor.",
     "translation": "Đôi mắt tinh quái như quỷ Satan của anh vẫn y như xưa, mái tóc rối bù hơn trước, nhưng quần áo của anh giờ là đồ đặt may hẳn hoi.",
-    "para": 36
+    "para": 36,
+    "viStart": 465.7,
+    "viEnd": 470.82
   },
   {
     "start": 696.88,
     "end": 698.84,
     "text": "“I didn’t know,” I said to him.",
     "translation": "\"Tôi chẳng hề hay biết,\" tôi nói với anh.",
-    "para": 37
+    "para": 37,
+    "viStart": 470.96,
+    "viEnd": 472.6
   },
   {
     "start": 699.8,
     "end": 702.56,
     "text": "“We’ve bought a cottage in the Bronx with the money,” said he.",
     "translation": "\"Vợ chồng tôi vừa mua một ngôi nhà nhỏ ở khu Bronx bằng số tiền ấy,\" anh nói.",
-    "para": 38
+    "para": 38,
+    "viStart": 472.74,
+    "viEnd": 475.74
   },
   {
     "start": 702.86,
     "end": 703.62,
     "text": "“Any evening at 7.”",
     "translation": "\"Tối nào rảnh cứ ghé lúc bảy giờ nhé.\"",
-    "para": 38
+    "para": 38,
+    "viStart": 475.88,
+    "viEnd": 477.32
   },
   {
     "start": 705.0,
     "end": 713.92,
     "text": "“Then,” said I, “when you led us against the lumberman—the—Klondiker—it wasn’t altogether on account of the Unerring Artistic Adjustment of Nature?”",
     "translation": "\"Thế ra,\" tôi hỏi, \"hồi cậu dẫn bọn tôi đánh đuổi gã buôn gỗ — à — tay đào vàng Klondike ấy — không hoàn toàn là vì Sự Điều Chỉnh Nghệ Thuật Tuyệt Đối Chính Xác của Tạo Hóa sao?\"",
-    "para": 39
+    "para": 39,
+    "viStart": 477.46,
+    "viEnd": 484.42
   },
   {
     "start": 713.92,
     "end": 719.38,
     "text": "“Well, not altogether,” said Kraft, with a grin.",
     "translation": "\"Ờ, không hoàn toàn đâu,\" Kraft đáp, nhoẻn miệng cười.",
-    "para": 40
+    "para": 40,
+    "viStart": 484.56,
+    "viEnd": 486.68
   }
 ]
