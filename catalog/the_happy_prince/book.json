@@ -30,7 +30,9 @@
       "sentenceCount": 135,
       "audioUrl": "https://www.archive.org/download/hpot_librivox/hpot_02_nightingale_rose_64kb.mp3",
       "durationMs": 861239,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_happy_prince/02_The_Nightingale_and_the_Rose.vi.mp3",
+      "durationMsVi": 534480
     },
     {
       "index": 3,
