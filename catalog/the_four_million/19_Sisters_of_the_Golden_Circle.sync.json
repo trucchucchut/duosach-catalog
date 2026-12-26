@@ -4,923 +4,1187 @@
     "end": 25.1,
     "text": "Sisters of the Golden Circle",
     "translation": "Những chị em của vòng tròn vàng",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.32
   },
   {
     "start": 26.32,
     "end": 29.54,
     "text": "The Rubberneck Auto was about ready to start.",
     "translation": "Chiếc xe du lịch ngắm phố Rubberneck đã sắp sửa khởi hành.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.46,
+    "viEnd": 3.74
   },
   {
     "start": 30.18,
     "end": 34.62,
     "text": "The merry top-riders had been assigned to their seats by the gentlemanly conductor.",
     "translation": "Những vị khách vui vẻ ngồi tầng trên đã được anh phụ xe lịch thiệp sắp xếp chỗ ngồi đâu vào đấy.",
-    "para": 1
+    "para": 1,
+    "viStart": 3.88,
+    "viEnd": 7.36
   },
   {
     "start": 35.54,
     "end": 46.72,
     "text": "The sidewalk was blockaded with sightseers who had gathered to stare at sightseers, justifying the natural law that every creature on earth is preyed upon by some other creature.",
     "translation": "Vỉa hè bị chắn kín bởi đám người hiếu kỳ tụ tập lại chỉ để trố mắt nhìn đám khách đi ngắm phố, chứng minh cho quy luật tự nhiên rằng mọi sinh vật trên trái đất đều là con mồi của một sinh vật khác.",
-    "para": 1
+    "para": 1,
+    "viStart": 7.5,
+    "viEnd": 14.26
   },
   {
     "start": 48.12,
     "end": 57.9,
     "text": "The megaphone man raised his instrument of torture; the inside of the great automobile began to thump and throb like the heart of a coffee drinker.",
     "translation": "Tay cầm loa phóng thanh giơ thứ công cụ tra tấn của mình lên; bên trong cỗ ô tô đồ sộ bắt đầu rùng mình, đập thình thịch như trái tim kẻ nghiện cà phê.",
-    "para": 2
+    "para": 2,
+    "viStart": 14.4,
+    "viEnd": 20.12
   },
   {
     "start": 58.34,
     "end": 65.82,
     "text": "The top-riders nervously clung to the seats; the old lady from Valparaiso, Indiana, shrieked to be put ashore.",
     "translation": "Đám khách ngồi trên cao hốt hoảng bám chặt lấy thành ghế; một bà lão từ Valparaiso, bang Indiana, hét toáng lên đòi được đưa xuống bờ.",
-    "para": 2
+    "para": 2,
+    "viStart": 20.26,
+    "viEnd": 25.58
   },
   {
     "start": 66.64,
     "end": 76.12,
     "text": "But, before a wheel turns, listen to a brief preamble through the cardiaphone, which shall point out to you an object of interest on life’s sightseeing tour.",
     "translation": "Nhưng trước khi bánh xe lăn, hãy lắng nghe đôi lời mở đầu qua chiếc ống nghe trái tim này, thứ sẽ chỉ cho bạn thấy một cảnh tượng thú vị trên chuyến du ngoạn ngắm đời.",
-    "para": 2
+    "para": 2,
+    "viStart": 25.72,
+    "viEnd": 31.6
   },
   {
     "start": 77.78,
     "end": 99.4,
     "text": "Swift and comprehensive is the recognition of white man for white man in African wilds; instant and sure is the spiritual greeting between mother and babe; unhesitatingly do master and dog commune across the slight gulf between animal and man; immeasurably quick and sapient are the brief messages between one and one’s beloved.",
     "translation": "Nhanh nhạy và thấu suốt là cái nhận ra nhau giữa người da trắng với người da trắng giữa chốn hoang dã châu Phi; tức thì và chắc chắn là sự giao cảm tâm linh giữa mẹ và con thơ; chẳng chút ngập ngừng là sự tương thông giữa chủ và chó vượt qua khoảng cách mỏng manh giữa thú và người; mau lẹ và tinh tường khôn lường là những thông điệp ngắn ngủi trao nhau giữa đôi tình nhân.",
-    "para": 3
+    "para": 3,
+    "viStart": 31.74,
+    "viEnd": 45.12
   },
   {
     "start": 100.04,
     "end": 110.2,
     "text": "But all these instances set forth only slow and groping interchange of sympathy and thought beside one other instance which the Rubberneck coach shall disclose.",
     "translation": "Nhưng tất cả những ví dụ ấy chỉ là sự trao đổi đồng cảm và tư tưởng chậm chạp, dò dẫm nếu đặt cạnh một trường hợp khác mà chuyến xe ngắm phố Rubberneck sắp hé lộ.",
-    "para": 3
+    "para": 3,
+    "viStart": 45.26,
+    "viEnd": 51.86
   },
   {
     "start": 111.24,
     "end": 121.5,
     "text": "You shall learn (if you have not learned already) what two beings of all earth’s living inhabitants most quickly look into each other’s hearts and souls when they meet face to face.",
     "translation": "Bạn sẽ biết được (nếu bạn chưa biết) hai sinh linh nào trong muôn loài trên mặt đất nhìn thấu trái tim và tâm hồn nhau nhanh nhất ngay khi vừa chạm mặt.",
-    "para": 3
+    "para": 3,
+    "viStart": 52.0,
+    "viEnd": 57.84
   },
   {
     "start": 122.62,
     "end": 128.82,
     "text": "The gong whirred, and the Glaring-at-Gotham car moved majestically upon its instructive tour.",
     "translation": "Tiếng cồng vang lên, và chiếc xe Ngắm Phố Gotham uy nghi lăn bánh vào chuyến du ngoạn đầy bổ ích.",
-    "para": 4
+    "para": 4,
+    "viStart": 57.98,
+    "viEnd": 61.74
   },
   {
     "start": 129.42,
     "end": 135.46,
     "text": "On the highest, rear seat was James Williams, of Cloverdale, Missouri, and his Bride.",
     "translation": "Trên hàng ghế sau cao nhất là James Williams ở Cloverdale, bang Missouri, cùng Cô Dâu của anh.",
-    "para": 5
+    "para": 5,
+    "viStart": 61.88,
+    "viEnd": 66.0
   },
   {
     "start": 136.86,
     "end": 142.74,
     "text": "Capitalise it, friend typo—that last word—word of words in the epiphany of life and love.",
     "translation": "Viết hoa lên nào, bác thợ sắp chữ thân mến — hai từ cuối ấy — từ của mọi từ trong khoảnh khắc hiển linh của cuộc đời và tình yêu.",
-    "para": 6
+    "para": 6,
+    "viStart": 66.14,
+    "viEnd": 71.06
   },
   {
     "start": 143.3,
     "end": 155.4,
     "text": "The scent of the flowers, the booty of the bee, the primal drip of spring waters, the overture of the lark, the twist of lemon peel on the cocktail of creation—such is the bride.",
     "translation": "Hương thơm của hoa, chiến lợi phẩm của ong, giọt nước đầu tiên của dòng suối xuân, khúc dạo đầu của chim sơn ca, lát vỏ chanh vắt trên ly cocktail của tạo hóa — cô dâu chính là như thế đấy.",
-    "para": 6
+    "para": 6,
+    "viStart": 71.2,
+    "viEnd": 78.4
   },
   {
     "start": 155.4,
     "end": 168.94,
     "text": "Holy is the wife; revered the mother; galliptious is the summer girl—but the bride is the certified check among the wedding presents that the gods send in when man is married to mortality.",
     "translation": "Người vợ thì thiêng liêng; người mẹ thì đáng kính; cô gái mùa hè thì quyến rũ mê người — nhưng cô dâu chính là tấm séc bảo chứng quý giá nhất trong số quà cưới mà các vị thần gửi tặng khi con người kết duyên với cõi trần gian.",
-    "para": 6
+    "para": 6,
+    "viStart": 78.54,
+    "viEnd": 86.86
   },
   {
     "start": 169.9,
     "end": 171.9,
     "text": "The car glided up the Golden Way.",
     "translation": "Chiếc xe lướt êm dọc Con Đường Vàng.",
-    "para": 7
+    "para": 7,
+    "viStart": 87.0,
+    "viEnd": 88.36
   },
   {
     "start": 172.5,
     "end": 178.54,
     "text": "On the bridge of the great cruiser the captain stood, trumpeting the sights of the big city to his passengers.",
     "translation": "Trên đài chỉ huy của con tàu du ngoạn khổng lồ, vị thuyền trưởng đứng thẳng, oang oang rao qua loa các danh thắng của đại đô thị cho hành khách nghe.",
-    "para": 7
+    "para": 7,
+    "viStart": 88.5,
+    "viEnd": 93.74
   },
   {
     "start": 179.3,
     "end": 184.8,
     "text": "Wide-mouthed and open-eared, they heard the sights of the metropolis thundered forth to their eyes.",
     "translation": "Mắt chữ A mồm chữ O, họ lắng nghe các thắng cảnh của chốn phồn hoa được gầm vang tới tận mắt mình.",
-    "para": 7
+    "para": 7,
+    "viStart": 93.88,
+    "viEnd": 97.68
   },
   {
     "start": 185.64,
     "end": 193.62,
     "text": "Confused, delirious with excitement and provincial longings, they tried to make ocular responses to the megaphonic ritual.",
     "translation": "Bối rối, choáng ngợp vì phấn khích và nỗi háo hức của dân tỉnh lẻ, họ cố ngoái nhìn theo đúng nghi thức của chiếc loa phóng thanh.",
-    "para": 7
+    "para": 7,
+    "viStart": 97.82,
+    "viEnd": 102.62
   },
   {
     "start": 194.34,
     "end": 206.72,
     "text": "In the solemn spires of spreading cathedrals they saw the home of the Vanderbilts; in the busy bulk of the Grand Central depot they viewed, wonderingly, the frugal cot of Russell Sage.",
     "translation": "Nhìn những ngọn tháp uy nghiêm của các nhà thờ lớn, họ tưởng đó là tư dinh nhà Vanderbilt; nhìn khối nhà tấp nập của nhà ga Grand Central, họ trầm trồ ngắm túp lều giản dị của nhà tài phiệt Russell Sage.",
-    "para": 7
+    "para": 7,
+    "viStart": 102.76,
+    "viEnd": 110.48
   },
   {
     "start": 207.5,
     "end": 215.18,
     "text": "Bidden to observe the highlands of the Hudson, they gaped, unsuspecting, at the upturned mountains of a new-laid sewer.",
     "translation": "Được bảo ngắm vùng cao nguyên sông Hudson, họ hồn nhiên há hốc mồm chiêm ngưỡng những đống đất đào lên từ một đường cống mới lắp.",
-    "para": 7
+    "para": 7,
+    "viStart": 110.62,
+    "viEnd": 115.1
   },
   {
     "start": 216.18,
     "end": 224.32,
     "text": "To many the elevated railroad was the Rialto, on the stations of which uniformed men sat and made chop suey of your tickets.",
     "translation": "Với nhiều người, tuyến đường sắt trên cao chính là khu kịch nghệ Rialto, nơi trên các nhà ga có những nhân viên mặc đồng phục ngồi bấm nát vé của bạn như món rau xào thập cẩm.",
-    "para": 7
+    "para": 7,
+    "viStart": 115.24,
+    "viEnd": 121.84
   },
   {
     "start": 225.04,
     "end": 244.3,
     "text": "And to this day in the outlying districts many have it that Chuck Connors, with his hand on his heart, leads reform; and that but for the noble municipal efforts of one Parkhurst, a district attorney, the notorious “Bishop” Potter gang would have destroyed law and order from the Bowery to the Harlem River.",
     "translation": "Và cho đến tận ngày nay ở các vùng ngoại ô, nhiều người vẫn tin rằng tay anh chị Chuck Connors, tay đặt lên ngực, là người dẫn đầu phong trào cải cách; và nếu không nhờ nỗ lực cao cả của một ông công tố viên quận tên Parkhurst, thì băng đảng khét tiếng của “Giám mục” Potter đã hủy hoại luật pháp và trật tự từ khu Bowery cho tới tận sông Harlem rồi.",
-    "para": 7
+    "para": 7,
+    "viStart": 121.98,
+    "viEnd": 135.36
   },
   {
     "start": 245.7,
     "end": 252.96,
     "text": "But I beg you to observe Mrs. James Williams—Hattie Chalmers that was—once the belle of Cloverdale.",
     "translation": "Nhưng tôi xin bạn hãy ngắm nhìn bà James Williams — nhũ danh Hattie Chalmers — người từng là hoa khôi của Cloverdale.",
-    "para": 8
+    "para": 8,
+    "viStart": 135.5,
+    "viEnd": 140.06
   },
   {
     "start": 253.94,
     "end": 257.82,
     "text": "Pale-blue is the bride’s, if she will; and this colour she had honoured.",
     "translation": "Sắc xanh nhạt thuộc về cô dâu, nếu nàng muốn; và nàng đã tôn vinh sắc màu ấy.",
-    "para": 8
+    "para": 8,
+    "viStart": 140.2,
+    "viEnd": 143.24
   },
   {
     "start": 259.54,
     "end": 268.24,
     "text": "Willingly had the moss rosebud loaned to her cheeks of its pink—and as for the violet!—her eyes will do very well as they are, thank you.",
     "translation": "Nụ hồng rêu sẵn lòng cho đôi má nàng vay sắc thắm — còn hoa violet ấy à! — đôi mắt nàng cứ để nguyên như thế đã quá tuyệt rồi, xin cảm ơn.",
-    "para": 8
+    "para": 8,
+    "viStart": 143.38,
+    "viEnd": 149.02
   },
   {
     "start": 268.82,
     "end": 281.76,
     "text": "A useless strip of white chaf—oh, no, he was guiding the auto car—of white chiffon—or perhaps it was grenadine or tulle—was tied beneath her chin, pretending to hold her bonnet in place.",
     "translation": "Một dải vải trắng vô dụng bằng voan— ồ không, tay tài xế đang lái ô tô cơ — bằng lụa chiffon trắng — hay có lẽ là vải grenadine hoặc vải tuyn — buộc dưới cằm nàng, làm bộ như đang giữ chiếc mũ bê-rê khỏi bay.",
-    "para": 8
+    "para": 8,
+    "viStart": 149.16,
+    "viEnd": 157.32
   },
   {
     "start": 282.08,
     "end": 285.74,
     "text": "But you know as well as I do that the hatpins did the work.",
     "translation": "Nhưng bạn cũng biết rõ như tôi rằng chính mấy chiếc ghim mũ mới làm việc đó.",
-    "para": 8
+    "para": 8,
+    "viStart": 157.46,
+    "viEnd": 160.18
   },
   {
     "start": 285.74,
     "end": 293.68,
     "text": "And on Mrs. James Williams’s face was recorded a little library of the world’s best thoughts in three volumes.",
     "translation": "Và trên gương mặt bà James Williams hiện lên cả một thư viện nhỏ gồm ba tập sách chứa đựng những tư tưởng tuyệt vời nhất thế gian.",
-    "para": 9
+    "para": 9,
+    "viStart": 160.32,
+    "viEnd": 164.96
   },
   {
     "start": 294.58,
     "end": 300.06,
     "text": "Volume No. 1 contained the belief that James Williams was about the right sort of thing.",
     "translation": "Tập số 1 chứa đựng niềm tin rằng James Williams quả là người đàn ông chuẩn mực hết chỗ chê.",
-    "para": 9
+    "para": 9,
+    "viStart": 165.1,
+    "viEnd": 168.62
   },
   {
     "start": 300.84,
     "end": 306.08,
     "text": "Volume No. 2 was an essay on the world, declaring it to be a very excellent place.",
     "translation": "Tập số 2 là một bài tiểu luận về thế giới, khẳng định rằng đây là một nơi tuyệt vời vô cùng.",
-    "para": 9
+    "para": 9,
+    "viStart": 168.76,
+    "viEnd": 172.44
   },
   {
     "start": 307.12,
     "end": 316.2,
     "text": "Volume No. 3 disclosed the belief that in occupying the highest seat in a Rubberneck auto they were travelling the pace that passes all understanding.",
     "translation": "Tập số 3 tiết lộ niềm tin rằng khi được ngồi trên hàng ghế cao nhất của chiếc xe ngắm phố Rubberneck, họ đang tận hưởng một nhịp sống thần tiên vượt ngoài sức tưởng tượng.",
-    "para": 9
+    "para": 9,
+    "viStart": 172.58,
+    "viEnd": 178.66
   },
   {
     "start": 317.32,
     "end": 320.22,
     "text": "James Williams, you would have guessed, was about twenty-four.",
     "translation": "Hẳn bạn sẽ đoán James Williams tầm hai mươi bốn tuổi.",
-    "para": 10
+    "para": 10,
+    "viStart": 178.8,
+    "viEnd": 181.0
   },
   {
     "start": 321.72,
     "end": 325.08,
     "text": "It will gratify you to know that your estimate was so accurate.",
     "translation": "Bạn sẽ rất hài lòng khi biết mình đoán chuẩn đến thế.",
-    "para": 10
+    "para": 10,
+    "viStart": 181.14,
+    "viEnd": 183.1
   },
   {
     "start": 326.1,
     "end": 331.26,
     "text": "He was exactly twenty-three years, eleven months and twenty-nine days old.",
     "translation": "Anh đúng hai mươi ba tuổi, mười một tháng và hai mươi chín ngày.",
-    "para": 10
+    "para": 10,
+    "viStart": 183.24,
+    "viEnd": 185.64
   },
   {
     "start": 331.8,
     "end": 336.98,
     "text": "He was well built, active, strong-jawed, good-natured and rising.",
     "translation": "Anh vạm vỡ, nhanh nhẹn, quai hàm rắn rỏi, tính tình hiền hậu và đang trên đà thăng tiến.",
-    "para": 10
+    "para": 10,
+    "viStart": 185.78,
+    "viEnd": 189.54
   },
   {
     "start": 337.78,
     "end": 339.32,
     "text": "He was on his wedding trip.",
     "translation": "Anh đang trong chuyến du lịch tuần trăng mật.",
-    "para": 10
+    "para": 10,
+    "viStart": 189.68,
+    "viEnd": 191.2
   },
   {
     "start": 340.12,
     "end": 350.76,
     "text": "Dear kind fairy, please cut out those orders for money and 40 H. P. touring cars and fame and a new growth of hair and the presidency of the boat club.",
     "translation": "Bà tiên nhân hậu ơi, xin hãy bỏ qua mấy đơn đặt hàng tiền bạc, xe du lịch bốn mươi mã lực, danh vọng, mái tóc mọc lại dày dặn hay chức chủ tịch câu lạc bộ đua thuyền đi.",
-    "para": 11
+    "para": 11,
+    "viStart": 191.34,
+    "viEnd": 198.22
   },
   {
     "start": 351.54,
     "end": 359.22,
     "text": "Instead of any of them turn backward—oh, turn backward and give us just a teeny-weeny bit of our wedding trip over again.",
     "translation": "Thay vì bất kỳ thứ nào trong số đó, hãy quay ngược thời gian — ôi, xin hãy quay ngược lại và trả cho chúng tôi dù chỉ một mẩu bé xíu của chuyến tuần trăng mật năm xưa.",
-    "para": 11
+    "para": 11,
+    "viStart": 198.36,
+    "viEnd": 205.04
   },
   {
     "start": 359.58,
     "end": 371.26,
     "text": "Just an hour, dear fairy, so we can remember how the grass and poplar trees looked, and the bow of those bonnet strings tied beneath her chin—even if it was the hatpins that did the work.",
     "translation": "Chỉ một tiếng đồng hồ thôi, bà tiên ạ, để chúng tôi nhớ lại cỏ xanh và hàng cây dương trông ra sao, và chiếc nơ dây mũ buộc dưới cằm nàng đẹp thế nào — dù rằng chính mấy chiếc ghim mũ mới làm việc đó.",
-    "para": 11
+    "para": 11,
+    "viStart": 205.18,
+    "viEnd": 212.74
   },
   {
     "start": 371.98,
     "end": 372.84,
     "text": "Can’t do it?",
     "translation": "Không làm được ư?",
-    "para": 11
+    "para": 11,
+    "viStart": 212.88,
+    "viEnd": 213.6
   },
   {
     "start": 373.14,
     "end": 377.26,
     "text": "Very well; hurry up with that touring car and the oil stock, then.",
     "translation": "Thôi được; vậy thì nhanh nhanh mang chiếc xe du lịch với cổ phiếu dầu mỏ tới đây đi nhé.",
-    "para": 11
+    "para": 11,
+    "viStart": 213.74,
+    "viEnd": 216.82
   },
   {
     "start": 378.58,
     "end": 386.32,
     "text": "Just in front of Mrs. James Williams sat a girl in a loose tan jacket and a straw hat adorned with grapes and roses.",
     "translation": "Ngay phía trước bà James Williams là một cô gái mặc áo khoác màu nâu vàng rộng rãi và đội chiếc mũ rơm kết đầy nho và hoa hồng.",
-    "para": 12
+    "para": 12,
+    "viStart": 216.96,
+    "viEnd": 221.88
   },
   {
     "start": 387.18,
     "end": 390.38,
     "text": "Only in dreams and milliners’ shops do we, alas!",
     "translation": "Than ôi, chỉ trong giấc mơ và trong tiệm làm mũ phụ nữ, người ta mới có thể",
-    "para": 12
+    "para": 12,
+    "viStart": 222.02,
+    "viEnd": 225.26
   },
   {
     "start": 390.38,
     "end": 392.78,
     "text": "gather grapes and roses at one swipe.",
     "translation": "hái cả nho lẫn hoa hồng chỉ trong một cú vung tay.",
-    "para": 12
+    "para": 12,
+    "viStart": 225.4,
+    "viEnd": 227.4
   },
   {
     "start": 393.5,
     "end": 403.16,
     "text": "This girl gazed with large blue eyes, credulous, when the megaphone man roared his doctrine that millionaires were things about which we should be concerned.",
     "translation": "Cô gái này mở to đôi mắt xanh ngây thơ đầy tin tưởng mỗi khi tay cầm loa gầm lên giáo lý rằng giới triệu phú là thứ chúng ta cần phải quan tâm.",
-    "para": 12
+    "para": 12,
+    "viStart": 227.54,
+    "viEnd": 233.3
   },
   {
     "start": 404.3,
     "end": 410.6,
     "text": "Between blasts she resorted to Epictetian philosophy in the form of pepsin chewing gum.",
     "translation": "Giữa các tràng loa phóng thanh, cô tìm đến triết lý khắc kỷ kiểu Epictetus dưới hình thức nhai kẹo cao su pepsin.",
-    "para": 12
+    "para": 12,
+    "viStart": 233.44,
+    "viEnd": 237.64
   },
   {
     "start": 411.44,
     "end": 415.24,
     "text": "At this girl’s right hand sat a young man about twenty-four.",
     "translation": "Bên tay phải cô gái là một chàng trai trạc hai mươi bốn tuổi.",
-    "para": 13
+    "para": 13,
+    "viStart": 237.78,
+    "viEnd": 240.22
   },
   {
     "start": 416.12,
     "end": 419.76,
     "text": "He was well-built, active, strong-jawed and good-natured.",
     "translation": "Anh ta cũng vạm vỡ, nhanh nhẹn, quai hàm rắn rỏi và trông có vẻ hiền lành.",
-    "para": 13
+    "para": 13,
+    "viStart": 240.36,
+    "viEnd": 243.48
   },
   {
     "start": 420.44,
     "end": 425.4,
     "text": "But if his description seems to follow that of James Williams, divest it of anything Cloverdalian.",
     "translation": "Nhưng nếu lời miêu tả ấy nghe giống James Williams, hãy gạt phăng mọi nét chất phác kiểu Cloverdale đi.",
-    "para": 13
+    "para": 13,
+    "viStart": 243.62,
+    "viEnd": 247.62
   },
   {
     "start": 427.02,
     "end": 429.92,
     "text": "This man belonged to hard streets and sharp corners.",
     "translation": "Chàng trai này thuộc về những con phố gai góc và những ngã rẽ hiểm hóc.",
-    "para": 13
+    "para": 13,
+    "viStart": 247.76,
+    "viEnd": 250.4
   },
   {
     "start": 430.68,
     "end": 438.34,
     "text": "He looked keenly about him, seeming to begrudge the asphalt under the feet of those upon whom he looked down from his perch.",
     "translation": "Anh ta đảo mắt sắc lẹm quan sát xung quanh, dường như còn thấy tiếc cả mặt đường nhựa dưới chân những kẻ mà anh ta nhìn xuống từ chỗ ngồi trên cao.",
-    "para": 13
+    "para": 13,
+    "viStart": 250.54,
+    "viEnd": 255.94
   },
   {
     "start": 439.96,
     "end": 457.58,
     "text": "While the megaphone barks at a famous hostelry, let me whisper you through the low-tuned cardiaphone to sit tight; for now things are about to happen, and the great city will close over them again as over a scrap of ticker tape floating down from the den of a Broad street bear.",
     "translation": "Trong lúc chiếc loa phóng thanh đang sủa vang trước một khách sạn nổi tiếng, hãy để tôi thì thầm với bạn qua chiếc ống nghe trái tim vặn nhỏ rằng hãy ngồi vững nhé; bởi chuyện sắp xảy ra rồi, và thành phố rộng lớn này sẽ lại khép kín phủ lên chúng nhanh như nuốt chửng một mẩu băng ghi giá chứng khoán bay xuống từ hang ổ của một tay đầu cơ giá xuống trên phố Broad.",
-    "para": 14
+    "para": 14,
+    "viStart": 256.08,
+    "viEnd": 269.58
   },
   {
     "start": 459.1,
     "end": 463.66,
     "text": "The girl in the tan jacket twisted around to view the pilgrims on the last seat.",
     "translation": "Cô gái mặc áo khoác nâu vàng ngoái người lại ngắm đôi khách hành hương ở hàng ghế cuối.",
-    "para": 15
+    "para": 15,
+    "viStart": 269.72,
+    "viEnd": 272.96
   },
   {
     "start": 464.36,
     "end": 469.54,
     "text": "The other passengers she had absorbed; the seat behind her was her Bluebeard’s chamber.",
     "translation": "Các hành khách khác cô đã ngắm chán rồi; hàng ghế phía sau chính là căn phòng bí mật của lão Râu Xanh đối với cô.",
-    "para": 15
+    "para": 15,
+    "viStart": 273.1,
+    "viEnd": 277.46
   },
   {
     "start": 470.4,
     "end": 473.0,
     "text": "Her eyes met those of Mrs. James Williams.",
     "translation": "Ánh mắt cô chạm phải ánh mắt bà James Williams.",
-    "para": 16
+    "para": 16,
+    "viStart": 277.6,
+    "viEnd": 279.4
   },
   {
     "start": 473.6,
     "end": 479.38,
     "text": "Between two ticks of a watch they exchanged their life’s experiences, histories, hopes and fancies.",
     "translation": "Giữa hai nhịp tích tắc của chiếc đồng hồ, họ đã trao đổi hết kinh nghiệm sống, lịch sử bản thân, hy vọng lẫn mộng mơ.",
-    "para": 16
+    "para": 16,
+    "viStart": 279.54,
+    "viEnd": 283.74
   },
   {
     "start": 480.14,
     "end": 486.22,
     "text": "And all, mind you, with the eye, before two men could have decided whether to draw steel or borrow a match.",
     "translation": "Và tất cả, xin lưu ý, chỉ bằng ánh mắt, còn nhanh hơn hai người đàn ông kịp quyết định xem nên rút dao hay hỏi mượn que diêm.",
-    "para": 16
+    "para": 16,
+    "viStart": 283.88,
+    "viEnd": 289.04
   },
   {
     "start": 487.12,
     "end": 488.92,
     "text": "The bride leaned forward low.",
     "translation": "Cô dâu cúi rạp người về phía trước.",
-    "para": 17
+    "para": 17,
+    "viStart": 289.18,
+    "viEnd": 290.46
   },
   {
     "start": 489.34,
     "end": 497.4,
     "text": "She and the girl spoke rapidly together, their tongues moving quickly like those of two serpents—a comparison that is not meant to go further.",
     "translation": "Cô và cô gái kia nói chuyện với nhau liến thoắng, cái lưỡi uốn lượn nhanh thoăn thoắt như hai con rắn — một phép so sánh xin đừng hiểu đi quá xa.",
-    "para": 17
+    "para": 17,
+    "viStart": 290.6,
+    "viEnd": 295.92
   },
   {
     "start": 498.4,
     "end": 501.24,
     "text": "Two smiles and a dozen nods closed the conference.",
     "translation": "Hai nụ cười và một tá cái gật đầu khép lại cuộc hội nghị.",
-    "para": 17
+    "para": 17,
+    "viStart": 296.06,
+    "viEnd": 298.46
   },
   {
     "start": 502.3,
     "end": 510.16,
     "text": "And now in the broad, quiet avenue in front of the Rubberneck car a man in dark clothes stood with uplifted hand.",
     "translation": "Và lúc ấy, trên đại lộ rộng rãi yên tĩnh phía trước chiếc xe ngắm phố Rubberneck, một người đàn ông mặc đồ sẫm màu đứng giơ cao một cánh tay.",
-    "para": 18
+    "para": 18,
+    "viStart": 298.6,
+    "viEnd": 303.88
   },
   {
     "start": 510.46,
     "end": 513.52,
     "text": "From the sidewalk another hurried to join him.",
     "translation": "Từ trên vỉa hè, một người nữa vội vã bước ra nhập bọn.",
-    "para": 18
+    "para": 18,
+    "viStart": 304.02,
+    "viEnd": 306.18
   },
   {
     "start": 514.16,
     "end": 519.82,
     "text": "The girl in the fruitful hat quickly seized her companion by the arm and whispered in his ear.",
     "translation": "Cô gái đội chiếc mũ kết đầy hoa quả lập tức túm lấy cánh tay người bạn đồng hành và thì thầm vào tai anh ta.",
-    "para": 19
+    "para": 19,
+    "viStart": 306.32,
+    "viEnd": 310.44
   },
   {
     "start": 520.48,
     "end": 523.8,
     "text": "That young man exhibited proof of ability to act promptly.",
     "translation": "Chàng trai trẻ ấy lập tức chứng tỏ khả năng hành động mau lẹ.",
-    "para": 19
+    "para": 19,
+    "viStart": 310.58,
+    "viEnd": 312.9
   },
   {
     "start": 524.56,
     "end": 529.88,
     "text": "Crouching low, he slid over the edge of the car, hung lightly for an instant, and then disappeared.",
     "translation": "Cúi rạp người xuống, anh ta trượt qua thành xe, đu người nhẹ nhàng trong tích tắc rồi biến mất tăm.",
-    "para": 19
+    "para": 19,
+    "viStart": 313.04,
+    "viEnd": 316.68
   },
   {
     "start": 529.88,
     "end": 544.74,
     "text": "Half a dozen of the top-riders observed his feat, wonderingly, but made no comment, deeming it prudent not to express surprise at what might be the conventional manner of alighting in this bewildering city.",
     "translation": "Nửa tá hành khách ngồi tầng trên kinh ngạc chứng kiến màn biểu diễn ấy nhưng chẳng ai nói lời nào, bởi họ cho rằng khôn ngoan nhất là đừng tỏ ra ngạc nhiên trước điều có thể là cách xuống xe thông thường ở thành phố kỳ quái này.",
-    "para": 19
+    "para": 19,
+    "viStart": 316.82,
+    "viEnd": 325.14
   },
   {
     "start": 545.74,
     "end": 554.44,
     "text": "The truant passenger dodged a hansom and then floated past, like a leaf on a stream between a furniture van and a florist’s delivery wagon.",
     "translation": "Vị hành khách trốn vé né phắt một chiếc xe ngựa hai bánh rồi lướt đi nhẹ như chiếc lá trên dòng suối, len giữa một chiếc xe tải chở đồ đạc và một chiếc xe giao hoa.",
-    "para": 19
+    "para": 19,
+    "viStart": 325.28,
+    "viEnd": 331.72
   },
   {
     "start": 554.44,
     "end": 560.4,
     "text": "The girl in the tan jacket turned again, and looked in the eyes of Mrs. James Williams.",
     "translation": "Cô gái mặc áo khoác nâu vàng lại ngoái đầu nhìn vào mắt bà James Williams.",
-    "para": 20
+    "para": 20,
+    "viStart": 331.86,
+    "viEnd": 334.9
   },
   {
     "start": 561.2,
     "end": 569.06,
     "text": "Then she faced about and sat still while the Rubberneck auto stopped at the flash of the badge under the coat of the plainclothes man.",
     "translation": "Rồi cô quay thẳng về phía trước, ngồi im phăng phắc trong khi chiếc xe Rubberneck dừng lại trước ánh lóe của chiếc phù hiệu giấu dưới vạt áo viên cảnh sát thường phục.",
-    "para": 20
+    "para": 20,
+    "viStart": 335.04,
+    "viEnd": 340.6
   },
   {
     "start": 570.18,
     "end": 571.28,
     "text": "“What’s eatin’ you?”",
     "translation": "“Chuyện gì thế hả?”",
-    "para": 21
+    "para": 21,
+    "viStart": 340.74,
+    "viEnd": 341.54
   },
   {
     "start": 571.66,
     "end": 576.26,
     "text": "demanded the megaphonist, abandoning his professional discourse for pure English.",
     "translation": "tay cầm loa chất vấn, bỏ hẳn giọng thuyết minh nhà nghề để chuyển sang thứ tiếng Anh bình dân rặt.",
-    "para": 21
+    "para": 21,
+    "viStart": 341.68,
+    "viEnd": 345.24
   },
   {
     "start": 576.92,
     "end": 579.76,
     "text": "“Keep her at anchor for a minute,” ordered the officer.",
     "translation": "“Cứ cho xe neo lại một phút đi,” viên cảnh sát ra lệnh.",
-    "para": 22
+    "para": 22,
+    "viStart": 345.38,
+    "viEnd": 347.58
   },
   {
     "start": 580.36,
     "end": 584.74,
     "text": "“There’s a man on board we want—a Philadelphia burglar called ‘Pinky’ McGuire.",
     "translation": "“Trên xe có một tên chúng tôi đang truy nã — một tay trộm ở Philadelphia biệt danh ‘Pinky’ McGuire.",
-    "para": 22
+    "para": 22,
+    "viStart": 347.72,
+    "viEnd": 352.0
   },
   {
     "start": 586.18,
     "end": 587.74,
     "text": "There he is on the back seat.",
     "translation": "Hắn ngồi ngay hàng ghế sau kìa.",
-    "para": 22
+    "para": 22,
+    "viStart": 352.14,
+    "viEnd": 353.3
   },
   {
     "start": 588.52,
     "end": 589.7,
     "text": "Look out for the side, Donovan.”",
     "translation": "Coi chừng bên hông xe nhé, Donovan.”",
-    "para": 22
+    "para": 22,
+    "viStart": 353.44,
+    "viEnd": 355.12
   },
   {
     "start": 591.04,
     "end": 594.16,
     "text": "Donovan went to the hind wheel and looked up at James Williams.",
     "translation": "Donovan đi tới bên bánh xe sau và ngước lên nhìn James Williams.",
-    "para": 23
+    "para": 23,
+    "viStart": 355.26,
+    "viEnd": 358.14
   },
   {
     "start": 595.26,
     "end": 597.32,
     "text": "“Come down, old sport,” he said, pleasantly.",
     "translation": "“Xuống đi, anh bạn già,” anh ta nói với giọng vui vẻ.",
-    "para": 24
+    "para": 24,
+    "viStart": 358.28,
+    "viEnd": 360.52
   },
   {
     "start": 597.68,
     "end": 598.68,
     "text": "“We’ve got you.",
     "translation": "“Bọn tôi tóm được anh rồi.",
-    "para": 24
+    "para": 24,
+    "viStart": 360.66,
+    "viEnd": 361.86
   },
   {
     "start": 599.06,
     "end": 600.74,
     "text": "Back to Sleepytown for yours.",
     "translation": "Mời anh quay về Sleepytown nhé.",
-    "para": 24
+    "para": 24,
+    "viStart": 362.0,
+    "viEnd": 363.36
   },
   {
     "start": 601.3,
     "end": 603.92,
     "text": "It ain’t a bad idea, hidin’ on a Rubberneck, though.",
     "translation": "Nhưng trốn trên xe ngắm phố Rubberneck cũng là một ý hay đấy.",
-    "para": 24
+    "para": 24,
+    "viStart": 363.5,
+    "viEnd": 365.98
   },
   {
     "start": 604.16,
     "end": 605.74,
     "text": "I’ll remember that.”",
     "translation": "Tôi sẽ ghi nhớ chiêu này.”",
-    "para": 24
+    "para": 24,
+    "viStart": 366.12,
+    "viEnd": 367.2
   },
   {
     "start": 606.3,
     "end": 609.46,
     "text": "Softly through the megaphone came the advice of the conductor:",
     "translation": "Qua loa phóng thanh vang lên lời khuyên nhẹ nhàng của anh phụ xe:",
-    "para": 25
+    "para": 25,
+    "viStart": 367.34,
+    "viEnd": 369.54
   },
   {
     "start": 610.16,
     "end": 612.22,
     "text": "“Better step off, sir, and explain.",
     "translation": "“Tốt hơn là ông cứ bước xuống giải thích đi ạ.",
-    "para": 26
+    "para": 26,
+    "viStart": 369.68,
+    "viEnd": 371.36
   },
   {
     "start": 612.78,
     "end": 614.92,
     "text": "The car must proceed on its tour.”",
     "translation": "Xe còn phải tiếp tục hành trình tham quan.”",
-    "para": 26
+    "para": 26,
+    "viStart": 371.5,
+    "viEnd": 373.1
   },
   {
     "start": 616.32,
     "end": 618.94,
     "text": "James Williams belonged among the level heads.",
     "translation": "James Williams vốn thuộc tuýp người điềm tĩnh sáng suốt.",
-    "para": 27
+    "para": 27,
+    "viStart": 373.24,
+    "viEnd": 375.48
   },
   {
     "start": 619.5,
     "end": 625.36,
     "text": "With necessary slowness he picked his way through the passengers down to the steps at the front of the car.",
     "translation": "Anh từ tốn len qua đám hành khách bước xuống bậc thang ở đầu xe.",
-    "para": 27
+    "para": 27,
+    "viStart": 375.62,
+    "viEnd": 377.98
   },
   {
     "start": 626.08,
     "end": 637.44,
     "text": "His wife followed, but she first turned her eyes and saw the escaped tourist glide from behind the furniture van and slip behind a tree on the edge of the little park, not fifty feet away.",
     "translation": "Vợ anh đi theo sau, nhưng trước đó cô đã kịp liếc mắt thấy vị khách vừa tẩu thoát lách từ sau chiếc xe tải chở đồ ra và lẻn nấp sau một gốc cây bên rìa công viên nhỏ cách đó chưa đầy năm mươi bộ.",
-    "para": 27
+    "para": 27,
+    "viStart": 378.12,
+    "viEnd": 385.2
   },
   {
     "start": 639.08,
     "end": 642.94,
     "text": "Descended to the ground, James Williams faced his captors with a smile.",
     "translation": "Bước xuống mặt đất, James Williams mỉm cười đối diện những người bắt giữ mình.",
-    "para": 28
+    "para": 28,
+    "viStart": 385.34,
+    "viEnd": 388.38
   },
   {
     "start": 643.52,
     "end": 649.38,
     "text": "He was thinking what a good story he would have to tell in Cloverdale about having been mistaken for a burglar.",
     "translation": "Anh đang nghĩ bụng về tới Cloverdale sẽ có một câu chuyện tuyệt hay để kể về việc mình bị nhận nhầm là kẻ trộm.",
-    "para": 28
+    "para": 28,
+    "viStart": 388.52,
+    "viEnd": 392.84
   },
   {
     "start": 650.18,
     "end": 653.2,
     "text": "The Rubberneck coach lingered, out of respect for its patrons.",
     "translation": "Chiếc xe ngắm phố Rubberneck nán lại đôi chút vì tôn trọng hành khách.",
-    "para": 28
+    "para": 28,
+    "viStart": 392.98,
+    "viEnd": 395.62
   },
   {
     "start": 654.14,
     "end": 656.44,
     "text": "What could be a more interesting sight than this?",
     "translation": "Còn cảnh tượng nào hấp dẫn hơn màn này nữa chứ?",
-    "para": 28
+    "para": 28,
+    "viStart": 395.76,
+    "viEnd": 397.44
   },
   {
     "start": 657.3,
     "end": 664.02,
     "text": "“My name is James Williams, of Cloverdale, Missouri,” he said kindly, so that they would not be too greatly mortified.",
     "translation": "“Tên tôi là James Williams, người ở Cloverdale, bang Missouri,” anh nói một cách tử tế để họ đỡ quá bẽ mặt.",
-    "para": 29
+    "para": 29,
+    "viStart": 397.58,
+    "viEnd": 402.06
   },
   {
     "start": 664.12,
     "end": 666.46,
     "text": "“I have letters here that will show—”",
     "translation": "“Tôi có mang theo thư từ ở đây chứng minh—”",
-    "para": 29
+    "para": 29,
+    "viStart": 402.2,
+    "viEnd": 403.72
   },
   {
     "start": 667.04,
     "end": 669.28,
     "text": "“You’ll come with us, please,” announced the plainclothes man.",
     "translation": "“Làm ơn đi theo chúng tôi,” viên cảnh sát thường phục tuyên bố.",
-    "para": 30
+    "para": 30,
+    "viStart": 403.86,
+    "viEnd": 406.14
   },
   {
     "start": 671.48,
     "end": 675.44,
     "text": "“‘Pinky’ McGuire’s description fits you like flannel washed in hot suds.",
     "translation": "“Đặc điểm nhận dạng của ‘Pinky’ McGuire khớp với anh như áo vải nỉ giặt nước xà phòng nóng vậy.",
-    "para": 30
+    "para": 30,
+    "viStart": 406.28,
+    "viEnd": 409.56
   },
   {
     "start": 676.08,
     "end": 681.12,
     "text": "A detective saw you on the Rubberneck up at Central Park and ’phoned down to take you in.",
     "translation": "Một thám tử nhìn thấy anh trên chiếc xe Rubberneck ở tận Central Park và gọi điện xuống bảo bắt anh về.",
-    "para": 30
+    "para": 30,
+    "viStart": 409.7,
+    "viEnd": 413.74
   },
   {
     "start": 681.42,
     "end": 683.56,
     "text": "Do your explaining at the station-house.”",
     "translation": "Muốn giải thích gì thì về đồn cảnh sát mà giải thích.”",
-    "para": 30
+    "para": 30,
+    "viStart": 413.88,
+    "viEnd": 415.68
   },
   {
     "start": 684.64,
     "end": 695.44,
     "text": "James Williams’s wife—his bride of two weeks—looked him in the face with a strange, soft radiance in her eyes and a flush on her cheeks, looked him in the face and said:",
     "translation": "Vợ của James Williams — cô dâu mới cưới hai tuần của anh — nhìn thẳng vào mặt anh với ánh sáng dịu dàng kỳ lạ trong đôi mắt và gò má ửng hồng, nhìn thẳng vào mặt anh và nói:",
-    "para": 31
+    "para": 31,
+    "viStart": 415.82,
+    "viEnd": 422.3
   },
   {
     "start": 695.44,
     "end": 699.42,
     "text": "“Go with ’em quietly, ‘Pinky,’ and maybe it’ll be in your favour.”",
     "translation": "“Cứ ngoan ngoãn đi theo họ đi, ‘Pinky’, biết đâu sẽ có lợi cho anh đấy.”",
-    "para": 32
+    "para": 32,
+    "viStart": 422.44,
+    "viEnd": 425.36
   },
   {
     "start": 701.14,
     "end": 710.9,
     "text": "And then as the Glaring-at-Gotham car rolled away she turned and threw a kiss—his wife threw a kiss—at some one high up on the seats of the Rubberneck.",
     "translation": "Và rồi khi chiếc xe Ngắm Phố Gotham lăn bánh rời đi, cô quay lại hôn gió — vợ anh hôn gió! — với một ai đó ngồi tít trên hàng ghế cao của chiếc xe Rubberneck.",
-    "para": 33
+    "para": 33,
+    "viStart": 425.5,
+    "viEnd": 431.54
   },
   {
     "start": 711.48,
     "end": 714.4,
     "text": "“Your girl gives you good advice, McGuire,” said Donovan.",
     "translation": "“Cô bồ của anh khuyên chí lý đấy, McGuire,” Donovan nói.",
-    "para": 34
+    "para": 34,
+    "viStart": 431.68,
+    "viEnd": 434.28
   },
   {
     "start": 714.4,
     "end": 715.7,
     "text": "“Come on, now.”",
     "translation": "“Đi thôi nào.”",
-    "para": 34
+    "para": 34,
+    "viStart": 434.42,
+    "viEnd": 435.06
   },
   {
     "start": 716.4,
     "end": 719.94,
     "text": "And then madness descended upon and occupied James Williams.",
     "translation": "Và thế là cơn điên giáng xuống xâm chiếm toàn thân James Williams.",
-    "para": 35
+    "para": 35,
+    "viStart": 435.2,
+    "viEnd": 437.92
   },
   {
     "start": 720.6,
     "end": 723.46,
     "text": "He pushed his hat far upon the back of his head.",
     "translation": "Anh đẩy chiếc mũ ngửa hẳn ra sau gáy.",
-    "para": 35
+    "para": 35,
+    "viStart": 438.06,
+    "viEnd": 439.58
   },
   {
     "start": 724.32,
     "end": 727.2,
     "text": "“My wife seems to think I am a burglar,” he said, recklessly.",
     "translation": "“Vợ tôi hình như tưởng tôi là kẻ trộm,” anh nói với vẻ bất cần.",
-    "para": 36
+    "para": 36,
+    "viStart": 439.72,
+    "viEnd": 442.24
   },
   {
     "start": 728.04,
     "end": 731.48,
     "text": "“I never heard of her being crazy; therefore I must be.",
     "translation": "“Tôi chưa từng nghe nói cô ấy bị điên; vậy suy ra tôi mới là thằng điên.",
-    "para": 36
+    "para": 36,
+    "viStart": 442.38,
+    "viEnd": 445.1
   },
   {
     "start": 731.94,
     "end": 736.58,
     "text": "And if I’m crazy, they can’t do anything to me for killing you two fools in my madness.”",
     "translation": "Mà nếu tôi bị điên, thì pháp luật chẳng làm gì được tôi nếu trong cơn điên tôi hạ sát hai thằng ngốc các anh đâu.”",
-    "para": 36
+    "para": 36,
+    "viStart": 445.24,
+    "viEnd": 449.4
   },
   {
     "start": 737.36,
     "end": 747.7,
     "text": "Whereupon he resisted arrest so cheerfully and industriously that cops had to be whistled for, and afterwards the reserves, to disperse a few thousand delighted spectators.",
     "translation": "Dứt lời, anh chống cự lệnh bắt giữ một cách hăng hái và nhiệt tình đến nỗi họ phải thổi còi gọi thêm cảnh sát, rồi gọi cả đội dự bị tới để giải tán mấy nghìn khán giả đang xem đầy khoái chí.",
-    "para": 37
+    "para": 37,
+    "viStart": 449.54,
+    "viEnd": 456.98
   },
   {
     "start": 748.58,
     "end": 752.36,
     "text": "At the station-house the desk sergeant asked for his name.",
     "translation": "Tại đồn cảnh sát, viên trung sĩ trực bàn hỏi tên anh.",
-    "para": 38
+    "para": 38,
+    "viStart": 457.12,
+    "viEnd": 459.24
   },
   {
     "start": 753.26,
     "end": 758.66,
     "text": "“McDoodle, the Pink, or Pinky the Brute, I forget which,” was James Williams’s answer.",
     "translation": "“McDoodle Hồng, hay Pinky Hung Bạo, tôi quên mất tên nào rồi,” James Williams đáp.",
-    "para": 39
+    "para": 39,
+    "viStart": 459.38,
+    "viEnd": 463.18
   },
   {
     "start": 759.46,
     "end": 761.96,
     "text": "“But you can bet I’m a burglar; don’t leave that out.",
     "translation": "“Nhưng các ông cứ ghi chắc tôi là kẻ trộm nhé; đừng bỏ sót chi tiết đó.",
-    "para": 39
+    "para": 39,
+    "viStart": 463.32,
+    "viEnd": 466.16
   },
   {
     "start": 762.14,
     "end": 764.88,
     "text": "And you might add that it took five of ’em to pluck the Pink.",
     "translation": "Và các ông có thể ghi thêm là phải mất năm tay cảnh sát mới hái nổi bông Hồng này.",
-    "para": 39
+    "para": 39,
+    "viStart": 466.3,
+    "viEnd": 469.7
   },
   {
     "start": 765.44,
     "end": 767.78,
     "text": "I’d especially like to have that in the records.”",
     "translation": "Tôi đặc biệt muốn chi tiết ấy được ghi vào hồ sơ.”",
-    "para": 39
+    "para": 39,
+    "viStart": 469.84,
+    "viEnd": 471.76
   },
   {
     "start": 769.38,
     "end": 784.02,
     "text": "In an hour came Mrs. James Williams, with Uncle Thomas, of Madison Avenue, in a respect-compelling motor car and proofs of the hero’s innocence—for all the world like the third act of a drama backed by an automobile mfg.",
     "translation": "Một tiếng sau, bà James Williams xuất hiện cùng bác Thomas ở Madison Avenue trên một chiếc ô tô sang trọng đầy uy thế, mang theo bằng chứng minh oan cho chàng anh hùng — y hệt hồi thứ ba của một vở kịch được tài trợ bởi một hãng sản xuất",
-    "para": 40
+    "para": 40,
+    "viStart": 471.9,
+    "viEnd": 481.56
   },
   {
     "start": 784.02,
     "end": 786.52,
     "text": "co.",
     "translation": "ô tô.",
-    "para": 40
+    "para": 40,
+    "viStart": 481.7,
+    "viEnd": 482.14
   },
   {
     "start": 786.52,
     "end": 801.08,
     "text": "After the police had sternly reprimanded James Williams for imitating a copyrighted burglar and given him as honourable a discharge as the department was capable of, Mrs. Williams rearrested him and swept him into an angle of the station-house.",
     "translation": "Sau khi cảnh sát nghiêm khắc khiển trách James Williams vì tội bắt chước một tên trộm đã có bản quyền và trả tự do cho anh một cách danh dự hết mức mà ngành cảnh sát có thể làm, bà Williams lại “bắt giữ” anh lần nữa và kéo tuột anh vào một góc đồn cảnh sát.",
-    "para": 41
+    "para": 41,
+    "viStart": 482.28,
+    "viEnd": 492.3
   },
   {
     "start": 801.78,
     "end": 804.16,
     "text": "James Williams regarded her with one eye.",
     "translation": "James Williams nhìn vợ bằng một bên mắt.",
-    "para": 41
+    "para": 41,
+    "viStart": 492.44,
+    "viEnd": 494.12
   },
   {
     "start": 804.16,
     "end": 809.56,
     "text": "He always said that Donovan closed the other while somebody was holding his good right hand.",
     "translation": "Anh vẫn luôn bảo rằng Donovan đã đấm sưng húp bên mắt kia trong lúc có người giữ chặt cánh tay phải lợi hại của anh.",
-    "para": 41
+    "para": 41,
+    "viStart": 494.26,
+    "viEnd": 498.5
   },
   {
     "start": 810.22,
     "end": 813.22,
     "text": "Never before had he given her a word of reproach or of reproof.",
     "translation": "Chưa bao giờ anh nói với vợ một lời trách móc hay quở trách nào.",
-    "para": 41
+    "para": 41,
+    "viStart": 498.64,
+    "viEnd": 501.2
   },
   {
     "start": 814.76,
     "end": 818.98,
     "text": "“If you can explain,” he began rather stiffly, “why you—”",
     "translation": "“Nếu em có thể giải thích,” anh mở lời hơi cứng nhắc, “tại sao em lại—”",
-    "para": 42
+    "para": 42,
+    "viStart": 501.34,
+    "viEnd": 504.06
   },
   {
     "start": 819.24,
     "end": 820.96,
     "text": "“Dear,” she interrupted, “listen.",
     "translation": "“Anh yêu,” cô ngắt lời, “nghe em nói đã.",
-    "para": 43
+    "para": 43,
+    "viStart": 504.2,
+    "viEnd": 505.92
   },
   {
     "start": 821.64,
     "end": 823.78,
     "text": "It was an hour’s pain and trial to you.",
     "translation": "Anh chỉ phải chịu một giờ đau đớn và phiền toái thôi.",
-    "para": 43
+    "para": 43,
+    "viStart": 506.06,
+    "viEnd": 508.22
   },
   {
     "start": 823.98,
     "end": 826.98,
     "text": "I did it for her—I mean the girl who spoke to me on the coach.",
     "translation": "Em làm thế vì cô ấy — ý em là cô gái nói chuyện với em trên xe ấy.",
-    "para": 43
+    "para": 43,
+    "viStart": 508.36,
+    "viEnd": 511.12
   },
   {
     "start": 827.46,
     "end": 833.22,
     "text": "I was so happy, Jim—so happy with you that I didn’t dare to refuse that happiness to another.",
     "translation": "Em hạnh phúc quá, Jim ạ — em hạnh phúc bên anh đến mức em không dám từ chối niềm hạnh phúc ấy của một người khác.",
-    "para": 43
+    "para": 43,
+    "viStart": 511.26,
+    "viEnd": 515.58
   },
   {
     "start": 834.22,
     "end": 838.52,
     "text": "Jim, they were married only this morning—those two; and I wanted him to get away.",
     "translation": "Jim ơi, hai người họ mới cưới nhau sáng nay thôi; và em muốn anh ấy trốn thoát.",
-    "para": 43
+    "para": 43,
+    "viStart": 515.72,
+    "viEnd": 518.84
   },
   {
     "start": 839.26,
     "end": 844.22,
     "text": "While they were struggling with you I saw him slip from behind his tree and hurry across the park.",
     "translation": "Trong lúc cảnh sát vật lộn với anh, em thấy anh ấy lẻn ra khỏi gốc cây và chạy vội qua công viên rồi.",
-    "para": 43
+    "para": 43,
+    "viStart": 518.98,
+    "viEnd": 523.1
   },
   {
     "start": 844.86,
     "end": 847.32,
     "text": "That’s all of it, dear—I had to do it.”",
     "translation": "Tất cả chỉ có thế thôi, anh yêu — em buộc phải làm vậy.”",
-    "para": 43
+    "para": 43,
+    "viStart": 523.24,
+    "viEnd": 525.52
   },
   {
     "start": 848.46,
     "end": 856.72,
     "text": "Thus does one sister of the plain gold band know another who stands in the enchanted light that shines but once and briefly for each one.",
     "translation": "Thế đấy, một người chị em mang chiếc nhẫn cưới vàng trơn nhận ra ngay một người chị em khác đang đứng trong vầng sáng nhiệm màu chỉ tỏa rạng một lần duy nhất và ngắn ngủi cho mỗi người.",
-    "para": 44
+    "para": 44,
+    "viStart": 525.66,
+    "viEnd": 532.26
   },
   {
     "start": 857.48,
     "end": 861.62,
     "text": "By rice and satin bows does mere man become aware of weddings.",
     "translation": "Cánh đàn ông tầm thường chỉ nhận ra đám cưới nhờ hạt gạo tung lên và những chiếc nơ sa-tanh.",
-    "para": 44
+    "para": 44,
+    "viStart": 532.4,
+    "viEnd": 535.92
   },
   {
     "start": 862.4,
     "end": 865.18,
     "text": "But bride knoweth bride at the glance of an eye.",
     "translation": "Nhưng cô dâu nhận ra cô dâu chỉ qua một cái liếc mắt.",
-    "para": 44
+    "para": 44,
+    "viStart": 536.06,
+    "viEnd": 538.06
   },
   {
     "start": 865.64,
     "end": 872.92,
     "text": "And between them swiftly passes comfort and meaning in a language that man and widows wot not of.",
     "translation": "Và giữa họ lập tức truyền đi niềm an ủi cùng sự thấu hiểu bằng một thứ ngôn ngữ mà đàn ông lẫn các góa phụ chẳng bao giờ biết được.",
-    "para": 44
+    "para": 44,
+    "viStart": 538.2,
+    "viEnd": 543.2
   }
 ]

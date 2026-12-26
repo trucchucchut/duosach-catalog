@@ -241,7 +241,9 @@
       "sentenceCount": 132,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_19_ohenry_64kb.mp3",
       "durationMs": 880936,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/19_Sisters_of_the_Golden_Circle.vi.mp3",
+      "durationMsVi": 543360
     },
     {
       "index": 20,
