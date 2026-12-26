@@ -147,7 +147,9 @@
       "sentenceCount": 195,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_11_doyle_64kb.mp3",
       "durationMs": 1322000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_study_in_scarlet/11_Part2_Ch4_A_Flight_for_Life.vi.mp3",
+      "durationMsVi": 767784
     },
     {
       "index": 12,
