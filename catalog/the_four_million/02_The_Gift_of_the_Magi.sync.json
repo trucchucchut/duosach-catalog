@@ -4,1119 +4,1439 @@
     "end": 21.48,
     "text": "The Gift of the Magi",
     "translation": "Món quà của các nhà thông thái",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.28
   },
   {
     "start": 21.48,
     "end": 24.26,
     "text": "One dollar and eighty-seven cents.",
     "translation": "Một đô-la tám mươi bảy xu.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.42,
+    "viEnd": 2.58
   },
   {
     "start": 24.26,
     "end": 25.5,
     "text": "That was all.",
     "translation": "Tất cả chỉ có thế.",
-    "para": 1
+    "para": 1,
+    "viStart": 2.72,
+    "viEnd": 3.6
   },
   {
     "start": 25.7,
     "end": 27.9,
     "text": "And sixty cents of it was in pennies.",
     "translation": "Mà sáu mươi xu trong số đó toàn là tiền xu lẻ.",
-    "para": 1
+    "para": 1,
+    "viStart": 3.74,
+    "viEnd": 5.58
   },
   {
     "start": 27.9,
     "end": 41.52,
     "text": "Pennies saved one and two at a time by bulldozing the grocer and the vegetable man and the butcher until one’s cheeks burned with the silent imputation of parsimony that such close dealing implied.",
     "translation": "Những đồng xu được chắt chiu từng xu một, từng hai xu một bằng cách cò kè mặc cả với ông chủ tiệm tạp hóa, bác bán rau và anh hàng thịt, đến mức đôi má nóng bừng lên trước ánh nhìn âm thầm quy kết thói keo kiệt mà kiểu mua bán chi li ấy gợi ra.",
-    "para": 1
+    "para": 1,
+    "viStart": 5.72,
+    "viEnd": 15.18
   },
   {
     "start": 42.26,
     "end": 44.26,
     "text": "Three times Della counted it.",
     "translation": "Della đếm đi đếm lại ba lần.",
-    "para": 1
+    "para": 1,
+    "viStart": 15.32,
+    "viEnd": 16.64
   },
   {
     "start": 44.34,
     "end": 46.54,
     "text": "One dollar and eighty-seven cents.",
     "translation": "Một đô-la tám mươi bảy xu.",
-    "para": 1
+    "para": 1,
+    "viStart": 16.78,
+    "viEnd": 17.9
   },
   {
     "start": 46.98,
     "end": 48.94,
     "text": "And the next day would be Christmas.",
     "translation": "Mà ngày mai đã là lễ Giáng sinh rồi.",
-    "para": 1
+    "para": 1,
+    "viStart": 18.04,
+    "viEnd": 19.6
   },
   {
     "start": 50.28,
     "end": 54.76,
     "text": "There was clearly nothing to do but flop down on the shabby little couch and howl.",
     "translation": "Rõ ràng chẳng còn cách nào khác ngoài việc gieo mình xuống chiếc đi-văng nhỏ cũ kỹ mà khóc nức nở.",
-    "para": 2
+    "para": 2,
+    "viStart": 19.74,
+    "viEnd": 23.38
   },
   {
     "start": 54.76,
     "end": 55.96,
     "text": "So Della did it.",
     "translation": "Thế là Della khóc thật.",
-    "para": 2
+    "para": 2,
+    "viStart": 23.52,
+    "viEnd": 24.48
   },
   {
     "start": 56.24,
     "end": 63.88,
     "text": "Which instigates the moral reflection that life is made up of sobs, sniffles, and smiles, with sniffles predominating.",
     "translation": "Điều này gợi lên một suy ngẫm đầy triết lý rằng cuộc đời được dệt nên từ những tiếng nức nở, tiếng sụt sùi và những nụ cười, trong đó tiếng sụt sùi chiếm phần áp đảo.",
-    "para": 2
+    "para": 2,
+    "viStart": 24.62,
+    "viEnd": 30.94
   },
   {
     "start": 64.74,
     "end": 70.38,
     "text": "While the mistress of the home is gradually subsiding from the first stage to the second, take a look at the home.",
     "translation": "Trong lúc bà chủ nhà đang dần chuyển từ giai đoạn thứ nhất sang giai đoạn thứ hai, ta hãy ngó quanh căn nhà một chút.",
-    "para": 3
+    "para": 3,
+    "viStart": 31.08,
+    "viEnd": 35.24
   },
   {
     "start": 70.62,
     "end": 73.12,
     "text": "A furnished flat at $8 per week.",
     "translation": "Một căn hộ có sẵn đồ đạc với giá thuê tám đô-la một tuần.",
-    "para": 3
+    "para": 3,
+    "viStart": 35.38,
+    "viEnd": 37.62
   },
   {
     "start": 73.76,
     "end": 80.44,
     "text": "It did not exactly beggar description, but it certainly had that word on the lookout for the mendicancy squad.",
     "translation": "Nó chưa hẳn đến mức không lời nào tả xiết, nhưng chắc chắn là khiến cụm từ “khánh kiệt” phải dè chừng đội tuần tra chống ăn xin.",
-    "para": 3
+    "para": 3,
+    "viStart": 37.76,
+    "viEnd": 42.12
   },
   {
     "start": 80.84,
     "end": 89.56,
     "text": "In the vestibule below was a letter-box into which no letter would go, and an electric button from which no mortal finger could coax a ring.",
     "translation": "Dưới tiền sảnh có một hòm thư chẳng nhét vừa lá thư nào, và một nút chuông điện mà chẳng ngón tay người trần mắt thịt nào bấm cho kêu lên nổi.",
-    "para": 4
+    "para": 4,
+    "viStart": 42.26,
+    "viEnd": 47.42
   },
   {
     "start": 90.38,
     "end": 96.52,
     "text": "Also appertaining thereunto was a card bearing the name “Mr. James Dillingham Young.”",
     "translation": "Đi kèm với đó còn có một tấm danh thiếp ghi tên “Ông James Dillingham Young”.",
-    "para": 4
+    "para": 4,
+    "viStart": 47.56,
+    "viEnd": 50.4
   },
   {
     "start": 97.2,
     "end": 105.1,
     "text": "The “Dillingham” had been flung to the breeze during a former period of prosperity when its possessor was being paid $30 per week.",
     "translation": "Chữ “Dillingham” từng được phất cao trong gió vào một thời kỳ sung túc trước đây, khi chủ nhân của nó kiếm được ba mươi đô-la mỗi tuần.",
-    "para": 4
+    "para": 4,
+    "viStart": 50.54,
+    "viEnd": 55.26
   },
   {
     "start": 105.28,
     "end": 125.54,
     "text": "Now, when the income was shrunk to $20, the letters of “Dillingham” looked blurred, as though they were thinking seriously of contracting to a modest and unassuming D. But whenever Mr. James Dillingham Young came home and reached his flat above he was called “Jim” and greatly hugged by Mrs. James Dillingham Young, already",
     "translation": "Giờ đây, khi thu nhập teo lại chỉ còn hai mươi đô-la, mấy chữ “Dillingham” trông mờ nhạt đi, như thể chúng đang nghiêm túc tính chuyện co gọn lại thành một chữ D khiêm nhường, giản dị. Thế nhưng hễ ông James Dillingham Young trở về và bước lên căn hộ trên lầu, ông lại được gọi là “Jim” và được ôm chầm lấy bởi bà James Dillingham Young, người mà tôi đã",
-    "para": 4
+    "para": 4,
+    "viStart": 55.4,
+    "viEnd": 69.22
   },
   {
     "start": 125.54,
     "end": 127.58,
     "text": "introduced to you as Della.",
     "translation": "giới thiệu với các bạn tên là Della.",
-    "para": 5
+    "para": 5,
+    "viStart": 69.36,
+    "viEnd": 70.72
   },
   {
     "start": 128.02,
     "end": 129.28,
     "text": "Which is all very good.",
     "translation": "Thế là quá tuyệt rồi.",
-    "para": 5
+    "para": 5,
+    "viStart": 70.86,
+    "viEnd": 71.82
   },
   {
     "start": 129.88,
     "end": 133.68,
     "text": "Della finished her cry and attended to her cheeks with the powder rag.",
     "translation": "Della khóc xong liền lấy bông phấn chấm nhẹ lên hai gò má.",
-    "para": 6
+    "para": 6,
+    "viStart": 71.96,
+    "viEnd": 74.24
   },
   {
     "start": 133.94,
     "end": 140.92,
     "text": "She stood by the window and looked out dully at a grey cat walking a grey fence in a grey backyard.",
     "translation": "Cô đứng bên cửa sổ, lơ đãng nhìn một con mèo xám đang bước dọc hàng rào xám trong mảnh sân sau xám xịt.",
-    "para": 6
+    "para": 6,
+    "viStart": 74.38,
+    "viEnd": 78.66
   },
   {
     "start": 141.32,
     "end": 148.64,
     "text": "Tomorrow would be Christmas Day, and she had only $1.87 with which to buy Jim a present.",
     "translation": "Ngày mai là lễ Giáng sinh, mà cô chỉ có vỏn vẹn một đô-la tám mươi bảy xu để mua quà cho Jim.",
-    "para": 6
+    "para": 6,
+    "viStart": 78.8,
+    "viEnd": 82.72
   },
   {
     "start": 149.32,
     "end": 153.44,
     "text": "She had been saving every penny she could for months, with this result.",
     "translation": "Bao tháng trời cô đã tằn tiện từng đồng xu một, và kết quả chỉ có bấy nhiêu.",
-    "para": 6
+    "para": 6,
+    "viStart": 82.86,
+    "viEnd": 85.7
   },
   {
     "start": 154.66,
     "end": 156.26,
     "text": "Twenty dollars a week doesn’t go far.",
     "translation": "Hai mươi đô-la một tuần chẳng thấm vào đâu.",
-    "para": 6
+    "para": 6,
+    "viStart": 85.84,
+    "viEnd": 87.48
   },
   {
     "start": 156.78,
     "end": 158.92,
     "text": "Expenses had been greater than she had calculated.",
     "translation": "Chi tiêu lúc nào cũng vượt quá dự tính của cô.",
-    "para": 6
+    "para": 6,
+    "viStart": 87.62,
+    "viEnd": 89.38
   },
   {
     "start": 159.76,
     "end": 161.06,
     "text": "They always are.",
     "translation": "Bao giờ mà chẳng thế.",
-    "para": 6
+    "para": 6,
+    "viStart": 89.52,
+    "viEnd": 90.44
   },
   {
     "start": 161.62,
     "end": 164.78,
     "text": "Only $1.87 to buy a present for Jim.",
     "translation": "Chỉ có một đô-la tám mươi bảy xu để mua quà cho Jim.",
-    "para": 6
+    "para": 6,
+    "viStart": 90.58,
+    "viEnd": 92.74
   },
   {
     "start": 164.8,
     "end": 165.34,
     "text": "Her Jim.",
     "translation": "Jim của cô.",
-    "para": 6
+    "para": 6,
+    "viStart": 92.88,
+    "viEnd": 93.52
   },
   {
     "start": 165.6,
     "end": 169.34,
     "text": "Many a happy hour she had spent planning for something nice for him.",
     "translation": "Biết bao giờ khắc hạnh phúc cô đã mải mê lên kế hoạch mua cho anh một món gì đó thật đẹp.",
-    "para": 6
+    "para": 6,
+    "viStart": 93.66,
+    "viEnd": 96.98
   },
   {
     "start": 169.34,
     "end": 177.68,
     "text": "Something fine and rare and sterling—something just a little bit near to being worthy of the honour of being owned by Jim.",
     "translation": "Một món đồ thật tinh tế, hiếm có và quý giá—một thứ gì đó ít ra cũng gần xứng với niềm vinh dự được thuộc về Jim.",
-    "para": 6
+    "para": 6,
+    "viStart": 97.12,
+    "viEnd": 101.48
   },
   {
     "start": 178.3,
     "end": 181.38,
     "text": "There was a pier-glass between the windows of the room.",
     "translation": "Giữa hai khung cửa sổ trong phòng có một tấm gương hẹp chạy dọc tường.",
-    "para": 7
+    "para": 7,
+    "viStart": 101.62,
+    "viEnd": 104.3
   },
   {
     "start": 182.2,
     "end": 184.72,
     "text": "Perhaps you have seen a pier-glass in an $8 flat.",
     "translation": "Hẳn bạn đã từng thấy kiểu gương tường trong một căn hộ giá tám đô-la.",
-    "para": 7
+    "para": 7,
+    "viStart": 104.44,
+    "viEnd": 107.08
   },
   {
     "start": 185.04,
     "end": 195.24,
     "text": "A very thin and very agile person may, by observing his reflection in a rapid sequence of longitudinal strips, obtain a fairly accurate conception of his looks.",
     "translation": "Một người thật mảnh mai và thật nhanh nhẹn, bằng cách ngắm hình ảnh mình qua một loạt lát cắt dọc nối tiếp nhau thật nhanh, cũng có thể hình dung khá chính xác diện mạo của mình.",
-    "para": 7
+    "para": 7,
+    "viStart": 107.22,
+    "viEnd": 113.22
   },
   {
     "start": 195.86,
     "end": 197.9,
     "text": "Della, being slender, had mastered the art.",
     "translation": "Della vốn thon thả nên đã thành thạo nghệ thuật này.",
-    "para": 7
+    "para": 7,
+    "viStart": 113.36,
+    "viEnd": 115.32
   },
   {
     "start": 198.74,
     "end": 202.06,
     "text": "Suddenly she whirled from the window and stood before the glass.",
     "translation": "Bất chợt, cô quay phắt khỏi cửa sổ và đứng trước gương.",
-    "para": 8
+    "para": 8,
+    "viStart": 115.46,
+    "viEnd": 117.7
   },
   {
     "start": 202.56,
     "end": 207.7,
     "text": "Her eyes were shining brilliantly, but her face had lost its colour within twenty seconds.",
     "translation": "Đôi mắt cô sáng rực lên, nhưng gương mặt lại tái đi chỉ trong vòng hai mươi giây.",
-    "para": 8
+    "para": 8,
+    "viStart": 117.84,
+    "viEnd": 120.88
   },
   {
     "start": 208.46,
     "end": 211.98,
     "text": "Rapidly she pulled down her hair and let it fall to its full length.",
     "translation": "Cô nhanh tay tháo tung mái tóc ra, để nó xõa dài xuống hết cỡ.",
-    "para": 8
+    "para": 8,
+    "viStart": 121.02,
+    "viEnd": 123.46
   },
   {
     "start": 212.76,
     "end": 218.1,
     "text": "Now, there were two possessions of the James Dillingham Youngs in which they both took a mighty pride.",
     "translation": "Nhà James Dillingham Young vốn có hai báu vật mà cả hai vợ chồng đều vô cùng tự hào.",
-    "para": 9
+    "para": 9,
+    "viStart": 123.6,
+    "viEnd": 127.0
   },
   {
     "start": 218.4,
     "end": 223.18,
     "text": "One was Jim’s gold watch that had been his father’s and his grandfather’s.",
     "translation": "Một là chiếc đồng hồ vàng của Jim, vốn được truyền lại từ đời ông nội và cha anh.",
-    "para": 9
+    "para": 9,
+    "viStart": 127.14,
+    "viEnd": 130.1
   },
   {
     "start": 223.18,
     "end": 225.0,
     "text": "The other was Della’s hair.",
     "translation": "Hai là mái tóc của Della.",
-    "para": 9
+    "para": 9,
+    "viStart": 130.24,
+    "viEnd": 131.36
   },
   {
     "start": 225.96,
     "end": 236.72,
     "text": "Had the Queen of Sheba lived in the flat across the airshaft, Della would have let her hair hang out the window some day to dry just to depreciate Her Majesty’s jewels and gifts.",
     "translation": "Giả sử Nữ hoàng Sheba có sống ở căn hộ đối diện qua giếng trời, hẳn có ngày Della sẽ hong mái tóc mình ra ngoài cửa sổ cho khô, chỉ để làm lu mờ hết châu báu và tặng vật của Nữ hoàng.",
-    "para": 9
+    "para": 9,
+    "viStart": 131.5,
+    "viEnd": 139.06
   },
   {
     "start": 237.46,
     "end": 247.82,
     "text": "Had King Solomon been the janitor, with all his treasures piled up in the basement, Jim would have pulled out his watch every time he passed, just to see him pluck at his beard from envy.",
     "translation": "Còn giả sử Vua Solomon có làm người gác cổng tòa nhà với cả kho báu chất đầy dưới tầng hầm, hẳn mỗi lần đi ngang qua Jim sẽ rút chiếc đồng hồ ra xem, chỉ để ngắm vị vua phải bứt râu vì ghen tị.",
-    "para": 9
+    "para": 9,
+    "viStart": 139.2,
+    "viEnd": 147.16
   },
   {
     "start": 248.62,
     "end": 254.5,
     "text": "So now Della’s beautiful hair fell about her, rippling and shining like a cascade of brown waters.",
     "translation": "Lúc này, mái tóc tuyệt đẹp của Della buông xõa quanh người, gợn sóng và óng ả như một dòng thác màu nâu.",
-    "para": 10
+    "para": 10,
+    "viStart": 147.3,
+    "viEnd": 151.14
   },
   {
     "start": 255.3,
     "end": 259.28,
     "text": "It reached below her knee and made itself almost a garment for her.",
     "translation": "Tóc dài quá đầu gối, gần như phủ kín lấy cô như một tấm áo choàng.",
-    "para": 10
+    "para": 10,
+    "viStart": 151.28,
+    "viEnd": 153.96
   },
   {
     "start": 259.28,
     "end": 261.54,
     "text": "And then she did it up again nervously and quickly.",
     "translation": "Rồi cô lại vội vã, bồn chồn búi tóc lên.",
-    "para": 10
+    "para": 10,
+    "viStart": 154.1,
+    "viEnd": 155.94
   },
   {
     "start": 262.56,
     "end": 268.02,
     "text": "Once she faltered for a minute and stood still while a tear or two splashed on the worn red carpet.",
     "translation": "Có một phút cô chùng lại, đứng lặng yên trong khi một hai giọt nước mắt rơi xuống tấm thảm đỏ đã sờn.",
-    "para": 10
+    "para": 10,
+    "viStart": 156.08,
+    "viEnd": 159.8
   },
   {
     "start": 269.22,
     "end": 273.08,
     "text": "On went her old brown jacket; on went her old brown hat.",
     "translation": "Cô khoác chiếc áo khoác nâu cũ lên người; đội chiếc mũ nâu cũ lên đầu.",
-    "para": 11
+    "para": 11,
+    "viStart": 159.94,
+    "viEnd": 162.58
   },
   {
     "start": 273.26,
     "end": 280.46,
     "text": "With a whirl of skirts and with the brilliant sparkle still in her eyes, she fluttered out the door and down the stairs to the street.",
     "translation": "Váy xoay một vòng, đôi mắt vẫn lấp lánh ánh sáng rạng ngời, cô bay nhanh ra cửa rồi chạy xuống cầu thang ra phố.",
-    "para": 11
+    "para": 11,
+    "viStart": 162.72,
+    "viEnd": 167.28
   },
   {
     "start": 280.46,
     "end": 282.08,
     "text": "Where she stopped the sign read: “Mme.",
     "translation": "Nơi cô dừng chân có tấm biển đề: “Bà",
-    "para": 12
+    "para": 12,
+    "viStart": 167.42,
+    "viEnd": 169.02
   },
   {
     "start": 282.08,
     "end": 285.02,
     "text": "Sofronie.",
     "translation": "Sofronie.",
-    "para": 12
+    "para": 12,
+    "viStart": 169.16,
+    "viEnd": 169.8
   },
   {
     "start": 285.02,
     "end": 286.3,
     "text": "Hair Goods of All Kinds.”",
     "translation": "Chuyên các mặt hàng về tóc.”",
-    "para": 12
+    "para": 12,
+    "viStart": 169.94,
+    "viEnd": 170.94
   },
   {
     "start": 287.0,
     "end": 290.68,
     "text": "One flight up Della ran, and collected herself, panting.",
     "translation": "Della chạy thoăn thoắt lên một tầng cầu thang, vừa thở hổn hển vừa trấn tĩnh lại.",
-    "para": 12
+    "para": 12,
+    "viStart": 171.08,
+    "viEnd": 174.16
   },
   {
     "start": 292.12,
     "end": 295.02,
     "text": "Madame, large, too white, chilly, hardly looked the “Sofronie.”",
     "translation": "Bà chủ tiệm cao lớn, da trắng bệch, lạnh lùng, trông chẳng có vẻ gì giống cái tên “Sofronie” cả.",
-    "para": 12
+    "para": 12,
+    "viStart": 174.3,
+    "viEnd": 178.06
   },
   {
     "start": 296.54,
     "end": 297.84,
     "text": "“Will you buy my hair?”",
     "translation": "“Bà có mua tóc của cháu không?”",
-    "para": 13
+    "para": 13,
+    "viStart": 178.2,
+    "viEnd": 179.28
   },
   {
     "start": 298.42,
     "end": 298.7,
     "text": "asked Della.",
     "translation": "Della hỏi.",
-    "para": 13
+    "para": 13,
+    "viStart": 179.42,
+    "viEnd": 180.1
   },
   {
     "start": 299.18,
     "end": 300.28,
     "text": "“I buy hair,” said Madame.",
     "translation": "“Tôi có mua tóc,” bà chủ đáp.",
-    "para": 14
+    "para": 14,
+    "viStart": 180.24,
+    "viEnd": 181.36
   },
   {
     "start": 300.78,
     "end": 304.02,
     "text": "“Take yer hat off and let’s have a sight at the looks of it.”",
     "translation": "“Bỏ mũ ra xem tóc tai thế nào đã.”",
-    "para": 14
+    "para": 14,
+    "viStart": 181.5,
+    "viEnd": 183.1
   },
   {
     "start": 304.44,
     "end": 306.12,
     "text": "Down rippled the brown cascade.",
     "translation": "Dòng thác màu nâu lại buông xõa xuống.",
-    "para": 15
+    "para": 15,
+    "viStart": 183.24,
+    "viEnd": 184.72
   },
   {
     "start": 307.48,
     "end": 310.08,
     "text": "“Twenty dollars,” said Madame, lifting the mass with a practised hand.",
     "translation": "“Hai mươi đô-la,” bà chủ nói, đôi tay thành thạo nâng mớ tóc lên ước lượng.",
-    "para": 15
+    "para": 15,
+    "viStart": 184.86,
+    "viEnd": 187.82
   },
   {
     "start": 310.08,
     "end": 312.56,
     "text": "“Give it to me quick,” said Della.",
     "translation": "“Bà đưa tiền ngay cho cháu nhé,” Della nói.",
-    "para": 16
+    "para": 16,
+    "viStart": 187.96,
+    "viEnd": 189.68
   },
   {
     "start": 313.12,
     "end": 316.68,
     "text": "Oh, and the next two hours tripped by on rosy wings.",
     "translation": "Ôi, hai tiếng đồng hồ tiếp theo trôi đi nhẹ tênh như lướt trên đôi cánh hồng.",
-    "para": 17
+    "para": 17,
+    "viStart": 189.82,
+    "viEnd": 192.86
   },
   {
     "start": 317.26,
     "end": 318.5,
     "text": "Forget the hashed metaphor.",
     "translation": "Quên lối ví von sáo rỗng ấy đi.",
-    "para": 17
+    "para": 17,
+    "viStart": 193.0,
+    "viEnd": 194.4
   },
   {
     "start": 318.5,
     "end": 321.48,
     "text": "She was ransacking the stores for Jim’s present.",
     "translation": "Cô đang lùng sục khắp các cửa hàng để tìm quà cho Jim.",
-    "para": 17
+    "para": 17,
+    "viStart": 194.54,
+    "viEnd": 196.7
   },
   {
     "start": 322.5,
     "end": 323.8,
     "text": "She found it at last.",
     "translation": "Cuối cùng cô cũng tìm thấy.",
-    "para": 18
+    "para": 18,
+    "viStart": 196.84,
+    "viEnd": 197.96
   },
   {
     "start": 324.42,
     "end": 326.7,
     "text": "It surely had been made for Jim and no one else.",
     "translation": "Chắc chắn nó được làm ra là dành riêng cho Jim chứ chẳng phải ai khác.",
-    "para": 18
+    "para": 18,
+    "viStart": 198.1,
+    "viEnd": 200.74
   },
   {
     "start": 327.24,
     "end": 332.48,
     "text": "There was no other like it in any of the stores, and she had turned all of them inside out.",
     "translation": "Chẳng có cửa hàng nào khác có món giống như thế, mà cô thì đã lật tung mọi cửa hiệu lên rồi.",
-    "para": 18
+    "para": 18,
+    "viStart": 200.88,
+    "viEnd": 204.28
   },
   {
     "start": 332.68,
     "end": 345.12,
     "text": "It was a platinum fob chain simple and chaste in design, properly proclaiming its value by substance alone and not by meretricious ornamentation—as all good things should do.",
     "translation": "Đó là một sợi dây đồng hồ bằng bạch kim, thiết kế giản dị và thanh nhã, tôn vinh giá trị của mình bằng chính chất liệu chứ không cần thứ trang trí hào nhoáng rẻ tiền—đúng như mọi vật tốt đẹp đều nên thế.",
-    "para": 18
+    "para": 18,
+    "viStart": 204.42,
+    "viEnd": 211.98
   },
   {
     "start": 345.38,
     "end": 347.46,
     "text": "It was even worthy of The Watch.",
     "translation": "Nó thậm chí còn xứng đáng với Chiếc Đồng Hồ ấy.",
-    "para": 18
+    "para": 18,
+    "viStart": 212.12,
+    "viEnd": 213.88
   },
   {
     "start": 348.26,
     "end": 351.26,
     "text": "As soon as she saw it she knew that it must be Jim’s.",
     "translation": "Vừa trông thấy, cô đã biết ngay nó phải thuộc về Jim.",
-    "para": 18
+    "para": 18,
+    "viStart": 214.02,
+    "viEnd": 216.1
   },
   {
     "start": 352.02,
     "end": 353.16,
     "text": "It was like him.",
     "translation": "Nó giống hệt anh.",
-    "para": 18
+    "para": 18,
+    "viStart": 216.24,
+    "viEnd": 217.08
   },
   {
     "start": 353.54,
     "end": 357.08,
     "text": "Quietness and value—the description applied to both.",
     "translation": "Điềm đạm và quý giá—lời miêu tả ấy hợp với cả hai.",
-    "para": 18
+    "para": 18,
+    "viStart": 217.22,
+    "viEnd": 219.34
   },
   {
     "start": 357.56,
     "end": 362.86,
     "text": "Twenty-one dollars they took from her for it, and she hurried home with the 87 cents.",
     "translation": "Họ lấy của cô hai mươi mốt đô-la cho sợi dây ấy, và cô vội vã trở về nhà với tám mươi bảy xu còn lại.",
-    "para": 18
+    "para": 18,
+    "viStart": 219.48,
+    "viEnd": 223.68
   },
   {
     "start": 363.74,
     "end": 368.88,
     "text": "With that chain on his watch Jim might be properly anxious about the time in any company.",
     "translation": "Có sợi dây này gắn vào đồng hồ, Jim có thể đường hoàng tỏ ra sốt ruột xem giờ trước bất kỳ ai.",
-    "para": 18
+    "para": 18,
+    "viStart": 223.82,
+    "viEnd": 227.34
   },
   {
     "start": 369.74,
     "end": 377.5,
     "text": "Grand as the watch was, he sometimes looked at it on the sly on account of the old leather strap that he used in place of a chain.",
     "translation": "Chiếc đồng hồ tuy sang trọng là thế, nhưng đôi khi anh vẫn phải lén lút xem giờ vì sợi dây da cũ kỹ anh đang dùng tạm thay dây xích.",
-    "para": 18
+    "para": 18,
+    "viStart": 227.48,
+    "viEnd": 232.4
   },
   {
     "start": 378.42,
     "end": 382.78,
     "text": "When Della reached home her intoxication gave way a little to prudence and reason.",
     "translation": "Khi về tới nhà, cơn phấn khích trong lòng Della dịu xuống đôi chút, nhường chỗ cho sự thận trọng và lý trí.",
-    "para": 19
+    "para": 19,
+    "viStart": 232.54,
+    "viEnd": 236.58
   },
   {
     "start": 383.4,
     "end": 390.62,
     "text": "She got out her curling irons and lighted the gas and went to work repairing the ravages made by generosity added to love.",
     "translation": "Cô lấy chiếc kẹp uốn tóc ra, châm bếp gas và bắt tay vào khắc phục những tàn phá do lòng hào phóng cộng với tình yêu gây nên.",
-    "para": 19
+    "para": 19,
+    "viStart": 236.72,
+    "viEnd": 241.68
   },
   {
     "start": 391.12,
     "end": 395.1,
     "text": "Which is always a tremendous task, dear friends—a mammoth task.",
     "translation": "Mà đó lúc nào cũng là một công việc khổng lồ, các bạn thân mến ạ—một công việc đồ sộ vô cùng.",
-    "para": 19
+    "para": 19,
+    "viStart": 241.82,
+    "viEnd": 245.34
   },
   {
     "start": 395.56,
     "end": 402.66,
     "text": "Within forty minutes her head was covered with tiny, close-lying curls that made her look wonderfully like a truant schoolboy.",
     "translation": "Trong vòng bốn mươi phút, đầu cô phủ đầy những lọn tóc xoăn tít ôm sát da đầu, khiến cô trông giống hệt một cậu học trò trốn học.",
-    "para": 20
+    "para": 20,
+    "viStart": 245.48,
+    "viEnd": 250.44
   },
   {
     "start": 403.22,
     "end": 407.24,
     "text": "She looked at her reflection in the mirror long, carefully, and critically.",
     "translation": "Cô đứng ngắm mình trong gương thật lâu, thật kỹ và đầy soi xét.",
-    "para": 20
+    "para": 20,
+    "viStart": 250.58,
+    "viEnd": 252.9
   },
   {
     "start": 407.96,
     "end": 415.34,
     "text": "“If Jim doesn’t kill me,” she said to herself, “before he takes a second look at me, he’ll say I look like a Coney Island chorus girl.",
     "translation": "“Nếu Jim không giết mình,” cô tự nhủ, “trước khi kịp nhìn mình lần thứ hai, anh ấy sẽ bảo trông mình giống một cô nàng hát đồng ca ở Coney Island mất.",
-    "para": 21
+    "para": 21,
+    "viStart": 253.04,
+    "viEnd": 258.36
   },
   {
     "start": 415.44,
     "end": 417.54,
     "text": "But what could I do—oh!",
     "translation": "Nhưng mình biết làm sao đây—ôi!",
-    "para": 21
+    "para": 21,
+    "viStart": 258.5,
+    "viEnd": 259.78
   },
   {
     "start": 417.7,
     "end": 421.34,
     "text": "what could I do with a dollar and eighty-seven cents?”",
     "translation": "mình biết làm sao với một đô-la tám mươi bảy xu cơ chứ?”",
-    "para": 21
+    "para": 21,
+    "viStart": 259.92,
+    "viEnd": 262.16
   },
   {
     "start": 421.34,
     "end": 427.54,
     "text": "At 7 o’clock the coffee was made and the frying-pan was on the back of the stove hot and ready to cook the chops.",
     "translation": "Đúng bảy giờ, cà phê đã pha xong và chiếc chảo rán đã đặt nóng sẵn trên bếp, chỉ chờ rán sườn.",
-    "para": 22
+    "para": 22,
+    "viStart": 262.3,
+    "viEnd": 266.14
   },
   {
     "start": 428.46,
     "end": 429.7,
     "text": "Jim was never late.",
     "translation": "Jim chẳng bao giờ về muộn.",
-    "para": 23
+    "para": 23,
+    "viStart": 266.28,
+    "viEnd": 267.36
   },
   {
     "start": 430.7,
     "end": 435.76,
     "text": "Della doubled the fob chain in her hand and sat on the corner of the table near the door that he always entered.",
     "translation": "Della gập đôi sợi dây đồng hồ trong lòng bàn tay rồi ngồi lên góc bàn gần cánh cửa anh vẫn thường bước vào.",
-    "para": 23
+    "para": 23,
+    "viStart": 267.5,
+    "viEnd": 271.42
   },
   {
     "start": 436.36,
     "end": 441.48,
     "text": "Then she heard his step on the stair away down on the first flight, and she turned white for just a moment.",
     "translation": "Rồi cô nghe tiếng bước chân anh trên cầu thang tận dưới tầng một, và mặt cô thoáng tái đi trong giây lát.",
-    "para": 23
+    "para": 23,
+    "viStart": 271.56,
+    "viEnd": 275.36
   },
   {
     "start": 441.8,
     "end": 451.2,
     "text": "She had a habit for saying little silent prayers about the simplest everyday things, and now she whispered: “Please God, make him think I am still pretty.”",
     "translation": "Cô vốn có thói quen thầm đọc những lời cầu nguyện nho nhỏ cho những chuyện giản dị nhất thường ngày, và lúc này cô thì thầm: “Lạy Chúa, xin hãy khiến anh ấy thấy con vẫn xinh đẹp.”",
-    "para": 23
+    "para": 23,
+    "viStart": 275.5,
+    "viEnd": 282.34
   },
   {
     "start": 452.24,
     "end": 455.02,
     "text": "The door opened and Jim stepped in and closed it.",
     "translation": "Cánh cửa mở ra, Jim bước vào rồi khép cửa lại.",
-    "para": 24
+    "para": 24,
+    "viStart": 282.48,
+    "viEnd": 284.48
   },
   {
     "start": 455.34,
     "end": 457.18,
     "text": "He looked thin and very serious.",
     "translation": "Anh trông gầy gò và rất đỗi nghiêm nghị.",
-    "para": 24
+    "para": 24,
+    "viStart": 284.62,
+    "viEnd": 286.3
   },
   {
     "start": 457.86,
     "end": 461.84,
     "text": "Poor fellow, he was only twenty-two—and to be burdened with a family!",
     "translation": "Tội nghiệp chàng trai, mới hai mươi hai tuổi đầu—mà đã phải gánh vác cả một gia đình!",
-    "para": 24
+    "para": 24,
+    "viStart": 286.44,
+    "viEnd": 289.68
   },
   {
     "start": 462.54,
     "end": 465.6,
     "text": "He needed a new overcoat and he was without gloves.",
     "translation": "Anh cần một chiếc áo khoác mới và cũng chẳng có lấy một đôi găng tay.",
-    "para": 24
+    "para": 24,
+    "viStart": 289.82,
+    "viEnd": 292.42
   },
   {
     "start": 466.3,
     "end": 470.9,
     "text": "Jim stopped inside the door, as immovable as a setter at the scent of quail.",
     "translation": "Jim dừng khựng lại ngay sau cánh cửa, bất động như một chú chó săn đánh hơi thấy chim cút.",
-    "para": 25
+    "para": 25,
+    "viStart": 292.56,
+    "viEnd": 296.36
   },
   {
     "start": 471.14,
     "end": 477.8,
     "text": "His eyes were fixed upon Della, and there was an expression in them that she could not read, and it terrified her.",
     "translation": "Ánh mắt anh dán chặt vào Della, mang một vẻ biểu cảm mà cô không thể đọc ra được, khiến cô hoảng sợ.",
-    "para": 25
+    "para": 25,
+    "viStart": 296.5,
+    "viEnd": 300.54
   },
   {
     "start": 478.24,
     "end": 486.5,
     "text": "It was not anger, nor surprise, nor disapproval, nor horror, nor any of the sentiments that she had been prepared for.",
     "translation": "Đó không phải giận dữ, cũng không phải ngạc nhiên, không phải chê trách, không phải kinh hãi, hay bất cứ cảm xúc nào mà cô đã chuẩn bị tâm lý đón nhận.",
-    "para": 25
+    "para": 25,
+    "viStart": 300.68,
+    "viEnd": 306.4
   },
   {
     "start": 487.36,
     "end": 491.88,
     "text": "He simply stared at her fixedly with that peculiar expression on his face.",
     "translation": "Anh chỉ chằm chằm nhìn cô không chớp mắt với vẻ mặt kỳ lạ ấy.",
-    "para": 25
+    "para": 25,
+    "viStart": 306.54,
+    "viEnd": 308.78
   },
   {
     "start": 492.8,
     "end": 495.16,
     "text": "Della wriggled off the table and went for him.",
     "translation": "Della tụt khỏi bàn, chạy lại phía anh.",
-    "para": 26
+    "para": 26,
+    "viStart": 308.92,
+    "viEnd": 310.56
   },
   {
     "start": 495.58,
     "end": 497.94,
     "text": "“Jim, darling,” she cried, “don’t look at me that way.",
     "translation": "“Jim, anh yêu,” cô kêu lên, “đừng nhìn em như thế.",
-    "para": 27
+    "para": 27,
+    "viStart": 310.7,
+    "viEnd": 312.7
   },
   {
     "start": 498.16,
     "end": 503.54,
     "text": "I had my hair cut off and sold because I couldn’t have lived through Christmas without giving you a present.",
     "translation": "Em cắt tóc đem bán rồi vì em không thể nào đón Giáng sinh mà không có quà tặng anh.",
-    "para": 27
+    "para": 27,
+    "viStart": 312.84,
+    "viEnd": 316.32
   },
   {
     "start": 504.46,
     "end": 507.48,
     "text": "It’ll grow out again—you won’t mind, will you?",
     "translation": "Tóc rồi sẽ mọc lại thôi—anh sẽ không giận chứ, phải không anh?",
-    "para": 27
+    "para": 27,
+    "viStart": 316.46,
+    "viEnd": 318.86
   },
   {
     "start": 507.54,
     "end": 508.8,
     "text": "I just had to do it.",
     "translation": "Em chỉ là buộc phải làm thế thôi.",
-    "para": 27
+    "para": 27,
+    "viStart": 319.0,
+    "viEnd": 320.32
   },
   {
     "start": 509.12,
     "end": 510.74,
     "text": "My hair grows awfully fast.",
     "translation": "Tóc em mọc nhanh khủng khiếp luôn ấy.",
-    "para": 27
+    "para": 27,
+    "viStart": 320.46,
+    "viEnd": 321.94
   },
   {
     "start": 511.36,
     "end": 512.48,
     "text": "Say ‘Merry Christmas!’",
     "translation": "Nói ‘Chúc mừng Giáng sinh!’ đi anh,",
-    "para": 27
+    "para": 27,
+    "viStart": 322.08,
+    "viEnd": 323.4
   },
   {
     "start": 513.1,
     "end": 514.42,
     "text": "Jim, and let’s be happy.",
     "translation": "Jim, rồi mình cùng vui vẻ nào.",
-    "para": 27
+    "para": 27,
+    "viStart": 323.54,
+    "viEnd": 324.86
   },
   {
     "start": 514.82,
     "end": 519.0,
     "text": "You don’t know what a nice—what a beautiful, nice gift I’ve got for you.”",
     "translation": "Anh không biết em có món quà tuyệt—tuyệt đẹp và quý giá thế nào dành cho anh đâu.”",
-    "para": 27
+    "para": 27,
+    "viStart": 325.0,
+    "viEnd": 327.8
   },
   {
     "start": 519.8,
     "end": 521.16,
     "text": "“You’ve cut off your hair?”",
     "translation": "“Em đã cắt tóc rồi sao?”",
-    "para": 28
+    "para": 28,
+    "viStart": 327.94,
+    "viEnd": 328.98
   },
   {
     "start": 521.24,
     "end": 528.4,
     "text": "asked Jim, laboriously, as if he had not arrived at that patent fact yet even after the hardest mental labor.",
     "translation": "Jim hỏi đầy khó nhọc, như thể dù đã vắt óc suy nghĩ cật lực anh vẫn chưa tiếp thu nổi sự thật hiển nhiên ấy.",
-    "para": 28
+    "para": 28,
+    "viStart": 329.12,
+    "viEnd": 333.32
   },
   {
     "start": 528.4,
     "end": 530.96,
     "text": "“Cut it off and sold it,” said Della.",
     "translation": "“Cắt rồi và bán rồi,” Della đáp.",
-    "para": 29
+    "para": 29,
+    "viStart": 333.46,
+    "viEnd": 334.74
   },
   {
     "start": 531.48,
     "end": 533.52,
     "text": "“Don’t you like me just as well, anyhow?",
     "translation": "“Dù sao anh vẫn thương em như cũ chứ?",
-    "para": 29
+    "para": 29,
+    "viStart": 334.88,
+    "viEnd": 336.32
   },
   {
     "start": 533.88,
     "end": 536.48,
     "text": "I’m me without my hair, ain’t I?”",
     "translation": "Không có tóc thì em vẫn là em mà, phải không anh?”",
-    "para": 29
+    "para": 29,
+    "viStart": 336.46,
+    "viEnd": 338.62
   },
   {
     "start": 536.48,
     "end": 538.22,
     "text": "Jim looked about the room curiously.",
     "translation": "Jim tò mò nhìn quanh căn phòng.",
-    "para": 30
+    "para": 30,
+    "viStart": 338.76,
+    "viEnd": 340.04
   },
   {
     "start": 539.48,
     "end": 541.1,
     "text": "“You say your hair is gone?”",
     "translation": "“Em nói tóc em mất rồi sao?”",
-    "para": 31
+    "para": 31,
+    "viStart": 340.18,
+    "viEnd": 341.26
   },
   {
     "start": 541.1,
     "end": 543.48,
     "text": "he said, with an air almost of idiocy.",
     "translation": "anh nói với vẻ ngớ ngẩn gần như mất hồn.",
-    "para": 31
+    "para": 31,
+    "viStart": 341.4,
+    "viEnd": 343.0
   },
   {
     "start": 543.98,
     "end": 545.8,
     "text": "“You needn’t look for it,” said Della.",
     "translation": "“Anh khỏi cần tìm nữa đâu,” Della bảo.",
-    "para": 32
+    "para": 32,
+    "viStart": 343.14,
+    "viEnd": 344.66
   },
   {
     "start": 546.04,
     "end": 549.04,
     "text": "“It’s sold, I tell you—sold and gone, too.",
     "translation": "“Em bán rồi, em nói thật đấy—bán mất rồi, không còn nữa đâu.",
-    "para": 32
+    "para": 32,
+    "viStart": 344.8,
+    "viEnd": 347.52
   },
   {
     "start": 549.2,
     "end": 550.6,
     "text": "It’s Christmas Eve, boy.",
     "translation": "Đêm Giáng sinh rồi đấy, anh yêu.",
-    "para": 32
+    "para": 32,
+    "viStart": 347.66,
+    "viEnd": 349.06
   },
   {
     "start": 551.04,
     "end": 553.04,
     "text": "Be good to me, for it went for you.",
     "translation": "Hãy dịu dàng với em đi, vì tóc em ra đi là vì anh mà.",
-    "para": 32
+    "para": 32,
+    "viStart": 349.2,
+    "viEnd": 351.6
   },
   {
     "start": 553.26,
     "end": 560.64,
     "text": "Maybe the hairs of my head were numbered,” she went on with sudden serious sweetness, “but nobody could ever count my love for you.",
     "translation": "Có lẽ từng sợi tóc trên đầu em đều có thể đếm được,” cô chợt chuyển sang giọng dịu ngọt trang nghiêm, “nhưng chẳng ai có thể đếm hết tình yêu em dành cho anh đâu.",
-    "para": 32
+    "para": 32,
+    "viStart": 351.74,
+    "viEnd": 357.74
   },
   {
     "start": 560.74,
     "end": 563.5,
     "text": "Shall I put the chops on, Jim?”",
     "translation": "Em rán sườn nhé, Jim?”",
-    "para": 32
+    "para": 32,
+    "viStart": 357.88,
+    "viEnd": 358.8
   },
   {
     "start": 563.5,
     "end": 566.18,
     "text": "Out of his trance Jim seemed quickly to wake.",
     "translation": "Jim dường như chợt bừng tỉnh khỏi cơn mê sảng.",
-    "para": 33
+    "para": 33,
+    "viStart": 358.94,
+    "viEnd": 360.66
   },
   {
     "start": 566.54,
     "end": 567.86,
     "text": "He enfolded his Della.",
     "translation": "Anh vòng tay ôm chặt lấy Della của mình.",
-    "para": 33
+    "para": 33,
+    "viStart": 360.8,
+    "viEnd": 362.44
   },
   {
     "start": 568.52,
     "end": 574.38,
     "text": "For ten seconds let us regard with discreet scrutiny some inconsequential object in the other direction.",
     "translation": "Trong mười giây, chúng ta hãy lịch sự quay sang ngắm nghía một vật tầm phào nào đó ở hướng khác nhé.",
-    "para": 33
+    "para": 33,
+    "viStart": 362.58,
+    "viEnd": 366.18
   },
   {
     "start": 575.56,
     "end": 579.54,
     "text": "Eight dollars a week or a million a year—what is the difference?",
     "translation": "Tám đô-la một tuần hay một triệu đô-la một năm—có gì khác nhau đâu?",
-    "para": 33
+    "para": 33,
+    "viStart": 366.32,
+    "viEnd": 369.12
   },
   {
     "start": 580.26,
     "end": 583.98,
     "text": "A mathematician or a wit would give you the wrong answer.",
     "translation": "Một nhà toán học hay một người dí dỏm đều sẽ cho bạn câu trả lời sai.",
-    "para": 33
+    "para": 33,
+    "viStart": 369.26,
+    "viEnd": 372.22
   },
   {
     "start": 584.52,
     "end": 587.88,
     "text": "The magi brought valuable gifts, but that was not among them.",
     "translation": "Các nhà thông thái đã mang tới những món quà quý giá, nhưng thứ ấy không nằm trong số đó.",
-    "para": 33
+    "para": 33,
+    "viStart": 372.36,
+    "viEnd": 375.76
   },
   {
     "start": 588.48,
     "end": 591.7,
     "text": "This dark assertion will be illuminated later on.",
     "translation": "Câu nói đầy ẩn ý này lát nữa sẽ được sáng tỏ.",
-    "para": 33
+    "para": 33,
+    "viStart": 375.9,
+    "viEnd": 377.86
   },
   {
     "start": 592.08,
     "end": 595.68,
     "text": "Jim drew a package from his overcoat pocket and threw it upon the table.",
     "translation": "Jim rút từ túi áo khoác ra một gói quà rồi đặt lên bàn.",
-    "para": 34
+    "para": 34,
+    "viStart": 378.0,
+    "viEnd": 380.28
   },
   {
     "start": 596.32,
     "end": 599.26,
     "text": "“Don’t make any mistake, Dell,” he said, “about me.",
     "translation": "“Đừng hiểu lầm anh, Dell à,” anh nói.",
-    "para": 35
+    "para": 35,
+    "viStart": 380.42,
+    "viEnd": 381.94
   },
   {
     "start": 599.48,
     "end": 606.24,
     "text": "I don’t think there’s anything in the way of a haircut or a shave or a shampoo that could make me like my girl any less.",
     "translation": "“Anh không nghĩ có kiểu cắt tóc, cạo râu hay gội đầu nào lại có thể khiến anh bớt yêu cô gái của mình đi dù chỉ một chút.",
-    "para": 35
+    "para": 35,
+    "viStart": 382.08,
+    "viEnd": 386.72
   },
   {
     "start": 606.86,
     "end": 611.64,
     "text": "But if you’ll unwrap that package you may see why you had me going a while at first.”",
     "translation": "Nhưng nếu em mở gói quà kia ra, em sẽ hiểu vì sao lúc đầu anh lại ngẩn người ra như thế.”",
-    "para": 35
+    "para": 35,
+    "viStart": 386.86,
+    "viEnd": 390.22
   },
   {
     "start": 611.64,
     "end": 614.88,
     "text": "White fingers and nimble tore at the string and paper.",
     "translation": "Những ngón tay trắng ngần thoăn thoắt xé toạc dây buộc và giấy gói.",
-    "para": 36
+    "para": 36,
+    "viStart": 390.36,
+    "viEnd": 392.56
   },
   {
     "start": 615.52,
     "end": 618.88,
     "text": "And then an ecstatic scream of joy; and then, alas!",
     "translation": "Rồi một tiếng reo sung sướng ngây ngất vang lên; và ngay sau đó, than ôi!",
-    "para": 36
+    "para": 36,
+    "viStart": 392.7,
+    "viEnd": 395.26
   },
   {
     "start": 619.3,
     "end": 627.76,
     "text": "a quick feminine change to hysterical tears and wails, necessitating the immediate employment of all the comforting powers of the lord of the flat.",
     "translation": "một cú chuyển trạng thái nhanh đậm chất phụ nữ sang những giọt nước mắt và tiếng nức nở cuống cuồng, buộc vị gia chủ của căn hộ phải lập tức huy động hết mọi tài năng dỗ dành.",
-    "para": 36
+    "para": 36,
+    "viStart": 395.4,
+    "viEnd": 401.52
   },
   {
     "start": 628.68,
     "end": 636.12,
     "text": "For there lay The Combs—the set of combs, side and back, that Della had worshipped long in a Broadway window.",
     "translation": "Bởi trong đó chính là Bộ Lược—bộ lược cài hai bên và sau gáy mà Della từng say mê ngắm nghía bao lâu qua tủ kính trên đại lộ Broadway.",
-    "para": 37
+    "para": 37,
+    "viStart": 401.66,
+    "viEnd": 406.94
   },
   {
     "start": 636.96,
     "end": 643.72,
     "text": "Beautiful combs, pure tortoise shell, with jewelled rims—just the shade to wear in the beautiful vanished hair.",
     "translation": "Những chiếc lược tuyệt đẹp bằng đồi mồi nguyên chất, viền nạm đá quý—đúng tông màu để cài lên mái tóc tuyệt đẹp nay đã không còn.",
-    "para": 37
+    "para": 37,
+    "viStart": 407.08,
+    "viEnd": 411.56
   },
   {
     "start": 644.24,
     "end": 651.46,
     "text": "They were expensive combs, she knew, and her heart had simply craved and yearned over them without the least hope of possession.",
     "translation": "Cô biết chúng rất đắt đỏ, và trái tim cô chỉ biết khao khát, mong mỏi mà chẳng hề nuôi chút hy vọng nào sẽ sở hữu được.",
-    "para": 37
+    "para": 37,
+    "viStart": 411.7,
+    "viEnd": 416.26
   },
   {
     "start": 652.22,
     "end": 658.06,
     "text": "And now, they were hers, but the tresses that should have adorned the coveted adornments were gone.",
     "translation": "Và giờ đây, chúng đã là của cô, nhưng những lọn tóc lẽ ra phải tô điểm cho món trang sức hằng ao ước ấy lại đã biến mất.",
-    "para": 37
+    "para": 37,
+    "viStart": 416.4,
+    "viEnd": 421.28
   },
   {
     "start": 659.16,
     "end": 667.48,
     "text": "But she hugged them to her bosom, and at length she was able to look up with dim eyes and a smile and say: “My hair grows so fast, Jim!”",
     "translation": "Thế nhưng cô vẫn ôm chặt bộ lược vào ngực, và cuối cùng cũng ngước lên với đôi mắt nhòe lệ cùng một nụ cười mà nói: “Tóc em mọc nhanh lắm, Jim ạ!”",
-    "para": 38
+    "para": 38,
+    "viStart": 421.42,
+    "viEnd": 427.18
   },
   {
     "start": 668.16,
     "end": 672.66,
     "text": "And then Della leaped up like a little singed cat and cried, “Oh, oh!”",
     "translation": "Rồi bất chợt Della bật dậy như một chú mèo con bị phỏng lửa, reo lên: “Ôi, ôi!”",
-    "para": 39
+    "para": 39,
+    "viStart": 427.32,
+    "viEnd": 430.84
   },
   {
     "start": 673.16,
     "end": 675.4,
     "text": "Jim had not yet seen his beautiful present.",
     "translation": "Jim vẫn chưa nhìn thấy món quà tuyệt đẹp của anh.",
-    "para": 40
+    "para": 40,
+    "viStart": 430.98,
+    "viEnd": 432.7
   },
   {
     "start": 676.18,
     "end": 678.9,
     "text": "She held it out to him eagerly upon her open palm.",
     "translation": "Cô háo hức xòe lòng bàn tay đưa ra trước mặt anh.",
-    "para": 40
+    "para": 40,
+    "viStart": 432.84,
+    "viEnd": 434.72
   },
   {
     "start": 679.52,
     "end": 684.12,
     "text": "The dull precious metal seemed to flash with a reflection of her bright and ardent spirit.",
     "translation": "Thứ kim loại quý có ánh mờ dịu ấy dường như lóe sáng lên, phản chiếu tâm hồn rạng rỡ và nồng nhiệt của cô.",
-    "para": 40
+    "para": 40,
+    "viStart": 434.86,
+    "viEnd": 439.1
   },
   {
     "start": 684.76,
     "end": 685.98,
     "text": "“Isn’t it a dandy, Jim?",
     "translation": "“Nó tuyệt lắm phải không, Jim?",
-    "para": 41
+    "para": 41,
+    "viStart": 439.24,
+    "viEnd": 440.56
   },
   {
     "start": 686.24,
     "end": 688.42,
     "text": "I hunted all over town to find it.",
     "translation": "Em đã lùng sục khắp thành phố mới tìm ra nó đấy.",
-    "para": 41
+    "para": 41,
+    "viStart": 440.7,
+    "viEnd": 442.7
   },
   {
     "start": 688.76,
     "end": 691.68,
     "text": "You’ll have to look at the time a hundred times a day now.",
     "translation": "Từ giờ anh sẽ phải xem giờ cả trăm lần một ngày cho mà xem.",
-    "para": 41
+    "para": 41,
+    "viStart": 442.84,
+    "viEnd": 445.36
   },
   {
     "start": 692.06,
     "end": 692.9,
     "text": "Give me your watch.",
     "translation": "Đưa đồng hồ của anh đây cho em.",
-    "para": 41
+    "para": 41,
+    "viStart": 445.5,
+    "viEnd": 446.62
   },
   {
     "start": 693.24,
     "end": 695.3,
     "text": "I want to see how it looks on it.”",
     "translation": "Em muốn xem gắn vào trông nó thế nào.”",
-    "para": 41
+    "para": 41,
+    "viStart": 446.76,
+    "viEnd": 448.24
   },
   {
     "start": 696.24,
     "end": 702.32,
     "text": "Instead of obeying, Jim tumbled down on the couch and put his hands under the back of his head and smiled.",
     "translation": "Thay vì làm theo, Jim ngả người xuống chiếc đi-văng, đặt hai tay ra sau gáy rồi mỉm cười.",
-    "para": 42
+    "para": 42,
+    "viStart": 448.38,
+    "viEnd": 451.82
   },
   {
     "start": 703.84,
     "end": 707.64,
     "text": "“Dell,” said he, “let’s put our Christmas presents away and keep ’em a while.",
     "translation": "“Dell à,” anh nói, “mình cất quà Giáng sinh đi, giữ đó một thời gian đã nhé.",
-    "para": 43
+    "para": 43,
+    "viStart": 451.96,
+    "viEnd": 455.24
   },
   {
     "start": 707.86,
     "end": 710.0,
     "text": "They’re too nice to use just at present.",
     "translation": "Chúng đẹp quá, lúc này chưa dùng ngay được đâu.",
-    "para": 43
+    "para": 43,
+    "viStart": 455.38,
+    "viEnd": 457.18
   },
   {
     "start": 710.68,
     "end": 713.48,
     "text": "I sold the watch to get the money to buy your combs.",
     "translation": "Anh đã bán chiếc đồng hồ để lấy tiền mua bộ lược cho em rồi.",
-    "para": 43
+    "para": 43,
+    "viStart": 457.32,
+    "viEnd": 459.64
   },
   {
     "start": 713.94,
     "end": 715.92,
     "text": "And now suppose you put the chops on.”",
     "translation": "Còn bây giờ, em đi rán sườn đi nhé.”",
-    "para": 43
+    "para": 43,
+    "viStart": 459.78,
+    "viEnd": 461.26
   },
   {
     "start": 716.78,
     "end": 723.48,
     "text": "The magi, as you know, were wise men—wonderfully wise men—who brought gifts to the Babe in the manger.",
     "translation": "Các nhà thông thái, như bạn biết đấy, là những bậc hiền triết—những bậc hiền triết tuyệt vời—đã mang lễ vật đến dâng Hài Nhi nằm trong máng cỏ.",
-    "para": 44
+    "para": 44,
+    "viStart": 461.4,
+    "viEnd": 466.76
   },
   {
     "start": 723.48,
     "end": 726.72,
     "text": "They invented the art of giving Christmas presents.",
     "translation": "Chính họ đã khai sinh ra nghệ thuật tặng quà Giáng sinh.",
-    "para": 44
+    "para": 44,
+    "viStart": 466.9,
+    "viEnd": 468.86
   },
   {
     "start": 727.24,
     "end": 733.92,
     "text": "Being wise, their gifts were no doubt wise ones, possibly bearing the privilege of exchange in case of duplication.",
     "translation": "Vì là những bậc thông thái, lễ vật của họ hẳn cũng đầy khôn ngoan, có khi còn kèm cả quyền đổi trả phòng trường hợp bị trùng lặp nữa.",
-    "para": 44
+    "para": 44,
+    "viStart": 469.0,
+    "viEnd": 473.72
   },
   {
     "start": 734.9,
     "end": 746.22,
     "text": "And here I have lamely related to you the uneventful chronicle of two foolish children in a flat who most unwisely sacrificed for each other the greatest treasures of their house.",
     "translation": "Và ở đây, tôi vừa vụng về kể lại cho bạn nghe biên niên sử bình dị về hai đứa trẻ ngốc nghếch trong một căn hộ nhỏ, đã hết sức dại dột hy sinh vì nhau những báu vật quý giá nhất của gia đình mình.",
-    "para": 44
+    "para": 44,
+    "viStart": 473.86,
+    "viEnd": 481.42
   },
   {
     "start": 746.54,
     "end": 754.74,
     "text": "But in a last word to the wise of these days let it be said that of all who give gifts these two were the wisest.",
     "translation": "Nhưng như một lời nhắn nhủ sau cùng gửi tới những người khôn ngoan thời nay, xin hãy nhớ rằng trong tất cả những ai biết trao tặng, hai người họ chính là những kẻ thông thái nhất.",
-    "para": 44
+    "para": 44,
+    "viStart": 481.56,
+    "viEnd": 487.44
   },
   {
     "start": 754.74,
     "end": 760.08,
     "text": "Of all who give and receive gifts, such as they are wisest.",
     "translation": "Trong tất cả những người cho và nhận quà, những con người như họ là thông thái nhất.",
-    "para": 44
+    "para": 44,
+    "viStart": 487.58,
+    "viEnd": 490.42
   },
   {
     "start": 760.56,
     "end": 762.4,
     "text": "Everywhere they are wisest.",
     "translation": "Ở bất cứ nơi đâu, họ đều là những người thông thái nhất.",
-    "para": 44
+    "para": 44,
+    "viStart": 490.56,
+    "viEnd": 492.52
   },
   {
     "start": 763.0,
     "end": 764.94,
     "text": "They are the magi.",
     "translation": "Chính họ mới là những nhà thông thái.",
-    "para": 44
+    "para": 44,
+    "viStart": 492.66,
+    "viEnd": 493.98
   }
 ]
