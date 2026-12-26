@@ -120,19 +120,6 @@
       "coverFile": "cover.jpg"
     },
     {
-      "id": "the_science_of_being_great",
-      "titleEn": "The Science of Being Great",
-      "titleVi": "Khoa Học Của Sự Vĩ Đại",
-      "author": "Wallace D. Wattles",
-      "year": 1910,
-      "category": "Self-Help & Philosophy",
-      "level": "B1",
-      "chapterCount": 22,
-      "sentenceCount": 1094,
-      "totalDurationMs": 8367779,
-      "coverFile": "cover.jpg"
-    },
-    {
       "id": "great_expectations",
       "titleEn": "Great Expectations",
       "titleVi": "Những Kỳ Vọng Lớn Lao",
@@ -169,6 +156,19 @@
       "chapterCount": 5,
       "sentenceCount": 1057,
       "totalDurationMs": 6100996,
+      "coverFile": "cover.jpg"
+    },
+    {
+      "id": "the_science_of_being_great",
+      "titleEn": "The Science of Being Great",
+      "titleVi": "Khoa Học Của Sự Vĩ Đại",
+      "author": "Wallace D. Wattles",
+      "year": 1910,
+      "category": "Self-Help & Philosophy",
+      "level": "B1",
+      "chapterCount": 22,
+      "sentenceCount": 1094,
+      "totalDurationMs": 8367779,
       "coverFile": "cover.jpg"
     }
   ]
