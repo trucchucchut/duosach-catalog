@@ -95,7 +95,9 @@
       "sentenceCount": 187,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_07_ohenry_64kb.mp3",
       "durationMs": 954436,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/07_The_Coming_Out_of_Maggie.vi.mp3",
+      "durationMsVi": 626328
     },
     {
       "index": 8,
