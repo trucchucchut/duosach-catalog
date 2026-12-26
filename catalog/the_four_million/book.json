@@ -226,7 +226,9 @@
       "sentenceCount": 157,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_18_ohenry_64kb.mp3",
       "durationMs": 900501,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/18_The_Caliph_Cupid_and_the_Clock.vi.mp3",
+      "durationMsVi": 542328
     },
     {
       "index": 19,
