@@ -69,7 +69,9 @@
       "sentenceCount": 160,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_05_ohenry_64kb.mp3",
       "durationMs": 868075,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/05_The_Skylight_Room.vi.mp3",
+      "durationMsVi": 571152
     },
     {
       "index": 6,
