@@ -107,19 +107,6 @@
       "coverFile": "cover.jpg"
     },
     {
-      "id": "the_time_machine",
-      "titleEn": "The Time Machine",
-      "titleVi": "Cỗ Máy Thời Gian",
-      "author": "H. G. Wells",
-      "year": 1895,
-      "category": "Science Fiction",
-      "level": "B2",
-      "chapterCount": 17,
-      "sentenceCount": 1963,
-      "totalDurationMs": 12409761,
-      "coverFile": "cover.jpg"
-    },
-    {
       "id": "great_expectations",
       "titleEn": "Great Expectations",
       "titleVi": "Những Kỳ Vọng Lớn Lao",
@@ -169,6 +156,19 @@
       "chapterCount": 22,
       "sentenceCount": 1094,
       "totalDurationMs": 8367779,
+      "coverFile": "cover.jpg"
+    },
+    {
+      "id": "the_time_machine",
+      "titleEn": "The Time Machine",
+      "titleVi": "Cỗ Máy Thời Gian",
+      "author": "H. G. Wells",
+      "year": 1895,
+      "category": "Science Fiction",
+      "level": "B2",
+      "chapterCount": 17,
+      "sentenceCount": 1963,
+      "totalDurationMs": 12409761,
       "coverFile": "cover.jpg"
     }
   ]
