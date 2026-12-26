@@ -160,7 +160,9 @@
       "sentenceCount": 93,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_12_dickens_64kb.mp3",
       "durationMs": 887066,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/12_Chapter_XII.vi.mp3",
+      "durationMsVi": 513120
     },
     {
       "index": 13,
