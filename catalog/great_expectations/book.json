@@ -552,7 +552,9 @@
       "sentenceCount": 182,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_44_dickens_64kb.mp3",
       "durationMs": 1207275,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/44_Chapter_XLIV.vi.mp3",
+      "durationMsVi": 745200
     },
     {
       "index": 45,
