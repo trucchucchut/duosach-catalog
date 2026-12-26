@@ -211,7 +211,9 @@
       "sentenceCount": 154,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_17_ohenry_64kb.mp3",
       "durationMs": 926519,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/17_An_Unfinished_Story.vi.mp3",
+      "durationMsVi": 547632
     },
     {
       "index": 18,
