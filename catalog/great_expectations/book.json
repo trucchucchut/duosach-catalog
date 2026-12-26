@@ -199,7 +199,9 @@
       "sentenceCount": 254,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_15_dickens_64kb.mp3",
       "durationMs": 1696653,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/15_Chapter_XV.vi.mp3",
+      "durationMsVi": 1036536
     },
     {
       "index": 16,
@@ -492,7 +494,9 @@
       "sentenceCount": 294,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_40_dickens_64kb.mp3",
       "durationMs": 2117329,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/40_Chapter_XL.vi.mp3",
+      "durationMsVi": 1255920
     },
     {
       "index": 41,
