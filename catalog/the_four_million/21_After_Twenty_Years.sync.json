@@ -4,734 +4,944 @@
     "end": 22.76,
     "text": "After Twenty Years",
     "translation": "Sau hai mươi năm",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 0.8
   },
   {
     "start": 24.14,
     "end": 27.56,
     "text": "The policeman on the beat moved up the avenue impressively.",
     "translation": "Viên cảnh sát đi tuần dọc đại lộ với dáng vẻ thật oai vệ.",
-    "para": 1
+    "para": 1,
+    "viStart": 0.94,
+    "viEnd": 3.18
   },
   {
     "start": 27.56,
     "end": 32.64,
     "text": "The impressiveness was habitual and not for show, for spectators were few.",
     "translation": "Sự oai vệ ấy vốn là thói quen chứ chẳng phải để phô trương, bởi người qua lại thưa thớt lắm.",
-    "para": 1
+    "para": 1,
+    "viStart": 3.32,
+    "viEnd": 6.96
   },
   {
     "start": 33.56,
     "end": 41.52,
     "text": "The time was barely 10 o’clock at night, but chilly gusts of wind with a taste of rain in them had well nigh de-peopled the streets.",
     "translation": "Mới vừa chớm mười giờ đêm, nhưng những cơn gió buốt mang theo hơi mưa đã quét gần như sạch bóng người trên phố.",
-    "para": 1
+    "para": 1,
+    "viStart": 7.1,
+    "viEnd": 11.02
   },
   {
     "start": 42.56,
     "end": 59.46,
     "text": "Trying doors as he went, twirling his club with many intricate and artful movements, turning now and then to cast his watchful eye adown the pacific thoroughfare, the officer, with his stalwart form and slight swagger, made a fine picture of a guardian of the peace.",
     "translation": "Vừa đi vừa thử từng cánh cửa, xoay chiếc dùi cui bằng đủ thứ động tác lắt léo mà điêu luyện, thỉnh thoảng lại quay nhìn để quét ánh mắt cảnh giác dọc theo con đường yên ắng, viên cảnh sát với vóc dáng vạm vỡ và dáng đi hơi nghênh ngang ấy quả là một hình ảnh mẫu mực của người giữ gìn trị an.",
-    "para": 2
+    "para": 2,
+    "viStart": 11.16,
+    "viEnd": 22.26
   },
   {
     "start": 60.54,
     "end": 63.14,
     "text": "The vicinity was one that kept early hours.",
     "translation": "Khu phố này vốn có nếp đi ngủ sớm.",
-    "para": 2
+    "para": 2,
+    "viStart": 22.4,
+    "viEnd": 23.8
   },
   {
     "start": 63.8,
     "end": 73.86,
     "text": "Now and then you might see the lights of a cigar store or of an all-night lunch counter; but the majority of the doors belonged to business places that had long since been closed.",
     "translation": "Thỉnh thoảng mới thấy ánh đèn hắt ra từ một tiệm xì gà hay một quầy ăn đêm mở suốt sáng; còn phần lớn các cánh cửa đều thuộc về những cơ sở buôn bán đã đóng chặt từ lâu.",
-    "para": 2
+    "para": 2,
+    "viStart": 23.94,
+    "viEnd": 30.34
   },
   {
     "start": 75.02,
     "end": 79.2,
     "text": "When about midway of a certain block the policeman suddenly slowed his walk.",
     "translation": "Khi đi tới khoảng giữa một dãy phố nọ, viên cảnh sát bỗng bước chậm lại.",
-    "para": 3
+    "para": 3,
+    "viStart": 30.48,
+    "viEnd": 33.2
   },
   {
     "start": 79.2,
     "end": 85.16,
     "text": "In the doorway of a darkened hardware store a man leaned, with an unlighted cigar in his mouth.",
     "translation": "Ở bậc cửa tối om của một tiệm bán đồ kim khí, có một người đàn ông đang đứng tựa lưng, miệng ngậm điếu xì gà chưa châm lửa.",
-    "para": 3
+    "para": 3,
+    "viStart": 33.34,
+    "viEnd": 38.1
   },
   {
     "start": 85.86,
     "end": 88.94,
     "text": "As the policeman walked up to him the man spoke up quickly.",
     "translation": "Thấy viên cảnh sát tiến lại gần, gã đàn ông liền cất tiếng ngay.",
-    "para": 3
+    "para": 3,
+    "viStart": 38.24,
+    "viEnd": 40.6
   },
   {
     "start": 89.7,
     "end": 92.42,
     "text": "“It’s all right, officer,” he said, reassuringly.",
     "translation": "“Không có gì đâu, thưa ngài cảnh sát,” gã nói với giọng trấn an.",
-    "para": 4
+    "para": 4,
+    "viStart": 40.74,
+    "viEnd": 43.22
   },
   {
     "start": 92.72,
     "end": 94.08,
     "text": "“I’m just waiting for a friend.",
     "translation": "“Tôi chỉ đang đợi một người bạn thôi.",
-    "para": 4
+    "para": 4,
+    "viStart": 43.36,
+    "viEnd": 44.68
   },
   {
     "start": 94.66,
     "end": 96.84,
     "text": "It’s an appointment made twenty years ago.",
     "translation": "Cuộc hẹn này chúng tôi đã giao ước từ hai mươi năm trước.",
-    "para": 4
+    "para": 4,
+    "viStart": 44.82,
+    "viEnd": 46.82
   },
   {
     "start": 97.3,
     "end": 99.22,
     "text": "Sounds a little funny to you, doesn’t it?",
     "translation": "Nghe có vẻ hơi buồn cười với ngài, phải không?",
-    "para": 4
+    "para": 4,
+    "viStart": 46.96,
+    "viEnd": 48.64
   },
   {
     "start": 99.48,
     "end": 102.84,
     "text": "Well, I’ll explain if you’d like to make certain it’s all straight.",
     "translation": "Thôi để tôi giải thích nếu ngài muốn chắc chắn mọi chuyện đều ngay thẳng.",
-    "para": 4
+    "para": 4,
+    "viStart": 48.78,
+    "viEnd": 51.14
   },
   {
     "start": 102.84,
     "end": 109.86,
     "text": "About that long ago there used to be a restaurant where this store stands—‘Big Joe’ Brady’s restaurant.”",
     "translation": "Khoảng chừng ấy năm về trước, ngay chỗ cửa tiệm này từng là một nhà hàng—nhà hàng của ‘Big Joe’ Brady.”",
-    "para": 4
+    "para": 4,
+    "viStart": 51.28,
+    "viEnd": 54.88
   },
   {
     "start": 110.38,
     "end": 112.42,
     "text": "“Until five years ago,” said the policeman.",
     "translation": "“Cho đến tận năm năm trước,” viên cảnh sát nói.",
-    "para": 5
+    "para": 5,
+    "viStart": 55.02,
+    "viEnd": 56.94
   },
   {
     "start": 112.8,
     "end": 114.08,
     "text": "“It was torn down then.”",
     "translation": "“Hồi đó người ta mới phá bỏ nó đi.”",
-    "para": 5
+    "para": 5,
+    "viStart": 57.08,
+    "viEnd": 58.52
   },
   {
     "start": 114.8,
     "end": 117.5,
     "text": "The man in the doorway struck a match and lit his cigar.",
     "translation": "Người đàn ông ở bậc cửa quẹt một que diêm châm điếu xì gà.",
-    "para": 6
+    "para": 6,
+    "viStart": 58.66,
+    "viEnd": 60.78
   },
   {
     "start": 118.44,
     "end": 124.92,
     "text": "The light showed a pale, square-jawed face with keen eyes, and a little white scar near his right eyebrow.",
     "translation": "Ánh lửa soi rõ một gương mặt tái nhợt, quai hàm vuông vức với đôi mắt sắc sảo, cùng một vết sẹo trắng nhỏ gần chân mày phải.",
-    "para": 6
+    "para": 6,
+    "viStart": 60.92,
+    "viEnd": 65.48
   },
   {
     "start": 125.72,
     "end": 129.06,
     "text": "His scarfpin was a large diamond, oddly set.",
     "translation": "Chiếc ghim cà vạt của gã gắn một viên kim cương lớn, nạm theo kiểu khá kỳ dị.",
-    "para": 6
+    "para": 6,
+    "viStart": 65.62,
+    "viEnd": 68.54
   },
   {
     "start": 130.08,
     "end": 138.4,
     "text": "“Twenty years ago to-night,” said the man, “I dined here at ‘Big Joe’ Brady’s with Jimmy Wells, my best chum, and the finest chap in the world.",
     "translation": "“Đúng đêm này hai mươi năm trước,” gã kể, “tôi đã ăn tối ở đây, tại quán ‘Big Joe’ Brady với Jimmy Wells, thằng bạn thân nhất của tôi, cũng là tay cừ khôi nhất trên đời.",
-    "para": 7
+    "para": 7,
+    "viStart": 68.68,
+    "viEnd": 75.28
   },
   {
     "start": 139.1,
     "end": 142.84,
     "text": "He and I were raised here in New York, just like two brothers, together.",
     "translation": "Cậu ấy và tôi lớn lên cùng nhau ngay tại New York này, chẳng khác gì hai anh em ruột.",
-    "para": 7
+    "para": 7,
+    "viStart": 75.42,
+    "viEnd": 78.78
   },
   {
     "start": 143.46,
     "end": 145.54,
     "text": "I was eighteen and Jimmy was twenty.",
     "translation": "Hồi đó tôi mười tám, còn Jimmy hai mươi.",
-    "para": 7
+    "para": 7,
+    "viStart": 78.92,
+    "viEnd": 80.44
   },
   {
     "start": 146.32,
     "end": 149.56,
     "text": "The next morning I was to start for the West to make my fortune.",
     "translation": "Sáng hôm sau tôi phải lên đường sang miền Tây để lập nghiệp.",
-    "para": 7
+    "para": 7,
+    "viStart": 80.58,
+    "viEnd": 82.78
   },
   {
     "start": 150.32,
     "end": 154.96,
     "text": "You couldn’t have dragged Jimmy out of New York; he thought it was the only place on earth.",
     "translation": "Có kéo thế nào cũng chẳng lôi nổi Jimmy ra khỏi New York; cậu ấy cứ nghĩ đây là nơi duy nhất đáng sống trên mặt đất này.",
-    "para": 7
+    "para": 7,
+    "viStart": 82.92,
+    "viEnd": 87.72
   },
   {
     "start": 155.8,
     "end": 166.38,
     "text": "Well, we agreed that night that we would meet here again exactly twenty years from that date and time, no matter what our conditions might be or from what distance we might have to come.",
     "translation": "Thế là đêm ấy chúng tôi hẹn nhau sẽ gặp lại tại chính chỗ này vào đúng ngày giờ đó hai mươi năm sau, bất kể hoàn cảnh lúc ấy ra sao hay phải lặn lội từ phương trời nào tới.",
-    "para": 7
+    "para": 7,
+    "viStart": 87.86,
+    "viEnd": 94.74
   },
   {
     "start": 167.12,
     "end": 174.3,
     "text": "We figured that in twenty years each of us ought to have our destiny worked out and our fortunes made, whatever they were going to be.”",
     "translation": "Chúng tôi tính rằng trong hai mươi năm, mỗi đứa hẳn đã định hình xong số phận và gây dựng xong cơ đồ, dù nó ra sao đi nữa.”",
-    "para": 7
+    "para": 7,
+    "viStart": 94.88,
+    "viEnd": 99.88
   },
   {
     "start": 175.42,
     "end": 177.44,
     "text": "“It sounds pretty interesting,” said the policeman.",
     "translation": "“Nghe cũng thú vị lắm đấy,” viên cảnh sát đáp.",
-    "para": 8
+    "para": 8,
+    "viStart": 100.02,
+    "viEnd": 101.86
   },
   {
     "start": 178.06,
     "end": 181.54,
     "text": "“Rather a long time between meets, though, it seems to me.",
     "translation": "“Chỉ có điều theo tôi thì quãng thời gian chờ gặp lại hơi bị dài.",
-    "para": 8
+    "para": 8,
+    "viStart": 102.0,
+    "viEnd": 104.48
   },
   {
     "start": 181.68,
     "end": 183.64,
     "text": "Haven’t you heard from your friend since you left?”",
     "translation": "Thế từ hồi rời đi anh không nhận được tin tức gì của bạn mình sao?”",
-    "para": 8
+    "para": 8,
+    "viStart": 104.62,
+    "viEnd": 106.94
   },
   {
     "start": 184.4,
     "end": 187.4,
     "text": "“Well, yes, for a time we corresponded,” said the other.",
     "translation": "“À có chứ, một thời gian đầu chúng tôi cũng thư từ qua lại,” người kia trả lời.",
-    "para": 9
+    "para": 9,
+    "viStart": 107.08,
+    "viEnd": 110.12
   },
   {
     "start": 187.98,
     "end": 190.46,
     "text": "“But after a year or two we lost track of each other.",
     "translation": "“Nhưng được một hai năm thì mất liên lạc.",
-    "para": 9
+    "para": 9,
+    "viStart": 110.26,
+    "viEnd": 111.78
   },
   {
     "start": 191.02,
     "end": 196.3,
     "text": "You see, the West is a pretty big proposition, and I kept hustling around over it pretty lively.",
     "translation": "Ngài biết đấy, miền Tây rộng lớn mênh mông, mà tôi thì cứ bôn ba ngược xuôi ráo riết khắp nơi.",
-    "para": 9
+    "para": 9,
+    "viStart": 111.92,
+    "viEnd": 115.44
   },
   {
     "start": 197.02,
     "end": 203.2,
     "text": "But I know Jimmy will meet me here if he’s alive, for he always was the truest, stanchest old chap in the world.",
     "translation": "Nhưng tôi biết chắc Jimmy sẽ đến gặp tôi ở đây nếu cậu ấy còn sống, vì xưa nay cậu ấy vẫn là gã bạn chân thành và trung tín nhất trên đời.",
-    "para": 9
+    "para": 9,
+    "viStart": 115.58,
+    "viEnd": 121.14
   },
   {
     "start": 203.68,
     "end": 204.5,
     "text": "He’ll never forget.",
     "translation": "Cậu ấy sẽ không bao giờ quên đâu.",
-    "para": 9
+    "para": 9,
+    "viStart": 121.28,
+    "viEnd": 122.64
   },
   {
     "start": 205.36,
     "end": 211.32,
     "text": "I came a thousand miles to stand in this door to-night, and it’s worth it if my old partner turns up.”",
     "translation": "Tôi đã vượt ngàn dặm đường để đứng trước bậc cửa này tối nay, và công sức ấy hoàn toàn xứng đáng nếu thằng bạn cũ của tôi xuất hiện.”",
-    "para": 9
+    "para": 9,
+    "viStart": 122.78,
+    "viEnd": 127.66
   },
   {
     "start": 211.94,
     "end": 217.42,
     "text": "The waiting man pulled out a handsome watch, the lids of it set with small diamonds.",
     "translation": "Người đàn ông đang chờ đợi rút ra một chiếc đồng hồ quả quýt tuyệt đẹp, hai nắp nạm đầy những viên kim cương nhỏ.",
-    "para": 10
+    "para": 10,
+    "viStart": 127.8,
+    "viEnd": 131.76
   },
   {
     "start": 218.68,
     "end": 220.3,
     "text": "“Three minutes to ten,” he announced.",
     "translation": "“Mười giờ kém ba phút,” gã tuyên bố.",
-    "para": 11
+    "para": 11,
+    "viStart": 131.9,
+    "viEnd": 133.42
   },
   {
     "start": 221.14,
     "end": 224.52,
     "text": "“It was exactly ten o’clock when we parted here at the restaurant door.”",
     "translation": "“Đúng mười giờ đêm ấy chúng tôi đã chia tay nhau ngay trước cửa nhà hàng này.”",
-    "para": 11
+    "para": 11,
+    "viStart": 133.56,
+    "viEnd": 136.28
   },
   {
     "start": 225.22,
     "end": 227.42,
     "text": "“Did pretty well out West, didn’t you?”",
     "translation": "“Ở miền Tây anh làm ăn khấm khá lắm phải không?”",
-    "para": 12
+    "para": 12,
+    "viStart": 136.42,
+    "viEnd": 138.22
   },
   {
     "start": 227.44,
     "end": 228.22,
     "text": "asked the policeman.",
     "translation": "viên cảnh sát hỏi.",
-    "para": 12
+    "para": 12,
+    "viStart": 138.36,
+    "viEnd": 139.24
   },
   {
     "start": 229.2,
     "end": 229.7,
     "text": "“You bet!",
     "translation": "“Chắc chắn rồi!",
-    "para": 13
+    "para": 13,
+    "viStart": 139.38,
+    "viEnd": 140.02
   },
   {
     "start": 230.0,
     "end": 231.84,
     "text": "I hope Jimmy has done half as well.",
     "translation": "Tôi chỉ mong Jimmy làm ăn được bằng một nửa thế thôi.",
-    "para": 13
+    "para": 13,
+    "viStart": 140.16,
+    "viEnd": 142.32
   },
   {
     "start": 232.28,
     "end": 235.28,
     "text": "He was a kind of plodder, though, good fellow as he was.",
     "translation": "Cơ mà cậu ấy thuộc tuýp người cặm cụi chậm chạp, dẫu là một gã rất tốt bụng.",
-    "para": 13
+    "para": 13,
+    "viStart": 142.46,
+    "viEnd": 145.42
   },
   {
     "start": 235.74,
     "end": 239.32,
     "text": "I’ve had to compete with some of the sharpest wits going to get my pile.",
     "translation": "Tôi đã phải đấu trí với những cái đầu sành sỏi bậc nhất mới gom được gia sản của mình.",
-    "para": 13
+    "para": 13,
+    "viStart": 145.56,
+    "viEnd": 148.92
   },
   {
     "start": 239.78,
     "end": 241.92,
     "text": "A man gets in a groove in New York.",
     "translation": "Ở New York người ta dễ rơi vào lối mòn lắm.",
-    "para": 13
+    "para": 13,
+    "viStart": 149.06,
+    "viEnd": 150.86
   },
   {
     "start": 242.4,
     "end": 245.14,
     "text": "It takes the West to put a razor-edge on him.”",
     "translation": "Phải ra miền Tây mới mài giũa cho con người ta sắc bén như lưỡi dao cạo được.”",
-    "para": 13
+    "para": 13,
+    "viStart": 151.0,
+    "viEnd": 153.96
   },
   {
     "start": 245.9,
     "end": 248.88,
     "text": "The policeman twirled his club and took a step or two.",
     "translation": "Viên cảnh sát xoay chiếc dùi cui rồi bước đi một hai bước.",
-    "para": 14
+    "para": 14,
+    "viStart": 154.1,
+    "viEnd": 156.26
   },
   {
     "start": 249.88,
     "end": 251.02,
     "text": "“I’ll be on my way.",
     "translation": "“Tôi đi tuần tiếp đây.",
-    "para": 15
+    "para": 15,
+    "viStart": 156.4,
+    "viEnd": 157.16
   },
   {
     "start": 251.48,
     "end": 253.4,
     "text": "Hope your friend comes around all right.",
     "translation": "Mong là bạn anh sẽ đến nơi đến chốn.",
-    "para": 15
+    "para": 15,
+    "viStart": 157.3,
+    "viEnd": 158.86
   },
   {
     "start": 254.04,
     "end": 255.8,
     "text": "Going to call time on him sharp?”",
     "translation": "Anh định đợi đúng giờ rồi bỏ về sao?”",
-    "para": 15
+    "para": 15,
+    "viStart": 159.0,
+    "viEnd": 160.64
   },
   {
     "start": 256.46,
     "end": 257.36,
     "text": "“I should say not!”",
     "translation": "“Đời nào lại thế!”",
-    "para": 16
+    "para": 16,
+    "viStart": 160.78,
+    "viEnd": 161.62
   },
   {
     "start": 257.54,
     "end": 257.88,
     "text": "said the other.",
     "translation": "người kia đáp.",
-    "para": 16
+    "para": 16,
+    "viStart": 161.76,
+    "viEnd": 162.32
   },
   {
     "start": 258.76,
     "end": 260.24,
     "text": "“I’ll give him half an hour at least.",
     "translation": "“Ít nhất tôi cũng cho cậu ấy thêm nửa tiếng.",
-    "para": 16
+    "para": 16,
+    "viStart": 162.46,
+    "viEnd": 164.02
   },
   {
     "start": 260.8,
     "end": 263.7,
     "text": "If Jimmy is alive on earth he’ll be here by that time.",
     "translation": "Nếu Jimmy còn sống trên cõi đời này, chắc chắn cậu ấy sẽ có mặt trước lúc đó.",
-    "para": 16
+    "para": 16,
+    "viStart": 164.16,
+    "viEnd": 167.36
   },
   {
     "start": 263.92,
     "end": 264.68,
     "text": "So long, officer.”",
     "translation": "Chào tạm biệt nhé, ngài cảnh sát.”",
-    "para": 16
+    "para": 16,
+    "viStart": 167.5,
+    "viEnd": 168.86
   },
   {
     "start": 266.02,
     "end": 270.92,
     "text": "“Good-night, sir,” said the policeman, passing on along his beat, trying doors as he went.",
     "translation": "“Chúc ngủ ngon, thưa ông,” viên cảnh sát nói, rồi tiếp tục rảo bước theo tuyến tuần tra, vừa đi vừa kiểm tra từng cánh cửa.",
-    "para": 17
+    "para": 17,
+    "viStart": 169.0,
+    "viEnd": 173.32
   },
   {
     "start": 272.42,
     "end": 279.0,
     "text": "There was now a fine, cold drizzle falling, and the wind had risen from its uncertain puffs into a steady blow.",
     "translation": "Lúc này một cơn mưa phùn lạnh buốt bắt đầu lất phất rơi, và những cơn gió chập chờn đã chuyển thành từng đợt thổi ràn rạt không ngớt.",
-    "para": 18
+    "para": 18,
+    "viStart": 173.46,
+    "viEnd": 178.18
   },
   {
     "start": 279.44,
     "end": 287.48,
     "text": "The few foot passengers astir in that quarter hurried dismally and silently along with coat collars turned high and pocketed hands.",
     "translation": "Ít ỏi vài người đi bộ còn nấn ná trong khu phố ấy lặng lẽ rảo bước ủ dột, cổ áo khoác dựng cao, hai tay đút sâu vào túi.",
-    "para": 18
+    "para": 18,
+    "viStart": 178.32,
+    "viEnd": 183.4
   },
   {
     "start": 288.24,
     "end": 298.56,
     "text": "And in the door of the hardware store the man who had come a thousand miles to fill an appointment, uncertain almost to absurdity, with the friend of his youth, smoked his cigar and waited.",
     "translation": "Còn nơi bậc cửa tiệm bán đồ kim khí, người đàn ông đã vượt ngàn dặm đường để giữ một lời hẹn mong manh đến mức gần như phi lý với người bạn thuở thiếu thời vẫn rít xì gà và kiên nhẫn đợi chờ.",
-    "para": 18
+    "para": 18,
+    "viStart": 183.54,
+    "viEnd": 190.54
   },
   {
     "start": 300.04,
     "end": 308.54,
     "text": "About twenty minutes he waited, and then a tall man in a long overcoat, with collar turned up to his ears, hurried across from the opposite side of the street.",
     "translation": "Gã đợi chừng hai mươi phút thì có một người đàn ông cao lớn mặc chiếc áo khoác dài, cổ áo dựng kín lên tận tai, vội vã băng từ bên kia đường sang.",
-    "para": 19
+    "para": 19,
+    "viStart": 190.68,
+    "viEnd": 196.36
   },
   {
     "start": 308.94,
     "end": 310.84,
     "text": "He went directly to the waiting man.",
     "translation": "Ông ta tiến thẳng tới chỗ người đang đợi.",
-    "para": 19
+    "para": 19,
+    "viStart": 196.5,
+    "viEnd": 198.02
   },
   {
     "start": 311.34,
     "end": 312.16,
     "text": "“Is that you, Bob?”",
     "translation": "“Có phải cậu đấy không, Bob?”",
-    "para": 20
+    "para": 20,
+    "viStart": 198.16,
+    "viEnd": 199.24
   },
   {
     "start": 312.48,
     "end": 313.6,
     "text": "he asked, doubtfully.",
     "translation": "ông ta hỏi, giọng còn ngập ngừng.",
-    "para": 20
+    "para": 20,
+    "viStart": 199.38,
+    "viEnd": 200.78
   },
   {
     "start": 314.22,
     "end": 315.56,
     "text": "“Is that you, Jimmy Wells?”",
     "translation": "“Có phải cậu đấy không, Jimmy Wells?”",
-    "para": 21
+    "para": 21,
+    "viStart": 200.92,
+    "viEnd": 202.44
   },
   {
     "start": 315.72,
     "end": 316.7,
     "text": "cried the man in the door.",
     "translation": "người đàn ông ở bậc cửa reo lên.",
-    "para": 21
+    "para": 21,
+    "viStart": 202.58,
+    "viEnd": 203.94
   },
   {
     "start": 317.3,
     "end": 318.4,
     "text": "“Bless my heart!”",
     "translation": "“Trời đất ơi!”",
-    "para": 22
+    "para": 22,
+    "viStart": 204.08,
+    "viEnd": 204.76
   },
   {
     "start": 318.56,
     "end": 322.56,
     "text": "exclaimed the new arrival, grasping both the other’s hands with his own.",
     "translation": "người mới tới thốt lên, đưa cả hai tay nắm chặt lấy hai tay bạn.",
-    "para": 22
+    "para": 22,
+    "viStart": 204.9,
+    "viEnd": 207.34
   },
   {
     "start": 323.1,
     "end": 324.46,
     "text": "“It’s Bob, sure as fate.",
     "translation": "“Đúng là Bob rồi, không sai vào đâu được.",
-    "para": 22
+    "para": 22,
+    "viStart": 207.48,
+    "viEnd": 209.16
   },
   {
     "start": 325.02,
     "end": 327.76,
     "text": "I was certain I’d find you here if you were still in existence.",
     "translation": "Tớ biết chắc sẽ gặp lại cậu ở đây nếu cậu vẫn còn sống trên đời mà.",
-    "para": 22
+    "para": 22,
+    "viStart": 209.3,
+    "viEnd": 212.1
   },
   {
     "start": 328.52,
     "end": 331.42,
     "text": "Well, well, well!—twenty years is a long time.",
     "translation": "Chà, chà, chà! Hai mươi năm quả là dài đằng đẵng.",
-    "para": 22
+    "para": 22,
+    "viStart": 212.24,
+    "viEnd": 214.12
   },
   {
     "start": 332.14,
     "end": 337.36,
     "text": "The old restaurant’s gone, Bob; I wish it had lasted, so we could have had another dinner there.",
     "translation": "Nhà hàng cũ không còn nữa rồi, Bob ạ; giá mà nó vẫn còn thì hai đứa mình đã có thể ăn thêm một bữa tối nữa ở đó.",
-    "para": 22
+    "para": 22,
+    "viStart": 214.26,
+    "viEnd": 218.86
   },
   {
     "start": 337.72,
     "end": 339.58,
     "text": "How has the West treated you, old man?”",
     "translation": "Miền Tây đãi ngộ cậu thế nào rồi, bạn già?”",
-    "para": 22
+    "para": 22,
+    "viStart": 219.0,
+    "viEnd": 220.92
   },
   {
     "start": 341.28,
     "end": 343.26,
     "text": "“Bully; it has given me everything I asked it for.",
     "translation": "“Tuyệt cú mèo; tớ muốn gì nó cũng chiều tất.",
-    "para": 23
+    "para": 23,
+    "viStart": 221.06,
+    "viEnd": 222.9
   },
   {
     "start": 343.64,
     "end": 344.84,
     "text": "You’ve changed lots, Jimmy.",
     "translation": "Cậu thay đổi nhiều quá đấy, Jimmy.",
-    "para": 23
+    "para": 23,
+    "viStart": 223.04,
+    "viEnd": 224.44
   },
   {
     "start": 345.2,
     "end": 347.78,
     "text": "I never thought you were so tall by two or three inches.”",
     "translation": "Tớ chẳng ngờ cậu lại cao thêm tới năm bảy phân thế đâu.”",
-    "para": 23
+    "para": 23,
+    "viStart": 224.58,
+    "viEnd": 226.62
   },
   {
     "start": 348.68,
     "end": 350.64,
     "text": "“Oh, I grew a bit after I was twenty.”",
     "translation": "“Ồ, qua tuổi hai mươi tớ có cao thêm chút đỉnh.”",
-    "para": 24
+    "para": 24,
+    "viStart": 226.76,
+    "viEnd": 228.6
   },
   {
     "start": 351.26,
     "end": 352.56,
     "text": "“Doing well in New York, Jimmy?”",
     "translation": "“Ở New York cậu làm ăn khấm khá chứ, Jimmy?”",
-    "para": 25
+    "para": 25,
+    "viStart": 228.74,
+    "viEnd": 230.7
   },
   {
     "start": 353.64,
     "end": 354.08,
     "text": "“Moderately.",
     "translation": "“Cũng tàm tạm thôi.",
-    "para": 26
+    "para": 26,
+    "viStart": 230.84,
+    "viEnd": 231.64
   },
   {
     "start": 354.62,
     "end": 357.0,
     "text": "I have a position in one of the city departments.",
     "translation": "Tớ làm một chân trong một sở của thành phố.",
-    "para": 26
+    "para": 26,
+    "viStart": 231.78,
+    "viEnd": 233.42
   },
   {
     "start": 357.74,
     "end": 362.46,
     "text": "Come on, Bob; we’ll go around to a place I know of, and have a good long talk about old times.”",
     "translation": "Đi nào, Bob; mình ghé qua một chỗ tớ biết, rồi tha hồ hàn huyên chuyện ngày xưa.”",
-    "para": 26
+    "para": 26,
+    "viStart": 233.56,
+    "viEnd": 236.64
   },
   {
     "start": 363.8,
     "end": 366.4,
     "text": "The two men started up the street, arm in arm.",
     "translation": "Hai người đàn ông khoác tay nhau rảo bước dọc con phố.",
-    "para": 27
+    "para": 27,
+    "viStart": 236.78,
+    "viEnd": 238.94
   },
   {
     "start": 366.98,
     "end": 372.92,
     "text": "The man from the West, his egotism enlarged by success, was beginning to outline the history of his career.",
     "translation": "Gã đàn ông từ miền Tây về, lòng tự phụ được thổi phồng bởi thành công, bắt đầu thao thao kể lại lịch sử sự nghiệp của mình.",
-    "para": 27
+    "para": 27,
+    "viStart": 239.08,
+    "viEnd": 243.52
   },
   {
     "start": 373.48,
     "end": 376.98,
     "text": "The other, submerged in his overcoat, listened with interest.",
     "translation": "Người kia, chìm khuất trong chiếc áo khoác dài, chăm chú lắng nghe.",
-    "para": 27
+    "para": 27,
+    "viStart": 243.66,
+    "viEnd": 246.02
   },
   {
     "start": 378.16,
     "end": 381.7,
     "text": "At the corner stood a drug store, brilliant with electric lights.",
     "translation": "Ở góc phố có một hiệu thuốc tây sáng rực ánh đèn điện.",
-    "para": 28
+    "para": 28,
+    "viStart": 246.16,
+    "viEnd": 248.16
   },
   {
     "start": 382.4,
     "end": 387.46,
     "text": "When they came into this glare each of them turned simultaneously to gaze upon the other’s face.",
     "translation": "Khi bước vào vùng ánh sáng chói lòa ấy, cả hai cùng lúc quay sang nhìn thẳng vào mặt nhau.",
-    "para": 28
+    "para": 28,
+    "viStart": 248.3,
+    "viEnd": 251.58
   },
   {
     "start": 389.08,
     "end": 392.3,
     "text": "The man from the West stopped suddenly and released his arm.",
     "translation": "Gã đàn ông từ miền Tây đột ngột dừng bước và rút tay ra.",
-    "para": 29
+    "para": 29,
+    "viStart": 251.72,
+    "viEnd": 253.88
   },
   {
     "start": 392.76,
     "end": 394.56,
     "text": "“You’re not Jimmy Wells,” he snapped.",
     "translation": "“Anh không phải Jimmy Wells,” gã gằn giọng.",
-    "para": 30
+    "para": 30,
+    "viStart": 254.02,
+    "viEnd": 255.78
   },
   {
     "start": 395.26,
     "end": 400.66,
     "text": "“Twenty years is a long time, but not long enough to change a man’s nose from a Roman to a pug.”",
     "translation": "“Hai mươi năm thì dài thật đấy, nhưng không đủ dài để biến mũi khoằm thành mũi tẹt được đâu.”",
-    "para": 30
+    "para": 30,
+    "viStart": 255.92,
+    "viEnd": 259.08
   },
   {
     "start": 401.44,
     "end": 405.38,
     "text": "“It sometimes changes a good man into a bad one,” said the tall man.",
     "translation": "“Nhưng đôi khi nó đủ để biến một người tốt thành kẻ xấu đấy,” người đàn ông cao lớn đáp.",
-    "para": 31
+    "para": 31,
+    "viStart": 259.22,
+    "viEnd": 262.42
   },
   {
     "start": 406.34,
     "end": 408.9,
     "text": "“You’ve been under arrest for ten minutes, ‘Silky’ Bob.",
     "translation": "“Anh đã bị bắt giữ được mười phút rồi, ‘Silky’ Bob ạ.",
-    "para": 31
+    "para": 31,
+    "viStart": 262.56,
+    "viEnd": 264.84
   },
   {
     "start": 409.64,
     "end": 414.74,
     "text": "Chicago thinks you may have dropped over our way and wires us she wants to have a chat with you.",
     "translation": "Phía Chicago đoán anh có thể ghé sang khu này nên đánh điện nhắn chúng tôi rằng họ muốn trò chuyện với anh một chút.",
-    "para": 31
+    "para": 31,
+    "viStart": 264.98,
+    "viEnd": 269.18
   },
   {
     "start": 415.38,
     "end": 416.4,
     "text": "Going quietly, are you?",
     "translation": "Anh định đi theo cho êm thấm chứ?",
-    "para": 31
+    "para": 31,
+    "viStart": 269.32,
+    "viEnd": 270.56
   },
   {
     "start": 416.68,
     "end": 417.34,
     "text": "That’s sensible.",
     "translation": "Thế là biết điều đấy.",
-    "para": 31
+    "para": 31,
+    "viStart": 270.7,
+    "viEnd": 271.58
   },
   {
     "start": 418.14,
     "end": 422.3,
     "text": "Now, before we go on to the station here’s a note I was asked to hand you.",
     "translation": "Nào, trước khi về đồn, có mảnh giấy này người ta nhờ tôi chuyển tận tay anh.",
-    "para": 31
+    "para": 31,
+    "viStart": 271.72,
+    "viEnd": 274.6
   },
   {
     "start": 422.84,
     "end": 424.34,
     "text": "You may read it here at the window.",
     "translation": "Anh cứ đứng ngay bên cửa kính này mà đọc.",
-    "para": 31
+    "para": 31,
+    "viStart": 274.74,
+    "viEnd": 276.22
   },
   {
     "start": 424.8,
     "end": 426.34,
     "text": "It’s from Patrolman Wells.”",
     "translation": "Của cảnh sát tuần tra Wells đấy.”",
-    "para": 31
+    "para": 31,
+    "viStart": 276.36,
+    "viEnd": 277.68
   },
   {
     "start": 427.74,
     "end": 431.66,
     "text": "The man from the West unfolded the little piece of paper handed him.",
     "translation": "Gã đàn ông từ miền Tây mở mảnh giấy nhỏ vừa được trao ra.",
-    "para": 32
+    "para": 32,
+    "viStart": 277.82,
+    "viEnd": 280.18
   },
   {
     "start": 432.02,
     "end": 436.66,
     "text": "His hand was steady when he began to read, but it trembled a little by the time he had finished.",
     "translation": "Khi bắt đầu đọc, tay gã vẫn còn vững vàng, nhưng đến lúc đọc xong thì đã hơi run lên.",
-    "para": 32
+    "para": 32,
+    "viStart": 280.32,
+    "viEnd": 283.76
   },
   {
     "start": 437.36,
     "end": 438.9,
     "text": "The note was rather short.",
     "translation": "Mảnh giấy khá ngắn gọn.",
-    "para": 32
+    "para": 32,
+    "viStart": 283.9,
+    "viEnd": 284.9
   },
   {
     "start": 439.8,
     "end": 442.42,
     "text": "_Bob: I was at the appointed place on time.",
     "translation": "Bob này: Tớ đã có mặt tại điểm hẹn đúng giờ.",
-    "para": 33
+    "para": 33,
+    "viStart": 285.04,
+    "viEnd": 286.92
   },
   {
     "start": 443.04,
     "end": 447.92,
     "text": "When you struck the match to light your cigar I saw it was the face of the man wanted in Chicago.",
     "translation": "Khi cậu quẹt diêm châm xì gà, tớ nhận ra ngay đó là gương mặt của kẻ đang bị truy nã ở Chicago.",
-    "para": 33
+    "para": 33,
+    "viStart": 287.06,
+    "viEnd": 290.98
   },
   {
     "start": 448.86,
     "end": 454.5,
     "text": "Somehow I couldn’t do it myself, so I went around and got a plain clothes man to do the job.",
     "translation": "Chẳng hiểu sao tớ không đành lòng tự tay làm việc đó, nên tớ đã đi gọi một cảnh sát thường phục đến thay tớ.",
-    "para": 33
+    "para": 33,
+    "viStart": 291.12,
+    "viEnd": 295.2
   },
   {
     "start": 455.34,
     "end": 455.49,
     "text": "JIMMY._",
     "translation": "JIMMY.",
-    "para": 34
+    "para": 34,
+    "viStart": 295.34,
+    "viEnd": 295.86
   }
 ]
