@@ -43,7 +43,9 @@
       "sentenceCount": 107,
       "audioUrl": "https://www.archive.org/download/hpot_librivox/hpot_03_selfish_giant_64kb.mp3",
       "durationMs": 599899,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_happy_prince/03_The_Selfish_Giant.vi.mp3",
+      "durationMsVi": 368808
     },
     {
       "index": 4,
