@@ -17,7 +17,9 @@
       "sentenceCount": 234,
       "audioUrl": "https://www.archive.org/download/hpot_librivox/hpot_01_happy_prince_64kb.mp3",
       "durationMs": 1318894,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_happy_prince/01_The_Happy_Prince.vi.mp3",
+      "durationMsVi": 787584
     },
     {
       "index": 2,
