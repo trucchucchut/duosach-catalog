@@ -173,7 +173,9 @@
       "sentenceCount": 147,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_13_dickens_64kb.mp3",
       "durationMs": 1202677,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/13_Chapter_XIII.vi.mp3",
+      "durationMsVi": 683664
     },
     {
       "index": 14,
@@ -184,7 +186,9 @@
       "sentenceCount": 28,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_14_dickens_64kb.mp3",
       "durationMs": 330318,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/14_Chapter_XIV.vi.mp3",
+      "durationMsVi": 188400
     },
     {
       "index": 15,
@@ -475,7 +479,9 @@
       "sentenceCount": 295,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_39_dickens_64kb.mp3",
       "durationMs": 1954586,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/39_Chapter_XXXIX.vi.mp3",
+      "durationMsVi": 1184832
     },
     {
       "index": 40,
