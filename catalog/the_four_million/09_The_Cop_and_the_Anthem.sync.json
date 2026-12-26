@@ -4,1098 +4,1412 @@
     "end": 22.78,
     "text": "The Cop and the Anthem",
     "translation": "Viên cảnh sát và khúc thánh ca",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.24
   },
   {
     "start": 25.34,
     "end": 29.62,
     "text": "On his bench in Madison Square Soapy moved uneasily.",
     "translation": "Trên chiếc ghế đá ở quảng trường Madison Square, Soapy trở mình bứt rứt.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.38,
+    "viEnd": 4.18
   },
   {
     "start": 30.26,
     "end": 43.12,
     "text": "When wild geese honk high of nights, and when women without sealskin coats grow kind to their husbands, and when Soapy moves uneasily on his bench in the park, you may know that winter is near at hand.",
     "translation": "Khi đàn ngỗng trời kêu vang trên cao vào ban đêm, khi những người phụ nữ chưa có áo choàng lông hải cẩu bỗng trở nên dịu dàng với chồng mình, và khi Soapy trở mình bứt rứt trên chiếc ghế đá công viên, bạn có thể biết chắc rằng mùa đông đã cận kề.",
-    "para": 1
+    "para": 1,
+    "viStart": 4.32,
+    "viEnd": 13.06
   },
   {
     "start": 44.06,
     "end": 46.16,
     "text": "A dead leaf fell in Soapy’s lap.",
     "translation": "Một chiếc lá khô rơi xuống lòng Soapy.",
-    "para": 2
+    "para": 2,
+    "viStart": 13.2,
+    "viEnd": 14.68
   },
   {
     "start": 46.52,
     "end": 48.48,
     "text": "That was Jack Frost’s card.",
     "translation": "Đó là danh thiếp của Thần Giá Rét Jack Frost.",
-    "para": 2
+    "para": 2,
+    "viStart": 14.82,
+    "viEnd": 16.54
   },
   {
     "start": 49.12,
     "end": 55.64,
     "text": "Jack is kind to the regular denizens of Madison Square, and gives fair warning of his annual call.",
     "translation": "Jack vốn tử tế với những cư dân thường trực của Madison Square, và luôn gửi lời báo trước công bằng cho chuyến viếng thăm thường niên của mình.",
-    "para": 2
+    "para": 2,
+    "viStart": 16.68,
+    "viEnd": 21.36
   },
   {
     "start": 56.32,
     "end": 66.52,
     "text": "At the corners of four streets he hands his pasteboard to the North Wind, footman of the mansion of All Outdoors, so that the inhabitants thereof may make ready.",
     "translation": "Ở ngã tư bốn con phố, ông trao danh thiếp cho Gió Bắc — gã gia nhân của tòa dinh thự Ngoài Trời — để cư dân nơi đây kịp bề chuẩn bị.",
-    "para": 2
+    "para": 2,
+    "viStart": 21.5,
+    "viEnd": 26.66
   },
   {
     "start": 67.78,
     "end": 77.72,
     "text": "Soapy’s mind became cognisant of the fact that the time had come for him to resolve himself into a singular Committee of Ways and Means to provide against the coming rigour.",
     "translation": "Tâm trí Soapy nhận thức rõ rằng đã đến lúc anh phải tự mình họp thành một Ủy ban Ngân sách và Biện pháp đặc biệt để đối phó với cơn khắc nghiệt sắp tới.",
-    "para": 3
+    "para": 3,
+    "viStart": 26.8,
+    "viEnd": 32.52
   },
   {
     "start": 78.78,
     "end": 80.98,
     "text": "And therefore he moved uneasily on his bench.",
     "translation": "Và vì thế anh cứ trở mình bứt rứt trên chiếc ghế đá.",
-    "para": 3
+    "para": 3,
+    "viStart": 32.66,
+    "viEnd": 34.7
   },
   {
     "start": 82.34,
     "end": 85.82,
     "text": "The hibernatorial ambitions of Soapy were not of the highest.",
     "translation": "Những tham vọng ngủ đông của Soapy chẳng hề cao xa gì.",
-    "para": 4
+    "para": 4,
+    "viStart": 34.84,
+    "viEnd": 37.12
   },
   {
     "start": 86.52,
     "end": 94.88,
     "text": "In them there were no considerations of Mediterranean cruises, of soporific Southern skies drifting in the Vesuvian Bay.",
     "translation": "Trong đó không hề có chuyện du ngoạn Địa Trung Hải hay những bầu trời phương Nam êm ả ru ngủ trôi bồng bềnh trên vịnh Vesuvius.",
-    "para": 4
+    "para": 4,
+    "viStart": 37.26,
+    "viEnd": 41.98
   },
   {
     "start": 95.56,
     "end": 98.1,
     "text": "Three months on the Island was what his soul craved.",
     "translation": "Ba tháng trên Đảo mới là điều tâm hồn anh khao khát.",
-    "para": 4
+    "para": 4,
+    "viStart": 42.12,
+    "viEnd": 44.24
   },
   {
     "start": 98.1,
     "end": 107.54,
     "text": "Three months of assured board and bed and congenial company, safe from Boreas and bluecoats, seemed to Soapy the essence of things desirable.",
     "translation": "Ba tháng được bảo đảm cơm ăn chỗ ngủ cùng những bạn đồng hành dễ chịu, an toàn tránh khỏi cả thần gió bắc Boreas lẫn đám cảnh sát áo xanh, với Soapy dường như chính là tinh hoa của mọi điều đáng mơ ước.",
-    "para": 4
+    "para": 4,
+    "viStart": 44.38,
+    "viEnd": 51.94
   },
   {
     "start": 108.86,
     "end": 112.34,
     "text": "For years the hospitable Blackwell’s had been his winter quarters.",
     "translation": "Nhiều năm nay, hòn đảo Blackwell's hiếu khách vẫn là nơi trú đông của anh.",
-    "para": 5
+    "para": 5,
+    "viStart": 52.08,
+    "viEnd": 54.84
   },
   {
     "start": 112.88,
     "end": 124.26,
     "text": "Just as his more fortunate fellow New Yorkers had bought their tickets to Palm Beach and the Riviera each winter, so Soapy had made his humble arrangements for his annual hegira to the Island.",
     "translation": "Cũng giống như những người đồng hương New York may mắn hơn vẫn mua vé đi Palm Beach và Riviera mỗi độ đông về, Soapy cũng lặng lẽ thu xếp cuộc hành hương thường niên khiêm tốn của mình ra Đảo.",
-    "para": 5
+    "para": 5,
+    "viStart": 54.98,
+    "viEnd": 61.9
   },
   {
     "start": 124.84,
     "end": 126.62,
     "text": "And now the time was come.",
     "translation": "Và giờ đây thời khắc ấy đã điểm.",
-    "para": 5
+    "para": 5,
+    "viStart": 62.04,
+    "viEnd": 63.4
   },
   {
     "start": 126.62,
     "end": 140.06,
     "text": "On the previous night three Sabbath newspapers, distributed beneath his coat, about his ankles and over his lap, had failed to repulse the cold as he slept on his bench near the spurting fountain in the ancient square.",
     "translation": "Đêm hôm trước, ba tờ báo Chủ nhật lót dưới áo khoác, quấn quanh mắt cá chân và phủ lên đùi đã chẳng thể ngăn nổi cái lạnh khi anh ngủ trên ghế đá gần đài phun nước róc rách trong quảng trường cổ kính.",
-    "para": 5
+    "para": 5,
+    "viStart": 63.54,
+    "viEnd": 71.22
   },
   {
     "start": 140.82,
     "end": 144.34,
     "text": "So the Island loomed big and timely in Soapy’s mind.",
     "translation": "Thế nên hình bóng Hòn Đảo hiện lên to lớn và kịp thời trong tâm trí Soapy.",
-    "para": 5
+    "para": 5,
+    "viStart": 71.36,
+    "viEnd": 74.2
   },
   {
     "start": 145.16,
     "end": 148.66,
     "text": "He scorned the provisions made in the name of charity for the city’s dependents.",
     "translation": "Anh khinh thường những khoản trợ cấp nhân danh từ thiện dành cho những kẻ sống nhờ của thành phố.",
-    "para": 5
+    "para": 5,
+    "viStart": 74.34,
+    "viEnd": 77.5
   },
   {
     "start": 149.9,
     "end": 154.32,
     "text": "In Soapy’s opinion the Law was more benign than Philanthropy.",
     "translation": "Theo quan điểm của Soapy, Pháp luật còn nhân từ hơn cả Lòng Từ Thiện.",
-    "para": 5
+    "para": 5,
+    "viStart": 77.64,
+    "viEnd": 80.32
   },
   {
     "start": 154.32,
     "end": 164.36,
     "text": "There was an endless round of institutions, municipal and eleemosynary, on which he might set out and receive lodging and food accordant with the simple life.",
     "translation": "Có cả một chuỗi vô tận những cơ sở công lập lẫn từ thiện mà anh có thể tìm đến để nhận lấy chỗ ở và thức ăn hợp với lối sống giản dị.",
-    "para": 5
+    "para": 5,
+    "viStart": 80.46,
+    "viEnd": 85.82
   },
   {
     "start": 165.04,
     "end": 168.96,
     "text": "But to one of Soapy’s proud spirit the gifts of charity are encumbered.",
     "translation": "Nhưng với một người mang tâm hồn kiêu hãnh như Soapy, những món quà từ thiện luôn kèm theo gánh nặng.",
-    "para": 5
+    "para": 5,
+    "viStart": 85.96,
+    "viEnd": 89.52
   },
   {
     "start": 169.9,
     "end": 176.72,
     "text": "If not in coin you must pay in humiliation of spirit for every benefit received at the hands of philanthropy.",
     "translation": "Nếu không trả bằng tiền bạc, bạn sẽ phải trả bằng nỗi tủi nhục tinh thần cho từng ân huệ nhận được từ bàn tay từ thiện.",
-    "para": 5
+    "para": 5,
+    "viStart": 89.66,
+    "viEnd": 94.18
   },
   {
     "start": 177.34,
     "end": 187.3,
     "text": "As Caesar had his Brutus, every bed of charity must have its toll of a bath, every loaf of bread its compensation of a private and personal inquisition.",
     "translation": "Cũng như Caesar có Brutus của mình, mỗi chiếc giường từ thiện đều đòi lệ phí là một lần tắm rửa, mỗi ổ bánh mì đều đi kèm cái giá là một cuộc thẩm vấn soi mói đời tư.",
-    "para": 5
+    "para": 5,
+    "viStart": 94.32,
+    "viEnd": 100.64
   },
   {
     "start": 188.16,
     "end": 196.78,
     "text": "Wherefore it is better to be a guest of the law, which though conducted by rules, does not meddle unduly with a gentleman’s private affairs.",
     "translation": "Bởi vậy thà làm khách của pháp luật còn hơn — tuy vận hành theo quy tắc nhưng không can thiệp quá đáng vào chuyện riêng tư của một quý ông.",
-    "para": 5
+    "para": 5,
+    "viStart": 100.78,
+    "viEnd": 105.58
   },
   {
     "start": 198.26,
     "end": 203.32,
     "text": "Soapy, having decided to go to the Island, at once set about accomplishing his desire.",
     "translation": "Đã quyết tâm ra Đảo, Soapy lập tức bắt tay vào việc thực hiện ước nguyện của mình.",
-    "para": 6
+    "para": 6,
+    "viStart": 105.72,
+    "viEnd": 108.8
   },
   {
     "start": 203.98,
     "end": 205.72,
     "text": "There were many easy ways of doing this.",
     "translation": "Có rất nhiều cách dễ dàng để làm chuyện đó.",
-    "para": 6
+    "para": 6,
+    "viStart": 108.94,
+    "viEnd": 110.58
   },
   {
     "start": 206.06,
     "end": 216.2,
     "text": "The pleasantest was to dine luxuriously at some expensive restaurant; and then, after declaring insolvency, be handed over quietly and without uproar to a policeman.",
     "translation": "Cách dễ chịu nhất là ăn một bữa tối xa hoa tại một nhà hàng đắt tiền nào đó; rồi sau khi tuyên bố không có khả năng chi trả, cứ thế được giao nộp êm thấm, không ồn ào cho một viên cảnh sát.",
-    "para": 6
+    "para": 6,
+    "viStart": 110.72,
+    "viEnd": 118.04
   },
   {
     "start": 217.38,
     "end": 219.7,
     "text": "An accommodating magistrate would do the rest.",
     "translation": "Một vị thẩm phán dễ tính sẽ lo nốt phần còn lại.",
-    "para": 6
+    "para": 6,
+    "viStart": 118.18,
+    "viEnd": 120.22
   },
   {
     "start": 221.1,
     "end": 228.5,
     "text": "Soapy left his bench and strolled out of the square and across the level sea of asphalt, where Broadway and Fifth Avenue flow together.",
     "translation": "Soapy rời khỏi ghế đá, thong thả bước ra khỏi quảng trường và băng qua biển nhựa đường phẳng lặng, nơi đại lộ Broadway và Đại lộ Số Năm giao nhau.",
-    "para": 7
+    "para": 7,
+    "viStart": 120.36,
+    "viEnd": 126.24
   },
   {
     "start": 229.04,
     "end": 238.3,
     "text": "Up Broadway he turned, and halted at a glittering café, where are gathered together nightly the choicest products of the grape, the silkworm and the protoplasm.",
     "translation": "Anh rẽ lên Broadway rồi dừng chân trước một nhà hàng lộng lẫy ánh đèn, nơi mỗi đêm hội tụ những tinh hoa tuyệt hảo nhất từ trái nho, con tằm và giới thượng lưu.",
-    "para": 7
+    "para": 7,
+    "viStart": 126.38,
+    "viEnd": 132.62
   },
   {
     "start": 239.98,
     "end": 243.64,
     "text": "Soapy had confidence in himself from the lowest button of his vest upward.",
     "translation": "Soapy hoàn toàn tự tin về bản thân mình từ chiếc cúc áo gi-lê dưới cùng trở lên.",
-    "para": 8
+    "para": 8,
+    "viStart": 132.76,
+    "viEnd": 135.76
   },
   {
     "start": 244.16,
     "end": 253.08,
     "text": "He was shaven, and his coat was decent and his neat black, ready-tied four-in-hand had been presented to him by a lady missionary on Thanksgiving Day.",
     "translation": "Anh đã cạo râu sạch sẽ, áo khoác trông tươm tất, còn chiếc cà vạt đen thắt sẵn gọn gàng là món quà một nữ giáo sĩ tặng anh vào Lễ Tạ Ơn.",
-    "para": 8
+    "para": 8,
+    "viStart": 135.9,
+    "viEnd": 141.46
   },
   {
     "start": 253.74,
     "end": 257.86,
     "text": "If he could reach a table in the restaurant unsuspected success would be his.",
     "translation": "Nếu anh có thể bước tới một chiếc bàn trong nhà hàng mà không bị nghi ngờ, thành công chắc chắn sẽ thuộc về anh.",
-    "para": 8
+    "para": 8,
+    "viStart": 141.6,
+    "viEnd": 145.68
   },
   {
     "start": 258.6,
     "end": 262.9,
     "text": "The portion of him that would show above the table would raise no doubt in the waiter’s mind.",
     "translation": "Phần cơ thể lộ ra phía trên mặt bàn sẽ chẳng mảy may gây nghi ngại trong mắt người bồi bàn.",
-    "para": 8
+    "para": 8,
+    "viStart": 145.82,
+    "viEnd": 149.14
   },
   {
     "start": 263.52,
     "end": 272.18,
     "text": "A roasted mallard duck, thought Soapy, would be about the thing—with a bottle of Chablis, and then Camembert, a demi-tasse and a cigar.",
     "translation": "Một con vịt trời quay, Soapy thầm nghĩ, hẳn là vừa vặn — kèm một chai vang trắng Chablis, rồi phô mai Camembert, một tách cà phê nhỏ và một điếu xì gà.",
-    "para": 8
+    "para": 8,
+    "viStart": 149.28,
+    "viEnd": 155.68
   },
   {
     "start": 272.94,
     "end": 274.96,
     "text": "One dollar for the cigar would be enough.",
     "translation": "Một đô la cho điếu xì gà là đủ.",
-    "para": 8
+    "para": 8,
+    "viStart": 155.82,
+    "viEnd": 157.22
   },
   {
     "start": 275.86,
     "end": 288.58,
     "text": "The total would not be so high as to call forth any supreme manifestation of revenge from the café management; and yet the meat would leave him filled and happy for the journey to his winter refuge.",
     "translation": "Tổng hóa đơn sẽ không cao đến mức khơi dậy cơn thịnh nộ trả đũa dữ dội từ ban quản lý nhà hàng; thế nhưng món thịt vẫn đủ khiến anh no nê và mãn nguyện cho chuyến hành trình tới nơi trú đông.",
-    "para": 8
+    "para": 8,
+    "viStart": 157.36,
+    "viEnd": 164.2
   },
   {
     "start": 290.36,
     "end": 297.98,
     "text": "But as Soapy set foot inside the restaurant door the head waiter’s eye fell upon his frayed trousers and decadent shoes.",
     "translation": "Thế nhưng ngay khi Soapy vừa đặt chân qua cửa nhà hàng, ánh mắt người bồi bàn trưởng đã rơi ngay xuống ống quần sờn rách và đôi giày tàn tạ của anh.",
-    "para": 9
+    "para": 9,
+    "viStart": 164.34,
+    "viEnd": 169.66
   },
   {
     "start": 298.68,
     "end": 308.0,
     "text": "Strong and ready hands turned him about and conveyed him in silence and haste to the sidewalk and averted the ignoble fate of the menaced mallard.",
     "translation": "Những bàn tay rắn chắc và nhanh nhẹn lập tức xoay người anh lại, lặng lẽ và cấp tốc đưa anh trở ra vỉa hè, cứu cho chú vịt trời đang bị đe dọa thoát khỏi số phận bi thảm.",
-    "para": 9
+    "para": 9,
+    "viStart": 169.8,
+    "viEnd": 176.0
   },
   {
     "start": 309.38,
     "end": 310.74,
     "text": "Soapy turned off Broadway.",
     "translation": "Soapy rẽ khỏi đại lộ Broadway.",
-    "para": 10
+    "para": 10,
+    "viStart": 176.14,
+    "viEnd": 177.5
   },
   {
     "start": 311.4,
     "end": 315.66,
     "text": "It seemed that his route to the coveted island was not to be an epicurean one.",
     "translation": "Xem chừng con đường tới hòn đảo mơ ước của anh không thể là con đường ẩm thực xa hoa được rồi.",
-    "para": 10
+    "para": 10,
+    "viStart": 177.64,
+    "viEnd": 181.08
   },
   {
     "start": 316.08,
     "end": 319.24,
     "text": "Some other way of entering limbo must be thought of.",
     "translation": "Phải nghĩ ra cách khác để bước vào chốn ngục thất thôi.",
-    "para": 10
+    "para": 10,
+    "viStart": 181.22,
+    "viEnd": 183.14
   },
   {
     "start": 320.52,
     "end": 327.9,
     "text": "At a corner of Sixth Avenue electric lights and cunningly displayed wares behind plate-glass made a shop window conspicuous.",
     "translation": "Tại một góc Đại lộ Số Sáu, ánh đèn điện cùng những món hàng bày biện khéo léo sau tấm kính lớn khiến cửa kính một hiệu buôn trở nên vô cùng nổi bật.",
-    "para": 11
+    "para": 11,
+    "viStart": 183.28,
+    "viEnd": 188.64
   },
   {
     "start": 329.04,
     "end": 331.9,
     "text": "Soapy took a cobblestone and dashed it through the glass.",
     "translation": "Soapy nhặt một viên đá cuội lát đường và ném thẳng xuyên qua tấm kính.",
-    "para": 11
+    "para": 11,
+    "viStart": 188.78,
+    "viEnd": 191.34
   },
   {
     "start": 332.8,
     "end": 335.74,
     "text": "People came running around the corner, a policeman in the lead.",
     "translation": "Mọi người từ góc phố đổ xô chạy tới, dẫn đầu là một viên cảnh sát.",
-    "para": 11
+    "para": 11,
+    "viStart": 191.48,
+    "viEnd": 194.24
   },
   {
     "start": 336.38,
     "end": 341.06,
     "text": "Soapy stood still, with his hands in his pockets, and smiled at the sight of brass buttons.",
     "translation": "Soapy đứng yên, hai tay đút túi quần, mỉm cười khi trông thấy hàng cúc đồng sáng loáng.",
-    "para": 11
+    "para": 11,
+    "viStart": 194.38,
+    "viEnd": 197.7
   },
   {
     "start": 341.88,
     "end": 343.44,
     "text": "“Where’s the man that done that?”",
     "translation": "\"Kẻ nào vừa làm chuyện đó đâu rồi?\"",
-    "para": 12
+    "para": 12,
+    "viStart": 197.84,
+    "viEnd": 199.12
   },
   {
     "start": 343.44,
     "end": 345.42,
     "text": "inquired the officer excitedly.",
     "translation": "viên cảnh sát hăm hở hỏi.",
-    "para": 12
+    "para": 12,
+    "viStart": 199.26,
+    "viEnd": 200.38
   },
   {
     "start": 346.64,
     "end": 350.22,
     "text": "“Don’t you figure out that I might have had something to do with it?”",
     "translation": "\"Ông không nghĩ rằng tôi có thể có dính líu chút ít tới chuyện này sao?\"",
-    "para": 13
+    "para": 13,
+    "viStart": 200.52,
+    "viEnd": 203.04
   },
   {
     "start": 350.22,
     "end": 355.12,
     "text": "said Soapy, not without sarcasm, but friendly, as one greets good fortune.",
     "translation": "Soapy nói, giọng pha chút mỉa mai nhưng vẫn thân thiện như người ta chào đón vận may.",
-    "para": 13
+    "para": 13,
+    "viStart": 203.18,
+    "viEnd": 206.3
   },
   {
     "start": 356.44,
     "end": 360.06,
     "text": "The policeman’s mind refused to accept Soapy even as a clue.",
     "translation": "Đầu óc viên cảnh sát từ chối tiếp nhận Soapy ngay cả với tư cách một manh mối.",
-    "para": 14
+    "para": 14,
+    "viStart": 206.44,
+    "viEnd": 209.4
   },
   {
     "start": 360.74,
     "end": 364.4,
     "text": "Men who smash windows do not remain to parley with the law’s minions.",
     "translation": "Những kẻ đập vỡ kính cửa hàng chẳng bao giờ đứng lại đôi co với tay sai của pháp luật.",
-    "para": 14
+    "para": 14,
+    "viStart": 209.54,
+    "viEnd": 212.94
   },
   {
     "start": 364.9,
     "end": 365.9,
     "text": "They take to their heels.",
     "translation": "Chúng sẽ ba chân bốn cẳng mà chạy.",
-    "para": 14
+    "para": 14,
+    "viStart": 213.08,
+    "viEnd": 214.56
   },
   {
     "start": 366.96,
     "end": 370.22,
     "text": "The policeman saw a man half way down the block running to catch a car.",
     "translation": "Viên cảnh sát trông thấy một người đàn ông ở nửa dãy phố phía trước đang chạy đuổi theo một chuyến xe điện.",
-    "para": 14
+    "para": 14,
+    "viStart": 214.7,
+    "viEnd": 218.38
   },
   {
     "start": 370.22,
     "end": 373.08,
     "text": "With drawn club he joined in the pursuit.",
     "translation": "Rút dùi cui ra, ông lập tức nhập cuộc truy đuổi.",
-    "para": 14
+    "para": 14,
+    "viStart": 218.52,
+    "viEnd": 220.36
   },
   {
     "start": 373.76,
     "end": 377.76,
     "text": "Soapy, with disgust in his heart, loafed along, twice unsuccessful.",
     "translation": "Soapy, lòng đầy chán nản, lại lững thững bước đi, đã hai lần thất bại.",
-    "para": 14
+    "para": 14,
+    "viStart": 220.5,
+    "viEnd": 223.5
   },
   {
     "start": 379.6,
     "end": 383.08,
     "text": "On the opposite side of the street was a restaurant of no great pretensions.",
     "translation": "Ở phía bên kia đường có một quán ăn chẳng mấy kiểu cách.",
-    "para": 15
+    "para": 15,
+    "viStart": 223.64,
+    "viEnd": 225.64
   },
   {
     "start": 383.78,
     "end": 386.78,
     "text": "It catered to large appetites and modest purses.",
     "translation": "Nơi đây phục vụ những chiếc bụng đói meo và những chiếc ví khiêm tốn.",
-    "para": 15
+    "para": 15,
+    "viStart": 225.78,
+    "viEnd": 228.3
   },
   {
     "start": 387.22,
     "end": 391.02,
     "text": "Its crockery and atmosphere were thick; its soup and napery thin.",
     "translation": "Bát đĩa và bầu không khí ở đó đều đặc quánh; còn súp và khăn trải bàn thì mỏng tang.",
-    "para": 15
+    "para": 15,
+    "viStart": 228.44,
+    "viEnd": 231.68
   },
   {
     "start": 391.7,
     "end": 396.24,
     "text": "Into this place Soapy took his accusive shoes and telltale trousers without challenge.",
     "translation": "Soapy bước vào nơi ấy cùng đôi giày tố cáo và chiếc quần lộ tẩy của mình mà không gặp chút trở ngại nào.",
-    "para": 15
+    "para": 15,
+    "viStart": 231.82,
+    "viEnd": 235.74
   },
   {
     "start": 396.24,
     "end": 401.54,
     "text": "At a table he sat and consumed beefsteak, flapjacks, doughnuts and pie.",
     "translation": "Anh ngồi vào bàn và đánh chén hết bít tết, bánh kếp, bánh rán vòng cùng bánh nướng.",
-    "para": 15
+    "para": 15,
+    "viStart": 235.88,
+    "viEnd": 238.8
   },
   {
     "start": 402.18,
     "end": 406.74,
     "text": "And then to the waiter be betrayed the fact that the minutest coin and himself were strangers.",
     "translation": "Rồi sau đó anh tiết lộ cho người bồi bàn một sự thật rằng đồng xu nhỏ nhất và anh vốn là kẻ xa lạ.",
-    "para": 15
+    "para": 15,
+    "viStart": 238.94,
+    "viEnd": 242.86
   },
   {
     "start": 407.62,
     "end": 409.68,
     "text": "“Now, get busy and call a cop,” said Soapy.",
     "translation": "\"Giờ thì nhanh tay gọi cảnh sát đi,\" Soapy nói.",
-    "para": 16
+    "para": 16,
+    "viStart": 243.0,
+    "viEnd": 244.92
   },
   {
     "start": 409.78,
     "end": 411.06,
     "text": "“And don’t keep a gentleman waiting.”",
     "translation": "\"Và đừng bắt một quý ông phải chờ đợi.\"",
-    "para": 16
+    "para": 16,
+    "viStart": 245.06,
+    "viEnd": 246.42
   },
   {
     "start": 412.0,
     "end": 418.84,
     "text": "“No cop for youse,” said the waiter, with a voice like butter cakes and an eye like the cherry in a Manhattan cocktail.",
     "translation": "\"Không có cảnh sát nào cho mày đâu,\" gã bồi bàn nói, giọng mềm oặt như bánh bơ còn đôi mắt đỏ ngầu như quả anh đào trong ly cocktail Manhattan.",
-    "para": 17
+    "para": 17,
+    "viStart": 246.56,
+    "viEnd": 251.96
   },
   {
     "start": 419.62,
     "end": 419.98,
     "text": "“Hey, Con!”",
     "translation": "\"Này, Con ơi!\"",
-    "para": 17
+    "para": 17,
+    "viStart": 252.1,
+    "viEnd": 252.82
   },
   {
     "start": 420.94,
     "end": 425.68,
     "text": "Neatly upon his left ear on the callous pavement two waiters pitched Soapy.",
     "translation": "Gọn gàng trên tai trái của anh xuống mặt vỉa hè chai lì, hai gã bồi bàn ném thẳng Soapy ra ngoài.",
-    "para": 18
+    "para": 18,
+    "viStart": 252.96,
+    "viEnd": 256.76
   },
   {
     "start": 426.22,
     "end": 431.68,
     "text": "He arose, joint by joint, as a carpenter’s rule opens, and beat the dust from his clothes.",
     "translation": "Anh lồm cồm đứng dậy, từng khớp xương một như chiếc thước gấp của thợ mộc mở ra, rồi phủi bụi trên quần áo.",
-    "para": 18
+    "para": 18,
+    "viStart": 256.9,
+    "viEnd": 260.9
   },
   {
     "start": 433.42,
     "end": 434.9,
     "text": "Arrest seemed but a rosy dream.",
     "translation": "Việc bị bắt lúc này dường như chỉ là một giấc mơ hồng.",
-    "para": 18
+    "para": 18,
+    "viStart": 261.04,
+    "viEnd": 263.04
   },
   {
     "start": 435.64,
     "end": 437.42,
     "text": "The Island seemed very far away.",
     "translation": "Hòn Đảo dường như xa vời vợi.",
-    "para": 18
+    "para": 18,
+    "viStart": 263.18,
+    "viEnd": 264.5
   },
   {
     "start": 437.92,
     "end": 442.64,
     "text": "A policeman who stood before a drug store two doors away laughed and walked down the street.",
     "translation": "Một viên cảnh sát đứng trước hiệu thuốc cách đó hai căn nhà chỉ bật cười rồi quay bước đi dọc con phố.",
-    "para": 18
+    "para": 18,
+    "viStart": 264.64,
+    "viEnd": 268.32
   },
   {
     "start": 444.66,
     "end": 449.22,
     "text": "Five blocks Soapy travelled before his courage permitted him to woo capture again.",
     "translation": "Soapy phải đi bộ thêm năm dãy phố nữa trước khi lòng can đảm cho phép anh thử quyến rũ chiếc còng tay thêm lần nữa.",
-    "para": 19
+    "para": 19,
+    "viStart": 268.46,
+    "viEnd": 272.94
   },
   {
     "start": 449.22,
     "end": 454.32,
     "text": "This time the opportunity presented what he fatuously termed to himself a “cinch.”",
     "translation": "Lần này, cơ hội mở ra thứ mà anh tự đắc gọi là một pha \"chắc ăn trăm phần trăm\".",
-    "para": 19
+    "para": 19,
+    "viStart": 273.08,
+    "viEnd": 276.4
   },
   {
     "start": 455.2,
     "end": 469.2,
     "text": "A young woman of a modest and pleasing guise was standing before a show window gazing with sprightly interest at its display of shaving mugs and inkstands, and two yards from the window a large policeman of severe demeanour leaned against a water plug.",
     "translation": "Một thiếu nữ ăn vận giản dị và dễ nhìn đang đứng trước tủ kính cửa hàng, chăm chú ngắm nhìn đầy thích thú những chiếc cốc cạo râu và lọ mực bày bên trong, còn cách tủ kính chừng hai thước, một viên cảnh sát to lớn vẻ mặt nghiêm nghị đang tựa lưng vào trụ nước chữa cháy.",
-    "para": 19
+    "para": 19,
+    "viStart": 276.54,
+    "viEnd": 286.44
   },
   {
     "start": 470.38,
     "end": 475.52,
     "text": "It was Soapy’s design to assume the role of the despicable and execrated “masher.”",
     "translation": "Kế hoạch của Soapy là nhập vai một gã \"sở khanh ghẹo gái\" đáng khinh và bị thiên hạ nguyền rủa.",
-    "para": 20
+    "para": 20,
+    "viStart": 286.58,
+    "viEnd": 290.34
   },
   {
     "start": 475.52,
     "end": 490.58,
     "text": "The refined and elegant appearance of his victim and the contiguity of the conscientious cop encouraged him to believe that he would soon feel the pleasant official clutch upon his arm that would insure his winter quarters on the right little, tight little isle.",
     "translation": "Vẻ ngoài thanh lịch, đoan trang của nạn nhân cùng sự hiện diện sát bên của viên cảnh sát mẫn cán khiến anh tin chắc rằng chẳng mấy chốc mình sẽ cảm nhận được bàn tay công vụ dễ chịu nắm lấy cánh tay, bảo đảm chỗ trú đông cho anh trên hòn đảo nhỏ bé mà ấm cúng kia.",
-    "para": 20
+    "para": 20,
+    "viStart": 290.48,
+    "viEnd": 300.18
   },
   {
     "start": 492.28,
     "end": 501.7,
     "text": "Soapy straightened the lady missionary’s ready-made tie, dragged his shrinking cuffs into the open, set his hat at a killing cant and sidled toward the young woman.",
     "translation": "Soapy chỉnh lại chiếc cà vạt thắt sẵn của nữ giáo sĩ, kéo hai cổ tay áo co rút lộ ra ngoài, đội chiếc mũ nghiêng một góc đầy phong tình rồi lân la tiến về phía cô gái trẻ.",
-    "para": 21
+    "para": 21,
+    "viStart": 300.32,
+    "viEnd": 306.8
   },
   {
     "start": 502.32,
     "end": 511.54,
     "text": "He made eyes at her, was taken with sudden coughs and “hems,” smiled, smirked and went brazenly through the impudent and contemptible litany of the “masher.”",
     "translation": "Anh liếc mắt đưa tình với cô, đột nhiên ho húng hắng và hắng giọng, mỉm cười, cười tủm tỉm rồi trơ trẽn diễn trọn bài bản xấc xược đáng khinh của một gã ghẹo gái.",
-    "para": 21
+    "para": 21,
+    "viStart": 306.94,
+    "viEnd": 313.02
   },
   {
     "start": 512.54,
     "end": 515.54,
     "text": "With half an eye Soapy saw that the policeman was watching him fixedly.",
     "translation": "Liếc nửa con mắt, Soapy thấy viên cảnh sát đang nhìn chằm chằm vào mình.",
-    "para": 21
+    "para": 21,
+    "viStart": 313.16,
+    "viEnd": 315.92
   },
   {
     "start": 516.72,
     "end": 522.1,
     "text": "The young woman moved away a few steps, and again bestowed her absorbed attention upon the shaving mugs.",
     "translation": "Cô gái trẻ bước lùi đi vài bước, rồi lại dồn sự chú ý say mê vào những chiếc cốc cạo râu.",
-    "para": 21
+    "para": 21,
+    "viStart": 316.06,
+    "viEnd": 319.5
   },
   {
     "start": 522.78,
     "end": 527.08,
     "text": "Soapy followed, boldly stepping to her side, raised his hat and said:",
     "translation": "Soapy bám theo, mạnh dạn bước tới sát bên cô, nhấc mũ lên và nói:",
-    "para": 21
+    "para": 21,
+    "viStart": 319.64,
+    "viEnd": 322.4
   },
   {
     "start": 527.08,
     "end": 528.48,
     "text": "“Ah there, Bedelia!",
     "translation": "\"Chào em nhé, Bedelia!",
-    "para": 22
+    "para": 22,
+    "viStart": 322.54,
+    "viEnd": 323.66
   },
   {
     "start": 528.68,
     "end": 531.7,
     "text": "Don’t you want to come and play in my yard?”",
     "translation": "Em có muốn sang sân nhà anh chơi không nào?\"",
-    "para": 22
+    "para": 22,
+    "viStart": 323.8,
+    "viEnd": 325.44
   },
   {
     "start": 531.7,
     "end": 533.06,
     "text": "The policeman was still looking.",
     "translation": "Viên cảnh sát vẫn đang dõi theo.",
-    "para": 23
+    "para": 23,
+    "viStart": 325.58,
+    "viEnd": 326.9
   },
   {
     "start": 533.7,
     "end": 539.76,
     "text": "The persecuted young woman had but to beckon a finger and Soapy would be practically en route for his insular haven.",
     "translation": "Cô gái trẻ bị quấy rối giờ chỉ cần ngoắc nhẹ một ngón tay là Soapy coi như đã đặt chân lên đường tới chốn thiên đường hải đảo của mình.",
-    "para": 23
+    "para": 23,
+    "viStart": 327.04,
+    "viEnd": 332.12
   },
   {
     "start": 540.68,
     "end": 544.38,
     "text": "Already he imagined he could feel the cozy warmth of the station-house.",
     "translation": "Anh đã kịp tưởng tượng ra hơi ấm dễ chịu của đồn cảnh sát.",
-    "para": 23
+    "para": 23,
+    "viStart": 332.26,
+    "viEnd": 334.38
   },
   {
     "start": 545.22,
     "end": 549.38,
     "text": "The young woman faced him and, stretching out a hand, caught Soapy’s coat sleeve.",
     "translation": "Cô gái trẻ quay mặt lại đối diện với anh, đưa tay ra và nắm lấy tay áo khoác của Soapy.",
-    "para": 23
+    "para": 23,
+    "viStart": 334.52,
+    "viEnd": 338.04
   },
   {
     "start": 549.84,
     "end": 553.9,
     "text": "“Sure, Mike,” she said joyfully, “if you’ll blow me to a pail of suds.",
     "translation": "\"Được thôi, Mike,\" cô vui vẻ đáp, \"miễn là anh đãi em một cốc bia đầy bọt.",
-    "para": 24
+    "para": 24,
+    "viStart": 338.18,
+    "viEnd": 341.22
   },
   {
     "start": 554.42,
     "end": 557.12,
     "text": "I’d have spoke to you sooner, but the cop was watching.”",
     "translation": "Em đã định bắt chuyện với anh sớm hơn rồi, nhưng tại lão cảnh sát cứ nhìn chằm chằm.\"",
-    "para": 24
+    "para": 24,
+    "viStart": 341.36,
+    "viEnd": 344.44
   },
   {
     "start": 558.22,
     "end": 564.14,
     "text": "With the young woman playing the clinging ivy to his oak Soapy walked past the policeman overcome with gloom.",
     "translation": "Với cô gái trẻ bám chặt lấy mình như dây thường xuân quấn lấy cây sồi, Soapy buồn bã đi ngang qua viên cảnh sát, lòng ngập tràn u ám.",
-    "para": 25
+    "para": 25,
+    "viStart": 344.58,
+    "viEnd": 350.1
   },
   {
     "start": 564.76,
     "end": 566.3,
     "text": "He seemed doomed to liberty.",
     "translation": "Dường như anh bị trời đày phải hưởng tự do mất rồi.",
-    "para": 25
+    "para": 25,
+    "viStart": 350.24,
+    "viEnd": 352.08
   },
   {
     "start": 567.44,
     "end": 570.14,
     "text": "At the next corner he shook off his companion and ran.",
     "translation": "Đến góc phố tiếp theo, anh rũ bỏ người bạn đồng hành rồi bỏ chạy.",
-    "para": 26
+    "para": 26,
+    "viStart": 352.22,
+    "viEnd": 354.94
   },
   {
     "start": 570.66,
     "end": 576.16,
     "text": "He halted in the district where by night are found the lightest streets, hearts, vows and librettos.",
     "translation": "Anh dừng chân ở khu phố mà khi đêm xuống, người ta tìm thấy những con đường, những trái tim, những lời thề nguyện và những vở ca kịch nhẹ dạ nhất.",
-    "para": 26
+    "para": 26,
+    "viStart": 355.08,
+    "viEnd": 360.72
   },
   {
     "start": 577.1,
     "end": 581.04,
     "text": "Women in furs and men in greatcoats moved gaily in the wintry air.",
     "translation": "Phụ nữ khoác áo lông thú và đàn ông mặc áo choàng dày vui vẻ bước đi trong khí trời mùa đông.",
-    "para": 26
+    "para": 26,
+    "viStart": 360.86,
+    "viEnd": 364.7
   },
   {
     "start": 582.28,
     "end": 587.68,
     "text": "A sudden fear seized Soapy that some dreadful enchantment had rendered him immune to arrest.",
     "translation": "Một nỗi sợ đột ngột ập đến với Soapy rằng một lời nguyền khủng khiếp nào đó đã khiến anh miễn nhiễm với việc bị bắt.",
-    "para": 26
+    "para": 26,
+    "viStart": 364.84,
+    "viEnd": 369.24
   },
   {
     "start": 588.36,
     "end": 599.48,
     "text": "The thought brought a little of panic upon it, and when he came upon another policeman lounging grandly in front of a transplendent theatre he caught at the immediate straw of “disorderly conduct.”",
     "translation": "Ý nghĩ ấy mang theo chút hoảng loạn, và khi bắt gặp một viên cảnh sát khác đang đứng tựa dáng oai vệ trước một nhà hát rực rỡ ánh đèn, anh lập tức vớ lấy cọng rơm cứu sinh là tội \"gây rối trật tự công cộng\".",
-    "para": 26
+    "para": 26,
+    "viStart": 369.38,
+    "viEnd": 377.3
   },
   {
     "start": 600.32,
     "end": 605.62,
     "text": "On the sidewalk Soapy began to yell drunken gibberish at the top of his harsh voice.",
     "translation": "Ngay trên vỉa hè, Soapy bắt đầu gào lên những lời nhảm nhí như kẻ say bằng hết sức giọng khàn đặc của mình.",
-    "para": 27
+    "para": 27,
+    "viStart": 377.44,
+    "viEnd": 381.68
   },
   {
     "start": 606.04,
     "end": 609.26,
     "text": "He danced, howled, raved and otherwise disturbed the welkin.",
     "translation": "Anh nhảy múa, tru tréo, gào thét và làm náo loạn cả bầu trời đêm.",
-    "para": 27
+    "para": 27,
+    "viStart": 381.82,
+    "viEnd": 384.42
   },
   {
     "start": 610.14,
     "end": 614.84,
     "text": "The policeman twirled his club, turned his back to Soapy and remarked to a citizen.",
     "translation": "Viên cảnh sát xoay xoay chiếc dùi cui, quay lưng lại phía Soapy và nói với một người qua đường.",
-    "para": 28
+    "para": 28,
+    "viStart": 384.56,
+    "viEnd": 388.2
   },
   {
     "start": 615.64,
     "end": 620.0,
     "text": "“’Tis one of them Yale lads celebratin’ the goose egg they give to the Hartford College.",
     "translation": "\"Lại một cậu sinh viên đại học Yale ăn mừng trận thắng trắng trước trường Hartford College ấy mà.",
-    "para": 29
+    "para": 29,
+    "viStart": 388.34,
+    "viEnd": 391.54
   },
   {
     "start": 620.52,
     "end": 621.94,
     "text": "Noisy; but no harm.",
     "translation": "Ồn ào chút nhưng vô hại.",
-    "para": 29
+    "para": 29,
+    "viStart": 391.68,
+    "viEnd": 392.84
   },
   {
     "start": 622.3,
     "end": 624.24,
     "text": "We’ve instructions to lave them be.”",
     "translation": "Chúng tôi có lệnh cứ mặc kệ bọn chúng.\"",
-    "para": 29
+    "para": 29,
+    "viStart": 392.98,
+    "viEnd": 394.58
   },
   {
     "start": 625.58,
     "end": 628.38,
     "text": "Disconsolate, Soapy ceased his unavailing racket.",
     "translation": "Tuyệt vọng, Soapy ngừng ngay màn làm loạn vô ích.",
-    "para": 30
+    "para": 30,
+    "viStart": 394.72,
+    "viEnd": 396.44
   },
   {
     "start": 628.94,
     "end": 631.22,
     "text": "Would never a policeman lay hands on him?",
     "translation": "Lẽ nào chẳng bao giờ có viên cảnh sát nào chịu động tay vào anh sao?",
-    "para": 30
+    "para": 30,
+    "viStart": 396.58,
+    "viEnd": 399.06
   },
   {
     "start": 631.54,
     "end": 634.98,
     "text": "In his fancy the Island seemed an unattainable Arcadia.",
     "translation": "Trong trí tưởng tượng của anh, Hòn Đảo giờ như một miền cực lạc không thể với tới.",
-    "para": 30
+    "para": 30,
+    "viStart": 399.2,
+    "viEnd": 402.12
   },
   {
     "start": 635.8,
     "end": 638.3,
     "text": "He buttoned his thin coat against the chilling wind.",
     "translation": "Anh cài kín cúc chiếc áo khoác mỏng chống lại cơn gió lạnh buốt.",
-    "para": 30
+    "para": 30,
+    "viStart": 402.26,
+    "viEnd": 404.46
   },
   {
     "start": 638.96,
     "end": 643.7,
     "text": "In a cigar store he saw a well-dressed man lighting a cigar at a swinging light.",
     "translation": "Trong một tiệm xì gà, anh trông thấy một quý ông ăn mặc bảnh bao đang châm xì gà bên ngọn đèn treo đung đưa.",
-    "para": 31
+    "para": 31,
+    "viStart": 404.6,
+    "viEnd": 408.6
   },
   {
     "start": 644.22,
     "end": 646.9,
     "text": "His silk umbrella he had set by the door on entering.",
     "translation": "Chiếc ô lụa của ông ta được dựng ngay cạnh cửa lúc bước vào.",
-    "para": 31
+    "para": 31,
+    "viStart": 408.74,
+    "viEnd": 410.82
   },
   {
     "start": 647.62,
     "end": 651.64,
     "text": "Soapy stepped inside, secured the umbrella and sauntered off with it slowly.",
     "translation": "Soapy bước vào trong, chộp lấy chiếc ô rồi thong thả đi ra.",
-    "para": 31
+    "para": 31,
+    "viStart": 410.96,
+    "viEnd": 413.48
   },
   {
     "start": 652.36,
     "end": 654.58,
     "text": "The man at the cigar light followed hastily.",
     "translation": "Người đàn ông bên ngọn đèn châm xì gà vội vã đuổi theo.",
-    "para": 31
+    "para": 31,
+    "viStart": 413.62,
+    "viEnd": 415.74
   },
   {
     "start": 655.2,
     "end": 657.26,
     "text": "“My umbrella,” he said, sternly.",
     "translation": "\"Ô của tôi,\" ông ta nghiêm giọng nói.",
-    "para": 32
+    "para": 32,
+    "viStart": 415.88,
+    "viEnd": 417.36
   },
   {
     "start": 657.72,
     "end": 658.38,
     "text": "“Oh, is it?”",
     "translation": "\"Ồ, của ông à?\"",
-    "para": 33
+    "para": 33,
+    "viStart": 417.5,
+    "viEnd": 418.3
   },
   {
     "start": 658.64,
     "end": 661.02,
     "text": "sneered Soapy, adding insult to petit larceny.",
     "translation": "Soapy cười khẩy, đổ thêm dầu sỉ nhục vào tội trộm vặt.",
-    "para": 33
+    "para": 33,
+    "viStart": 418.44,
+    "viEnd": 420.6
   },
   {
     "start": 661.74,
     "end": 663.2,
     "text": "“Well, why don’t you call a policeman?",
     "translation": "\"Vậy sao ông không gọi cảnh sát đi?",
-    "para": 33
+    "para": 33,
+    "viStart": 420.74,
+    "viEnd": 422.14
   },
   {
     "start": 663.58,
     "end": 664.32,
     "text": "I took it.",
     "translation": "Tôi lấy đấy.",
-    "para": 33
+    "para": 33,
+    "viStart": 422.28,
+    "viEnd": 422.88
   },
   {
     "start": 664.74,
     "end": 665.06,
     "text": "Your umbrella!",
     "translation": "Ô của ông cơ đấy!",
-    "para": 33
+    "para": 33,
+    "viStart": 423.02,
+    "viEnd": 423.86
   },
   {
     "start": 665.32,
     "end": 666.36,
     "text": "Why don’t you call a cop?",
     "translation": "Sao không gọi cớm đi?",
-    "para": 33
+    "para": 33,
+    "viStart": 424.0,
+    "viEnd": 424.96
   },
   {
     "start": 666.36,
     "end": 667.82,
     "text": "There stands one on the corner.”",
     "translation": "Có một gã đang đứng ngay góc phố kia kìa.\"",
-    "para": 33
+    "para": 33,
+    "viStart": 425.1,
+    "viEnd": 426.7
   },
   {
     "start": 668.78,
     "end": 670.58,
     "text": "The umbrella owner slowed his steps.",
     "translation": "Chủ nhân chiếc ô chợt bước chậm lại.",
-    "para": 34
+    "para": 34,
+    "viStart": 426.84,
+    "viEnd": 428.32
   },
   {
     "start": 671.1,
     "end": 675.38,
     "text": "Soapy did likewise, with a presentiment that luck would again run against him.",
     "translation": "Soapy cũng chậm theo, với linh cảm chẳng lành rằng vận may lại sắp ngoảnh mặt với mình.",
-    "para": 34
+    "para": 34,
+    "viStart": 428.46,
+    "viEnd": 431.66
   },
   {
     "start": 675.8,
     "end": 677.54,
     "text": "The policeman looked at the two curiously.",
     "translation": "Viên cảnh sát nhìn hai người đầy tò mò.",
-    "para": 34
+    "para": 34,
+    "viStart": 431.8,
+    "viEnd": 433.32
   },
   {
     "start": 678.28,
     "end": 691.8,
     "text": "“Of course,” said the umbrella man—“that is—well, you know how these mistakes occur—I—if it’s your umbrella I hope you’ll excuse me—I picked it up this morning in a restaurant—If you recognise it as yours, why—I hope you’ll—”",
     "translation": "\"Tất nhiên rồi,\" người đàn ông mất ô nói, \"tức là — ừm, anh biết mấy vụ nhầm lẫn kiểu này hay xảy ra thế nào mà — tôi — nếu đó là ô của anh thì mong anh thứ lỗi — sáng nay tôi nhặt nhầm nó trong một nhà hàng — nếu anh nhận ra đúng là của mình thì — tôi mong anh sẽ—\"",
-    "para": 35
+    "para": 35,
+    "viStart": 433.46,
+    "viEnd": 444.56
   },
   {
     "start": 691.8,
     "end": 694.84,
     "text": "“Of course it’s mine,” said Soapy, viciously.",
     "translation": "\"Tất nhiên nó là của tôi,\" Soapy đáp đầy hằn học.",
-    "para": 36
+    "para": 36,
+    "viStart": 444.7,
+    "viEnd": 446.78
   },
   {
     "start": 695.72,
     "end": 697.54,
     "text": "The ex-umbrella man retreated.",
     "translation": "Người cựu chủ nhân chiếc ô vội vã rút lui.",
-    "para": 37
+    "para": 37,
+    "viStart": 446.92,
+    "viEnd": 448.52
   },
   {
     "start": 698.2,
     "end": 706.28,
     "text": "The policeman hurried to assist a tall blonde in an opera cloak across the street in front of a street car that was approaching two blocks away.",
     "translation": "Còn viên cảnh sát thì tất tả chạy sang giúp một cô gái tóc vàng cao ráo mặc áo choàng dạ hội băng qua đường trước một chiếc xe điện đang tiến tới từ cách đó tận hai dãy phố.",
-    "para": 37
+    "para": 37,
+    "viStart": 448.66,
+    "viEnd": 455.42
   },
   {
     "start": 707.28,
     "end": 710.48,
     "text": "Soapy walked eastward through a street damaged by improvements.",
     "translation": "Soapy đi về hướng đông dọc theo một con phố đang bị đào bới ngổn ngang vì công trình tu sửa.",
-    "para": 38
+    "para": 38,
+    "viStart": 455.56,
+    "viEnd": 459.24
   },
   {
     "start": 711.2,
     "end": 714.0,
     "text": "He hurled the umbrella wrathfully into an excavation.",
     "translation": "Anh giận dữ ném phăng chiếc ô xuống một hố đào.",
-    "para": 38
+    "para": 38,
+    "viStart": 459.38,
+    "viEnd": 461.18
   },
   {
     "start": 714.88,
     "end": 717.92,
     "text": "He muttered against the men who wear helmets and carry clubs.",
     "translation": "Anh lầm bầm chửi rủa những kẻ đội mũ sắt và mang dùi cui.",
-    "para": 38
+    "para": 38,
+    "viStart": 461.32,
+    "viEnd": 463.52
   },
   {
     "start": 717.92,
     "end": 723.52,
     "text": "Because he wanted to fall into their clutches, they seemed to regard him as a king who could do no wrong.",
     "translation": "Chỉ vì anh muốn sa vào tay họ, mà họ dường như lại coi anh như một vị vua chẳng bao giờ có thể phạm lỗi.",
-    "para": 38
+    "para": 38,
+    "viStart": 463.66,
+    "viEnd": 467.9
   },
   {
     "start": 724.26,
     "end": 730.02,
     "text": "At length Soapy reached one of the avenues to the east where the glitter and turmoil was but faint.",
     "translation": "Cuối cùng Soapy cũng đi tới một đại lộ phía đông, nơi ánh đèn rực rỡ và sự náo nhiệt đã mờ nhạt hẳn.",
-    "para": 39
+    "para": 39,
+    "viStart": 468.04,
+    "viEnd": 472.04
   },
   {
     "start": 730.8,
     "end": 737.36,
     "text": "He set his face down this toward Madison Square, for the homing instinct survives even when the home is a park bench.",
     "translation": "Anh hướng mặt xuôi theo con đường ấy trở về Madison Square, bởi bản năng tìm về tổ vẫn sống mãi ngay cả khi tổ ấm chỉ là một chiếc ghế đá công viên.",
-    "para": 39
+    "para": 39,
+    "viStart": 472.18,
+    "viEnd": 477.86
   },
   {
     "start": 738.92,
     "end": 742.9,
     "text": "But on an unusually quiet corner Soapy came to a standstill.",
     "translation": "Nhưng tại một góc phố yên tĩnh lạ thường, Soapy bỗng khựng lại.",
-    "para": 40
+    "para": 40,
+    "viStart": 478.0,
+    "viEnd": 480.32
   },
   {
     "start": 743.64,
     "end": 746.62,
     "text": "Here was an old church, quaint and rambling and gabled.",
     "translation": "Nơi đây có một ngôi nhà thờ cổ kính, mộc mạc, mái đầu hồi nhấp nhô.",
-    "para": 40
+    "para": 40,
+    "viStart": 480.46,
+    "viEnd": 483.1
   },
   {
     "start": 747.48,
     "end": 756.94,
     "text": "Through one violet-stained window a soft light glowed, where, no doubt, the organist loitered over the keys, making sure of his mastery of the coming Sabbath anthem.",
     "translation": "Qua một khung cửa kính màu tím, thứ ánh sáng dịu nhẹ tỏa ra, nơi chắc hẳn người đánh đàn đại phong cầm đang nán lại bên các phím đàn, dợt lại cho thật thuần thục bản thánh ca cho ngày Chủ nhật sắp tới.",
-    "para": 40
+    "para": 40,
+    "viStart": 483.24,
+    "viEnd": 491.08
   },
   {
     "start": 757.64,
     "end": 764.96,
     "text": "For there drifted out to Soapy’s ears sweet music that caught and held him transfixed against the convolutions of the iron fence.",
     "translation": "Bởi từ bên trong ngân vang ra tai Soapy một giai điệu ngọt ngào đã níu giữ và khiến anh đứng chôn chân bên hàng rào sắt uốn lượn.",
-    "para": 40
+    "para": 40,
+    "viStart": 491.22,
+    "viEnd": 496.18
   },
   {
     "start": 765.98,
     "end": 777.36,
     "text": "The moon was above, lustrous and serene; vehicles and pedestrians were few; sparrows twittered sleepily in the eaves—for a little while the scene might have been a country churchyard.",
     "translation": "Vầng trăng treo trên cao, sáng trong và thanh bình; xe cộ và người qua lại thưa thớt; đàn chim sẻ ríu rít ngái ngủ dưới mái hiên — trong thoáng chốc, khung cảnh này ngỡ như sân một ngôi nhà thờ miền quê.",
-    "para": 41
+    "para": 41,
+    "viStart": 496.32,
+    "viEnd": 503.76
   },
   {
     "start": 777.36,
     "end": 792.18,
     "text": "And the anthem that the organist played cemented Soapy to the iron fence, for he had known it well in the days when his life contained such things as mothers and roses and ambitions and friends and immaculate thoughts and collars.",
     "translation": "Và bản thánh ca mà người nhạc công đang tấu lên đã gắn chặt Soapy vào hàng rào sắt, bởi anh từng thuộc lòng nó trong những ngày tháng cuộc đời anh còn có những điều như mẹ hiền, hoa hồng, hoài bão, bạn bè, cùng những ý nghĩ và cổ áo tinh tươm không vết bẩn.",
-    "para": 41
+    "para": 41,
+    "viStart": 503.9,
+    "viEnd": 513.68
   },
   {
     "start": 793.1,
     "end": 801.28,
     "text": "The conjunction of Soapy’s receptive state of mind and the influences about the old church wrought a sudden and wonderful change in his soul.",
     "translation": "Sự giao hòa giữa tâm trạng dễ rung động của Soapy và bầu không khí quanh ngôi nhà thờ cổ đã tạo nên một sự chuyển biến đột ngột và kỳ diệu trong tâm hồn anh.",
-    "para": 42
+    "para": 42,
+    "viStart": 513.82,
+    "viEnd": 519.94
   },
   {
     "start": 801.92,
     "end": 813.16,
     "text": "He viewed with swift horror the pit into which he had tumbled, the degraded days, unworthy desires, dead hopes, wrecked faculties and base motives that made up his existence.",
     "translation": "Anh kinh hoàng nhìn lại cái vực thẳm mà mình đã rơi xuống, những tháng ngày sa đọa, những ham muốn tầm thường, những hy vọng đã chết, những năng lực bị hủy hoại và những động cơ thấp hèn đã cấu thành nên kiếp sống của anh.",
-    "para": 42
+    "para": 42,
+    "viStart": 520.08,
+    "viEnd": 528.48
   },
   {
     "start": 814.3,
     "end": 818.6,
     "text": "And also in a moment his heart responded thrillingly to this novel mood.",
     "translation": "Và cũng ngay trong khoảnh khắc ấy, trái tim anh rung lên đầy phấn chấn trước tâm trạng mới mẻ này.",
-    "para": 43
+    "para": 43,
+    "viStart": 528.62,
+    "viEnd": 532.06
   },
   {
     "start": 819.12,
     "end": 823.66,
     "text": "An instantaneous and strong impulse moved him to battle with his desperate fate.",
     "translation": "Một thôi thúc tức thời và mạnh mẽ thúc đẩy anh đứng lên chiến đấu với số phận tuyệt vọng của mình.",
-    "para": 43
+    "para": 43,
+    "viStart": 532.2,
+    "viEnd": 535.8
   },
   {
     "start": 824.32,
     "end": 831.98,
     "text": "He would pull himself out of the mire; he would make a man of himself again; he would conquer the evil that had taken possession of him.",
     "translation": "Anh sẽ tự kéo mình ra khỏi vũng bùn; anh sẽ làm lại một con người đúng nghĩa; anh sẽ chế ngự bóng tối đã chiếm giữ tâm hồn mình.",
-    "para": 43
+    "para": 43,
+    "viStart": 535.94,
+    "viEnd": 540.86
   },
   {
     "start": 831.98,
     "end": 839.5,
     "text": "There was time; he was comparatively young yet; he would resurrect his old eager ambitions and pursue them without faltering.",
     "translation": "Vẫn còn thời gian; anh vẫn còn tương đối trẻ; anh sẽ làm sống lại những hoài bão hăng hái thuở xưa và theo đuổi chúng không chút chùn bước.",
-    "para": 43
+    "para": 43,
+    "viStart": 541.0,
+    "viEnd": 546.16
   },
   {
     "start": 840.58,
     "end": 844.32,
     "text": "Those solemn but sweet organ notes had set up a revolution in him.",
     "translation": "Những nốt đàn đại phong cầm trang nghiêm mà ngọt ngào ấy đã dấy lên một cuộc cách mạng trong anh.",
-    "para": 43
+    "para": 43,
+    "viStart": 546.3,
+    "viEnd": 549.62
   },
   {
     "start": 845.02,
     "end": 848.34,
     "text": "To-morrow he would go into the roaring downtown district and find work.",
     "translation": "Ngày mai anh sẽ đi vào khu thương mại sầm uất dưới phố và tìm việc làm.",
-    "para": 43
+    "para": 43,
+    "viStart": 549.76,
+    "viEnd": 552.48
   },
   {
     "start": 849.08,
     "end": 851.82,
     "text": "A fur importer had once offered him a place as driver.",
     "translation": "Một nhà nhập khẩu lông thú từng có lần đề nghị nhận anh vào làm tài xế.",
-    "para": 43
+    "para": 43,
+    "viStart": 552.62,
+    "viEnd": 555.26
   },
   {
     "start": 852.56,
     "end": 854.74,
     "text": "He would find him to-morrow and ask for the position.",
     "translation": "Ngày mai anh sẽ tìm gặp ông ấy và xin vị trí đó.",
-    "para": 43
+    "para": 43,
+    "viStart": 555.4,
+    "viEnd": 557.52
   },
   {
     "start": 855.36,
     "end": 856.8,
     "text": "He would be somebody in the world.",
     "translation": "Anh sẽ trở thành một con người có chỗ đứng trên đời.",
-    "para": 43
+    "para": 43,
+    "viStart": 557.66,
+    "viEnd": 559.46
   },
   {
     "start": 857.26,
     "end": 858.3,
     "text": "He would—",
     "translation": "Anh sẽ—",
-    "para": 43
+    "para": 43,
+    "viStart": 559.6,
+    "viEnd": 560.08
   },
   {
     "start": 858.36,
     "end": 860.52,
     "text": "Soapy felt a hand laid on his arm.",
     "translation": "Soapy cảm thấy một bàn tay đặt lên cánh tay mình.",
-    "para": 44
+    "para": 44,
+    "viStart": 560.22,
+    "viEnd": 562.14
   },
   {
     "start": 860.78,
     "end": 863.94,
     "text": "He looked quickly around into the broad face of a policeman.",
     "translation": "Anh vội quay phắt lại, bắt gặp khuôn mặt to bè của một viên cảnh sát.",
-    "para": 44
+    "para": 44,
+    "viStart": 562.28,
+    "viEnd": 564.72
   },
   {
     "start": 864.98,
     "end": 865.9,
     "text": "“What are you doin’ here?”",
     "translation": "\"Anh đang làm cái gì ở đây thế?\"",
-    "para": 45
+    "para": 45,
+    "viStart": 564.86,
+    "viEnd": 566.06
   },
   {
     "start": 866.14,
     "end": 866.86,
     "text": "asked the officer.",
     "translation": "viên sĩ quan hỏi.",
-    "para": 45
+    "para": 45,
+    "viStart": 566.2,
+    "viEnd": 567.0
   },
   {
     "start": 868.08,
     "end": 868.74,
     "text": "“Nothin’,” said Soapy.",
     "translation": "\"Chẳng làm gì cả,\" Soapy đáp.",
-    "para": 46
+    "para": 46,
+    "viStart": 567.14,
+    "viEnd": 568.42
   },
   {
     "start": 868.86,
     "end": 870.38,
     "text": "“Then come along,” said the policeman.",
     "translation": "\"Vậy thì đi theo tôi,\" viên cảnh sát nói.",
-    "para": 47
+    "para": 47,
+    "viStart": 568.56,
+    "viEnd": 570.36
   },
   {
     "start": 871.28,
     "end": 875.74,
     "text": "“Three months on the Island,” said the Magistrate in the Police Court the next morning.",
     "translation": "\"Ba tháng trên Đảo,\" vị Thẩm phán tại Tòa Cảnh sát tuyên án vào sáng hôm sau.",
-    "para": 48
+    "para": 48,
+    "viStart": 570.5,
+    "viEnd": 573.38
   }
 ]
