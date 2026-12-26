@@ -4,1665 +4,2141 @@
     "end": 21.72,
     "text": "Part II, Ch. 6: Reminiscences of John Watson, M.D.",
     "translation": "Phần II, Chương 6: Hồi Ức của John Watson, Bác sĩ Y khoa",
-    "para": 0
+    "para": 0,
+    "viStart": 0.023,
+    "viEnd": 2.659
   },
   {
     "start": 22.28,
     "end": 35.34,
     "text": "Our prisoner’s furious resistance did not apparently indicate any ferocity in his disposition towards ourselves, for on finding himself powerless, he smiled in an affable manner, and expressed his hopes that he had not hurt any of us in the scuffle.",
     "translation": "Sự chống cự điên cuồng của tù nhân dường như chẳng hề biểu lộ chút ác ý nào đối với chúng tôi, bởi ngay khi thấy mình đã bất lực, hắn liền mỉm cười thân thiện và bày tỏ hy vọng rằng mình đã không làm ai trong chúng tôi bị thương trong lúc giằng co.",
-    "para": 1
+    "para": 1,
+    "viStart": 2.919,
+    "viEnd": 12.129
   },
   {
     "start": 35.92,
     "end": 39.38,
     "text": "“I guess you’re going to take me to the police-station,” he remarked to Sherlock Holmes.",
     "translation": "“Tôi đoán các ông sắp đưa tôi về đồn cảnh sát,” hắn nói với Sherlock Holmes.",
-    "para": 1
+    "para": 1,
+    "viStart": 12.389,
+    "viEnd": 15.27
   },
   {
     "start": 39.76,
     "end": 40.7,
     "text": "“My cab’s at the door.",
     "translation": "“Xe ngựa của tôi đang đậu ngoài cửa.",
-    "para": 1
+    "para": 1,
+    "viStart": 15.53,
+    "viEnd": 16.925
   },
   {
     "start": 41.16,
     "end": 43.0,
     "text": "If you’ll loose my legs I’ll walk down to it.",
     "translation": "Nếu các ông cởi trói chân cho tôi, tôi sẽ tự đi bộ xuống.",
-    "para": 1
+    "para": 1,
+    "viStart": 17.185,
+    "viEnd": 19.55
   },
   {
     "start": 43.24,
     "end": 45.08,
     "text": "I’m not so light to lift as I used to be.”",
     "translation": "Tôi không còn nhẹ cân như hồi xưa để mà khiêng đâu.”",
-    "para": 1
+    "para": 1,
+    "viStart": 19.81,
+    "viEnd": 21.733
   },
   {
     "start": 45.38,
     "end": 54.6,
     "text": "Gregson and Lestrade exchanged glances as if they thought this proposition rather a bold one; but Holmes at once took the prisoner at his word, and loosened the towel which we had bound round his ankles.",
     "translation": "Gregson và Lestrade đưa mắt nhìn nhau như thể thấy đề nghị này khá táo bạo; nhưng Holmes lập tức tin lời tù nhân và tháo chiếc khăn chúng tôi buộc quanh cổ chân hắn ra.",
-    "para": 1
+    "para": 1,
+    "viStart": 21.993,
+    "viEnd": 28.32
   },
   {
     "start": 54.6,
     "end": 59.06,
     "text": "He rose and stretched his legs, as though to assure himself that they were free once more.",
     "translation": "Hắn đứng dậy, duỗi chân như để tự khẳng định rằng đôi chân mình đã được tự do trở lại.",
-    "para": 1
+    "para": 1,
+    "viStart": 28.58,
+    "viEnd": 32.218
   },
   {
     "start": 59.36,
     "end": 70.04,
     "text": "I remember that I thought to myself, as I eyed him, that I had seldom seen a more powerfully built man; and his dark sunburned face bore an expression of determination and energy which was as formidable as his personal strength.",
     "translation": "Tôi nhớ khi quan sát hắn, tôi đã thầm nghĩ mình hiếm khi thấy người đàn ông nào có vóc dáng cường tráng đến thế; và trên gương mặt rám nắng sạm đen của hắn mang một vẻ kiên quyết cùng nguồn sinh lực đáng gờm chẳng kém gì sức mạnh thể chất của hắn.",
-    "para": 1
+    "para": 1,
+    "viStart": 32.478,
+    "viEnd": 41.402
   },
   {
     "start": 70.54,
     "end": 77.38,
     "text": "“If there’s a vacant place for a chief of the police, I reckon you are the man for it,” he said, gazing with undisguised admiration at my fellow-lodger.",
     "translation": "“Nếu có ghế cảnh sát trưởng nào đang bỏ trống, tôi cho rằng ông chính là người xứng đáng ngồi vào đó,” hắn nói, hướng ánh nhìn khâm phục không chút che giấu về phía người bạn trọ cùng nhà với tôi.",
-    "para": 2
+    "para": 2,
+    "viStart": 41.662,
+    "viEnd": 48.425
   },
   {
     "start": 77.58,
     "end": 79.4,
     "text": "“The way you kept on my trail was a caution.”",
     "translation": "“Cách ông bám theo dấu vết của tôi quả thật đáng nể.”",
-    "para": 2
+    "para": 2,
+    "viStart": 48.685,
+    "viEnd": 50.683
   },
   {
     "start": 79.88,
     "end": 82.62,
     "text": "“You had better come with me,” said Holmes to the two detectives.",
     "translation": "“Hai anh nên đi cùng tôi,” Holmes nói với hai viên thám tử.",
-    "para": 2
+    "para": 2,
+    "viStart": 50.943,
+    "viEnd": 53.303
   },
   {
     "start": 82.62,
     "end": 84.12,
     "text": "“I can drive you,” said Lestrade.",
     "translation": "“Tôi có thể cầm cương đánh xe,” Lestrade nói.",
-    "para": 2
+    "para": 2,
+    "viStart": 53.563,
+    "viEnd": 55.415
   },
   {
     "start": 85.18,
     "end": 87.1,
     "text": "“Good! and Gregson can come inside with me.",
     "translation": "“Tốt! còn Gregson có thể ngồi trong xe với tôi.",
-    "para": 3
+    "para": 3,
+    "viStart": 55.675,
+    "viEnd": 57.844
   },
   {
     "start": 87.24,
     "end": 90.42,
     "text": "You too, Doctor, you have taken an interest in the case and may as well stick to us.”",
     "translation": "Cả anh nữa, Bác sĩ, anh vốn có hứng thú với vụ án này thì cứ đi cùng chúng tôi luôn đi.”",
-    "para": 3
+    "para": 3,
+    "viStart": 58.104,
+    "viEnd": 61.549
   },
   {
     "start": 90.68,
     "end": 92.98,
     "text": "I assented gladly, and we all descended together.",
     "translation": "Tôi vui vẻ đồng ý, và tất cả chúng tôi cùng đi xuống lầu.",
-    "para": 3
+    "para": 3,
+    "viStart": 61.809,
+    "viEnd": 64.167
   },
   {
     "start": 93.36,
     "end": 98.66,
     "text": "Our prisoner made no attempt at escape, but stepped calmly into the cab which had been his, and we followed him.",
     "translation": "Tù nhân của chúng tôi chẳng hề có ý định bỏ trốn, mà bình tĩnh bước lên chính chiếc xe ngựa vốn là của hắn, và chúng tôi bước theo sau.",
-    "para": 3
+    "para": 3,
+    "viStart": 64.427,
+    "viEnd": 69.44
   },
   {
     "start": 99.32,
     "end": 103.12,
     "text": "Lestrade mounted the box, whipped up the horse, and brought us in a very short time to our destination.",
     "translation": "Lestrade leo lên ghế đánh xe, quất roi thúc ngựa và chỉ trong chốc lát đã đưa chúng tôi tới đích.",
-    "para": 3
+    "para": 3,
+    "viStart": 69.7,
+    "viEnd": 73.661
   },
   {
     "start": 103.5,
     "end": 109.94,
     "text": "We were ushered into a small chamber where a police Inspector noted down our prisoner’s name and the names of the men with whose murder he had been charged.",
     "translation": "Chúng tôi được dẫn vào một căn phòng nhỏ, nơi một viên Thanh tra cảnh sát ghi chép lại tên của tù nhân cùng tên những nạn nhân mà hắn bị buộc tội sát hại.",
-    "para": 3
+    "para": 3,
+    "viStart": 73.921,
+    "viEnd": 79.717
   },
   {
     "start": 109.94,
     "end": 114.84,
     "text": "The official was a white-faced unemotional man, who went through his duties in a dull mechanical way.",
     "translation": "Viên chức ấy là một người đàn ông mặt trắng bệch, vô cảm, thực hiện bổn phận một cách tẻ nhạt và máy móc.",
-    "para": 3
+    "para": 3,
+    "viStart": 79.977,
+    "viEnd": 83.863
   },
   {
     "start": 115.24,
     "end": 121.48,
     "text": "“The prisoner will be put before the magistrates in the course of the week,” he said; “in the mean time, Mr. Jefferson Hope, have you anything that you wish to say?",
     "translation": "“Tù nhân sẽ được đưa ra trước hội đồng thẩm phán trong tuần này,” ông ta nói; “trong lúc này, ông Jefferson Hope, ông có điều gì muốn trình bày không?",
-    "para": 3
+    "para": 3,
+    "viStart": 84.123,
+    "viEnd": 89.717
   },
   {
     "start": 121.78,
     "end": 124.78,
     "text": "I must warn you that your words will be taken down, and may be used against you.”",
     "translation": "Tôi phải cảnh báo trước rằng lời khai của ông sẽ được ghi chép lại và có thể được dùng làm bằng chứng chống lại ông.”",
-    "para": 3
+    "para": 3,
+    "viStart": 89.977,
+    "viEnd": 94.055
   },
   {
     "start": 125.08,
     "end": 127.68,
     "text": "“I’ve got a good deal to say,” our prisoner said slowly.",
     "translation": "“Tôi có khối chuyện để nói đấy,” tù nhân của chúng tôi chậm rãi đáp.",
-    "para": 3
+    "para": 3,
+    "viStart": 94.315,
+    "viEnd": 96.761
   },
   {
     "start": 127.98,
     "end": 130.32,
     "text": "“I want to tell you gentlemen all about it.”",
     "translation": "“Tôi muốn kể hết đầu đuôi câu chuyện cho các ông nghe.”",
-    "para": 3
+    "para": 3,
+    "viStart": 97.021,
+    "viEnd": 98.783
   },
   {
     "start": 130.8,
     "end": 133.18,
     "text": "“Hadn’t you better reserve that for your trial?” asked the Inspector.",
     "translation": "“Chẳng phải ông nên để dành điều đó ra tòa thì hơn sao?” viên Thanh tra hỏi.",
-    "para": 4
+    "para": 4,
+    "viStart": 99.043,
+    "viEnd": 102.08
   },
   {
     "start": 133.62,
     "end": 135.12,
     "text": "“I may never be tried,” he answered.",
     "translation": "“Có lẽ tôi sẽ chẳng bao giờ ra tòa được đâu,” hắn đáp.",
-    "para": 4
+    "para": 4,
+    "viStart": 102.34,
+    "viEnd": 104.338
   },
   {
     "start": 135.4,
     "end": 136.34,
     "text": "“You needn’t look startled.",
     "translation": "“Các ông không cần phải giật mình.",
-    "para": 4
+    "para": 4,
+    "viStart": 104.598,
+    "viEnd": 105.841
   },
   {
     "start": 136.46,
     "end": 137.94,
     "text": "It isn’t suicide I am thinking of.",
     "translation": "Tôi không hề nghĩ tới chuyện tự tử đâu.",
-    "para": 4
+    "para": 4,
+    "viStart": 106.101,
+    "viEnd": 107.633
   },
   {
     "start": 137.94,
     "end": 138.94,
     "text": "Are you a Doctor?”",
     "translation": "Ông là Bác sĩ phải không?”",
-    "para": 4
+    "para": 4,
+    "viStart": 107.893,
+    "viEnd": 108.972
   },
   {
     "start": 139.44,
     "end": 142.14,
     "text": "He turned his fierce dark eyes upon me as he asked this last question.",
     "translation": "Hắn quay đôi mắt đen sắc sảo về phía tôi khi hỏi câu cuối cùng ấy.",
-    "para": 4
+    "para": 4,
+    "viStart": 109.232,
+    "viEnd": 111.998
   },
   {
     "start": 142.72,
     "end": 143.84,
     "text": "“Yes; I am,” I answered.",
     "translation": "“Phải, tôi là bác sĩ,” tôi đáp.",
-    "para": 5
+    "para": 5,
+    "viStart": 112.258,
+    "viEnd": 113.577
   },
   {
     "start": 144.4,
     "end": 149.02,
     "text": "“Then put your hand here,” he said, with a smile, motioning with his manacled wrists towards his chest.",
     "translation": "“Vậy ông đặt tay lên đây đi,” hắn nói kèm một nụ cười, ra hiệu bằng đôi cổ tay đang bị còng về phía ngực mình.",
-    "para": 5
+    "para": 5,
+    "viStart": 113.837,
+    "viEnd": 118.078
   },
   {
     "start": 149.44,
     "end": 154.32,
     "text": "I did so; and became at once conscious of an extraordinary throbbing and commotion which was going on inside.",
     "translation": "Tôi làm theo, và lập tức cảm nhận được một nhịp đập cùng sự xáo trộn bất thường đang diễn ra bên trong.",
-    "para": 5
+    "para": 5,
+    "viStart": 118.338,
+    "viEnd": 122.026
   },
   {
     "start": 154.72,
     "end": 160.48,
     "text": "The walls of his chest seemed to thrill and quiver as a frail building would do inside when some powerful engine was at work.",
     "translation": "Lồng ngực hắn dường như rung lên bần bật như một tòa nhà ọp ẹp bị chấn động khi có cỗ máy công suất lớn hoạt động bên trong.",
-    "para": 5
+    "para": 5,
+    "viStart": 122.286,
+    "viEnd": 126.846
   },
   {
     "start": 160.74,
     "end": 165.38,
     "text": "In the silence of the room I could hear a dull humming and buzzing noise which proceeded from the same source.",
     "translation": "Giữa sự tĩnh lặng của căn phòng, tôi thậm chí có thể nghe thấy tiếng ù ù rì rầm trầm đục phát ra từ chính nơi đó.",
-    "para": 5
+    "para": 5,
+    "viStart": 127.106,
+    "viEnd": 131.349
   },
   {
     "start": 165.68,
     "end": 167.8,
     "text": "“Why,” I cried, “you have an aortic aneurism!”",
     "translation": "“Trời ơi,” tôi thốt lên, “anh bị phình động mạch chủ!”",
-    "para": 5
+    "para": 5,
+    "viStart": 131.609,
+    "viEnd": 133.61
   },
   {
     "start": 168.78,
     "end": 170.78,
     "text": "“That’s what they call it,” he said, placidly.",
     "translation": "“Người ta gọi nó là như thế đấy,” hắn điềm nhiên nói.",
-    "para": 6
+    "para": 6,
+    "viStart": 133.87,
+    "viEnd": 136.002
   },
   {
     "start": 170.98,
     "end": 175.08,
     "text": "“I went to a doctor last week about it, and he told me that it is bound to burst before many days passed.",
     "translation": "“Tuần trước tôi có đi khám bác sĩ về chứng này, và ông ấy bảo nó chắc chắn sẽ vỡ ra chỉ trong vài ngày tới.",
-    "para": 6
+    "para": 6,
+    "viStart": 136.262,
+    "viEnd": 140.503
   },
   {
     "start": 175.74,
     "end": 177.0,
     "text": "It has been getting worse for years.",
     "translation": "Suốt nhiều năm qua bệnh cứ nặng dần lên.",
-    "para": 6
+    "para": 6,
+    "viStart": 140.763,
+    "viEnd": 142.327
   },
   {
     "start": 177.12,
     "end": 180.06,
     "text": "I got it from over-exposure and under-feeding among the Salt Lake Mountains.",
     "translation": "Tôi mắc chứng này do dãi dầu sương gió và thiếu ăn hồi ở vùng núi Salt Lake.",
-    "para": 6
+    "para": 6,
+    "viStart": 142.587,
+    "viEnd": 145.428
   },
   {
     "start": 180.54,
     "end": 185.64,
     "text": "I’ve done my work now, and I don’t care how soon I go, but I should like to leave some account of the business behind me.",
     "translation": "Giờ tôi đã hoàn thành việc của mình rồi, có chết sớm chút nào tôi cũng chẳng màng, nhưng tôi muốn để lại đôi lời kể rõ đầu đuôi sự việc.",
-    "para": 6
+    "para": 6,
+    "viStart": 145.688,
+    "viEnd": 150.808
   },
   {
     "start": 185.66,
     "end": 187.04,
     "text": "I don’t want to be remembered as a common cut-throat.”",
     "translation": "Tôi không muốn người đời nhớ đến mình như một tên sát nhân tầm thường.”",
-    "para": 6
+    "para": 6,
+    "viStart": 151.068,
+    "viEnd": 153.319
   },
   {
     "start": 188.26,
     "end": 193.12,
     "text": "The Inspector and the two detectives had a hurried discussion as to the advisability of allowing him to tell his story.",
     "translation": "Viên Thanh tra và hai viên thám tử vội vã bàn bạc xem có nên để hắn kể câu chuyện của mình hay không.",
-    "para": 7
+    "para": 7,
+    "viStart": 153.579,
+    "viEnd": 157.294
   },
   {
     "start": 193.58,
     "end": 196.6,
     "text": "“Do you consider, Doctor, that there is immediate danger?” the former asked.",
     "translation": "“Thưa Bác sĩ, ông có cho rằng tính mạng hắn đang gặp nguy hiểm tức thì không?” viên Thanh tra hỏi.",
-    "para": 7
+    "para": 7,
+    "viStart": 157.554,
+    "viEnd": 161.033
   },
   {
     "start": 197.08,
     "end": 198.7,
     "text": "“Most certainly there is,” I answered.",
     "translation": "“Chắc chắn là như vậy,” tôi đáp.",
-    "para": 7
+    "para": 7,
+    "viStart": 161.293,
+    "viEnd": 162.409
   },
   {
     "start": 199.2,
     "end": 203.38,
     "text": "“In that case it is clearly our duty, in the interests of justice, to take his statement,” said the Inspector.",
     "translation": "“Trong trường hợp đó, vì lợi ích của công lý, rõ ràng bổn phận của chúng ta là phải ghi nhận lời khai của hắn,” viên Thanh tra nói.",
-    "para": 7
+    "para": 7,
+    "viStart": 162.669,
+    "viEnd": 167.544
   },
   {
     "start": 203.9,
     "end": 207.18,
     "text": "“You are at liberty, sir, to give your account, which I again warn you will be taken down.”",
     "translation": "“Ông được tự do trình bày câu chuyện của mình, thưa ông, và tôi xin cảnh báo lại một lần nữa rằng mọi lời ông nói sẽ được ghi chép lại.”",
-    "para": 7
+    "para": 7,
+    "viStart": 167.804,
+    "viEnd": 173.214
   },
   {
     "start": 207.6,
     "end": 210.8,
     "text": "“I’ll sit down, with your leave,” the prisoner said, suiting the action to the word.",
     "translation": "“Xin phép các ông cho tôi ngồi xuống,” tù nhân nói rồi ngồi xuống ngay.",
-    "para": 7
+    "para": 7,
+    "viStart": 173.474,
+    "viEnd": 176.189
   },
   {
     "start": 211.04,
     "end": 215.68,
     "text": "“This aneurism of mine makes me easily tired, and the tussle we had half an hour ago has not mended matters.",
     "translation": "“Cái chứng phình động mạch này khiến tôi dễ mệt lắm, mà vụ vật lộn nửa tiếng trước cũng chẳng giúp ích gì cho nó.",
-    "para": 7
+    "para": 7,
+    "viStart": 176.449,
+    "viEnd": 180.69
   },
   {
     "start": 215.96,
     "end": 218.68,
     "text": "I’m on the brink of the grave, and I am not likely to lie to you.",
     "translation": "Tôi đã đứng bên miệng lỗ rồi, chẳng việc gì tôi phải nói dối các ông.",
-    "para": 7
+    "para": 7,
+    "viStart": 180.95,
+    "viEnd": 183.63
   },
   {
     "start": 218.68,
     "end": 223.32,
     "text": "Every word I say is the absolute truth, and how you use it is a matter of no consequence to me.”",
     "translation": "Từng lời tôi sắp nói đều là sự thật tuyệt đối, còn các ông sử dụng nó thế nào thì đối với tôi chẳng hề quan trọng.”",
-    "para": 7
+    "para": 7,
+    "viStart": 183.89,
+    "viEnd": 188.404
   },
   {
     "start": 223.6,
     "end": 227.96,
     "text": "With these words, Jefferson Hope leaned back in his chair and began the following remarkable statement.",
     "translation": "Nói đoạn, Jefferson Hope ngả lưng ra ghế và bắt đầu bản lời khai phi thường sau đây.",
-    "para": 7
+    "para": 7,
+    "viStart": 188.664,
+    "viEnd": 192.113
   },
   {
     "start": 228.34,
     "end": 232.58,
     "text": "He spoke in a calm and methodical manner, as though the events which he narrated were commonplace enough.",
     "translation": "Hắn nói bằng giọng điềm tĩnh và rành mạch, như thể những biến cố mà hắn thuật lại chỉ là chuyện thường tình.",
-    "para": 7
+    "para": 7,
+    "viStart": 192.373,
+    "viEnd": 196.287
   },
   {
     "start": 232.88,
     "end": 240.0,
     "text": "I can vouch for the accuracy of the subjoined account, for I have had access to Lestrade’s note-book, in which the prisoner’s words were taken down exactly as they were uttered.",
     "translation": "Tôi có thể bảo đảm cho độ chính xác của bản tường thuật dưới đây, bởi tôi đã được tiếp cận cuốn sổ tay của Lestrade, nơi từng lời của tù nhân được ghi chép nguyên văn đúng như lúc hắn thốt ra.",
-    "para": 7
+    "para": 7,
+    "viStart": 196.547,
+    "viEnd": 203.476
   },
   {
     "start": 240.62,
     "end": 249.62,
     "text": "“It don’t much matter to you why I hated these men,” he said; “it’s enough that they were guilty of the death of two human beings—a father and a daughter—and that they had, therefore, forfeited their own lives.",
     "translation": "“Việc tại sao tôi căm hận hai gã đàn ông đó chẳng quan trọng mấy đối với các ông,” hắn nói; “chỉ cần biết rằng chúng mang tội gây ra cái chết của hai con người—một người cha và một người con gái—và bởi vậy, chúng đã đánh mất quyền được sống của chính mình.",
-    "para": 8
+    "para": 8,
+    "viStart": 203.736,
+    "viEnd": 213.655
   },
   {
     "start": 250.0,
     "end": 255.16,
     "text": "After the lapse of time that has passed since their crime, it was impossible for me to secure a conviction against them in any court.",
     "translation": "Sau ngần ấy thời gian trôi qua kể từ tội ác của chúng, tôi không thể nào buộc tội chúng trước bất kỳ tòa án nào được.",
-    "para": 8
+    "para": 8,
+    "viStart": 213.915,
+    "viEnd": 218.191
   },
   {
     "start": 255.48,
     "end": 260.74,
     "text": "I knew of their guilt though, and I determined that I should be judge, jury, and executioner all rolled into one.",
     "translation": "Nhưng tôi biết rõ tội lỗi của chúng, và tôi quyết tâm mình sẽ vừa là thẩm phán, vừa là bồi thẩm đoàn, lại vừa là đao phủ.",
-    "para": 8
+    "para": 8,
+    "viStart": 218.451,
+    "viEnd": 223.179
   },
   {
     "start": 260.8,
     "end": 263.64,
     "text": "You’d have done the same, if you have any manhood in you, if you had been in my place.",
     "translation": "Nếu các ông có chút khí phách đàn ông nào và ở vào hoàn cảnh của tôi, hẳn các ông cũng sẽ làm y như vậy thôi.",
-    "para": 8
+    "para": 8,
+    "viStart": 223.439,
+    "viEnd": 227.915
   },
   {
     "start": 264.18,
     "end": 267.18,
     "text": "“That girl that I spoke of was to have married me twenty years ago.",
     "translation": "“Cô gái mà tôi vừa nhắc đến đáng lẽ đã cưới tôi từ hai mươi năm trước.",
-    "para": 8
+    "para": 8,
+    "viStart": 228.175,
+    "viEnd": 231.014
   },
   {
     "start": 267.6,
     "end": 271.44,
     "text": "She was forced into marrying that same Drebber, and broke her heart over it.",
     "translation": "Nàng bị ép phải lấy chính tên Drebber đó, và vì thế mà đau buồn đến tan nát cõi lòng.",
-    "para": 8
+    "para": 8,
+    "viStart": 231.274,
+    "viEnd": 234.552
   },
   {
     "start": 271.46,
     "end": 279.44,
     "text": "I took the marriage ring from her dead finger, and I vowed that his dying eyes should rest upon that very ring, and that his last thoughts should be of the crime for which he was punished.",
     "translation": "Tôi đã tháo chiếc nhẫn cưới khỏi ngón tay lạnh giá của nàng, và tôi thề rằng trước khi nhắm mắt, đôi mắt hấp hối của hắn sẽ phải nhìn thấy chính chiếc nhẫn ấy, và ý nghĩ cuối cùng của hắn sẽ phải là về tội ác khiến hắn bị trừng phạt.",
-    "para": 8
+    "para": 8,
+    "viStart": 234.812,
+    "viEnd": 243.568
   },
   {
     "start": 279.9,
     "end": 284.32,
     "text": "I have carried it about with me, and have followed him and his accomplice over two continents until I caught them.",
     "translation": "Tôi mang theo nó bên mình, lần theo dấu hắn cùng tên đồng lõa qua hai lục địa cho tới khi tóm được chúng.",
-    "para": 9
+    "para": 9,
+    "viStart": 243.828,
+    "viEnd": 247.628
   },
   {
     "start": 284.68,
     "end": 286.86,
     "text": "They thought to tire me out, but they could not do it.",
     "translation": "Chúng tưởng sẽ làm tôi kiệt sức mà bỏ cuộc, nhưng chúng đã không làm nổi.",
-    "para": 9
+    "para": 9,
+    "viStart": 247.888,
+    "viEnd": 250.772
   },
   {
     "start": 287.14,
     "end": 292.44,
     "text": "If I die to-morrow, as is likely enough, I die knowing that my work in this world is done, and well done.",
     "translation": "Nếu ngày mai tôi có chết—mà khả năng cao là thế—tôi cũng chết với niềm mãn nguyện rằng việc của mình trên cõi đời này đã hoàn thành, và hoàn thành trọn vẹn.",
-    "para": 9
+    "para": 9,
+    "viStart": 251.032,
+    "viEnd": 256.989
   },
   {
     "start": 292.72,
     "end": 294.38,
     "text": "They have perished, and by my hand.",
     "translation": "Chúng đã bỏ mạng, và chết dưới chính tay tôi.",
-    "para": 9
+    "para": 9,
+    "viStart": 257.249,
+    "viEnd": 259.045
   },
   {
     "start": 294.38,
     "end": 296.96,
     "text": "There is nothing left for me to hope for, or to desire.",
     "translation": "Giờ đây tôi chẳng còn gì để hy vọng hay khao khát nữa.",
-    "para": 9
+    "para": 9,
+    "viStart": 259.305,
+    "viEnd": 261.435
   },
   {
     "start": 297.54,
     "end": 300.96,
     "text": "“They were rich and I was poor, so that it was no easy matter for me to follow them.",
     "translation": "“Chúng giàu có còn tôi nghèo rớt mùng tơi, nên việc bám theo chúng đối với tôi chẳng dễ dàng chút nào.",
-    "para": 9
+    "para": 9,
+    "viStart": 261.695,
+    "viEnd": 265.696
   },
   {
     "start": 301.2,
     "end": 305.9,
     "text": "When I got to London my pocket was about empty, and I found that I must turn my hand to something for my living.",
     "translation": "Khi đặt chân đến London, túi tôi gần như rỗng tuếch, và tôi thấy mình phải làm một nghề gì đó để kiếm sống.",
-    "para": 9
+    "para": 9,
+    "viStart": 265.956,
+    "viEnd": 270.04
   },
   {
     "start": 306.28,
     "end": 311.5,
     "text": "Driving and riding are as natural to me as walking, so I applied at a cabowner’s office, and soon got employment.",
     "translation": "Đánh xe và cưỡi ngựa đối với tôi tự nhiên như đi bộ vậy, thế là tôi xin vào một bãi cho thuê xe ngựa và nhanh chóng kiếm được việc.",
-    "para": 9
+    "para": 9,
+    "viStart": 270.3,
+    "viEnd": 275.419
   },
   {
     "start": 312.2,
     "end": 316.08,
     "text": "I was to bring a certain sum a week to the owner, and whatever was over that I might keep for myself.",
     "translation": "Mỗi tuần tôi phải nộp một khoản tiền cố định cho chủ xe, còn thừa ra bao nhiêu thì tôi được giữ.",
-    "para": 10
+    "para": 10,
+    "viStart": 275.679,
+    "viEnd": 279.479
   },
   {
     "start": 316.48,
     "end": 319.06,
     "text": "There was seldom much over, but I managed to scrape along somehow.",
     "translation": "Hiếm khi nào dư dả được mấy, nhưng tôi vẫn xoay xở sống qua ngày được.",
-    "para": 10
+    "para": 10,
+    "viStart": 279.739,
+    "viEnd": 282.334
   },
   {
     "start": 319.4,
     "end": 325.18,
     "text": "The hardest job was to learn my way about, for I reckon that of all the mazes that ever were contrived, this city is the most confusing.",
     "translation": "Việc khó nhất là học thuộc đường sá, bởi tôi cho rằng trong tất cả những mê cung từng được dựng nên, thành phố này là nơi rối rắm nhất.",
-    "para": 10
+    "para": 10,
+    "viStart": 282.594,
+    "viEnd": 287.512
   },
   {
     "start": 325.58,
     "end": 330.48,
     "text": "I had a map beside me though, and when once I had spotted the principal hotels and stations, I got on pretty well.",
     "translation": "Dù sao tôi cũng mang theo bản đồ bên mình, và một khi đã nắm được vị trí các khách sạn và nhà ga lớn, mọi chuyện trở nên khá suôn sẻ.",
-    "para": 10
+    "para": 10,
+    "viStart": 287.772,
+    "viEnd": 293.105
   },
   {
     "start": 330.84,
     "end": 336.72,
     "text": "“It was some time before I found out where my two gentlemen were living; but I inquired and inquired until at last I dropped across them.",
     "translation": "“Mất một thời gian tôi mới tìm ra chỗ ở của hai quý ông kia; nhưng tôi cứ dò hỏi mãi cho đến khi cuối cùng cũng tình cờ bắt gặp chúng.",
-    "para": 10
+    "para": 10,
+    "viStart": 293.365,
+    "viEnd": 298.478
   },
   {
     "start": 336.72,
     "end": 339.68,
     "text": "They were at a boarding-house at Camberwell, over on the other side of the river.",
     "translation": "Chúng ở trọ tại một nhà khách ở Camberwell, bên kia bờ sông.",
-    "para": 10
+    "para": 10,
+    "viStart": 298.738,
+    "viEnd": 301.19
   },
   {
     "start": 340.26,
     "end": 342.78,
     "text": "When once I found them out I knew that I had them at my mercy.",
     "translation": "Một khi đã tìm ra chúng, tôi biết chúng đã nằm gọn trong lòng bàn tay mình.",
-    "para": 11
+    "para": 11,
+    "viStart": 301.45,
+    "viEnd": 304.295
   },
   {
     "start": 343.14,
     "end": 345.9,
     "text": "I had grown my beard, and there was no chance of their recognizing me.",
     "translation": "Tôi đã để râu rậm nên chẳng có khả năng nào chúng nhận ra tôi được.",
-    "para": 11
+    "para": 11,
+    "viStart": 304.555,
+    "viEnd": 307.155
   },
   {
     "start": 346.08,
     "end": 348.66,
     "text": "I would dog them and follow them until I saw my opportunity.",
     "translation": "Tôi quyết bám riết theo sát chúng cho tới khi thấy thời cơ.",
-    "para": 11
+    "para": 11,
+    "viStart": 307.415,
+    "viEnd": 309.576
   },
   {
     "start": 349.0,
     "end": 351.58,
     "text": "I was determined that they should not escape me again.",
     "translation": "Tôi thề không bao giờ để chúng thoát khỏi tay mình một lần nào nữa.",
-    "para": 11
+    "para": 11,
+    "viStart": 309.836,
+    "viEnd": 312.12
   },
   {
     "start": 352.08,
     "end": 353.74,
     "text": "“They were very near doing it for all that.",
     "translation": "“Ấy thế mà chúng cũng suýt thoát được đấy.",
-    "para": 11
+    "para": 11,
+    "viStart": 312.38,
+    "viEnd": 313.816
   },
   {
     "start": 353.92,
     "end": 356.32,
     "text": "Go where they would about London, I was always at their heels.",
     "translation": "Chúng đi đâu khắp London, tôi đều bám sát gót.",
-    "para": 11
+    "para": 11,
+    "viStart": 314.076,
+    "viEnd": 315.956
   },
   {
     "start": 356.7,
     "end": 361.64,
     "text": "Sometimes I followed them on my cab, and sometimes on foot, but the former was the best, for then they could not get away from me.",
     "translation": "Lúc thì tôi bám theo bằng xe ngựa, lúc thì đi bộ, nhưng đi xe ngựa là tốt nhất vì như thế chúng không thể cắt đuôi tôi được.",
-    "para": 11
+    "para": 11,
+    "viStart": 316.216,
+    "viEnd": 321.062
   },
   {
     "start": 361.64,
     "end": 367.22,
     "text": "It was only early in the morning or late at night that I could earn anything, so that I began to get behindhand with my employer.",
     "translation": "Tôi chỉ có thể kiếm chút tiền vào sáng sớm hoặc tối muộn, nên bắt đầu nợ tiền nộp cho ông chủ.",
-    "para": 11
+    "para": 11,
+    "viStart": 321.322,
+    "viEnd": 325.095
   },
   {
     "start": 367.66,
     "end": 371.02,
     "text": "I did not mind that, however, as long as I could lay my hand upon the men I wanted.",
     "translation": "Tuy nhiên, tôi chẳng bận tâm đến chuyện đó, miễn sao tôi có thể tóm được hai kẻ tôi cần.",
-    "para": 11
+    "para": 11,
+    "viStart": 325.355,
+    "viEnd": 328.757
   },
   {
     "start": 371.54,
     "end": 372.74,
     "text": "“They were very cunning, though.",
     "translation": "“Nhưng chúng rất ranh mãnh.",
-    "para": 12
+    "para": 12,
+    "viStart": 329.017,
+    "viEnd": 330.06
   },
   {
     "start": 372.74,
     "end": 377.66,
     "text": "They must have thought that there was some chance of their being followed, for they would never go out alone, and never after nightfall.",
     "translation": "Hẳn chúng đã ngờ ngợ có khả năng bị theo dõi, nên chẳng bao giờ chịu ra ngoài một mình, và không bao giờ đi sau khi trời tối.",
-    "para": 12
+    "para": 12,
+    "viStart": 330.32,
+    "viEnd": 334.995
   },
   {
     "start": 377.98,
     "end": 381.58,
     "text": "During two weeks I drove behind them every day, and never once saw them separate.",
     "translation": "Suốt hai tuần lễ, ngày nào tôi cũng đánh xe bám theo chúng mà chưa từng một lần thấy chúng tách rời nhau.",
-    "para": 12
+    "para": 12,
+    "viStart": 335.255,
+    "viEnd": 339.134
   },
   {
     "start": 382.24,
     "end": 385.8,
     "text": "Drebber himself was drunk half the time, but Stangerson was not to be caught napping.",
     "translation": "Bản thân Drebber thì say khướt hết nửa thời gian, nhưng Stangerson lại chẳng bao giờ mất cảnh giác.",
-    "para": 12
+    "para": 12,
+    "viStart": 339.394,
+    "viEnd": 343.108
   },
   {
     "start": 386.16,
     "end": 392.54,
     "text": "I watched them late and early, but never saw the ghost of a chance; but I was not discouraged, for something told me that the hour had almost come.",
     "translation": "Tôi rình rập chúng từ sáng sớm đến tối mịt mà chẳng thấy lấy một tia cơ hội; nhưng tôi không nản lòng, vì có điều gì đó mách bảo tôi rằng giờ khắc ấy đã cận kề lắm rồi.",
-    "para": 12
+    "para": 12,
+    "viStart": 343.368,
+    "viEnd": 350.205
   },
   {
     "start": 392.74,
     "end": 397.38,
     "text": "My only fear was that this thing in my chest might burst a little too soon and leave my work undone.",
     "translation": "Nỗi lo duy nhất của tôi là cái khối phình trong ngực này nhỡ đâu vỡ sớm quá một chút, khiến công việc của tôi còn dang dở.",
-    "para": 12
+    "para": 12,
+    "viStart": 350.465,
+    "viEnd": 354.953
   },
   {
     "start": 398.02,
     "end": 404.68,
     "text": "“At last, one evening I was driving up and down Torquay Terrace, as the street was called in which they boarded, when I saw a cab drive up to their door.",
     "translation": "“Cuối cùng, vào một buổi tối khi tôi đang đánh xe qua lại trên phố Torquay Terrace—tên con phố nơi chúng ở trọ—tôi thấy một chiếc xe ngựa chạy tới trước cửa nhà chúng.",
-    "para": 13
+    "para": 13,
+    "viStart": 355.213,
+    "viEnd": 361.411
   },
   {
     "start": 405.14,
     "end": 409.98,
     "text": "Presently some luggage was brought out, and after a time Drebber and Stangerson followed it, and drove off.",
     "translation": "Chẳng mấy chốc có ít hành lý được mang ra, rồi một lát sau Drebber và Stangerson bước theo sau, lên xe đi mất.",
-    "para": 13
+    "para": 13,
+    "viStart": 361.671,
+    "viEnd": 366.228
   },
   {
     "start": 410.2,
     "end": 415.34,
     "text": "I whipped up my horse and kept within sight of them, feeling very ill at ease, for I feared that they were going to shift their quarters.",
     "translation": "Tôi quất ngựa đuổi theo trong tầm mắt, lòng thấp thỏm không yên vì sợ chúng sắp chuyển chỗ ở.",
-    "para": 13
+    "para": 13,
+    "viStart": 366.488,
+    "viEnd": 370.049
   },
   {
     "start": 415.78,
     "end": 420.12,
     "text": "At Euston Station they got out, and I left a boy to hold my horse, and followed them on to the platform.",
     "translation": "Đến ga Euston thì chúng xuống xe, tôi nhờ một thằng bé trông ngựa hộ rồi bám theo chúng vào sân ga.",
-    "para": 13
+    "para": 13,
+    "viStart": 370.309,
+    "viEnd": 374.193
   },
   {
     "start": 420.88,
     "end": 425.72,
     "text": "I heard them ask for the Liverpool train, and the guard answer that one had just gone and there would not be another for some hours.",
     "translation": "Tôi nghe chúng hỏi chuyến tàu đi Liverpool, và người soát vé trả lời rằng một chuyến vừa mới chạy, phải mấy tiếng nữa mới có chuyến tiếp theo.",
-    "para": 14
+    "para": 14,
+    "viStart": 374.453,
+    "viEnd": 379.37
   },
   {
     "start": 426.5,
     "end": 429.4,
     "text": "Stangerson seemed to be put out at that, but Drebber was rather pleased than otherwise.",
     "translation": "Stangerson có vẻ bực dọc vì chuyện đó, nhưng Drebber thì trái lại, trông có vẻ hài lòng hơn.",
-    "para": 14
+    "para": 14,
+    "viStart": 379.63,
+    "viEnd": 383.476
   },
   {
     "start": 429.86,
     "end": 433.66,
     "text": "I got so close to them in the bustle that I could hear every word that passed between them.",
     "translation": "Giữa cảnh ồn ào náo nhiệt, tôi len lại gần chúng đến mức nghe rõ từng lời chúng trao đổi với nhau.",
-    "para": 14
+    "para": 14,
+    "viStart": 383.736,
+    "viEnd": 387.464
   },
   {
     "start": 434.08,
     "end": 438.72,
     "text": "Drebber said that he had a little business of his own to do, and that if the other would wait for him he would soon rejoin him.",
     "translation": "Drebber bảo hắn có chút việc riêng cần giải quyết, và nếu người kia chịu chờ thì hắn sẽ sớm quay lại gặp.",
-    "para": 14
+    "para": 14,
+    "viStart": 387.724,
+    "viEnd": 391.647
   },
   {
     "start": 438.96,
     "end": 442.68,
     "text": "His companion remonstrated with him, and reminded him that they had resolved to stick together.",
     "translation": "Tên đồng bọn phản đối và nhắc hắn nhớ rằng cả hai đã quyết định không tách rời nhau.",
-    "para": 14
+    "para": 14,
+    "viStart": 391.907,
+    "viEnd": 395.223
   },
   {
     "start": 443.2,
     "end": 445.92,
     "text": "Drebber answered that the matter was a delicate one, and that he must go alone.",
     "translation": "Drebber đáp rằng đó là chuyện tế nhị, hắn bắt buộc phải đi một mình.",
-    "para": 14
+    "para": 14,
+    "viStart": 395.483,
+    "viEnd": 398.21
   },
   {
     "start": 446.24,
     "end": 454.38,
     "text": "I could not catch what Stangerson said to that, but the other burst out swearing, and reminded him that he was nothing more than his paid servant, and that he must not presume to dictate to him.",
     "translation": "Tôi không nghe rõ Stangerson đáp lại điều gì, nhưng tên kia bỗng văng tục chửi thề, nhắc cho hắn nhớ rằng hắn chẳng qua chỉ là kẻ làm thuê ăn lương của mình, chớ có lên mặt ra lệnh.",
-    "para": 14
+    "para": 14,
+    "viStart": 398.47,
+    "viEnd": 405.039
   },
   {
     "start": 454.68,
     "end": 465.42,
     "text": "On that the Secretary gave it up as a bad job, and simply bargained with him that if he missed the last train he should rejoin him at Halliday’s Private Hotel; to which Drebber answered that he would be back on the platform before eleven, and made his way out of the station.",
     "translation": "Nghe thế, gã thư ký đành chịu thua, chỉ giao kèo rằng nếu lỡ chuyến tàu cuối thì Drebber phải tới gặp hắn ở Khách sạn tư nhân Halliday; Drebber đáp rằng trước mười một giờ hắn sẽ có mặt lại trên sân ga rồi sải bước ra khỏi nhà ga.",
-    "para": 14
+    "para": 14,
+    "viStart": 405.299,
+    "viEnd": 414.222
   },
   {
     "start": 466.14,
     "end": 469.1,
     "text": "“The moment for which I had waited so long had at last come.",
     "translation": "“Thời khắc mà tôi chờ đợi bấy lâu cuối cùng cũng đã đến.",
-    "para": 15
+    "para": 15,
+    "viStart": 414.482,
+    "viEnd": 416.486
   },
   {
     "start": 469.36,
     "end": 470.9,
     "text": "I had my enemies within my power.",
     "translation": "Kẻ thù của tôi đã nằm trong tay tôi.",
-    "para": 15
+    "para": 15,
+    "viStart": 416.746,
+    "viEnd": 418.426
   },
   {
     "start": 471.16,
     "end": 474.02,
     "text": "Together they could protect each other, but singly they were at my mercy.",
     "translation": "Ở cùng nhau thì chúng có thể bảo vệ lẫn nhau, nhưng khi đứng lẻ loi, chúng hoàn toàn mặc tôi định đoạt.",
-    "para": 15
+    "para": 15,
+    "viStart": 418.686,
+    "viEnd": 422.648
   },
   {
     "start": 474.48,
     "end": 476.5,
     "text": "I did not act, however, with undue precipitation.",
     "translation": "Tuy nhiên, tôi không hành động hấp tấp vội vàng.",
-    "para": 15
+    "para": 15,
+    "viStart": 422.908,
+    "viEnd": 424.628
   },
   {
     "start": 477.06,
     "end": 478.22,
     "text": "My plans were already formed.",
     "translation": "Kế hoạch của tôi đã được vạch sẵn từ trước.",
-    "para": 15
+    "para": 15,
+    "viStart": 424.888,
+    "viEnd": 426.42
   },
   {
     "start": 478.62,
     "end": 485.38,
     "text": "There is no satisfaction in vengeance unless the offender has time to realize who it is that strikes him, and why retribution has come upon him.",
     "translation": "Báo thù sẽ chẳng còn gì thú vị nếu kẻ gây tội không có thời gian để nhận ra ai là người đang giáng đòn xuống đầu hắn, và vì sao sự trừng phạt lại ập đến.",
-    "para": 15
+    "para": 15,
+    "viStart": 426.68,
+    "viEnd": 432.56
   },
   {
     "start": 485.72,
     "end": 492.22,
     "text": "I had my plans arranged by which I should have the opportunity of making the man who had wronged me understand that his old sin had found him out.",
     "translation": "Tôi đã sắp xếp kế hoạch để có cơ hội làm cho kẻ đã gây ra nỗi oan nghiệt cho tôi hiểu rằng tội lỗi năm xưa đã tìm đến đòi nợ hắn.",
-    "para": 15
+    "para": 15,
+    "viStart": 432.82,
+    "viEnd": 437.985
   },
   {
     "start": 492.7,
     "end": 499.38,
     "text": "It chanced that some days before a gentleman who had been engaged in looking over some houses in the Brixton Road had dropped the key of one of them in my carriage.",
     "translation": "Tình cờ vài ngày trước đó, một quý ông đi xem mấy ngôi nhà trên đường Brixton đã đánh rơi chìa khóa của một căn trong số đó trên xe tôi.",
-    "para": 16
+    "para": 16,
+    "viStart": 438.245,
+    "viEnd": 443.446
   },
   {
     "start": 499.9,
     "end": 505.38,
     "text": "It was claimed that same evening, and returned; but in the interval I had taken a moulding of it, and had a duplicate constructed.",
     "translation": "Ngay tối hôm đó ông ta đã tới nhận lại; nhưng trong khoảng thời gian ấy tôi đã kịp lấy khuôn và đánh một chiếc chìa khóa dự phòng.",
-    "para": 16
+    "para": 16,
+    "viStart": 443.706,
+    "viEnd": 448.475
   },
   {
     "start": 505.86,
     "end": 510.96,
     "text": "By means of this I had access to at least one spot in this great city where I could rely upon being free from interruption.",
     "translation": "Nhờ nó, tôi có thể ra vào ít nhất một nơi giữa thành phố rộng lớn này mà chắc chắn sẽ không bị ai quấy rầy.",
-    "para": 16
+    "para": 16,
+    "viStart": 448.735,
+    "viEnd": 453.013
   },
   {
     "start": 511.46,
     "end": 514.78,
     "text": "How to get Drebber to that house was the difficult problem which I had now to solve.",
     "translation": "Làm sao đưa được Drebber tới ngôi nhà đó chính là bài toán hóc búa mà giờ tôi phải giải quyết.",
-    "para": 16
+    "para": 16,
+    "viStart": 453.273,
+    "viEnd": 456.913
   },
   {
     "start": 515.44,
     "end": 520.08,
     "text": "“He walked down the road and went into one or two liquor shops, staying for nearly half-an-hour in the last of them.",
     "translation": "“Hắn đi bộ dọc theo con đường và ghé vào một hai quán rượu, nán lại gần nửa tiếng ở quán cuối cùng.",
-    "para": 16
+    "para": 16,
+    "viStart": 457.173,
+    "viEnd": 460.933
   },
   {
     "start": 520.3,
     "end": 523.46,
     "text": "When he came out he staggered in his walk, and was evidently pretty well on.",
     "translation": "Khi bước ra, hắn đi đứng loạng choạng, rõ ràng là đã ngà ngà say.",
-    "para": 16
+    "para": 16,
+    "viStart": 461.193,
+    "viEnd": 463.909
   },
   {
     "start": 523.82,
     "end": 525.98,
     "text": "There was a hansom just in front of me, and he hailed it.",
     "translation": "Có một chiếc xe hansom ngay phía trước tôi, và hắn vẫy gọi nó.",
-    "para": 16
+    "para": 16,
+    "viStart": 464.169,
+    "viEnd": 466.767
   },
   {
     "start": 526.02,
     "end": 529.76,
     "text": "I followed it so close that the nose of my horse was within a yard of his driver the whole way.",
     "translation": "Tôi bám sát theo sau đến mức mũi ngựa của tôi suốt dọc đường chỉ cách người đánh xe của hắn chưa đầy một thước.",
-    "para": 16
+    "para": 16,
+    "viStart": 467.027,
+    "viEnd": 470.904
   },
   {
     "start": 530.12,
     "end": 536.14,
     "text": "We rattled across Waterloo Bridge and through miles of streets, until, to my astonishment, we found ourselves back in the Terrace in which he had boarded.",
     "translation": "Chúng tôi chạy lộc cộc qua cầu Waterloo và xuyên qua hàng dặm đường phố, cho đến khi, trước sự ngạc nhiên của tôi, chúng tôi lại quay về đúng khu phố Terrace nơi hắn từng ở trọ.",
-    "para": 16
+    "para": 16,
+    "viStart": 471.164,
+    "viEnd": 478.241
   },
   {
     "start": 536.84,
     "end": 542.2,
     "text": "I could not imagine what his intention was in returning there; but I went on and pulled up my cab a hundred yards or so from the house.",
     "translation": "Tôi không thể tưởng tượng nổi hắn quay lại đó với ý định gì; nhưng tôi vẫn đi tiếp và dừng xe cách ngôi nhà chừng trăm thước.",
-    "para": 17
+    "para": 17,
+    "viStart": 478.501,
+    "viEnd": 483.098
   },
   {
     "start": 542.6,
     "end": 543.48,
     "text": "He entered it, and his hansom drove away.",
     "translation": "Hắn bước vào trong, còn chiếc xe hansom kia thì đánh đi.",
-    "para": 17
+    "para": 17,
+    "viStart": 483.358,
+    "viEnd": 485.673
   },
   {
     "start": 545.02,
     "end": 546.36,
     "text": "Give me a glass of water, if you please.",
     "translation": "Làm ơn cho tôi xin một cốc nước.",
-    "para": 18
+    "para": 18,
+    "viStart": 485.933,
+    "viEnd": 487.291
   },
   {
     "start": 546.44,
     "end": 547.72,
     "text": "My mouth gets dry with the talking.”",
     "translation": "Nói nhiều cổ họng tôi khô rát cả rồi.”",
-    "para": 18
+    "para": 18,
+    "viStart": 487.551,
+    "viEnd": 489.114
   },
   {
     "start": 548.52,
     "end": 550.14,
     "text": "I handed him the glass, and he drank it down.",
     "translation": "Tôi đưa cho hắn cốc nước, và hắn uống cạn một hơi.",
-    "para": 18
+    "para": 18,
+    "viStart": 489.374,
+    "viEnd": 491.501
   },
   {
     "start": 550.56,
     "end": 551.84,
     "text": "“That’s better,” he said.",
     "translation": "“Đỡ hơn rồi,” hắn nói.",
-    "para": 18
+    "para": 18,
+    "viStart": 491.761,
+    "viEnd": 492.877
   },
   {
     "start": 551.96,
     "end": 557.08,
     "text": "“Well, I waited for a quarter of an hour, or more, when suddenly there came a noise like people struggling inside the house.",
     "translation": "“Chà, tôi đợi khoảng mười lăm phút hoặc hơn một chút thì bỗng nghe thấy tiếng ồn ào như có người đang ẩu đả bên trong ngôi nhà.",
-    "para": 18
+    "para": 18,
+    "viStart": 493.137,
+    "viEnd": 497.9
   },
   {
     "start": 557.34,
     "end": 564.02,
     "text": "Next moment the door was flung open and two men appeared, one of whom was Drebber, and the other was a young chap whom I had never seen before.",
     "translation": "Ngay giây tiếp theo, cánh cửa bị hất tung và hai người đàn ông xuất hiện, một người là Drebber, còn người kia là một thanh niên tôi chưa từng thấy mặt bao giờ.",
-    "para": 18
+    "para": 18,
+    "viStart": 498.16,
+    "viEnd": 503.958
   },
   {
     "start": 564.24,
     "end": 569.9,
     "text": "This fellow had Drebber by the collar, and when they came to the head of the steps he gave him a shove and a kick which sent him half across the road.",
     "translation": "Chàng trai này túm chặt cổ áo Drebber, và khi ra tới đầu bậc thềm, cậu ta đẩy mạnh kèm một cú đá khiến hắn bay sang tận giữa đường.",
-    "para": 18
+    "para": 18,
+    "viStart": 504.218,
+    "viEnd": 509.267
   },
   {
     "start": 570.44,
     "end": 581.64,
     "text": "‘You hound,’ he cried, shaking his stick at him; ‘I’ll teach you to insult an honest girl!’ He was so hot that I think he would have thrashed Drebber with his cudgel, only that the cur staggered away down the road as fast as his legs would carry him.",
     "translation": "‘Đồ chó săn,’ cậu ta quát, vung gậy về phía hắn; ‘tao sẽ dạy cho mày biết thế nào là xúc phạm một cô gái lương thiện!’ Cậu ta giận sôi máu đến mức tôi nghĩ hẳn cậu ta đã nện cho Drebber một trận bằng chiếc gậy rồi, chỉ tiếc là con chó hèn ấy đã loạng choạng chạy thục mạng dọc theo con phố nhanh hết sức có thể.",
-    "para": 19
+    "para": 19,
+    "viStart": 509.527,
+    "viEnd": 521.929
   },
   {
     "start": 581.84,
     "end": 585.56,
     "text": "He ran as far as the corner, and then, seeing my cab, he hailed me and jumped in.",
     "translation": "Hắn chạy tới tận góc phố, rồi trông thấy xe của tôi liền vẫy gọi và nhảy tót lên.",
-    "para": 19
+    "para": 19,
+    "viStart": 522.189,
+    "viEnd": 525.63
   },
   {
     "start": 585.84,
     "end": 588.2,
     "text": "‘Drive me to Halliday’s Private Hotel,’ said he.",
     "translation": "‘Đưa tao tới Khách sạn tư nhân Halliday,’ hắn bảo.",
-    "para": 19
+    "para": 19,
+    "viStart": 525.89,
+    "viEnd": 527.852
   },
   {
     "start": 588.2,
     "end": 594.9,
     "text": "“When I had him fairly inside my cab, my heart jumped so with joy that I feared lest at this last moment my aneurism might go wrong.",
     "translation": "“Khi đã tóm gọn hắn trong xe mình, tim tôi nhảy lên vì sung sướng đến mức tôi phát sợ rằng ngay vào phút chót này chứng phình động mạch của mình lại giở chứng.",
-    "para": 19
+    "para": 19,
+    "viStart": 528.112,
+    "viEnd": 534.124
   },
   {
     "start": 595.26,
     "end": 598.16,
     "text": "I drove along slowly, weighing in my own mind what it was best to do.",
     "translation": "Tôi cho xe chạy chầm chậm, cân nhắc trong đầu xem nên làm gì là tốt nhất.",
-    "para": 19
+    "para": 19,
+    "viStart": 534.384,
+    "viEnd": 537.419
   },
   {
     "start": 598.4,
     "end": 602.92,
     "text": "I might take him right out into the country, and there in some deserted lane have my last interview with him.",
     "translation": "Tôi có thể chở thẳng hắn ra vùng ngoại ô, rồi ở một con hẻm hoang vắng nào đó tiến hành cuộc nói chuyện cuối cùng với hắn.",
-    "para": 19
+    "para": 19,
+    "viStart": 537.679,
+    "viEnd": 542.163
   },
   {
     "start": 603.18,
     "end": 605.92,
     "text": "I had almost decided upon this, when he solved the problem for me.",
     "translation": "Tôi gần như đã quyết định như thế thì chính hắn lại giải quyết hộ tôi bài toán đó.",
-    "para": 19
+    "para": 19,
+    "viStart": 542.423,
+    "viEnd": 545.593
   },
   {
     "start": 606.16,
     "end": 610.14,
     "text": "The craze for drink had seized him again, and he ordered me to pull up outside a gin palace.",
     "translation": "Cơn thèm rượu lại nổi lên trong hắn, và hắn ra lệnh cho tôi dừng lại trước một quán rượu mạnh.",
-    "para": 19
+    "para": 19,
+    "viStart": 545.853,
+    "viEnd": 549.135
   },
   {
     "start": 610.5,
     "end": 612.56,
     "text": "He went in, leaving word that I should wait for him.",
     "translation": "Hắn bước vào trong, dặn tôi đứng chờ.",
-    "para": 19
+    "para": 19,
+    "viStart": 549.395,
+    "viEnd": 550.791
   },
   {
     "start": 612.74,
     "end": 617.64,
     "text": "There he remained until closing time, and when he came out he was so far gone that I knew the game was in my own hands.",
     "translation": "Hắn nán lại đó cho tới tận giờ đóng cửa, và khi bước ra thì hắn đã say mèm đến mức tôi biết ván cờ đã hoàn toàn nằm trong tay mình.",
-    "para": 19
+    "para": 19,
+    "viStart": 551.051,
+    "viEnd": 556.098
   },
   {
     "start": 617.64,
     "end": 620.22,
     "text": "“Don’t imagine that I intended to kill him in cold blood.",
     "translation": "“Các ông đừng tưởng tôi định giết hắn một cách máu lạnh.",
-    "para": 19
+    "para": 19,
+    "viStart": 556.358,
+    "viEnd": 558.284
   },
   {
     "start": 620.36,
     "end": 624.32,
     "text": "It would only have been rigid justice if I had done so, but I could not bring myself to do it.",
     "translation": "Dù tôi có làm thế thì cũng chỉ là lẽ công bằng nghiêm minh thôi, nhưng tôi không thể ép mình làm vậy được.",
-    "para": 19
+    "para": 19,
+    "viStart": 558.544,
+    "viEnd": 562.423
   },
   {
     "start": 624.4,
     "end": 628.18,
     "text": "I had long determined that he should have a show for his life if he chose to take advantage of it.",
     "translation": "Từ lâu tôi đã quyết định sẽ cho hắn một cơ hội giữ mạng nếu hắn muốn nắm lấy.",
-    "para": 19
+    "para": 19,
+    "viStart": 562.683,
+    "viEnd": 565.64
   },
   {
     "start": 628.4,
     "end": 634.26,
     "text": "Among the many billets which I have filled in America during my wandering life, I was once janitor and sweeper out of the laboratory at York College.",
     "translation": "Trong số vô vàn công việc tôi từng làm ở Mỹ suốt những năm tháng phiêu bạt, có một dạo tôi làm người trông coi kiêm quét dọn phòng thí nghiệm tại trường Đại học York.",
-    "para": 19
+    "para": 19,
+    "viStart": 565.9,
+    "viEnd": 571.742
   },
   {
     "start": 634.82,
     "end": 645.38,
     "text": "One day the professor was lecturing on poisons, and he showed his students some alkaloid, as he called it, which he had extracted from some South American arrow poison, and which was so powerful that the least grain meant instant death.",
     "translation": "Một hôm vị giáo sư giảng bài về các chất độc và cho sinh viên xem một loại ancaloit—như ông gọi—mà ông chiết xuất được từ một loại thuốc độc tẩm mũi tên của Nam Mỹ, mạnh đến mức chỉ một hạt nhỏ xíu cũng gây ra cái chết tức thì.",
-    "para": 20
+    "para": 20,
+    "viStart": 572.002,
+    "viEnd": 581.117
   },
   {
     "start": 645.38,
     "end": 650.96,
     "text": "I spotted the bottle in which this preparation was kept, and when they were all gone, I helped myself to a little of it.",
     "translation": "Tôi để ý chiếc lọ đựng thứ thuốc ấy, và khi mọi người về hết, tôi bèn lấy trộm một ít.",
-    "para": 20
+    "para": 20,
+    "viStart": 581.377,
+    "viEnd": 584.733
   },
   {
     "start": 651.36,
     "end": 658.48,
     "text": "I was a fairly good dispenser, so I worked this alkaloid into small, soluble pills, and each pill I put in a box with a similar pill made without the poison.",
     "translation": "Tôi vốn khá khéo tay trong việc bào chế, nên tôi nặn thứ ancaloit ấy thành những viên thuốc nhỏ dễ tan, rồi đặt mỗi viên vào một chiếc hộp cùng với một viên khác giống hệt nhưng không có độc.",
-    "para": 20
+    "para": 20,
+    "viStart": 584.993,
+    "viEnd": 592.31
   },
   {
     "start": 659.06,
     "end": 665.9,
     "text": "I determined at the time that when I had my chance, my gentlemen should each have a draw out of one of these boxes, while I ate the pill that remained.",
     "translation": "Ngay lúc đó tôi đã quyết định rằng khi có cơ hội, mỗi quý ông kia sẽ được tự tay chọn một viên từ trong hộp, còn tôi sẽ nuốt viên còn lại.",
-    "para": 20
+    "para": 20,
+    "viStart": 592.57,
+    "viEnd": 598.017
   },
   {
     "start": 666.48,
     "end": 669.62,
     "text": "It would be quite as deadly, and a good deal less noisy than firing across a handkerchief.",
     "translation": "Cách đó vừa chí mạng ngang ngửa mà lại ít ồn ào hơn nhiều so với kiểu đấu súng qua chiếc khăn tay.",
-    "para": 20
+    "para": 20,
+    "viStart": 598.277,
+    "viEnd": 602.154
   },
   {
     "start": 670.56,
     "end": 675.8,
     "text": "From that day I had always my pill boxes about with me, and the time had now come when I was to use them.",
     "translation": "Từ ngày đó tôi luôn mang theo mấy hộp thuốc viên bên mình, và giờ phút để tôi sử dụng chúng cuối cùng đã tới.",
-    "para": 21
+    "para": 21,
+    "viStart": 602.414,
+    "viEnd": 606.293
   },
   {
     "start": 676.04,
     "end": 680.44,
     "text": "“It was nearer one than twelve, and a wild, bleak night, blowing hard and raining in torrents.",
     "translation": "“Lúc đó đã gần một giờ sáng hơn là mười hai giờ, một đêm mưa gió bão bùng, ảm đạm, gió thổi rít từng cơn và mưa trút như thác đổ.",
-    "para": 21
+    "para": 21,
+    "viStart": 606.553,
+    "viEnd": 611.701
   },
   {
     "start": 681.14,
     "end": 685.56,
     "text": "Dismal as it was outside, I was glad within—so glad that I could have shouted out from pure exultation.",
     "translation": "Bên ngoài ảm đạm bao nhiêu thì lòng tôi lại hân hoan bấy nhiêu—hân hoan đến mức tôi chỉ muốn hét lên vì quá đỗi khoan khoái.",
-    "para": 21
+    "para": 21,
+    "viStart": 611.961,
+    "viEnd": 616.727
   },
   {
     "start": 686.0,
     "end": 693.76,
     "text": "If any of you gentlemen have ever pined for a thing, and longed for it during twenty long years, and then suddenly found it within your reach, you would understand my feelings.",
     "translation": "Nếu trong số các ông ở đây có ai từng khao khát, mong mỏi một điều gì suốt hai mươi năm ròng rã, rồi đột nhiên thấy nó nằm ngay trong tầm tay, hẳn các ông sẽ hiểu được cảm giác của tôi.",
-    "para": 21
+    "para": 21,
+    "viStart": 616.987,
+    "viEnd": 624.068
   },
   {
     "start": 694.38,
     "end": 699.52,
     "text": "I lit a cigar, and puffed at it to steady my nerves, but my hands were trembling, and my temples throbbing with excitement.",
     "translation": "Tôi châm một điếu xì gà, rít vài hơi để trấn tĩnh thần kinh, nhưng hai tay tôi vẫn run rẩy còn hai bên thái dương thì giật thình thịch vì phấn khích.",
-    "para": 21
+    "para": 21,
+    "viStart": 624.328,
+    "viEnd": 629.81
   },
   {
     "start": 699.78,
     "end": 706.82,
     "text": "As I drove, I could see old John Ferrier and sweet Lucy looking at me out of the darkness and smiling at me, just as plain as I see you all in this room.",
     "translation": "Vừa đánh xe, tôi vừa nhìn thấy ông già John Ferrier và nàng Lucy dịu hiền đang từ trong bóng tối nhìn tôi mỉm cười, rõ mồn một như tôi đang nhìn thấy tất cả các ông trong căn phòng này vậy.",
-    "para": 21
+    "para": 21,
+    "viStart": 630.07,
+    "viEnd": 637.433
   },
   {
     "start": 707.18,
     "end": 712.06,
     "text": "All the way they were ahead of me, one on each side of the horse until I pulled up at the house in the Brixton Road.",
     "translation": "Suốt dọc đường hai người họ cứ đi phía trước tôi, mỗi người một bên con ngựa cho tới khi tôi dừng xe trước ngôi nhà trên đường Brixton.",
-    "para": 21
+    "para": 21,
+    "viStart": 637.693,
+    "viEnd": 642.5
   },
   {
     "start": 712.44,
     "end": 716.02,
     "text": "“There was not a soul to be seen, nor a sound to be heard, except the dripping of the rain.",
     "translation": "“Không một bóng người qua lại, cũng chẳng một âm thanh nào ngoài tiếng mưa rơi tí tách.",
-    "para": 21
+    "para": 21,
+    "viStart": 642.76,
+    "viEnd": 645.681
   },
   {
     "start": 716.54,
     "end": 720.4,
     "text": "When I looked in at the window, I found Drebber all huddled together in a drunken sleep.",
     "translation": "Khi nhìn qua cửa sổ xe, tôi thấy Drebber đang co ro ngủ say như chết.",
-    "para": 22
+    "para": 22,
+    "viStart": 645.941,
+    "viEnd": 648.941
   },
   {
     "start": 720.78,
     "end": 723.34,
     "text": "I shook him by the arm, ‘It’s time to get out,’ I said.",
     "translation": "Tôi lay cánh tay hắn: ‘Đến nơi rồi, xuống xe đi,’ tôi nói.",
-    "para": 22
+    "para": 22,
+    "viStart": 649.201,
+    "viEnd": 651.76
   },
   {
     "start": 723.92,
     "end": 725.54,
     "text": "“‘All right, cabby,’ said he.",
     "translation": "“‘Được rồi, bác đánh xe,’ hắn đáp.",
-    "para": 22
+    "para": 22,
+    "viStart": 652.02,
+    "viEnd": 653.38
   },
   {
     "start": 725.82,
     "end": 731.18,
     "text": "“I suppose he thought we had come to the hotel that he had mentioned, for he got out without another word, and followed me down the garden.",
     "translation": "“Tôi đoán hắn tưởng đã về tới khách sạn mà hắn nói, nên hắn xuống xe chẳng nói thêm lời nào rồi lững thững đi theo tôi qua khu vườn.",
-    "para": 22
+    "para": 22,
+    "viStart": 653.64,
+    "viEnd": 658.561
   },
   {
     "start": 731.66,
     "end": 734.4,
     "text": "I had to walk beside him to keep him steady, for he was still a little top-heavy.",
     "translation": "Tôi phải đi sát bên cạnh để dìu hắn khỏi ngã, vì hắn vẫn còn hơi loạng choạng.",
-    "para": 22
+    "para": 22,
+    "viStart": 658.821,
+    "viEnd": 661.914
   },
   {
     "start": 734.76,
     "end": 737.56,
     "text": "When we came to the door, I opened it, and led him into the front room.",
     "translation": "Tới cửa, tôi mở khóa và dẫn hắn vào căn phòng phía trước.",
-    "para": 22
+    "para": 22,
+    "viStart": 662.174,
+    "viEnd": 664.419
   },
   {
     "start": 737.84,
     "end": 741.94,
     "text": "I give you my word that all the way, the father and the daughter were walking in front of us.",
     "translation": "Tôi xin thề với các ông rằng suốt quãng đường đó, hai cha con họ vẫn luôn bước đi phía trước chúng tôi.",
-    "para": 22
+    "para": 22,
+    "viStart": 664.679,
+    "viEnd": 668.442
   },
   {
     "start": 742.38,
     "end": 745.26,
     "text": "“‘It’s infernally dark,’ said he, stamping about.",
     "translation": "“‘Tối như hũ nút thế này,’ hắn càu nhàu, giậm chân bước loanh quanh.",
-    "para": 22
+    "para": 22,
+    "viStart": 668.702,
+    "viEnd": 671.289
   },
   {
     "start": 745.6,
     "end": 750.08,
     "text": "“‘We’ll soon have a light,’ I said, striking a match and putting it to a wax candle which I had brought with me.",
     "translation": "“‘Sẽ có ánh sáng ngay đây,’ tôi nói, quẹt một que diêm châm vào cây nến sáp tôi mang theo.",
-    "para": 22
+    "para": 22,
+    "viStart": 671.549,
+    "viEnd": 674.958
   },
   {
     "start": 750.34,
     "end": 756.42,
     "text": "‘Now, Enoch Drebber,’ I continued, turning to him, and holding the light to my own face, ‘who am I?’",
     "translation": "‘Nào, Enoch Drebber,’ tôi nói tiếp, quay lại đối diện hắn và giơ ngọn nến lên sát mặt mình, ‘tao là ai?’",
-    "para": 22
+    "para": 22,
+    "viStart": 675.218,
+    "viEnd": 679.298
   },
   {
     "start": 756.42,
     "end": 763.76,
     "text": "“He gazed at me with bleared, drunken eyes for a moment, and then I saw a horror spring up in them, and convulse his whole features, which showed me that he knew me.",
     "translation": "“Hắn trân trối nhìn tôi bằng đôi mắt lờ đờ vì rượu trong giây lát, rồi tôi thấy nỗi kinh hoàng bùng lên trong mắt hắn, làm vặn vẹo cả gương mặt hắn, điều đó cho tôi biết hắn đã nhận ra tôi.",
-    "para": 22
+    "para": 22,
+    "viStart": 679.558,
+    "viEnd": 686.55
   },
   {
     "start": 764.06,
     "end": 769.52,
     "text": "He staggered back with a livid face, and I saw the perspiration break out upon his brow, while his teeth chattered in his head.",
     "translation": "Hắn lảo đảo lùi lại, mặt tái xám như tro, và tôi thấy mồ hôi vã ra trên trán hắn trong khi hai hàm răng đánh lập cập.",
-    "para": 22
+    "para": 22,
+    "viStart": 686.81,
+    "viEnd": 691.813
   },
   {
     "start": 769.8,
     "end": 773.32,
     "text": "At the sight, I leaned my back against the door and laughed loud and long.",
     "translation": "Nhìn cảnh tượng đó, tôi tựa lưng vào cửa và phá lên cười sảng khoái hồi lâu.",
-    "para": 22
+    "para": 22,
+    "viStart": 692.073,
+    "viEnd": 694.754
   },
   {
     "start": 773.52,
     "end": 778.94,
     "text": "I had always known that vengeance would be sweet, but I had never hoped for the contentment of soul which now possessed me.",
     "translation": "Tôi vẫn luôn biết báo thù sẽ ngọt ngào lắm, nhưng tôi chưa bao giờ dám mơ tới cảm giác mãn nguyện trong tâm hồn đang xâm chiếm lấy tôi lúc ấy.",
-    "para": 22
+    "para": 22,
+    "viStart": 695.014,
+    "viEnd": 699.934
   },
   {
     "start": 778.94,
     "end": 785.06,
     "text": "“‘You dog!’ I said; ‘I have hunted you from Salt Lake City to St. Petersburg, and you have always escaped me.",
     "translation": "“‘Đồ chó đẻ!’ tôi nói; ‘tao đã săn lùng mày từ Salt Lake City tới tận St. Petersburg, và lần nào mày cũng thoát khỏi tay tao.",
-    "para": 22
+    "para": 22,
+    "viStart": 700.194,
+    "viEnd": 705.712
   },
   {
     "start": 785.22,
     "end": 795.32,
     "text": "Now, at last your wanderings have come to an end, for either you or I shall never see to-morrow’s sun rise.’ He shrunk still further away as I spoke, and I could see on his face that he thought I was mad.",
     "translation": "Giờ đây, cuộc chạy trốn của mày cuối cùng đã chấm dứt, bởi một trong hai đứa—mày hoặc tao—sẽ không bao giờ còn thấy mặt trời mọc ngày mai nữa.’ Hắn càng rúm ró lùi xa hơn khi nghe tôi nói, và nhìn nét mặt hắn tôi biết hắn tưởng tôi đã hóa điên.",
-    "para": 22
+    "para": 22,
+    "viStart": 705.972,
+    "viEnd": 715.571
   },
   {
     "start": 795.64,
     "end": 796.64,
     "text": "So I was for the time.",
     "translation": "Lúc ấy tôi cũng điên thật.",
-    "para": 22
+    "para": 22,
+    "viStart": 715.831,
+    "viEnd": 716.949
   },
   {
     "start": 796.88,
     "end": 803.46,
     "text": "The pulses in my temples beat like sledge-hammers, and I believe I would have had a fit of some sort if the blood had not gushed from my nose and relieved me.",
     "translation": "Mạch máu hai bên thái dương tôi đập mạnh như búa bổ, và tôi tin chắc mình đã lên cơn đột quỵ nào đó rồi nếu máu mũi không trào ra làm tôi dịu bớt.",
-    "para": 22
+    "para": 22,
+    "viStart": 717.209,
+    "viEnd": 723.049
   },
   {
     "start": 803.82,
     "end": 808.7,
     "text": "“‘What do you think of Lucy Ferrier now?’ I cried, locking the door, and shaking the key in his face.",
     "translation": "“‘Giờ mày nghĩ sao về Lucy Ferrier hả?’ tôi gào lên, khóa trái cửa lại rồi lắc lắc chùm chìa khóa trước mặt hắn.",
-    "para": 22
+    "para": 22,
+    "viStart": 723.309,
+    "viEnd": 727.585
   },
   {
     "start": 808.98,
     "end": 814.84,
     "text": "‘Punishment has been slow in coming, but it has overtaken you at last.’ I saw his coward lips tremble as I spoke.",
     "translation": "‘Sự trừng phạt đến chậm thật đấy, nhưng cuối cùng nó cũng đã bắt kịp mày rồi.’ Tôi thấy đôi môi hèn hạ của hắn run bần bật khi nghe tôi nói.",
-    "para": 22
+    "para": 22,
+    "viStart": 727.845,
+    "viEnd": 733.217
   },
   {
     "start": 814.86,
     "end": 817.28,
     "text": "He would have begged for his life, but he knew well that it was useless.",
     "translation": "Hắn định van xin tha mạng, nhưng hắn thừa biết làm thế cũng vô ích.",
-    "para": 22
+    "para": 22,
+    "viStart": 733.477,
+    "viEnd": 736.037
   },
   {
     "start": 817.64,
     "end": 819.78,
     "text": "“‘Would you murder me?’ he stammered.",
     "translation": "“‘Mày định giết tao sao?’ hắn lắp bắp.",
-    "para": 22
+    "para": 22,
+    "viStart": 736.297,
+    "viEnd": 737.741
   },
   {
     "start": 820.28,
     "end": 821.98,
     "text": "“‘There is no murder,’ I answered.",
     "translation": "“‘Chẳng có chuyện giết người nào ở đây cả,’ tôi đáp.",
-    "para": 23
+    "para": 23,
+    "viStart": 738.001,
+    "viEnd": 739.796
   },
   {
     "start": 822.46,
     "end": 824.12,
     "text": "‘Who talks of murdering a mad dog?",
     "translation": "‘Ai lại gọi đánh chết một con chó dại là giết người?",
-    "para": 23
+    "para": 23,
+    "viStart": 740.056,
+    "viEnd": 742.055
   },
   {
     "start": 824.24,
     "end": 830.58,
     "text": "What mercy had you upon my poor darling, when you dragged her from her slaughtered father, and bore her away to your accursed and shameless harem.’",
     "translation": "Mày đã có chút lòng thương xót nào với người yêu tội nghiệp của tao đâu, khi mày lôi nàng đi khỏi xác người cha bị sát hại của nàng và bắt nàng vào cái hậu cung đáng nguyền rủa, vô liêm sỉ của mày.’",
-    "para": 23
+    "para": 23,
+    "viStart": 742.315,
+    "viEnd": 749.596
   },
   {
     "start": 831.12,
     "end": 833.66,
     "text": "“‘It was not I who killed her father,’ he cried.",
     "translation": "“‘Không phải tao giết cha cô ta,’ hắn kêu lên.",
-    "para": 23
+    "para": 23,
+    "viStart": 749.856,
+    "viEnd": 751.702
   },
   {
     "start": 833.84,
     "end": 837.82,
     "text": "“‘But it was you who broke her innocent heart,’ I shrieked, thrusting the box before him.",
     "translation": "“‘Nhưng chính mày đã làm tan nát trái tim ngây thơ của nàng,’ tôi hét lên, dí chiếc hộp vào trước mặt hắn.",
-    "para": 23
+    "para": 23,
+    "viStart": 751.962,
+    "viEnd": 755.878
   },
   {
     "start": 838.02,
     "end": 839.98,
     "text": "‘Let the high God judge between us.",
     "translation": "‘Hãy để Chúa Trời trên cao phán xét giữa hai ta.",
-    "para": 23
+    "para": 23,
+    "viStart": 756.138,
+    "viEnd": 757.892
   },
   {
     "start": 840.06,
     "end": 840.94,
     "text": "Choose and eat.",
     "translation": "Chọn lấy một viên mà nuốt đi.",
-    "para": 23
+    "para": 23,
+    "viStart": 758.152,
+    "viEnd": 759.403
   },
   {
     "start": 841.14,
     "end": 843.26,
     "text": "There is death in one and life in the other.",
     "translation": "Một viên là cái chết, viên kia là sự sống.",
-    "para": 23
+    "para": 23,
+    "viStart": 759.663,
+    "viEnd": 761.388
   },
   {
     "start": 843.52,
     "end": 844.46,
     "text": "I shall take what you leave.",
     "translation": "Tao sẽ uống viên mày để lại.",
-    "para": 23
+    "para": 23,
+    "viStart": 761.648,
+    "viEnd": 762.855
   },
   {
     "start": 844.7,
     "end": 848.0,
     "text": "Let us see if there is justice upon the earth, or if we are ruled by chance.’",
     "translation": "Hãy xem trên đời này có công lý hay chúng ta chỉ bị định đoạt bởi sự may rủi.’",
-    "para": 23
+    "para": 23,
+    "viStart": 763.115,
+    "viEnd": 766.524
   },
   {
     "start": 848.34,
     "end": 853.78,
     "text": "“He cowered away with wild cries and prayers for mercy, but I drew my knife and held it to his throat until he had obeyed me.",
     "translation": "“Hắn rúm ró lùi lại, kêu gào thảm thiết và van xin tha mạng, nhưng tôi rút dao kê sát cổ họng hắn cho tới khi hắn chịu nghe lời.",
-    "para": 23
+    "para": 23,
+    "viStart": 766.784,
+    "viEnd": 771.739
   },
   {
     "start": 853.94,
     "end": 860.46,
     "text": "Then I swallowed the other, and we stood facing one another in silence for a minute or more, waiting to see which was to live and which was to die.",
     "translation": "Sau đó tôi nuốt viên còn lại, và hai chúng tôi đứng đối mặt nhau trong im lặng suốt hơn một phút, chờ xem ai sẽ sống và ai sẽ chết.",
-    "para": 23
+    "para": 23,
+    "viStart": 771.999,
+    "viEnd": 777.366
   },
   {
     "start": 860.94,
     "end": 866.56,
     "text": "Shall I ever forget the look which came over his face when the first warning pangs told him that the poison was in his system?",
     "translation": "Liệu tôi có bao giờ quên được vẻ mặt hiện lên trên gương mặt hắn khi những cơn đau báo hiệu đầu tiên cho hắn biết chất độc đã ngấm vào người không?",
-    "para": 24
+    "para": 24,
+    "viStart": 777.626,
+    "viEnd": 782.543
   },
   {
     "start": 867.06,
     "end": 870.7,
     "text": "I laughed as I saw it, and held Lucy’s marriage ring in front of his eyes.",
     "translation": "Tôi bật cười khi thấy cảnh ấy, và giơ chiếc nhẫn cưới của Lucy ra ngay trước mắt hắn.",
-    "para": 24
+    "para": 24,
+    "viStart": 782.803,
+    "viEnd": 785.967
   },
   {
     "start": 871.14,
     "end": 873.68,
     "text": "It was but for a moment, for the action of the alkaloid is rapid.",
     "translation": "Chỉ trong khoảnh khắc thôi, bởi tác dụng của chất ancaloit rất nhanh.",
-    "para": 24
+    "para": 24,
+    "viStart": 786.227,
+    "viEnd": 788.784
   },
   {
     "start": 874.24,
     "end": 880.5,
     "text": "A spasm of pain contorted his features; he threw his hands out in front of him, staggered, and then, with a hoarse cry, fell heavily upon the floor.",
     "translation": "Một cơn co thắt đau đớn làm gương mặt hắn méo xệch đi; hắn vung hai tay ra trước mặt, lảo đảo, rồi bật ra một tiếng rên khàn đặc và ngã vật xuống sàn.",
-    "para": 24
+    "para": 24,
+    "viStart": 789.044,
+    "viEnd": 794.843
   },
   {
     "start": 881.04,
     "end": 883.78,
     "text": "I turned him over with my foot, and placed my hand upon his heart.",
     "translation": "Tôi lấy chân lật ngửa hắn lên rồi đặt tay lên ngực hắn.",
-    "para": 24
+    "para": 24,
+    "viStart": 795.103,
+    "viEnd": 797.232
   },
   {
     "start": 883.92,
     "end": 884.8,
     "text": "There was no movement.",
     "translation": "Không còn nhịp đập nào nữa.",
-    "para": 24
+    "para": 24,
+    "viStart": 797.492,
+    "viEnd": 798.569
   },
   {
     "start": 885.1,
     "end": 885.76,
     "text": "He was dead!",
     "translation": "Hắn đã chết!",
-    "para": 24
+    "para": 24,
+    "viStart": 798.829,
+    "viEnd": 799.51
   },
   {
     "start": 886.14,
     "end": 889.28,
     "text": "“The blood had been streaming from my nose, but I had taken no notice of it.",
     "translation": "“Máu từ mũi tôi vẫn chảy ròng ròng, nhưng tôi chẳng hề để ý.",
-    "para": 24
+    "para": 24,
+    "viStart": 799.77,
+    "viEnd": 802.164
   },
   {
     "start": 889.32,
     "end": 892.2,
     "text": "I don’t know what it was that put it into my head to write upon the wall with it.",
     "translation": "Tôi cũng chẳng biết điều gì xui khiến tôi dùng máu viết lên tường nữa.",
-    "para": 24
+    "para": 24,
+    "viStart": 802.424,
+    "viEnd": 804.778
   },
   {
     "start": 892.36,
     "end": 897.06,
     "text": "Perhaps it was some mischievous idea of setting the police upon a wrong track, for I felt light-hearted and cheerful.",
     "translation": "Có lẽ đó là một ý nghĩ tinh quái muốn đánh lạc hướng cảnh sát, bởi lúc ấy tôi thấy lòng nhẹ nhõm và phơi phới lạ thường.",
-    "para": 24
+    "para": 24,
+    "viStart": 805.038,
+    "viEnd": 809.839
   },
   {
     "start": 897.42,
     "end": 904.28,
     "text": "I remembered a German being found in New York with RACHE written up above him, and it was argued at the time in the newspapers that the secret societies must have done it.",
     "translation": "Tôi nhớ từng có một người Đức bị phát hiện chết ở New York với chữ RACHE viết phía trên xác, và hồi đó báo chí cứ tranh cãi rằng chắc chắn là do các hội kín gây ra.",
-    "para": 24
+    "para": 24,
+    "viStart": 810.099,
+    "viEnd": 817.1
   },
   {
     "start": 904.5,
     "end": 911.1,
     "text": "I guessed that what puzzled the New Yorkers would puzzle the Londoners, so I dipped my finger in my own blood and printed it on a convenient place on the wall.",
     "translation": "Tôi đoán thứ từng làm dân New York bối rối chắc cũng sẽ làm dân London đau đầu, thế là tôi nhúng ngón tay vào máu mình rồi viết lên một chỗ dễ thấy trên tường.",
-    "para": 24
+    "para": 24,
+    "viStart": 817.36,
+    "viEnd": 823.372
   },
   {
     "start": 911.48,
     "end": 915.56,
     "text": "Then I walked down to my cab and found that there was nobody about, and that the night was still very wild.",
     "translation": "Xong xuôi, tôi đi ra xe ngựa thì thấy chẳng có ai quanh đó, còn đêm thì vẫn mưa gió tơi bời.",
-    "para": 24
+    "para": 24,
+    "viStart": 823.632,
+    "viEnd": 827.434
   },
   {
     "start": 915.96,
     "end": 921.28,
     "text": "I had driven some distance when I put my hand into the pocket in which I usually kept Lucy’s ring, and found that it was not there.",
     "translation": "Tôi đã đánh xe đi được một quãng thì thọc tay vào chiếc túi vốn thường cất nhẫn của Lucy và phát hiện nó không còn ở đó.",
-    "para": 24
+    "para": 24,
+    "viStart": 827.694,
+    "viEnd": 832.329
   },
   {
     "start": 921.52,
     "end": 924.84,
     "text": "I was thunderstruck at this, for it was the only memento that I had of her.",
     "translation": "Tôi bàng hoàng như sét đánh, bởi đó là kỷ vật duy nhất tôi còn giữ của nàng.",
-    "para": 24
+    "para": 24,
+    "viStart": 832.589,
+    "viEnd": 835.468
   },
   {
     "start": 925.14,
     "end": 933.72,
     "text": "Thinking that I might have dropped it when I stooped over Drebber’s body, I drove back, and leaving my cab in a side street, I went boldly up to the house—for I was ready to dare anything rather than lose the ring.",
     "translation": "Nghĩ rằng có thể mình đã đánh rơi nó lúc cúi xuống xác Drebber, tôi quay xe lại, để xe ở một con phố nhỏ bên cạnh rồi liều lĩnh đi thẳng vào ngôi nhà—bởi tôi sẵn sàng đánh đổi bất cứ thứ gì chứ quyết không để mất chiếc nhẫn.",
-    "para": 24
+    "para": 24,
+    "viStart": 835.728,
+    "viEnd": 844.09
   },
   {
     "start": 934.1,
     "end": 941.24,
     "text": "When I arrived there, I walked right into the arms of a police-officer who was coming out, and only managed to disarm his suspicions by pretending to be hopelessly drunk.",
     "translation": "Khi tới nơi, tôi đụng độ ngay một viên cảnh sát đang bước ra, và chỉ kịp đánh tan nghi ngờ của ông ta bằng cách giả vờ say bí tỉ.",
-    "para": 24
+    "para": 24,
+    "viStart": 844.35,
+    "viEnd": 849.355
   },
   {
     "start": 941.74,
     "end": 943.72,
     "text": "“That was how Enoch Drebber came to his end.",
     "translation": "“Đó là cách Enoch Drebber đi tới kết cục của hắn.",
-    "para": 25
+    "para": 25,
+    "viStart": 849.615,
+    "viEnd": 851.534
   },
   {
     "start": 944.14,
     "end": 948.28,
     "text": "All I had to do then was to do as much for Stangerson, and so pay off John Ferrier’s debt.",
     "translation": "Việc duy nhất còn lại tôi phải làm là xử lý nốt Stangerson theo cách tương tự để trả xong món nợ máu cho John Ferrier.",
-    "para": 25
+    "para": 25,
+    "viStart": 851.794,
+    "viEnd": 856.519
   },
   {
     "start": 948.56,
     "end": 952.88,
     "text": "I knew that he was staying at Halliday’s Private Hotel, and I hung about all day, but he never came out.",
     "translation": "Tôi biết hắn đang trọ ở Khách sạn tư nhân Halliday nên lảng vảng quanh đó suốt cả ngày, nhưng hắn chẳng chịu ló mặt ra ngoài.",
-    "para": 25
+    "para": 25,
+    "viStart": 856.779,
+    "viEnd": 861.83
   },
   {
     "start": 953.14,
     "end": 955.58,
     "text": "I fancy that he suspected something when Drebber failed to put in an appearance.",
     "translation": "Tôi đoán hắn đã sinh nghi khi không thấy Drebber xuất hiện.",
-    "para": 25
+    "para": 25,
+    "viStart": 862.09,
+    "viEnd": 864.368
   },
   {
     "start": 956.5,
     "end": 958.72,
     "text": "He was cunning, was Stangerson, and always on his guard.",
     "translation": "Stangerson vốn ranh mãnh lắm, lúc nào cũng đề phòng cẩn mật.",
-    "para": 26
+    "para": 26,
+    "viStart": 864.628,
+    "viEnd": 867.063
   },
   {
     "start": 959.04,
     "end": 962.22,
     "text": "If he thought he could keep me off by staying indoors he was very much mistaken.",
     "translation": "Nhưng nếu hắn tưởng cứ cố thủ trong nhà là tránh được tôi thì hắn đã lầm to.",
-    "para": 26
+    "para": 26,
+    "viStart": 867.323,
+    "viEnd": 870.397
   },
   {
     "start": 962.8,
     "end": 971.38,
     "text": "I soon found out which was the window of his bedroom, and early next morning I took advantage of some ladders which were lying in the lane behind the hotel, and so made my way into his room in the grey of the dawn.",
     "translation": "Tôi nhanh chóng dò ra đâu là cửa sổ phòng ngủ của hắn, và sáng sớm hôm sau tôi tận dụng mấy chiếc thang để trong con hẻm phía sau khách sạn để đột nhập vào phòng hắn giữa lúc trời mờ sáng.",
-    "para": 26
+    "para": 26,
+    "viStart": 870.657,
+    "viEnd": 877.737
   },
   {
     "start": 971.82,
     "end": 977.02,
     "text": "I woke him up and told him that the hour had come when he was to answer for the life he had taken so long before.",
     "translation": "Tôi đánh thức hắn dậy và bảo rằng giờ phút hắn phải đền mạng cho sinh mạng hắn đã cướp đi năm xưa cuối cùng cũng tới.",
-    "para": 26
+    "para": 26,
+    "viStart": 877.997,
+    "viEnd": 882.236
   },
   {
     "start": 977.02,
     "end": 980.86,
     "text": "I described Drebber’s death to him, and I gave him the same choice of the poisoned pills.",
     "translation": "Tôi kể cho hắn nghe cái chết của Drebber, rồi đưa cho hắn đúng sự lựa chọn hai viên thuốc độc ấy.",
-    "para": 26
+    "para": 26,
+    "viStart": 882.496,
+    "viEnd": 886.175
   },
   {
     "start": 981.12,
     "end": 985.72,
     "text": "Instead of grasping at the chance of safety which that offered him, he sprang from his bed and flew at my throat.",
     "translation": "Thay vì nắm lấy cơ hội sống sót mà điều đó mang lại, hắn bật dậy khỏi giường lao vào bóp cổ tôi.",
-    "para": 26
+    "para": 26,
+    "viStart": 886.435,
+    "viEnd": 890.319
   },
   {
     "start": 985.98,
     "end": 987.68,
     "text": "In self-defence I stabbed him to the heart.",
     "translation": "Để tự vệ, tôi đã đâm thẳng vào tim hắn.",
-    "para": 26
+    "para": 26,
+    "viStart": 890.579,
+    "viEnd": 892.252
   },
   {
     "start": 988.12,
     "end": 992.86,
     "text": "It would have been the same in any case, for Providence would never have allowed his guilty hand to pick out anything but the poison.",
     "translation": "Dù sao thì kết cục cũng thế thôi, bởi Thượng đế sẽ chẳng bao giờ để bàn tay tội lỗi của hắn bốc trúng viên nào khác ngoài viên thuốc độc.",
-    "para": 26
+    "para": 26,
+    "viStart": 892.512,
+    "viEnd": 897.395
   },
   {
     "start": 993.36,
     "end": 996.18,
     "text": "“I have little more to say, and it’s as well, for I am about done up.",
     "translation": "“Tôi chẳng còn gì nhiều để nói nữa, mà thế cũng hay vì tôi sắp kiệt sức rồi.",
-    "para": 27
+    "para": 27,
+    "viStart": 897.655,
+    "viEnd": 900.659
   },
   {
     "start": 996.32,
     "end": 1000.82,
     "text": "I went on cabbing it for a day or so, intending to keep at it until I could save enough to take me back to America.",
     "translation": "Tôi vẫn tiếp tục đánh xe thêm một hai ngày, định bụng làm cho tới khi dành dụm đủ tiền mua vé quay về Mỹ.",
-    "para": 27
+    "para": 27,
+    "viStart": 900.919,
+    "viEnd": 905.044
   },
   {
     "start": 1001.36,
     "end": 1007.5,
     "text": "I was standing in the yard when a ragged youngster asked if there was a cabby there called Jefferson Hope, and said that his cab was wanted by a gentleman at 221B, Baker Street.",
     "translation": "Tôi đang đứng trong sân bãi xe thì một thằng nhóc rách rưới tới hỏi xem có người đánh xe nào tên Jefferson Hope không, và bảo có một quý ông ở số 221B, phố Baker cần gọi xe của anh ta.",
-    "para": 27
+    "para": 27,
+    "viStart": 905.304,
+    "viEnd": 913.699
   },
   {
     "start": 1009.74,
     "end": 1016.86,
     "text": "I went round, suspecting no harm, and the next thing I knew, this young man here had the bracelets on my wrists, and as neatly shackled as ever I saw in my life.",
     "translation": "Tôi đánh xe tới mà chẳng mảy may nghi ngờ, và chuyện tiếp theo tôi biết là chàng trai trẻ đây đã tra còng vào cổ tay tôi, gọn ghẽ nhất từ trước tới nay tôi từng thấy trong đời.",
-    "para": 28
+    "para": 28,
+    "viStart": 913.959,
+    "viEnd": 920.44
   },
   {
     "start": 1017.08,
     "end": 1018.06,
     "text": "That’s the whole of my story, gentlemen.",
     "translation": "Toàn bộ câu chuyện của tôi chỉ có thế thôi, thưa các ông.",
-    "para": 28
+    "para": 28,
+    "viStart": 920.7,
+    "viEnd": 922.895
   },
   {
     "start": 1018.92,
     "end": 1023.64,
     "text": "You may consider me to be a murderer; but I hold that I am just as much an officer of justice as you are.”",
     "translation": "Các ông có thể coi tôi là một kẻ giết người; nhưng tôi vẫn tin rằng mình cũng là một người thực thi công lý chẳng kém gì các ông đâu.”",
-    "para": 28
+    "para": 28,
+    "viStart": 923.155,
+    "viEnd": 928.522
   },
   {
     "start": 1023.9,
     "end": 1028.52,
     "text": "So thrilling had the man’s narrative been, and his manner was so impressive that we had sat silent and absorbed.",
     "translation": "Câu chuyện của gã đàn ông ly kỳ đến thế và phong thái của hắn ấn tượng đến mức chúng tôi cứ ngồi lặng đi, hoàn toàn bị cuốn hút.",
-    "para": 28
+    "para": 28,
+    "viStart": 928.782,
+    "viEnd": 933.45
   },
   {
     "start": 1028.94,
     "end": 1034.5,
     "text": "Even the professional detectives, blasé as they were in every detail of crime, appeared to be keenly interested in the man’s story.",
     "translation": "Ngay cả hai viên thám tử nhà nghề, vốn đã quá chai sạn trước mọi tình tiết của tội ác, cũng tỏ ra hết sức chăm chú trước lời kể của hắn.",
-    "para": 28
+    "para": 28,
+    "viStart": 933.71,
+    "viEnd": 938.871
   },
   {
     "start": 1034.98,
     "end": 1042.16,
     "text": "When he finished we sat for some minutes in a stillness which was only broken by the scratching of Lestrade’s pencil as he gave the finishing touches to his shorthand account.",
     "translation": "Khi hắn dứt lời, chúng tôi ngồi im lặng suốt mấy phút, chỉ có tiếng bút chì sột soạt của Lestrade đang hoàn tất những nét tốc ký cuối cùng cho bản ghi chép của mình.",
-    "para": 28
+    "para": 28,
+    "viStart": 939.131,
+    "viEnd": 945.169
   },
   {
     "start": 1042.6,
     "end": 1046.68,
     "text": "“There is only one point on which I should like a little more information,” Sherlock Holmes said at last.",
     "translation": "“Chỉ còn một chi tiết nữa mà tôi muốn biết thêm chút thông tin,” Sherlock Holmes cuối cùng lên tiếng.",
-    "para": 28
+    "para": 28,
+    "viStart": 945.429,
+    "viEnd": 948.993
   },
   {
     "start": 1046.94,
     "end": 1049.34,
     "text": "“Who was your accomplice who came for the ring which I advertised?”",
     "translation": "“Ai là đồng bọn của anh đã đến lấy chiếc nhẫn mà tôi đăng báo?”",
-    "para": 28
+    "para": 28,
+    "viStart": 949.253,
+    "viEnd": 951.613
   },
   {
     "start": 1049.9,
     "end": 1051.82,
     "text": "The prisoner winked at my friend jocosely.",
     "translation": "Tù nhân nháy mắt tinh nghịch với bạn tôi.",
-    "para": 29
+    "para": 29,
+    "viStart": 951.873,
+    "viEnd": 953.274
   },
   {
     "start": 1052.16,
     "end": 1055.22,
     "text": "“I can tell my own secrets,” he said, “but I don’t get other people into trouble.",
     "translation": "“Tôi có thể kể bí mật của riêng mình,” hắn nói, “nhưng tôi không kéo người khác vào rắc rối đâu.",
-    "para": 29
+    "para": 29,
+    "viStart": 953.534,
+    "viEnd": 957.097
   },
   {
     "start": 1055.58,
     "end": 1059.16,
     "text": "I saw your advertisement, and I thought it might be a plant, or it might be the ring which I wanted.",
     "translation": "Tôi thấy mẩu quảng cáo của ông, và nghĩ nó có thể là một cái bẫy, hoặc cũng có thể đúng là chiếc nhẫn tôi cần.",
-    "para": 29
+    "para": 29,
+    "viStart": 957.357,
+    "viEnd": 961.594
   },
   {
     "start": 1059.54,
     "end": 1060.78,
     "text": "My friend volunteered to go and see.",
     "translation": "Người bạn tôi đã tình nguyện đi xem thử.",
-    "para": 29
+    "para": 29,
+    "viStart": 961.854,
+    "viEnd": 963.252
   },
   {
     "start": 1061.18,
     "end": 1062.68,
     "text": "I think you’ll own he did it smartly.”",
     "translation": "Tôi tin ông phải thừa nhận cậu ấy đã làm việc đó rất khôn khéo.”",
-    "para": 29
+    "para": 29,
+    "viStart": 963.512,
+    "viEnd": 965.956
   },
   {
     "start": 1062.92,
     "end": 1064.52,
     "text": "“Not a doubt of that,” said Holmes heartily.",
     "translation": "“Chắc chắn là như vậy rồi,” Holmes đáp đầy sảng khoái.",
-    "para": 29
+    "para": 29,
+    "viStart": 966.216,
+    "viEnd": 968.501
   },
   {
     "start": 1064.76,
     "end": 1069.34,
     "text": "“Now, gentlemen,” the Inspector remarked gravely, “the forms of the law must be complied with.",
     "translation": "“Thưa các ông,” viên Thanh tra nghiêm trang nói, “các thủ tục pháp luật phải được tuân thủ.",
-    "para": 29
+    "para": 29,
+    "viStart": 968.761,
+    "viEnd": 971.928
   },
   {
     "start": 1069.52,
     "end": 1073.1,
     "text": "On Thursday the prisoner will be brought before the magistrates, and your attendance will be required.",
     "translation": "Vào thứ Năm, tù nhân sẽ được đưa ra trước hội đồng thẩm phán, và sự có mặt của các ông sẽ được yêu cầu.",
-    "para": 29
+    "para": 29,
+    "viStart": 972.188,
+    "viEnd": 976.304
   },
   {
     "start": 1073.38,
     "end": 1075.24,
     "text": "Until then I will be responsible for him.”",
     "translation": "Cho tới lúc đó, tôi sẽ chịu trách nhiệm quản lý hắn.”",
-    "para": 29
+    "para": 29,
+    "viStart": 976.564,
+    "viEnd": 978.521
   },
   {
     "start": 1075.42,
     "end": 1083.06,
     "text": "He rang the bell as he spoke, and Jefferson Hope was led off by a couple of warders, while my friend and I made our way out of the Station and took a cab back to Baker Street.",
     "translation": "Ông ta vừa nói vừa rung chuông, rồi Jefferson Hope được hai viên cai ngục dẫn đi, còn tôi và bạn tôi rời khỏi đồn cảnh sát, bắt một chiếc xe ngựa quay về phố Baker.",
-    "para": 29
+    "para": 29,
+    "viStart": 978.781,
+    "viEnd": 985.149
   }
 ]
