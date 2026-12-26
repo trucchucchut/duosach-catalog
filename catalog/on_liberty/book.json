@@ -56,7 +56,9 @@
       "sentenceCount": 245,
       "audioUrl": "https://archive.org/download/on_liberty_librivox/on_liberty_3_mill_64kb.mp3",
       "durationMs": 2941000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/on_liberty/03_Of_Individuality.vi.mp3",
+      "durationMsVi": 2006376
     },
     {
       "index": 5,
