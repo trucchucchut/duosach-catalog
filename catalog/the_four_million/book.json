@@ -17,7 +17,9 @@
       "sentenceCount": 181,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_01_ohenry_64kb.mp3",
       "durationMs": 1003961,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/01_Tobins_Palm.vi.mp3",
+      "durationMsVi": 662424
     },
     {
       "index": 2,
