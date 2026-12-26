@@ -157,6 +157,19 @@
       "sentenceCount": 1057,
       "totalDurationMs": 6100996,
       "coverFile": "cover.jpg"
+    },
+    {
+      "id": "great_expectations",
+      "titleEn": "Great Expectations",
+      "titleVi": "Những Kỳ Vọng Lớn Lao",
+      "author": "Charles Dickens",
+      "year": 1861,
+      "category": "Classic Fiction",
+      "level": "C1",
+      "chapterCount": 59,
+      "sentenceCount": 9909,
+      "totalDurationMs": 73621362,
+      "coverFile": "cover.jpg"
     }
   ]
 }
