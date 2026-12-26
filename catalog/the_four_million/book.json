@@ -43,7 +43,9 @@
       "sentenceCount": 102,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_03_ohenry_64kb.mp3",
       "durationMs": 794018,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/03_A_Cosmopolite_in_a_Cafe.vi.mp3",
+      "durationMsVi": 506952
     },
     {
       "index": 4,
