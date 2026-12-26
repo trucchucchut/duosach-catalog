@@ -17,7 +17,9 @@
       "sentenceCount": 145,
       "audioUrl": "https://archive.org/download/on_liberty_librivox/on_liberty_1_mill_64kb.mp3",
       "durationMs": 2690000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/on_liberty/01_Introductory.vi.mp3",
+      "durationMsVi": 1375944
     },
     {
       "index": 2,
@@ -78,5 +80,6 @@
   "librivoxId": 304,
   "totalTime": "5:21:54",
   "whisperAligned": true,
-  "coverFile": "cover.jpg"
+  "coverFile": "cover.jpg",
+  "narratorVi": "Kim Thanh (VieNeu-TTS v3 Turbo · 2.0x)"
 }
