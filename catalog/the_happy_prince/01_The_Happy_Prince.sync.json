@@ -14,8 +14,8 @@
     "text": "[Picture: Woman opening window and seeing bird]",
     "translation": "[Tranh minh họa: Người phụ nữ mở cửa sổ và trông thấy chú chim]",
     "para": 1,
-    "viStart": 0.94,
-    "viEnd": 3.58
+    "viStart": 1.3,
+    "viEnd": 3.94
   },
   {
     "start": 24.64,
@@ -23,8 +23,8 @@
     "text": "HIGH above the city, on a tall column, stood the statue of the Happy Prince.",
     "translation": "Tít trên cao nhìn xuống thành phố, trên một chiếc cột lớn, sừng sững bức tượng của Hoàng tử Hạnh phúc.",
     "para": 2,
-    "viStart": 3.72,
-    "viEnd": 7.2
+    "viStart": 4.44,
+    "viEnd": 7.92
   },
   {
     "start": 29.9,
@@ -32,8 +32,8 @@
     "text": "He was gilded all over with thin leaves of fine gold, for eyes he had two bright sapphires, and a large red ruby glowed on his sword-hilt.",
     "translation": "Toàn thân bức tượng được dát bằng những lá vàng ròng mỏng tang, đôi mắt là hai viên ngọc bích sáng ngời, và trên chuôi gươm lấp lánh một viên hồng ngọc đỏ rực.",
     "para": 2,
-    "viStart": 7.34,
-    "viEnd": 12.66
+    "viStart": 8.22,
+    "viEnd": 13.54
   },
   {
     "start": 39.92,
@@ -41,8 +41,8 @@
     "text": "He was very much admired indeed.",
     "translation": "Quả thực, bức tượng được mọi người vô cùng ngưỡng mộ.",
     "para": 3,
-    "viStart": 12.8,
-    "viEnd": 14.6
+    "viStart": 14.04,
+    "viEnd": 15.84
   },
   {
     "start": 43.12,
@@ -50,8 +50,8 @@
     "text": "“He is as beautiful as a weathercock,” remarked one of the Town Councillors who wished to gain a reputation for having artistic tastes; “only not quite so useful,” he added, fearing lest people should think him unpractical, which he really was not.",
     "translation": "“Ngài ấy đẹp hệt như một chiếc chong chóng gió,” một vị Nghị viên thành phố vốn muốn tạo tiếng tăm là người có gu thẩm mỹ nhận xét; “chỉ có điều không hữu dụng bằng mà thôi,” ông ta vội nói thêm, vì sợ thiên hạ cho mình là kẻ thiếu thực tế, điều mà ông ta tuyệt nhiên không phải.",
     "para": 3,
-    "viStart": 14.74,
-    "viEnd": 25.28
+    "viStart": 16.14,
+    "viEnd": 26.68
   },
   {
     "start": 60.22,
@@ -59,8 +59,8 @@
     "text": "“Why can’t you be like the Happy Prince?”",
     "translation": "“Sao con không giống như Hoàng tử Hạnh phúc kia?”",
     "para": 4,
-    "viStart": 25.42,
-    "viEnd": 27.1
+    "viStart": 27.18,
+    "viEnd": 28.86
   },
   {
     "start": 63.26,
@@ -68,8 +68,8 @@
     "text": "asked a sensible mother of her little boy who was crying for the moon.",
     "translation": "một bà mẹ thực tế hỏi cậu con trai nhỏ đang khóc đòi hái mặt trăng.",
     "para": 4,
-    "viStart": 27.24,
-    "viEnd": 29.68
+    "viStart": 29.16,
+    "viEnd": 31.6
   },
   {
     "start": 67.48,
@@ -77,8 +77,8 @@
     "text": "“The Happy Prince never dreams of crying for anything.”",
     "translation": "“Hoàng tử Hạnh phúc chẳng bao giờ mơ tưởng chuyện khóc lóc đòi hỏi bất cứ thứ gì đâu.”",
     "para": 4,
-    "viStart": 29.82,
-    "viEnd": 32.78
+    "viStart": 31.9,
+    "viEnd": 34.86
   },
   {
     "start": 71.94,
@@ -86,8 +86,8 @@
     "text": "“I am glad there is some one in the world who is quite happy,” muttered a disappointed man as he gazed at the wonderful statue.",
     "translation": "“Tôi thật mừng vì trên đời này vẫn còn có một người hoàn toàn hạnh phúc,” một người đàn ông thất vọng lẩm bẩm khi ngước nhìn bức tượng kỳ diệu.",
     "para": 5,
-    "viStart": 32.92,
-    "viEnd": 37.92
+    "viStart": 35.36,
+    "viEnd": 40.36
   },
   {
     "start": 79.66,
@@ -95,8 +95,8 @@
     "text": "“He looks just like an angel,” said the Charity Children as they came out of the cathedral in their bright scarlet cloaks and their clean white pinafores.",
     "translation": "“Ngài ấy trông hệt như một thiên thần,” những đứa trẻ trại tế bần thốt lên khi bước ra khỏi nhà thờ lớn trong những chiếc áo choàng đỏ thắm và tạp dề trắng tinh.",
     "para": 6,
-    "viStart": 38.06,
-    "viEnd": 44.06
+    "viStart": 40.86,
+    "viEnd": 46.86
   },
   {
     "start": 91.22,
@@ -104,8 +104,8 @@
     "text": "“How do you know?”",
     "translation": "“Làm sao các con biết được?”",
     "para": 7,
-    "viStart": 44.2,
-    "viEnd": 45.36
+    "viStart": 47.36,
+    "viEnd": 48.52
   },
   {
     "start": 92.22,
@@ -113,8 +113,8 @@
     "text": "said the Mathematical Master, “you have never seen one.”",
     "translation": "thầy giáo Toán hỏi, “các con đã bao giờ trông thấy thiên thần đâu.”",
     "para": 7,
-    "viStart": 45.5,
-    "viEnd": 47.94
+    "viStart": 48.82,
+    "viEnd": 51.26
   },
   {
     "start": 96.06,
@@ -122,8 +122,8 @@
     "text": "“Ah!",
     "translation": "“Ồ!",
     "para": 8,
-    "viStart": 48.08,
-    "viEnd": 48.44
+    "viStart": 51.76,
+    "viEnd": 52.12
   },
   {
     "start": 96.36,
@@ -131,8 +131,8 @@
     "text": "but we have, in our dreams,” answered the children; and the Mathematical Master frowned and looked very severe, for he did not approve of children dreaming.",
     "translation": "nhưng chúng con đã thấy trong những giấc mơ rồi ạ,” lũ trẻ đáp; và thầy giáo Toán cau mày tỏ vẻ hết sức nghiêm khắc, bởi thầy chẳng hề tán thành chuyện trẻ con mơ mộng.",
     "para": 8,
-    "viStart": 48.58,
-    "viEnd": 54.9
+    "viStart": 52.42,
+    "viEnd": 58.74
   },
   {
     "start": 106.78,
@@ -140,8 +140,8 @@
     "text": "One night there flew over the city a little Swallow.",
     "translation": "Một đêm nọ, có một chú chim Én nhỏ bay qua thành phố.",
     "para": 9,
-    "viStart": 55.04,
-    "viEnd": 57.44
+    "viStart": 59.24,
+    "viEnd": 61.64
   },
   {
     "start": 110.46,
@@ -149,8 +149,8 @@
     "text": "His friends had gone away to Egypt six weeks before, but he had stayed behind, for he was in love with the most beautiful Reed.",
     "translation": "Bạn bè của chú đã bay sang Ai Cập từ sáu tuần trước, nhưng chú vẫn nán lại, bởi chú đã đem lòng yêu một nàng Sậy xinh đẹp tuyệt trần.",
     "para": 9,
-    "viStart": 57.58,
-    "viEnd": 62.78
+    "viStart": 61.94,
+    "viEnd": 67.14
   },
   {
     "start": 119.2,
@@ -158,8 +158,8 @@
     "text": "He had met her early in the spring as he was flying down the river after a big yellow moth, and had been so attracted by her slender waist that he had stopped to talk to her.",
     "translation": "Chú đã gặp nàng vào đầu mùa xuân khi đang bay dọc triền sông đuổi theo một con bướm đêm lớn màu vàng, và bị hút hồn bởi vòng eo mảnh mai của nàng đến nỗi phải dừng lại trò chuyện.",
     "para": 9,
-    "viStart": 62.92,
-    "viEnd": 69.44
+    "viStart": 67.44,
+    "viEnd": 73.96
   },
   {
     "start": 131.48,
@@ -167,8 +167,8 @@
     "text": "“Shall I love you?”",
     "translation": "“Anh yêu em được không?”",
     "para": 10,
-    "viStart": 69.58,
-    "viEnd": 70.46
+    "viStart": 74.46,
+    "viEnd": 75.34
   },
   {
     "start": 132.76,
@@ -176,8 +176,8 @@
     "text": "said the Swallow, who liked to come to the point at once, and the Reed made him a low bow.",
     "translation": "chú Én hỏi, vốn tính thích đi thẳng vào vấn đề, và nàng Sậy cúi đầu chào chú thật thấp.",
     "para": 10,
-    "viStart": 70.6,
-    "viEnd": 73.96
+    "viStart": 75.64,
+    "viEnd": 79.0
   },
   {
     "start": 139.44,
@@ -185,8 +185,8 @@
     "text": "So he flew round and round her, touching the water with his wings, and making silver ripples.",
     "translation": "Thế là chú bay vòng quanh nàng, khẽ chạm đôi cánh xuống mặt nước, tạo nên những gợn sóng lấp lánh ánh bạc.",
     "para": 10,
-    "viStart": 74.1,
-    "viEnd": 77.86
+    "viStart": 79.3,
+    "viEnd": 83.06
   },
   {
     "start": 145.18,
@@ -194,8 +194,8 @@
     "text": "This was his courtship, and it lasted all through the summer.",
     "translation": "Đó là cách tỏ tình của chú, và chuyện tình ấy kéo dài suốt cả mùa hè.",
     "para": 10,
-    "viStart": 78.0,
-    "viEnd": 80.72
+    "viStart": 83.36,
+    "viEnd": 86.08
   },
   {
     "start": 149.6,
@@ -203,8 +203,8 @@
     "text": "“It is a ridiculous attachment,” twittered the other Swallows; “she has no money, and far too many relations”; and indeed the river was quite full of Reeds.",
     "translation": "“Thật là một mối tình nực cười,” lũ Én khác ríu rít bàn tán; “cô ta chẳng có lấy một xu, lại có quá trời họ hàng”; và quả thật, dọc triền sông mọc đầy những cây Sậy.",
     "para": 11,
-    "viStart": 80.86,
-    "viEnd": 87.26
+    "viStart": 86.58,
+    "viEnd": 92.98
   },
   {
     "start": 160.2,
@@ -212,8 +212,8 @@
     "text": "Then, when the autumn came they all flew away.",
     "translation": "Rồi khi mùa thu đến, cả đàn đều cất cánh bay đi.",
     "para": 11,
-    "viStart": 87.4,
-    "viEnd": 89.4
+    "viStart": 93.28,
+    "viEnd": 95.28
   },
   {
     "start": 163.98,
@@ -221,8 +221,8 @@
     "text": "After they had gone he felt lonely, and began to tire of his lady-love.",
     "translation": "Sau khi bạn bè đi hết, chú Én cảm thấy cô đơn và bắt đầu chán người tình của mình.",
     "para": 12,
-    "viStart": 89.54,
-    "viEnd": 92.86
+    "viStart": 95.78,
+    "viEnd": 99.1
   },
   {
     "start": 169.66,
@@ -230,8 +230,8 @@
     "text": "“She has no conversation,” he said, “and I am afraid that she is a coquette, for she is always flirting with the wind.”",
     "translation": "“Nàng chẳng biết chuyện trò gì cả,” chú nói, “và mình e là nàng khá lẳng lơ, lúc nào cũng thấy nàng đong đưa với gió.”",
     "para": 12,
-    "viStart": 93.0,
-    "viEnd": 97.48
+    "viStart": 99.4,
+    "viEnd": 103.88
   },
   {
     "start": 177.7,
@@ -239,8 +239,8 @@
     "text": "And certainly, whenever the wind blew, the Reed made the most graceful curtseys.",
     "translation": "Và quả nhiên, mỗi khi có cơn gió thổi qua, nàng Sậy lại nhún mình duyên dáng hết mực.",
     "para": 12,
-    "viStart": 97.62,
-    "viEnd": 100.98
+    "viStart": 104.18,
+    "viEnd": 107.54
   },
   {
     "start": 184.68,
@@ -248,8 +248,8 @@
     "text": "“I admit that she is domestic,” he continued, “but I love travelling, and my wife, consequently, should love travelling also.”",
     "translation": "“Mình công nhận là nàng đảm đang việc nhà,” chú nói tiếp, “nhưng mình lại thích phiêu du, vì vậy vợ của mình dĩ nhiên cũng phải thích phiêu du mới được.”",
     "para": 12,
-    "viStart": 101.12,
-    "viEnd": 106.44
+    "viStart": 107.84,
+    "viEnd": 113.16
   },
   {
     "start": 194.38,
@@ -257,8 +257,8 @@
     "text": "“Will you come away with me?”",
     "translation": "“Em có đi xa cùng anh không?”",
     "para": 13,
-    "viStart": 106.58,
-    "viEnd": 107.62
+    "viStart": 113.66,
+    "viEnd": 114.7
   },
   {
     "start": 195.8,
@@ -266,8 +266,8 @@
     "text": "he said finally to her; but the Reed shook her head, she was so attached to her home.",
     "translation": "cuối cùng chú hỏi nàng; nhưng nàng Sậy khẽ lắc đầu, bởi nàng quá gắn bó với mái nhà của mình.",
     "para": 13,
-    "viStart": 107.76,
-    "viEnd": 111.32
+    "viStart": 115.0,
+    "viEnd": 118.56
   },
   {
     "start": 202.78,
@@ -275,8 +275,8 @@
     "text": "“You have been trifling with me,” he cried.",
     "translation": "“Em chỉ đùa cợt với tình cảm của anh thôi,” chú kêu lên.",
     "para": 14,
-    "viStart": 111.46,
-    "viEnd": 113.54
+    "viStart": 119.06,
+    "viEnd": 121.14
   },
   {
     "start": 205.26,
@@ -284,8 +284,8 @@
     "text": "“I am off to the Pyramids.",
     "translation": "“Anh đi tới những Kim Tự Tháp đây.",
     "para": 14,
-    "viStart": 113.68,
-    "viEnd": 115.04
+    "viStart": 121.44,
+    "viEnd": 122.8
   },
   {
     "start": 206.62,
@@ -293,8 +293,8 @@
     "text": "Good-bye!”",
     "translation": "Tạm biệt em!”",
     "para": 14,
-    "viStart": 115.18,
-    "viEnd": 115.78
+    "viStart": 123.1,
+    "viEnd": 123.7
   },
   {
     "start": 208.36,
@@ -302,8 +302,8 @@
     "text": "and he flew away.",
     "translation": "rồi chú vỗ cánh bay đi.",
     "para": 14,
-    "viStart": 115.92,
-    "viEnd": 117.08
+    "viStart": 124.0,
+    "viEnd": 125.16
   },
   {
     "start": 210.6,
@@ -311,8 +311,8 @@
     "text": "All day long he flew, and at night-time he arrived at the city.",
     "translation": "Chú bay suốt cả ngày trời, và đến đêm thì tới thành phố nọ.",
     "para": 15,
-    "viStart": 117.22,
-    "viEnd": 119.62
+    "viStart": 125.66,
+    "viEnd": 128.06
   },
   {
     "start": 215.5,
@@ -320,8 +320,8 @@
     "text": "“Where shall I put up?”",
     "translation": "“Mình sẽ nghỉ chân ở đâu đây?”",
     "para": 15,
-    "viStart": 119.76,
-    "viEnd": 120.88
+    "viStart": 128.36,
+    "viEnd": 129.48
   },
   {
     "start": 216.52,
@@ -329,8 +329,8 @@
     "text": "he said; “I hope the town has made preparations.”",
     "translation": "chú tự hỏi; “hy vọng thành phố này đã chuẩn bị sẵn sàng đón tiếp mình.”",
     "para": 15,
-    "viStart": 121.02,
-    "viEnd": 123.74
+    "viStart": 129.78,
+    "viEnd": 132.5
   },
   {
     "start": 220.44,
@@ -338,8 +338,8 @@
     "text": "Then he saw the statue on the tall column.",
     "translation": "Rồi chú trông thấy bức tượng đứng trên chiếc cột cao.",
     "para": 16,
-    "viStart": 123.88,
-    "viEnd": 125.76
+    "viStart": 133.0,
+    "viEnd": 134.88
   },
   {
     "start": 223.66,
@@ -347,8 +347,8 @@
     "text": "“I will put up there,” he cried; “it is a fine position, with plenty of fresh air.”",
     "translation": "“Mình sẽ đậu ở đó,” chú reo lên; “vị trí thật tuyệt vời, lại có biết bao là khí trời trong lành.”",
     "para": 17,
-    "viStart": 125.9,
-    "viEnd": 129.66
+    "viStart": 135.38,
+    "viEnd": 139.14
   },
   {
     "start": 229.34,
@@ -356,8 +356,8 @@
     "text": "So he alighted just between the feet of the Happy Prince.",
     "translation": "Thế là chú sà xuống, đậu ngay giữa hai bàn chân của Hoàng tử Hạnh phúc.",
     "para": 17,
-    "viStart": 129.8,
-    "viEnd": 132.36
+    "viStart": 139.44,
+    "viEnd": 142.0
   },
   {
     "start": 233.48,
@@ -365,8 +365,8 @@
     "text": "“I have a golden bedroom,” he said softly to himself as he looked round, and he prepared to go to sleep; but just as he was putting his head under his wing a large drop of water fell on him.",
     "translation": "“Mình có hẳn một phòng ngủ bằng vàng,” chú khe khẽ tự nhủ khi nhìn quanh, rồi chuẩn bị đi ngủ; nhưng ngay khi chú vừa rúc đầu vào dưới cánh, một giọt nước lớn rơi trúng người chú.",
     "para": 18,
-    "viStart": 132.5,
-    "viEnd": 139.22
+    "viStart": 142.5,
+    "viEnd": 149.22
   },
   {
     "start": 247.9,
@@ -374,8 +374,8 @@
     "text": "“What a curious thing!”",
     "translation": "“Chuyện gì lạ thế này!”",
     "para": 18,
-    "viStart": 139.36,
-    "viEnd": 140.24
+    "viStart": 149.52,
+    "viEnd": 150.4
   },
   {
     "start": 249.12,
@@ -383,8 +383,8 @@
     "text": "he cried; “there is not a single cloud in the sky, the stars are quite clear and bright, and yet it is raining.",
     "translation": "chú kêu lên; “trên trời chẳng có lấy một gợn mây, những vì sao sáng trong vằng vặc, thế mà trời lại mưa.",
     "para": 18,
-    "viStart": 140.38,
-    "viEnd": 144.22
+    "viStart": 150.7,
+    "viEnd": 154.54
   },
   {
     "start": 257.0,
@@ -392,8 +392,8 @@
     "text": "The climate in the north of Europe is really dreadful.",
     "translation": "Khí hậu ở miền Bắc châu Âu này thật kinh khủng quá đi mất.",
     "para": 18,
-    "viStart": 144.36,
-    "viEnd": 146.52
+    "viStart": 154.84,
+    "viEnd": 157.0
   },
   {
     "start": 260.62,
@@ -401,8 +401,8 @@
     "text": "The Reed used to like the rain, but that was merely her selfishness.”",
     "translation": "Nàng Sậy trước kia rất thích mưa, nhưng chẳng qua cũng chỉ vì tính ích kỷ của nàng mà thôi.”",
     "para": 18,
-    "viStart": 146.66,
-    "viEnd": 149.98
+    "viStart": 157.3,
+    "viEnd": 160.62
   },
   {
     "start": 265.64,
@@ -410,8 +410,8 @@
     "text": "Then another drop fell.",
     "translation": "Rồi một giọt nước nữa lại rơi xuống.",
     "para": 19,
-    "viStart": 150.12,
-    "viEnd": 151.6
+    "viStart": 161.12,
+    "viEnd": 162.6
   },
   {
     "start": 268.1,
@@ -419,8 +419,8 @@
     "text": "“What is the use of a statue if it cannot keep the rain off?”",
     "translation": "“Một bức tượng thì có ích gì nếu đến cả mưa cũng chẳng che nổi?”",
     "para": 20,
-    "viStart": 151.74,
-    "viEnd": 154.14
+    "viStart": 163.1,
+    "viEnd": 165.5
   },
   {
     "start": 271.18,
@@ -428,8 +428,8 @@
     "text": "he said; “I must look for a good chimney-pot,” and he determined to fly away.",
     "translation": "chú nói; “mình phải đi tìm một cái ống khói tử tế mới được,” và chú quyết định bay đi.",
     "para": 20,
-    "viStart": 154.28,
-    "viEnd": 157.76
+    "viStart": 165.8,
+    "viEnd": 169.28
   },
   {
     "start": 277.64,
@@ -437,8 +437,8 @@
     "text": "But before he had opened his wings, a third drop fell, and he looked up, and saw—Ah!",
     "translation": "Nhưng trước khi chú kịp xòe cánh, giọt nước thứ ba rơi xuống, chú liền ngước nhìn lên và thấy—Ôi!",
     "para": 21,
-    "viStart": 157.9,
-    "viEnd": 161.58
+    "viStart": 169.78,
+    "viEnd": 173.46
   },
   {
     "start": 283.74,
@@ -446,8 +446,8 @@
     "text": "what did he see?",
     "translation": "chú đã nhìn thấy gì thế kia?",
     "para": 21,
-    "viStart": 161.72,
-    "viEnd": 162.88
+    "viStart": 173.76,
+    "viEnd": 174.92
   },
   {
     "start": 285.62,
@@ -455,8 +455,8 @@
     "text": "The eyes of the Happy Prince were filled with tears, and tears were running down his golden cheeks.",
     "translation": "Đôi mắt Hoàng tử Hạnh phúc đẫm lệ, và những giọt nước mắt đang lăn dài trên đôi gò má dát vàng của ngài.",
     "para": 22,
-    "viStart": 163.02,
-    "viEnd": 166.78
+    "viStart": 175.42,
+    "viEnd": 179.18
   },
   {
     "start": 292.76,
@@ -464,8 +464,8 @@
     "text": "His face was so beautiful in the moonlight that the little Swallow was filled with pity.",
     "translation": "Gương mặt ngài dưới ánh trăng đẹp đến nao lòng khiến chú Én nhỏ trào dâng niềm thương cảm.",
     "para": 22,
-    "viStart": 166.92,
-    "viEnd": 169.88
+    "viStart": 179.48,
+    "viEnd": 182.44
   },
   {
     "start": 299.36,
@@ -473,8 +473,8 @@
     "text": "“Who are you?”",
     "translation": "“Ngài là ai vậy?”",
     "para": 23,
-    "viStart": 170.02,
-    "viEnd": 170.86
+    "viStart": 182.94,
+    "viEnd": 183.78
   },
   {
     "start": 300.22,
@@ -482,8 +482,8 @@
     "text": "he said.",
     "translation": "chú hỏi.",
     "para": 23,
-    "viStart": 171.0,
-    "viEnd": 171.52
+    "viStart": 184.08,
+    "viEnd": 184.6
   },
   {
     "start": 301.98,
@@ -491,8 +491,8 @@
     "text": "“I am the Happy Prince.”",
     "translation": "“Ta là Hoàng tử Hạnh phúc.”",
     "para": 24,
-    "viStart": 171.66,
-    "viEnd": 172.7
+    "viStart": 185.1,
+    "viEnd": 186.14
   },
   {
     "start": 304.8,
@@ -500,8 +500,8 @@
     "text": "“Why are you weeping then?”",
     "translation": "“Vậy sao ngài lại khóc?”",
     "para": 25,
-    "viStart": 172.84,
-    "viEnd": 173.76
+    "viStart": 186.64,
+    "viEnd": 187.56
   },
   {
     "start": 306.06,
@@ -509,8 +509,8 @@
     "text": "asked the Swallow; “you have quite drenched me.”",
     "translation": "chú Én hỏi; “ngài làm ướt hết cả người tôi rồi đấy.”",
     "para": 25,
-    "viStart": 173.9,
-    "viEnd": 175.98
+    "viStart": 187.86,
+    "viEnd": 189.94
   },
   {
     "start": 310.56,
@@ -518,8 +518,8 @@
     "text": "“When I was alive and had a human heart,” answered the statue, “I did not know what tears were, for I lived in the Palace of Sans-Souci, where sorrow is not allowed to enter.",
     "translation": "“Khi ta còn sống và mang trong mình một trái tim con người,” bức tượng đáp, “ta chẳng hề biết nước mắt là gì, bởi ta sống trong Cung điện Vô Ưu, nơi nỗi buồn không bao giờ được phép bước chân vào.",
     "para": 26,
-    "viStart": 176.12,
-    "viEnd": 183.08
+    "viStart": 190.44,
+    "viEnd": 197.4
   },
   {
     "start": 323.26,
@@ -527,8 +527,8 @@
     "text": "In the daytime I played with my companions in the garden, and in the evening I led the dance in the Great Hall.",
     "translation": "Ban ngày ta vui chơi cùng bè bạn trong khu vườn, và buổi tối ta dẫn đầu những điệu khiêu vũ nơi Đại Sảnh.",
     "para": 26,
-    "viStart": 183.22,
-    "viEnd": 187.26
+    "viStart": 197.7,
+    "viEnd": 201.74
   },
   {
     "start": 330.86,
@@ -536,8 +536,8 @@
     "text": "Round the garden ran a very lofty wall, but I never cared to ask what lay beyond it, everything about me was so beautiful.",
     "translation": "Quanh khu vườn có một bức tường rất cao, nhưng ta chưa bao giờ màng hỏi xem điều gì nằm ở bên kia bức tường ấy, bởi mọi thứ quanh ta đều quá đỗi tươi đẹp.",
     "para": 26,
-    "viStart": 187.4,
-    "viEnd": 193.36
+    "viStart": 202.04,
+    "viEnd": 208.0
   },
   {
     "start": 339.56,
@@ -545,8 +545,8 @@
     "text": "My courtiers called me the Happy Prince, and happy indeed I was, if pleasure be happiness.",
     "translation": "Các cận thần gọi ta là Hoàng tử Hạnh phúc, và quả thực ta đã từng hạnh phúc, nếu như lạc thú chính là hạnh phúc.",
     "para": 26,
-    "viStart": 193.5,
-    "viEnd": 197.74
+    "viStart": 208.3,
+    "viEnd": 212.54
   },
   {
     "start": 346.26,
@@ -554,8 +554,8 @@
     "text": "So I lived, and so I died.",
     "translation": "Ta đã sống như thế, và đã chết như thế.",
     "para": 26,
-    "viStart": 197.88,
-    "viEnd": 199.68
+    "viStart": 212.84,
+    "viEnd": 214.64
   },
   {
     "start": 348.28,
@@ -563,8 +563,8 @@
     "text": "And now that I am dead they have set me up here so high that I can see all the ugliness and all the misery of my city, and though my heart is made of lead yet I cannot chose but weep.”",
     "translation": "Và giờ đây khi đã lìa đời, họ dựng ta lên cao thế này để ta nhìn thấy tất cả sự xấu xí và nỗi khốn cùng của thành phố ta, và dù trái tim ta được đúc bằng chì, ta vẫn không sao cầm được nước mắt.”",
     "para": 26,
-    "viStart": 199.82,
-    "viEnd": 207.38
+    "viStart": 214.94,
+    "viEnd": 222.5
   },
   {
     "start": 362.32,
@@ -572,8 +572,8 @@
     "text": "“What!",
     "translation": "“Cái gì cơ!",
     "para": 27,
-    "viStart": 207.52,
-    "viEnd": 208.2
+    "viStart": 223.0,
+    "viEnd": 223.68
   },
   {
     "start": 363.18,
@@ -581,8 +581,8 @@
     "text": "is he not solid gold?”",
     "translation": "ngài ấy không phải đúc bằng vàng ròng nguyên khối sao?”",
     "para": 27,
-    "viStart": 208.34,
-    "viEnd": 210.22
+    "viStart": 223.98,
+    "viEnd": 225.86
   },
   {
     "start": 364.56,
@@ -590,8 +590,8 @@
     "text": "said the Swallow to himself.",
     "translation": "chú Én thầm nghĩ.",
     "para": 27,
-    "viStart": 210.36,
-    "viEnd": 211.16
+    "viStart": 226.16,
+    "viEnd": 226.96
   },
   {
     "start": 365.8,
@@ -599,8 +599,8 @@
     "text": "He was too polite to make any personal remarks out loud.",
     "translation": "Chú quá lịch sự nên không thốt ra lời nhận xét riêng tư nào thành tiếng.",
     "para": 27,
-    "viStart": 211.3,
-    "viEnd": 214.1
+    "viStart": 227.26,
+    "viEnd": 230.06
   },
   {
     "start": 371.16,
@@ -608,8 +608,8 @@
     "text": "“Far away,” continued the statue in a low musical voice, “far away in a little street there is a poor house.",
     "translation": "“Ở đằng xa kia,” bức tượng tiếp lời bằng một giọng trầm ấm như tiếng nhạc, “tận đằng xa trong một con phố nhỏ có một ngôi nhà nghèo nàn.",
     "para": 28,
-    "viStart": 214.24,
-    "viEnd": 219.32
+    "viStart": 230.56,
+    "viEnd": 235.64
   },
   {
     "start": 379.26,
@@ -617,8 +617,8 @@
     "text": "One of the windows is open, and through it I can see a woman seated at a table.",
     "translation": "Một khung cửa sổ đang để ngỏ, và qua đó ta trông thấy một người phụ nữ ngồi bên bàn.",
     "para": 28,
-    "viStart": 219.46,
-    "viEnd": 222.74
+    "viStart": 235.94,
+    "viEnd": 239.22
   },
   {
     "start": 384.72,
@@ -626,8 +626,8 @@
     "text": "Her face is thin and worn, and she has coarse, red hands, all pricked by the needle, for she is a seamstress.",
     "translation": "Gương mặt bà gầy guộc, tiều tụy, còn đôi bàn tay thô ráp, đỏ ửng lên vì bị kim đâm chi chít, bởi bà là một thợ may.",
     "para": 28,
-    "viStart": 222.88,
-    "viEnd": 227.48
+    "viStart": 239.52,
+    "viEnd": 244.12
   },
   {
     "start": 392.56,
@@ -635,8 +635,8 @@
     "text": "She is embroidering passion-flowers on a satin gown for the loveliest of the Queen’s maids-of-honour to wear at the next Court-ball.",
     "translation": "Bà đang thêu những bông hoa lạc tiên lên chiếc váy sa-tanh cho nàng thị nữ xinh đẹp nhất của Hoàng hậu mặc trong buổi dạ vũ triều đình sắp tới.",
     "para": 28,
-    "viStart": 227.62,
-    "viEnd": 232.86
+    "viStart": 244.42,
+    "viEnd": 249.66
   },
   {
     "start": 402.28,
@@ -644,8 +644,8 @@
     "text": "In a bed in the corner of the room her little boy is lying ill.",
     "translation": "Trên chiếc giường nơi góc phòng, cậu con trai nhỏ của bà đang nằm ốm.",
     "para": 28,
-    "viStart": 233.0,
-    "viEnd": 235.48
+    "viStart": 249.96,
+    "viEnd": 252.44
   },
   {
     "start": 407.28,
@@ -653,8 +653,8 @@
     "text": "He has a fever, and is asking for oranges.",
     "translation": "Cậu bé bị sốt cao và cứ đòi ăn cam.",
     "para": 28,
-    "viStart": 235.62,
-    "viEnd": 237.26
+    "viStart": 252.74,
+    "viEnd": 254.38
   },
   {
     "start": 411.42,
@@ -662,8 +662,8 @@
     "text": "His mother has nothing to give him but river water, so he is crying.",
     "translation": "Mẹ cậu chẳng có gì cho con ngoài nước sông, nên cậu cứ khóc mãi.",
     "para": 28,
-    "viStart": 237.4,
-    "viEnd": 239.92
+    "viStart": 254.68,
+    "viEnd": 257.2
   },
   {
     "start": 417.34,
@@ -671,8 +671,8 @@
     "text": "Swallow, Swallow, little Swallow, will you not bring her the ruby out of my sword-hilt?",
     "translation": "Én ơi, Én ơi, chú Én nhỏ ơi, chú có thể mang viên hồng ngọc trên chuôi gươm của ta đến cho bà ấy không?",
     "para": 28,
-    "viStart": 240.06,
-    "viEnd": 244.26
+    "viStart": 257.5,
+    "viEnd": 261.7
   },
   {
     "start": 423.58,
@@ -680,8 +680,8 @@
     "text": "My feet are fastened to this pedestal and I cannot move.”",
     "translation": "Chân ta bị gắn chặt vào bệ đá này nên chẳng thể nào nhúc nhích được.”",
     "para": 28,
-    "viStart": 244.4,
-    "viEnd": 246.96
+    "viStart": 262.0,
+    "viEnd": 264.56
   },
   {
     "start": 429.02,
@@ -689,8 +689,8 @@
     "text": "“I am waited for in Egypt,” said the Swallow.",
     "translation": "“Ở Ai Cập người ta đang chờ tôi,” chú Én nói.",
     "para": 29,
-    "viStart": 247.1,
-    "viEnd": 248.94
+    "viStart": 265.06,
+    "viEnd": 266.9
   },
   {
     "start": 431.76,
@@ -698,8 +698,8 @@
     "text": "“My friends are flying up and down the Nile, and talking to the large lotus-flowers.",
     "translation": "“Bạn bè tôi đang bay ngược xuôi dọc sông Nin và trò chuyện cùng những đóa sen lớn.",
     "para": 29,
-    "viStart": 249.08,
-    "viEnd": 252.0
+    "viStart": 267.2,
+    "viEnd": 270.12
   },
   {
     "start": 437.0,
@@ -707,8 +707,8 @@
     "text": "Soon they will go to sleep in the tomb of the great King.",
     "translation": "Chẳng mấy chốc nữa họ sẽ vào ngủ trong lăng mộ của vị Quốc vương vĩ đại.",
     "para": 29,
-    "viStart": 252.14,
-    "viEnd": 254.94
+    "viStart": 270.42,
+    "viEnd": 273.22
   },
   {
     "start": 440.14,
@@ -716,8 +716,8 @@
     "text": "The King is there himself in his painted coffin.",
     "translation": "Bản thân vị Quốc vương đang yên nghỉ ở đó, trong chiếc quan tài sơn vẽ rực rỡ.",
     "para": 29,
-    "viStart": 255.08,
-    "viEnd": 258.12
+    "viStart": 273.52,
+    "viEnd": 276.56
   },
   {
     "start": 442.6,
@@ -725,8 +725,8 @@
     "text": "He is wrapped in yellow linen, and embalmed with spices.",
     "translation": "Ngài được quấn trong tấm vải lanh vàng và ướp đầy hương liệu.",
     "para": 29,
-    "viStart": 258.26,
-    "viEnd": 260.5
+    "viStart": 276.86,
+    "viEnd": 279.1
   },
   {
     "start": 447.06,
@@ -734,8 +734,8 @@
     "text": "Round his neck is a chain of pale green jade, and his hands are like withered leaves.”",
     "translation": "Quanh cổ ngài đeo một chuỗi ngọc bích xanh nhạt, còn đôi bàn tay ngài khô héo như những chiếc lá úa.”",
     "para": 29,
-    "viStart": 260.64,
-    "viEnd": 264.48
+    "viStart": 279.4,
+    "viEnd": 283.24
   },
   {
     "start": 453.12,
@@ -743,8 +743,8 @@
     "text": "“Swallow, Swallow, little Swallow,” said the Prince, “will you not stay with me for one night, and be my messenger?",
     "translation": "“Én ơi, Én ơi, chú Én nhỏ ơi,” Hoàng tử nói, “chú không thể ở lại với ta một đêm để làm sứ giả của ta sao?",
     "para": 30,
-    "viStart": 264.62,
-    "viEnd": 269.14
+    "viStart": 283.74,
+    "viEnd": 288.26
   },
   {
     "start": 460.72,
@@ -752,8 +752,8 @@
     "text": "The boy is so thirsty, and the mother so sad.”",
     "translation": "Cậu bé khát quá, còn người mẹ thì đau lòng biết bao.”",
     "para": 30,
-    "viStart": 269.28,
-    "viEnd": 271.24
+    "viStart": 288.56,
+    "viEnd": 290.52
   },
   {
     "start": 465.7,
@@ -761,8 +761,8 @@
     "text": "“I don’t think I like boys,” answered the Swallow.",
     "translation": "“Tôi chẳng nghĩ mình thích bọn trẻ con đâu,” chú Én đáp.",
     "para": 31,
-    "viStart": 271.38,
-    "viEnd": 273.58
+    "viStart": 291.02,
+    "viEnd": 293.22
   },
   {
     "start": 468.7,
@@ -770,8 +770,8 @@
     "text": "“Last summer, when I was staying on the river, there were two rude boys, the miller’s sons, who were always throwing stones at me.",
     "translation": "“Mùa hè năm ngoái, khi tôi ở ngoài bờ sông, có hai thằng bé hỗn xược, con trai lão chủ cối xay gió, lúc nào cũng ném đá vào tôi.",
     "para": 31,
-    "viStart": 273.72,
-    "viEnd": 279.12
+    "viStart": 293.52,
+    "viEnd": 298.92
   },
   {
     "start": 475.84,
@@ -779,8 +779,8 @@
     "text": "They never hit me, of course; we swallows fly far too well for that, and besides, I come of a family famous for its agility; but still, it was a mark of disrespect.”",
     "translation": "Dĩ nhiên chúng chẳng bao giờ ném trúng tôi được; loài én chúng tôi bay giỏi hơn thế nhiều, vả lại tôi còn xuất thân từ một dòng họ nổi tiếng lanh lợi; nhưng dù sao đi nữa, đó vẫn là một hành động vô lễ.”",
     "para": 31,
-    "viStart": 279.26,
-    "viEnd": 286.86
+    "viStart": 299.22,
+    "viEnd": 306.82
   },
   {
     "start": 486.8,
@@ -788,8 +788,8 @@
     "text": "But the Happy Prince looked so sad that the little Swallow was sorry.",
     "translation": "Thế nhưng Hoàng tử Hạnh phúc trông buồn bã quá đỗi, khiến chú Én nhỏ thấy áy náy.",
     "para": 32,
-    "viStart": 287.0,
-    "viEnd": 290.08
+    "viStart": 307.32,
+    "viEnd": 310.4
   },
   {
     "start": 492.26,
@@ -797,8 +797,8 @@
     "text": "“It is very cold here,” he said; “but I will stay with you for one night, and be your messenger.”",
     "translation": "“Ở đây lạnh lắm,” chú nói; “nhưng tôi sẽ ở lại với ngài một đêm và làm sứ giả cho ngài.”",
     "para": 32,
-    "viStart": 290.22,
-    "viEnd": 293.82
+    "viStart": 310.7,
+    "viEnd": 314.3
   },
   {
     "start": 499.04,
@@ -806,8 +806,8 @@
     "text": "“Thank you, little Swallow,” said the Prince.",
     "translation": "“Cảm ơn chú, chú Én nhỏ,” Hoàng tử nói.",
     "para": 33,
-    "viStart": 293.96,
-    "viEnd": 295.64
+    "viStart": 314.8,
+    "viEnd": 316.48
   },
   {
     "start": 503.3,
@@ -815,8 +815,8 @@
     "text": "So the Swallow picked out the great ruby from the Prince’s sword, and flew away with it in his beak over the roofs of the town.",
     "translation": "Thế là chú Én dùng mỏ gỡ viên hồng ngọc lớn khỏi thanh gươm của Hoàng tử, rồi ngậm viên ngọc bay qua những mái nhà trong thành phố.",
     "para": 34,
-    "viStart": 295.78,
-    "viEnd": 300.46
+    "viStart": 316.98,
+    "viEnd": 321.66
   },
   {
     "start": 512.1,
@@ -824,8 +824,8 @@
     "text": "He passed by the cathedral tower, where the white marble angels were sculptured.",
     "translation": "Chú bay ngang qua tháp nhà thờ lớn, nơi có những thiên thần được tạc bằng đá cẩm thạch trắng.",
     "para": 35,
-    "viStart": 300.6,
-    "viEnd": 303.88
+    "viStart": 322.16,
+    "viEnd": 325.44
   },
   {
     "start": 517.52,
@@ -833,8 +833,8 @@
     "text": "He passed by the palace and heard the sound of dancing.",
     "translation": "Chú bay ngang qua cung điện và nghe thấy tiếng nhạc khiêu vũ rộn ràng.",
     "para": 35,
-    "viStart": 304.02,
-    "viEnd": 306.54
+    "viStart": 325.74,
+    "viEnd": 328.26
   },
   {
     "start": 521.24,
@@ -842,8 +842,8 @@
     "text": "A beautiful girl came out on the balcony with her lover.",
     "translation": "Một cô gái xinh đẹp bước ra ban công cùng người tình.",
     "para": 35,
-    "viStart": 306.68,
-    "viEnd": 308.72
+    "viStart": 328.56,
+    "viEnd": 330.6
   },
   {
     "start": 525.16,
@@ -851,8 +851,8 @@
     "text": "“How wonderful the stars are,” he said to her, “and how wonderful is the power of love!”",
     "translation": "“Những vì sao mới diệu kỳ làm sao,” chàng trai nói với cô, “và sức mạnh của tình yêu mới diệu kỳ làm sao!”",
     "para": 35,
-    "viStart": 308.86,
-    "viEnd": 312.62
+    "viStart": 330.9,
+    "viEnd": 334.66
   },
   {
     "start": 532.24,
@@ -860,8 +860,8 @@
     "text": "“I hope my dress will be ready in time for the State-ball,” she answered; “I have ordered passion-flowers to be embroidered on it; but the seamstresses are so lazy.”",
     "translation": "“Em chỉ mong chiếc váy của em kịp xong cho buổi đại dạ vũ,” cô gái đáp; “em đã đặt thêu hoa lạc tiên lên đó, nhưng đám thợ may thật lười biếng quá đi.”",
     "para": 36,
-    "viStart": 312.76,
-    "viEnd": 318.84
+    "viStart": 335.16,
+    "viEnd": 341.24
   },
   {
     "start": 542.92,
@@ -869,8 +869,8 @@
     "text": "He passed over the river, and saw the lanterns hanging to the masts of the ships.",
     "translation": "Chú bay qua dòng sông, trông thấy những chiếc đèn lồng treo lơ lửng trên cột buồm các con tàu.",
     "para": 37,
-    "viStart": 318.98,
-    "viEnd": 322.46
+    "viStart": 341.74,
+    "viEnd": 345.22
   },
   {
     "start": 548.34,
@@ -878,8 +878,8 @@
     "text": "He passed over the Ghetto, and saw the old Jews bargaining with each other, and weighing out money in copper scales.",
     "translation": "Chú bay qua khu phố Do Thái, trông thấy những ông già Do Thái đang mặc cả với nhau và cân tiền trên những chiếc cân đồng.",
     "para": 37,
-    "viStart": 322.6,
-    "viEnd": 326.88
+    "viStart": 345.52,
+    "viEnd": 349.8
   },
   {
     "start": 556.02,
@@ -887,8 +887,8 @@
     "text": "At last he came to the poor house and looked in.",
     "translation": "Cuối cùng, chú đến ngôi nhà nghèo nàn ấy và ngó vào trong.",
     "para": 37,
-    "viStart": 327.02,
-    "viEnd": 329.22
+    "viStart": 350.1,
+    "viEnd": 352.3
   },
   {
     "start": 559.02,
@@ -896,8 +896,8 @@
     "text": "The boy was tossing feverishly on his bed, and the mother had fallen asleep, she was so tired.",
     "translation": "Cậu bé đang trằn trọc mê man vì cơn sốt trên giường, còn người mẹ đã thiếp đi vì quá kiệt sức.",
     "para": 37,
-    "viStart": 329.36,
-    "viEnd": 333.04
+    "viStart": 352.6,
+    "viEnd": 356.28
   },
   {
     "start": 566.14,
@@ -905,8 +905,8 @@
     "text": "In he hopped, and laid the great ruby on the table beside the woman’s thimble.",
     "translation": "Chú nhảy vào trong, đặt viên hồng ngọc lớn lên bàn, ngay cạnh chiếc đê khâu của người phụ nữ.",
     "para": 37,
-    "viStart": 333.18,
-    "viEnd": 336.46
+    "viStart": 356.58,
+    "viEnd": 359.86
   },
   {
     "start": 570.78,
@@ -914,8 +914,8 @@
     "text": "Then he flew gently round the bed, fanning the boy’s forehead with his wings.",
     "translation": "Rồi chú nhẹ nhàng bay quanh giường, dùng đôi cánh quạt mát lên vầng trán cậu bé.",
     "para": 37,
-    "viStart": 336.6,
-    "viEnd": 339.52
+    "viStart": 360.16,
+    "viEnd": 363.08
   },
   {
     "start": 576.32,
@@ -923,8 +923,8 @@
     "text": "“How cool I feel,” said the boy, “I must be getting better”; and he sank into a delicious slumber.",
     "translation": "“Mình thấy mát quá,” cậu bé khẽ nói, “chắc mình sắp khỏi rồi”; và em chìm vào một giấc ngủ ngọt ngào.",
     "para": 37,
-    "viStart": 339.66,
-    "viEnd": 343.78
+    "viStart": 363.38,
+    "viEnd": 367.5
   },
   {
     "start": 584.64,
@@ -932,8 +932,8 @@
     "text": "Then the Swallow flew back to the Happy Prince, and told him what he had done.",
     "translation": "Sau đó chú Én bay trở về bên Hoàng tử Hạnh phúc và kể lại cho ngài nghe những gì mình vừa làm.",
     "para": 38,
-    "viStart": 343.92,
-    "viEnd": 347.72
+    "viStart": 368.0,
+    "viEnd": 371.8
   },
   {
     "start": 589.16,
@@ -941,8 +941,8 @@
     "text": "“It is curious,” he remarked, “but I feel quite warm now, although it is so cold.”",
     "translation": "“Thật kỳ lạ,” chú nhận xét, “tôi thấy ấm áp hẳn lên, mặc dù trời đang rét buốt thế này.”",
     "para": 38,
-    "viStart": 347.86,
-    "viEnd": 351.34
+    "viStart": 372.1,
+    "viEnd": 375.58
   },
   {
     "start": 595.22,
@@ -950,8 +950,8 @@
     "text": "“That is because you have done a good action,” said the Prince.",
     "translation": "“Đó là vì chú vừa làm một việc thiện đấy,” Hoàng tử đáp.",
     "para": 39,
-    "viStart": 351.48,
-    "viEnd": 353.6
+    "viStart": 376.08,
+    "viEnd": 378.2
   },
   {
     "start": 599.2,
@@ -959,8 +959,8 @@
     "text": "And the little Swallow began to think, and then he fell asleep.",
     "translation": "Và chú Én nhỏ bắt đầu suy ngẫm, rồi thiếp ngủ lúc nào không hay.",
     "para": 39,
-    "viStart": 353.74,
-    "viEnd": 356.54
+    "viStart": 378.5,
+    "viEnd": 381.3
   },
   {
     "start": 603.42,
@@ -968,8 +968,8 @@
     "text": "Thinking always made him sleepy.",
     "translation": "Suy nghĩ lúc nào cũng khiến chú buồn ngủ.",
     "para": 39,
-    "viStart": 356.68,
-    "viEnd": 358.24
+    "viStart": 381.6,
+    "viEnd": 383.16
   },
   {
     "start": 607.12,
@@ -977,8 +977,8 @@
     "text": "When day broke he flew down to the river and had a bath.",
     "translation": "Khi trời hửng sáng, chú bay xuống dòng sông tắm rửa.",
     "para": 40,
-    "viStart": 358.38,
-    "viEnd": 360.42
+    "viStart": 383.66,
+    "viEnd": 385.7
   },
   {
     "start": 611.74,
@@ -986,8 +986,8 @@
     "text": "“What a remarkable phenomenon,” said the Professor of Ornithology as he was passing over the bridge.",
     "translation": "“Thật là một hiện tượng phi thường,” vị Giáo sư Điểu học thốt lên khi đi ngang qua cây cầu.",
     "para": 40,
-    "viStart": 360.56,
-    "viEnd": 363.72
+    "viStart": 386.0,
+    "viEnd": 389.16
   },
   {
     "start": 618.42,
@@ -995,8 +995,8 @@
     "text": "“A swallow in winter!”",
     "translation": "“Một con chim én giữa mùa đông!”",
     "para": 40,
-    "viStart": 363.86,
-    "viEnd": 365.1
+    "viStart": 389.46,
+    "viEnd": 390.7
   },
   {
     "start": 620.46,
@@ -1004,8 +1004,8 @@
     "text": "And he wrote a long letter about it to the local newspaper.",
     "translation": "Và ông viết ngay một bức thư dài về chuyện ấy gửi cho tờ báo địa phương.",
     "para": 40,
-    "viStart": 365.24,
-    "viEnd": 368.04
+    "viStart": 391.0,
+    "viEnd": 393.8
   },
   {
     "start": 624.96,
@@ -1013,8 +1013,8 @@
     "text": "Every one quoted it, it was full of so many words that they could not understand.",
     "translation": "Ai ai cũng trích dẫn bài báo ấy, vì nó chứa đầy những từ ngữ uyên bác đến mức chẳng ai hiểu nổi.",
     "para": 40,
-    "viStart": 368.18,
-    "viEnd": 371.94
+    "viStart": 394.1,
+    "viEnd": 397.86
   },
   {
     "start": 631.08,
@@ -1022,8 +1022,8 @@
     "text": "“To-night I go to Egypt,” said the Swallow, and he was in high spirits at the prospect.",
     "translation": "“Đêm nay ta sẽ bay đi Ai Cập,” chú Én tự nhủ, lòng phơi phới hân hoan trước viễn cảnh ấy.",
     "para": 41,
-    "viStart": 372.08,
-    "viEnd": 375.84
+    "viStart": 398.36,
+    "viEnd": 402.12
   },
   {
     "start": 636.44,
@@ -1031,8 +1031,8 @@
     "text": "He visited all the public monuments, and sat a long time on top of the church steeple.",
     "translation": "Chú bay đi thăm thú tất cả các công trình công cộng, và đậu thật lâu trên đỉnh tháp chuông nhà thờ.",
     "para": 41,
-    "viStart": 375.98,
-    "viEnd": 379.62
+    "viStart": 402.42,
+    "viEnd": 406.06
   },
   {
     "start": 642.4,
@@ -1040,8 +1040,8 @@
     "text": "Wherever he went the Sparrows chirruped, and said to each other, “What a distinguished stranger!”",
     "translation": "Đi đến đâu, lũ chim Sẻ cũng ríu rít bảo nhau: “Thật là một vị khách phương xa cao quý!”",
     "para": 41,
-    "viStart": 379.76,
-    "viEnd": 383.08
+    "viStart": 406.36,
+    "viEnd": 409.68
   },
   {
     "start": 649.06,
@@ -1049,8 +1049,8 @@
     "text": "so he enjoyed himself very much.",
     "translation": "nên chú lấy làm khoái chí lắm.",
     "para": 41,
-    "viStart": 383.22,
-    "viEnd": 384.46
+    "viStart": 409.98,
+    "viEnd": 411.22
   },
   {
     "start": 652.48,
@@ -1058,8 +1058,8 @@
     "text": "When the moon rose he flew back to the Happy Prince.",
     "translation": "Khi vầng trăng lên, chú bay trở lại bên Hoàng tử Hạnh phúc.",
     "para": 42,
-    "viStart": 384.6,
-    "viEnd": 386.8
+    "viStart": 411.72,
+    "viEnd": 413.92
   },
   {
     "start": 655.3,
@@ -1067,8 +1067,8 @@
     "text": "“Have you any commissions for Egypt?”",
     "translation": "“Ngài có nhắn gửi gì tới Ai Cập không?”",
     "para": 42,
-    "viStart": 386.94,
-    "viEnd": 388.42
+    "viStart": 414.22,
+    "viEnd": 415.7
   },
   {
     "start": 658.66,
@@ -1076,8 +1076,8 @@
     "text": "he cried; “I am just starting.”",
     "translation": "chú cất tiếng gọi; “tôi sắp lên đường ngay đây.”",
     "para": 42,
-    "viStart": 388.56,
-    "viEnd": 390.4
+    "viStart": 416.0,
+    "viEnd": 417.84
   },
   {
     "start": 661.56,
@@ -1085,8 +1085,8 @@
     "text": "“Swallow, Swallow, little Swallow,” said the Prince, “will you not stay with me one night longer?”",
     "translation": "“Én ơi, Én ơi, chú Én nhỏ ơi,” Hoàng tử nói, “chú không thể ở lại với ta thêm một đêm nữa sao?”",
     "para": 43,
-    "viStart": 390.54,
-    "viEnd": 394.66
+    "viStart": 418.34,
+    "viEnd": 422.46
   },
   {
     "start": 669.24,
@@ -1094,8 +1094,8 @@
     "text": "“I am waited for in Egypt,” answered the Swallow.",
     "translation": "“Ở Ai Cập người ta đang chờ tôi,” chú Én đáp.",
     "para": 44,
-    "viStart": 394.8,
-    "viEnd": 396.6
+    "viStart": 422.96,
+    "viEnd": 424.76
   },
   {
     "start": 672.38,
@@ -1103,8 +1103,8 @@
     "text": "“To-morrow my friends will fly up to the Second Cataract.",
     "translation": "“Ngày mai bạn bè tôi sẽ bay lên tận Thác Thứ Hai.",
     "para": 44,
-    "viStart": 396.74,
-    "viEnd": 398.9
+    "viStart": 425.06,
+    "viEnd": 427.22
   },
   {
     "start": 675.52,
@@ -1112,8 +1112,8 @@
     "text": "The river-horse couches there among the bulrushes, and on a great granite throne sits the God Memnon.",
     "translation": "Con hà mã nằm nghỉ ở đó giữa đám lau sậy, còn trên chiếc ngai đá hoa cương vĩ đại là vị thần Memnon.",
     "para": 44,
-    "viStart": 399.04,
-    "viEnd": 403.36
+    "viStart": 427.52,
+    "viEnd": 431.84
   },
   {
     "start": 682.7,
@@ -1121,8 +1121,8 @@
     "text": "All night long he watches the stars, and when the morning star shines he utters one cry of joy, and then he is silent.",
     "translation": "Suốt cả đêm dài, ngài ngắm nhìn những vì sao, và khi sao mai tỏa sáng, ngài cất lên một tiếng reo vui sướng rồi lại chìm vào im lặng.",
     "para": 44,
-    "viStart": 403.5,
-    "viEnd": 408.78
+    "viStart": 432.14,
+    "viEnd": 437.42
   },
   {
     "start": 690.72,
@@ -1130,8 +1130,8 @@
     "text": "At noon the yellow lions come down to the water’s edge to drink.",
     "translation": "Đến buổi trưa, những con sư tử vàng tìm xuống mép nước uống nước.",
     "para": 44,
-    "viStart": 408.92,
-    "viEnd": 411.28
+    "viStart": 437.72,
+    "viEnd": 440.08
   },
   {
     "start": 694.64,
@@ -1139,8 +1139,8 @@
     "text": "They have eyes like green beryls, and their roar is louder than the roar of the cataract.”",
     "translation": "Chúng có đôi mắt như ngọc lục bảo xanh biếc, và tiếng gầm của chúng còn vang dội hơn cả tiếng thác đổ.”",
     "para": 44,
-    "viStart": 411.42,
-    "viEnd": 415.18
+    "viStart": 440.38,
+    "viEnd": 444.14
   },
   {
     "start": 700.62,
@@ -1148,8 +1148,8 @@
     "text": "“Swallow, Swallow, little Swallow,” said the Prince, “far away across the city I see a young man in a garret.",
     "translation": "“Én ơi, Én ơi, chú Én nhỏ ơi,” Hoàng tử nói, “tít đằng xa bên kia thành phố, ta trông thấy một chàng trai trẻ trong căn gác xép.",
     "para": 45,
-    "viStart": 415.32,
-    "viEnd": 420.84
+    "viStart": 444.64,
+    "viEnd": 450.16
   },
   {
     "start": 709.78,
@@ -1157,8 +1157,8 @@
     "text": "He is leaning over a desk covered with papers, and in a tumbler by his side there is a bunch of withered violets.",
     "translation": "Chàng đang cúi mình bên chiếc bàn phủ đầy giấy tờ, và trong chiếc cốc thủy tinh bên cạnh có một bó hoa tím đã héo tàn.",
     "para": 45,
-    "viStart": 420.98,
-    "viEnd": 425.42
+    "viStart": 450.46,
+    "viEnd": 454.9
   },
   {
     "start": 717.26,
@@ -1166,8 +1166,8 @@
     "text": "His hair is brown and crisp, and his lips are red as a pomegranate, and he has large and dreamy eyes.",
     "translation": "Mái tóc chàng màu nâu và xoăn tít, đôi môi chàng đỏ như trái lựu, và chàng có đôi mắt to đầy mơ mộng.",
     "para": 45,
-    "viStart": 425.56,
-    "viEnd": 429.76
+    "viStart": 455.2,
+    "viEnd": 459.4
   },
   {
     "start": 724.8,
@@ -1175,8 +1175,8 @@
     "text": "He is trying to finish a play for the Director of the Theatre, but he is too cold to write any more.",
     "translation": "Chàng đang cố viết nốt một vở kịch cho ông Giám đốc Nhà hát, nhưng chàng lạnh cóng đến mức không thể viết thêm được nữa.",
     "para": 45,
-    "viStart": 429.9,
-    "viEnd": 434.14
+    "viStart": 459.7,
+    "viEnd": 463.94
   },
   {
     "start": 731.18,
@@ -1184,8 +1184,8 @@
     "text": "There is no fire in the grate, and hunger has made him faint.”",
     "translation": "Trong lò sưởi chẳng có lấy một ngọn lửa, còn cơn đói đã khiến chàng lả đi.”",
     "para": 45,
-    "viStart": 434.28,
-    "viEnd": 437.2
+    "viStart": 464.24,
+    "viEnd": 467.16
   },
   {
     "start": 736.98,
@@ -1193,8 +1193,8 @@
     "text": "“I will wait with you one night longer,” said the Swallow, who really had a good heart.",
     "translation": "“Tôi sẽ nán lại với ngài thêm một đêm nữa,” chú Én vốn có tấm lòng nhân hậu lên tiếng.",
     "para": 46,
-    "viStart": 437.34,
-    "viEnd": 440.74
+    "viStart": 467.66,
+    "viEnd": 471.06
   },
   {
     "start": 741.94,
@@ -1202,8 +1202,8 @@
     "text": "“Shall I take him another ruby?”",
     "translation": "“Tôi có cần mang cho anh ta một viên hồng ngọc nữa không?”",
     "para": 46,
-    "viStart": 440.88,
-    "viEnd": 442.84
+    "viStart": 471.36,
+    "viEnd": 473.32
   },
   {
     "start": 745.12,
@@ -1211,8 +1211,8 @@
     "text": "“Alas!",
     "translation": "“Than ôi!",
     "para": 47,
-    "viStart": 442.98,
-    "viEnd": 443.5
+    "viStart": 473.82,
+    "viEnd": 474.34
   },
   {
     "start": 745.78,
@@ -1220,8 +1220,8 @@
     "text": "I have no ruby now,” said the Prince; “my eyes are all that I have left.",
     "translation": "ta chẳng còn viên hồng ngọc nào nữa đâu,” Hoàng tử đáp; “đôi mắt ta là tất cả những gì ta còn lại.",
     "para": 47,
-    "viStart": 443.64,
-    "viEnd": 447.6
+    "viStart": 474.64,
+    "viEnd": 478.6
   },
   {
     "start": 750.62,
@@ -1229,8 +1229,8 @@
     "text": "They are made of rare sapphires, which were brought out of India a thousand years ago.",
     "translation": "Chúng được làm từ những viên ngọc bích quý hiếm, mang về từ Ấn Độ từ một nghìn năm trước.",
     "para": 47,
-    "viStart": 447.74,
-    "viEnd": 450.98
+    "viStart": 478.9,
+    "viEnd": 482.14
   },
   {
     "start": 756.62,
@@ -1238,8 +1238,8 @@
     "text": "Pluck out one of them and take it to him.",
     "translation": "Chú hãy mổ lấy một bên mắt và mang đến cho chàng ấy.",
     "para": 47,
-    "viStart": 451.12,
-    "viEnd": 453.24
+    "viStart": 482.44,
+    "viEnd": 484.56
   },
   {
     "start": 759.44,
@@ -1247,8 +1247,8 @@
     "text": "He will sell it to the jeweller, and buy food and firewood, and finish his play.”",
     "translation": "Chàng sẽ bán nó cho người thợ kim hoàn, mua thức ăn và củi lửa, rồi hoàn thành vở kịch của mình.”",
     "para": 47,
-    "viStart": 453.38,
-    "viEnd": 457.02
+    "viStart": 484.86,
+    "viEnd": 488.5
   },
   {
     "start": 765.08,
@@ -1256,8 +1256,8 @@
     "text": "“Dear Prince,” said the Swallow, “I cannot do that”; and he began to weep.",
     "translation": "“Hoàng tử kính mến,” chú Én nói, “tôi không thể làm thế được”; và chú bật khóc.",
     "para": 48,
-    "viStart": 457.16,
-    "viEnd": 460.28
+    "viStart": 489.0,
+    "viEnd": 492.12
   },
   {
     "start": 770.86,
@@ -1265,8 +1265,8 @@
     "text": "“Swallow, Swallow, little Swallow,” said the Prince, “do as I command you.”",
     "translation": "“Én ơi, Én ơi, chú Én nhỏ ơi,” Hoàng tử nói, “hãy làm theo lời ta truyền.”",
     "para": 49,
-    "viStart": 460.42,
-    "viEnd": 463.46
+    "viStart": 492.62,
+    "viEnd": 495.66
   },
   {
     "start": 776.86,
@@ -1274,8 +1274,8 @@
     "text": "So the Swallow plucked out the Prince’s eye, and flew away to the student’s garret.",
     "translation": "Thế là chú Én mổ lấy một bên mắt của Hoàng tử rồi bay tới căn gác xép của chàng sinh viên.",
     "para": 50,
-    "viStart": 463.6,
-    "viEnd": 467.04
+    "viStart": 496.16,
+    "viEnd": 499.6
   },
   {
     "start": 781.68,
@@ -1283,8 +1283,8 @@
     "text": "It was easy enough to get in, as there was a hole in the roof.",
     "translation": "Vào trong thật dễ dàng, vì trên mái nhà có một lỗ thủng.",
     "para": 50,
-    "viStart": 467.18,
-    "viEnd": 469.26
+    "viStart": 499.9,
+    "viEnd": 501.98
   },
   {
     "start": 786.92,
@@ -1292,8 +1292,8 @@
     "text": "Through this he darted, and came into the room.",
     "translation": "Chú lao vút qua lỗ thủng ấy và bay vào căn phòng.",
     "para": 50,
-    "viStart": 469.4,
-    "viEnd": 471.44
+    "viStart": 502.28,
+    "viEnd": 504.32
   },
   {
     "start": 790.14,
@@ -1301,8 +1301,8 @@
     "text": "The young man had his head buried in his hands, so he did not hear the flutter of the bird’s wings, and when he looked up he found the beautiful sapphire lying on the withered violets.",
     "translation": "Chàng trai trẻ đang gục đầu trong đôi bàn tay nên không nghe thấy tiếng vỗ cánh của chú chim, và khi ngẩng lên, chàng trông thấy viên ngọc bích tuyệt đẹp đang nằm trên bó hoa tím héo tàn.",
     "para": 50,
-    "viStart": 471.58,
-    "viEnd": 478.26
+    "viStart": 504.62,
+    "viEnd": 511.3
   },
   {
     "start": 801.72,
@@ -1310,8 +1310,8 @@
     "text": "“I am beginning to be appreciated,” he cried; “this is from some great admirer.",
     "translation": "“Mình bắt đầu được công nhận rồi đây,” chàng reo lên; “hẳn đây là món quà của một người hâm mộ giàu có nào đó.",
     "para": 51,
-    "viStart": 478.4,
-    "viEnd": 482.36
+    "viStart": 511.8,
+    "viEnd": 515.76
   },
   {
     "start": 806.54,
@@ -1319,8 +1319,8 @@
     "text": "Now I can finish my play,” and he looked quite happy.",
     "translation": "Giờ thì mình có thể viết xong vở kịch rồi,” và gương mặt chàng rạng rỡ niềm vui.",
     "para": 51,
-    "viStart": 482.5,
-    "viEnd": 485.42
+    "viStart": 516.06,
+    "viEnd": 518.98
   },
   {
     "start": 811.2,
@@ -1328,8 +1328,8 @@
     "text": "The next day the Swallow flew down to the harbour.",
     "translation": "Ngày hôm sau, chú Én bay xuống bến cảng.",
     "para": 52,
-    "viStart": 485.56,
-    "viEnd": 487.2
+    "viStart": 519.48,
+    "viEnd": 521.12
   },
   {
     "start": 815.02,
@@ -1337,8 +1337,8 @@
     "text": "He sat on the mast of a large vessel and watched the sailors hauling big chests out of the hold with ropes.",
     "translation": "Chú đậu trên cột buồm một con tàu lớn, ngắm nhìn các thủy thủ dùng dây thừng kéo những chiếc rương to từ dưới hầm tàu lên.",
     "para": 52,
-    "viStart": 487.34,
-    "viEnd": 491.78
+    "viStart": 521.42,
+    "viEnd": 525.86
   },
   {
     "start": 821.28,
@@ -1346,8 +1346,8 @@
     "text": "“Heave a-hoy!”",
     "translation": "“Hò dô ta!”",
     "para": 52,
-    "viStart": 491.92,
-    "viEnd": 492.56
+    "viStart": 526.16,
+    "viEnd": 526.8
   },
   {
     "start": 823.24,
@@ -1355,8 +1355,8 @@
     "text": "they shouted as each chest came up.",
     "translation": "họ đồng thanh hô vang mỗi khi một chiếc rương được kéo lên.",
     "para": 52,
-    "viStart": 492.7,
-    "viEnd": 494.78
+    "viStart": 527.1,
+    "viEnd": 529.18
   },
   {
     "start": 826.68,
@@ -1364,8 +1364,8 @@
     "text": "“I am going to Egypt”!",
     "translation": "“Tôi sắp đi Ai Cập đây!”",
     "para": 52,
-    "viStart": 494.92,
-    "viEnd": 495.92
+    "viStart": 529.48,
+    "viEnd": 530.48
   },
   {
     "start": 828.62,
@@ -1373,8 +1373,8 @@
     "text": "cried the Swallow, but nobody minded, and when the moon rose he flew back to the Happy Prince.",
     "translation": "chú Én kêu lên, nhưng chẳng ai để tâm, và khi trăng lên chú lại bay về bên Hoàng tử Hạnh phúc.",
     "para": 52,
-    "viStart": 496.06,
-    "viEnd": 499.78
+    "viStart": 530.78,
+    "viEnd": 534.5
   },
   {
     "start": 834.98,
@@ -1382,8 +1382,8 @@
     "text": "“I am come to bid you good-bye,” he cried.",
     "translation": "“Tôi đến để từ biệt ngài đây,” chú cất tiếng gọi.",
     "para": 53,
-    "viStart": 499.92,
-    "viEnd": 501.92
+    "viStart": 535.0,
+    "viEnd": 537.0
   },
   {
     "start": 839.08,
@@ -1391,8 +1391,8 @@
     "text": "“Swallow, Swallow, little Swallow,” said the Prince, “will you not stay with me one night longer?”",
     "translation": "“Én ơi, Én ơi, chú Én nhỏ ơi,” Hoàng tử nói, “chú không thể ở lại với ta thêm một đêm nữa sao?”",
     "para": 54,
-    "viStart": 502.06,
-    "viEnd": 506.14
+    "viStart": 537.5,
+    "viEnd": 541.58
   },
   {
     "start": 846.26,
@@ -1400,8 +1400,8 @@
     "text": "“It is winter,” answered the Swallow, “and the chill snow will soon be here.",
     "translation": "“Mùa đông đến rồi,” chú Én đáp, “và tuyết lạnh sẽ sớm phủ xuống đây thôi.",
     "para": 55,
-    "viStart": 506.28,
-    "viEnd": 508.96
+    "viStart": 542.08,
+    "viEnd": 544.76
   },
   {
     "start": 851.62,
@@ -1409,8 +1409,8 @@
     "text": "In Egypt the sun is warm on the green palm-trees, and the crocodiles lie in the mud and look lazily about them.",
     "translation": "Ở Ai Cập, ánh mặt trời sưởi ấm những tán cọ xanh, và lũ cá sấu nằm dài trong bùn lười biếng đưa mắt nhìn quanh.",
     "para": 55,
-    "viStart": 509.1,
-    "viEnd": 513.7
+    "viStart": 545.06,
+    "viEnd": 549.66
   },
   {
     "start": 859.16,
@@ -1418,8 +1418,8 @@
     "text": "My companions are building a nest in the Temple of Baalbec, and the pink and white doves are watching them, and cooing to each other.",
     "translation": "Bạn bè tôi đang xây tổ trong Đền Baalbec, còn những chú bồ câu hồng và trắng thì ngắm nhìn họ và gù lên âu yếm với nhau.",
     "para": 55,
-    "viStart": 513.84,
-    "viEnd": 518.48
+    "viStart": 549.96,
+    "viEnd": 554.6
   },
   {
     "start": 868.02,
@@ -1427,8 +1427,8 @@
     "text": "Dear Prince, I must leave you, but I will never forget you, and next spring I will bring you back two beautiful jewels in place of those you have given away.",
     "translation": "Hoàng tử kính mến, tôi phải rời xa ngài thôi, nhưng tôi sẽ không bao giờ quên ngài đâu, và mùa xuân tới tôi sẽ mang về cho ngài hai viên ngọc tuyệt đẹp để thay cho những viên ngài đã đem cho.",
     "para": 55,
-    "viStart": 518.62,
-    "viEnd": 525.78
+    "viStart": 554.9,
+    "viEnd": 562.06
   },
   {
     "start": 878.46,
@@ -1436,8 +1436,8 @@
     "text": "The ruby shall be redder than a red rose, and the sapphire shall be as blue as the great sea.”",
     "translation": "Viên hồng ngọc sẽ còn đỏ hơn cả đóa hồng nhung, và viên ngọc bích sẽ xanh thẳm như biển cả mênh mông.”",
     "para": 55,
-    "viStart": 525.92,
-    "viEnd": 529.52
+    "viStart": 562.36,
+    "viEnd": 565.96
   },
   {
     "start": 886.44,
@@ -1445,8 +1445,8 @@
     "text": "“In the square below,” said the Happy Prince, “there stands a little match-girl.",
     "translation": "“Dưới quảng trường kia,” Hoàng tử Hạnh phúc nói, “có một cô bé bán diêm đang đứng.",
     "para": 56,
-    "viStart": 529.66,
-    "viEnd": 532.46
+    "viStart": 566.46,
+    "viEnd": 569.26
   },
   {
     "start": 892.58,
@@ -1454,8 +1454,8 @@
     "text": "She has let her matches fall in the gutter, and they are all spoiled.",
     "translation": "Em đã đánh rơi những que diêm xuống rãnh nước và chúng hỏng sạch cả rồi.",
     "para": 56,
-    "viStart": 532.6,
-    "viEnd": 535.24
+    "viStart": 569.56,
+    "viEnd": 572.2
   },
   {
     "start": 897.38,
@@ -1463,8 +1463,8 @@
     "text": "Her father will beat her if she does not bring home some money, and she is crying.",
     "translation": "Cha em sẽ đánh em nếu em không mang được đồng tiền nào về nhà, nên em đang khóc.",
     "para": 56,
-    "viStart": 535.38,
-    "viEnd": 538.42
+    "viStart": 572.5,
+    "viEnd": 575.54
   },
   {
     "start": 902.14,
@@ -1472,8 +1472,8 @@
     "text": "She has no shoes or stockings, and her little head is bare.",
     "translation": "Em chẳng có giày cũng chẳng có tất, còn cái đầu nhỏ bé của em thì để trần.",
     "para": 56,
-    "viStart": 538.56,
-    "viEnd": 541.36
+    "viStart": 575.84,
+    "viEnd": 578.64
   },
   {
     "start": 907.18,
@@ -1481,8 +1481,8 @@
     "text": "Pluck out my other eye, and give it to her, and her father will not beat her.”",
     "translation": "Hãy mổ lấy bên mắt còn lại của ta mà trao cho em ấy, để cha em không đánh em nữa.”",
     "para": 56,
-    "viStart": 541.5,
-    "viEnd": 544.98
+    "viStart": 578.94,
+    "viEnd": 582.42
   },
   {
     "start": 913.64,
@@ -1490,8 +1490,8 @@
     "text": "“I will stay with you one night longer,” said the Swallow, “but I cannot pluck out your eye.",
     "translation": "“Tôi sẽ ở lại với ngài thêm một đêm nữa,” chú Én nói, “nhưng tôi không thể mổ lấy mắt ngài được.",
     "para": 57,
-    "viStart": 545.12,
-    "viEnd": 548.84
+    "viStart": 582.92,
+    "viEnd": 586.64
   },
   {
     "start": 918.8,
@@ -1499,8 +1499,8 @@
     "text": "You would be quite blind then.”",
     "translation": "Như thế ngài sẽ mù lòa mất.”",
     "para": 57,
-    "viStart": 548.98,
-    "viEnd": 550.18
+    "viStart": 586.94,
+    "viEnd": 588.14
   },
   {
     "start": 922.68,
@@ -1508,8 +1508,8 @@
     "text": "“Swallow, Swallow, little Swallow,” said the Prince, “do as I command you.”",
     "translation": "“Én ơi, Én ơi, chú Én nhỏ ơi,” Hoàng tử nói, “hãy làm theo lời ta truyền.”",
     "para": 58,
-    "viStart": 550.32,
-    "viEnd": 553.68
+    "viStart": 588.64,
+    "viEnd": 592.0
   },
   {
     "start": 930.3,
@@ -1517,8 +1517,8 @@
     "text": "So he plucked out the Prince’s other eye, and darted down with it.",
     "translation": "Thế là chú mổ lấy bên mắt còn lại của Hoàng tử rồi lao vút xuống.",
     "para": 59,
-    "viStart": 553.82,
-    "viEnd": 556.3
+    "viStart": 592.5,
+    "viEnd": 594.98
   },
   {
     "start": 935.04,
@@ -1526,8 +1526,8 @@
     "text": "He swooped past the match-girl, and slipped the jewel into the palm of her hand.",
     "translation": "Chú sà ngang qua cô bé bán diêm và khéo léo thả viên ngọc vào lòng bàn tay em.",
     "para": 59,
-    "viStart": 556.44,
-    "viEnd": 559.56
+    "viStart": 595.28,
+    "viEnd": 598.4
   },
   {
     "start": 940.6,
@@ -1535,8 +1535,8 @@
     "text": "“What a lovely bit of glass,” cried the little girl; and she ran home, laughing.",
     "translation": "“Ôi, mảnh thủy tinh đẹp quá!” cô bé reo lên; rồi em vừa cười vừa chạy về nhà.",
     "para": 59,
-    "viStart": 559.7,
-    "viEnd": 562.98
+    "viStart": 598.7,
+    "viEnd": 601.98
   },
   {
     "start": 946.06,
@@ -1544,8 +1544,8 @@
     "text": "Then the Swallow came back to the Prince.",
     "translation": "Sau đó chú Én bay trở về bên Hoàng tử.",
     "para": 60,
-    "viStart": 563.12,
-    "viEnd": 564.76
+    "viStart": 602.48,
+    "viEnd": 604.12
   },
   {
     "start": 949.34,
@@ -1553,8 +1553,8 @@
     "text": "“You are blind now,” he said, “so I will stay with you always.”",
     "translation": "“Giờ ngài đã không còn nhìn thấy nữa,” chú nói, “nên tôi sẽ ở lại bên ngài mãi mãi.”",
     "para": 60,
-    "viStart": 564.9,
-    "viEnd": 568.3
+    "viStart": 604.42,
+    "viEnd": 607.82
   },
   {
     "start": 955.08,
@@ -1562,8 +1562,8 @@
     "text": "“No, little Swallow,” said the poor Prince, “you must go away to Egypt.”",
     "translation": "“Không, chú Én nhỏ à,” vị Hoàng tử tội nghiệp đáp, “chú phải bay đi Ai Cập thôi.”",
     "para": 61,
-    "viStart": 568.44,
-    "viEnd": 571.8
+    "viStart": 608.32,
+    "viEnd": 611.68
   },
   {
     "start": 961.3,
@@ -1571,8 +1571,8 @@
     "text": "“I will stay with you always,” said the Swallow, and he slept at the Prince’s feet.",
     "translation": "“Tôi sẽ ở lại bên ngài mãi mãi,” chú Én nói, rồi chú ngủ thiếp đi bên chân Hoàng tử.",
     "para": 62,
-    "viStart": 571.94,
-    "viEnd": 575.46
+    "viStart": 612.18,
+    "viEnd": 615.7
   },
   {
     "start": 967.28,
@@ -1580,8 +1580,8 @@
     "text": "All the next day he sat on the Prince’s shoulder, and told him stories of what he had seen in strange lands.",
     "translation": "Suốt cả ngày hôm sau, chú đậu trên vai Hoàng tử và kể cho ngài nghe những câu chuyện về những điều chú đã thấy ở những vùng đất kỳ lạ.",
     "para": 63,
-    "viStart": 575.6,
-    "viEnd": 580.8
+    "viStart": 616.2,
+    "viEnd": 621.4
   },
   {
     "start": 974.34,
@@ -1589,8 +1589,8 @@
     "text": "He told him of the red ibises, who stand in long rows on the banks of the Nile, and catch gold-fish in their beaks; of the Sphinx, who is as old as the world itself, and lives in the desert, and knows everything; of the merchants, who walk slowly by the side of their camels, and carry amber beads in their hands; of the King of the Mountains of the Moon, who is as black as ebony, and worships a large crystal; of the great green snake that sleeps in a palm-tree, and has twenty priests to feed it with honey-cakes; and of the pygmies who sail over a big lake on large flat leaves, and are always at war with the butterflies.",
     "translation": "Chú kể cho ngài nghe về những con cò quăm đỏ đứng thành hàng dài dọc bờ sông Nin, dùng mỏ bắt cá vàng; về tượng Nhân Sư già ngang tuổi thế gian, sống giữa sa mạc và thấu hiểu mọi sự trên đời; về những thương nhân chậm rãi bước bên đàn lạc đà, tay lần tràng hạt hổ phách; về vị Vua vùng Núi Mặt Trăng đen bóng như gỗ mun và tôn thờ một khối pha lê khổng lồ; về con rắn xanh vĩ đại ngủ trên cây cọ, có hai mươi thầy tế hằng ngày dâng bánh mật ong cho nó ăn; và về những người lùn chèo thuyền trên những chiếc lá to phẳng qua mặt hồ rộng lớn, lúc nào cũng giao chiến với đàn bướm.",
     "para": 63,
-    "viStart": 580.94,
-    "viEnd": 602.58
+    "viStart": 621.7,
+    "viEnd": 643.34
   },
   {
     "start": 1015.18,
@@ -1598,8 +1598,8 @@
     "text": "“Dear little Swallow,” said the Prince, “you tell me of marvellous things, but more marvellous than anything is the suffering of men and of women.",
     "translation": "“Chú Én nhỏ yêu quý,” Hoàng tử nói, “chú kể cho ta nghe biết bao điều kỳ diệu, nhưng còn kỳ diệu hơn hết thảy mọi điều chính là nỗi thống khổ của những con người trên thế gian.",
     "para": 64,
-    "viStart": 602.72,
-    "viEnd": 608.96
+    "viStart": 643.84,
+    "viEnd": 650.08
   },
   {
     "start": 1025.64,
@@ -1607,8 +1607,8 @@
     "text": "There is no Mystery so great as Misery.",
     "translation": "Chẳng có Bí Ẩn nào lớn lao bằng nỗi Khốn Cùng.",
     "para": 64,
-    "viStart": 609.1,
-    "viEnd": 610.74
+    "viStart": 650.38,
+    "viEnd": 652.02
   },
   {
     "start": 1029.66,
@@ -1616,8 +1616,8 @@
     "text": "Fly over my city, little Swallow, and tell me what you see there.”",
     "translation": "Hãy bay khắp thành phố của ta, chú Én nhỏ, và kể cho ta nghe những gì chú thấy.”",
     "para": 64,
-    "viStart": 610.88,
-    "viEnd": 614.12
+    "viStart": 652.32,
+    "viEnd": 655.56
   },
   {
     "start": 1035.2,
@@ -1625,8 +1625,8 @@
     "text": "So the Swallow flew over the great city, and saw the rich making merry in their beautiful houses, while the beggars were sitting at the gates.",
     "translation": "Thế là chú Én bay qua thành phố rộng lớn, thấy những kẻ giàu sang đang yến tiệc linh đình trong những ngôi nhà tráng lệ, trong khi những người ăn xin ngồi co ro ngoài cổng.",
     "para": 65,
-    "viStart": 614.26,
-    "viEnd": 620.46
+    "viStart": 656.06,
+    "viEnd": 662.26
   },
   {
     "start": 1044.26,
@@ -1634,8 +1634,8 @@
     "text": "He flew into dark lanes, and saw the white faces of starving children looking out listlessly at the black streets.",
     "translation": "Chú bay vào những con hẻm tối tăm, thấy những gương mặt trắng bệch của lũ trẻ đói khát đang đờ đẫn nhìn ra con phố đen ngòm.",
     "para": 65,
-    "viStart": 620.6,
-    "viEnd": 625.28
+    "viStart": 662.56,
+    "viEnd": 667.24
   },
   {
     "start": 1052.1,
@@ -1643,8 +1643,8 @@
     "text": "Under the archway of a bridge two little boys were lying in one another’s arms to try and keep themselves warm.",
     "translation": "Dưới vòm một cây cầu, hai cậu bé đang ôm chặt lấy nhau cố sưởi ấm cho qua cơn lạnh.",
     "para": 65,
-    "viStart": 625.42,
-    "viEnd": 628.7
+    "viStart": 667.54,
+    "viEnd": 670.82
   },
   {
     "start": 1059.74,
@@ -1652,8 +1652,8 @@
     "text": "“How hungry we are!”",
     "translation": "“Chúng mình đói quá!”",
     "para": 65,
-    "viStart": 628.84,
-    "viEnd": 629.6
+    "viStart": 671.12,
+    "viEnd": 671.88
   },
   {
     "start": 1060.86,
@@ -1661,8 +1661,8 @@
     "text": "they said.",
     "translation": "chúng khẽ nói.",
     "para": 65,
-    "viStart": 629.74,
-    "viEnd": 630.42
+    "viStart": 672.18,
+    "viEnd": 672.86
   },
   {
     "start": 1062.58,
@@ -1670,8 +1670,8 @@
     "text": "“You must not lie here,” shouted the Watchman, and they wandered out into the rain.",
     "translation": "“Không được nằm ở đây,” gã Tuần đinh quát lên, và hai đứa trẻ lại lang thang bước ra màn mưa.",
     "para": 65,
-    "viStart": 630.56,
-    "viEnd": 634.04
+    "viStart": 673.16,
+    "viEnd": 676.64
   },
   {
     "start": 1068.88,
@@ -1679,8 +1679,8 @@
     "text": "Then he flew back and told the Prince what he had seen.",
     "translation": "Rồi chú bay trở về, kể lại cho Hoàng tử nghe tất cả những gì mình đã thấy.",
     "para": 66,
-    "viStart": 634.18,
-    "viEnd": 637.22
+    "viStart": 677.14,
+    "viEnd": 680.18
   },
   {
     "start": 1072.96,
@@ -1688,8 +1688,8 @@
     "text": "“I am covered with fine gold,” said the Prince, “you must take it off, leaf by leaf, and give it to my poor; the living always think that gold can make them happy.”",
     "translation": "“Khắp thân ta được phủ bằng vàng ròng,” Hoàng tử nói, “chú hãy bóc từng lá, từng lá một đem chia cho những người nghèo khổ của ta; người sống lúc nào cũng nghĩ rằng vàng bạc có thể mang lại hạnh phúc cho họ.”",
     "para": 67,
-    "viStart": 637.36,
-    "viEnd": 644.56
+    "viStart": 680.68,
+    "viEnd": 687.88
   },
   {
     "start": 1085.32,
@@ -1697,8 +1697,8 @@
     "text": "Leaf after leaf of the fine gold the Swallow picked off, till the Happy Prince looked quite dull and grey.",
     "translation": "Từng lá, từng lá vàng ròng được chú Én mổ lấy, cho đến khi Hoàng tử Hạnh phúc trở nên xám xịt và tàn tạ.",
     "para": 68,
-    "viStart": 644.7,
-    "viEnd": 648.86
+    "viStart": 688.38,
+    "viEnd": 692.54
   },
   {
     "start": 1092.36,
@@ -1706,8 +1706,8 @@
     "text": "Leaf after leaf of the fine gold he brought to the poor, and the children’s faces grew rosier, and they laughed and played games in the street.",
     "translation": "Từng lá, từng lá vàng ròng chú mang đến cho người nghèo, và gương mặt lũ trẻ dần hồng hào trở lại, chúng cười vang và nô đùa trên phố.",
     "para": 68,
-    "viStart": 649.0,
-    "viEnd": 654.16
+    "viStart": 692.84,
+    "viEnd": 698.0
   },
   {
     "start": 1101.28,
@@ -1715,8 +1715,8 @@
     "text": "“We have bread now!”",
     "translation": "“Chúng mình có bánh mì rồi!”",
     "para": 68,
-    "viStart": 654.3,
-    "viEnd": 655.3
+    "viStart": 698.3,
+    "viEnd": 699.3
   },
   {
     "start": 1102.3,
@@ -1724,8 +1724,8 @@
     "text": "they cried.",
     "translation": "chúng reo hò.",
     "para": 68,
-    "viStart": 655.44,
-    "viEnd": 656.12
+    "viStart": 699.6,
+    "viEnd": 700.28
   },
   {
     "start": 1104.1,
@@ -1733,8 +1733,8 @@
     "text": "Then the snow came, and after the snow came the frost.",
     "translation": "Rồi tuyết rơi, và sau tuyết là băng giá kéo về.",
     "para": 69,
-    "viStart": 656.26,
-    "viEnd": 658.22
+    "viStart": 700.78,
+    "viEnd": 702.74
   },
   {
     "start": 1107.78,
@@ -1742,8 +1742,8 @@
     "text": "The streets looked as if they were made of silver, they were so bright and glistening; long icicles like crystal daggers hung down from the eaves of the houses, everybody went about in furs, and the little boys wore scarlet caps and skated on the ice.",
     "translation": "Đường phố trông như được đúc bằng bạc, sáng lấp lánh đến chói mắt; những dải băng dài như những lưỡi dao găm pha lê rủ xuống từ mái hiên các ngôi nhà, ai nấy đều khoác áo lông thú, còn những cậu bé đội mũ đỏ thắm trượt băng trên mặt hồ.",
     "para": 69,
-    "viStart": 658.36,
-    "viEnd": 666.78
+    "viStart": 703.04,
+    "viEnd": 711.46
   },
   {
     "start": 1124.54,
@@ -1751,8 +1751,8 @@
     "text": "The poor little Swallow grew colder and colder, but he would not leave the Prince, he loved him too well.",
     "translation": "Chú Én nhỏ tội nghiệp ngày càng lạnh cóng, nhưng chú nhất quyết không rời xa Hoàng tử, bởi chú yêu thương ngài quá đỗi.",
     "para": 70,
-    "viStart": 666.92,
-    "viEnd": 671.04
+    "viStart": 711.96,
+    "viEnd": 716.08
   },
   {
     "start": 1131.54,
@@ -1760,8 +1760,8 @@
     "text": "He picked up crumbs outside the baker’s door when the baker was not looking and tried to keep himself warm by flapping his wings.",
     "translation": "Chú nhặt những mẩu vụn bánh mì trước cửa tiệm bánh mỗi khi ông chủ không để ý, và cố vỗ cánh để giữ ấm cho mình.",
     "para": 70,
-    "viStart": 671.18,
-    "viEnd": 675.62
+    "viStart": 716.38,
+    "viEnd": 720.82
   },
   {
     "start": 1139.3,
@@ -1769,8 +1769,8 @@
     "text": "But at last he knew that he was going to die.",
     "translation": "Nhưng cuối cùng chú biết mình sắp lìa đời.",
     "para": 71,
-    "viStart": 675.76,
-    "viEnd": 677.24
+    "viStart": 721.32,
+    "viEnd": 722.8
   },
   {
     "start": 1142.8,
@@ -1778,8 +1778,8 @@
     "text": "He had just strength to fly up to the Prince’s shoulder once more.",
     "translation": "Chú chỉ còn đủ sức bay lên đậu trên vai Hoàng tử thêm một lần nữa.",
     "para": 71,
-    "viStart": 677.38,
-    "viEnd": 679.9
+    "viStart": 723.1,
+    "viEnd": 725.62
   },
   {
     "start": 1148.08,
@@ -1787,8 +1787,8 @@
     "text": "“Good-bye, dear Prince!”",
     "translation": "“Tạm biệt, Hoàng tử kính mến!”",
     "para": 71,
-    "viStart": 680.04,
-    "viEnd": 681.12
+    "viStart": 725.92,
+    "viEnd": 727.0
   },
   {
     "start": 1149.0,
@@ -1796,8 +1796,8 @@
     "text": "he murmured, “will you let me kiss your hand?”",
     "translation": "chú thều thào, “ngài có cho phép tôi hôn lên bàn tay ngài không?”",
     "para": 71,
-    "viStart": 681.26,
-    "viEnd": 683.66
+    "viStart": 727.3,
+    "viEnd": 729.7
   },
   {
     "start": 1154.0,
@@ -1805,8 +1805,8 @@
     "text": "“I am glad that you are going to Egypt at last, little Swallow,” said the Prince, “you have stayed too long here; but you must kiss me on the lips, for I love you.”",
     "translation": "“Ta thật mừng vì cuối cùng chú cũng lên đường đi Ai Cập, chú Én nhỏ à,” Hoàng tử nói, “chú đã ở lại đây quá lâu rồi; nhưng hãy hôn lên môi ta đi, bởi ta yêu quý chú biết bao.”",
     "para": 72,
-    "viStart": 683.8,
-    "viEnd": 691.0
+    "viStart": 730.2,
+    "viEnd": 737.4
   },
   {
     "start": 1164.82,
@@ -1814,8 +1814,8 @@
     "text": "“It is not to Egypt that I am going,” said the Swallow.",
     "translation": "“Không phải Ai Cập là nơi tôi sắp đến đâu,” chú Én nói.",
     "para": 73,
-    "viStart": 691.14,
-    "viEnd": 693.3
+    "viStart": 737.9,
+    "viEnd": 740.06
   },
   {
     "start": 1168.58,
@@ -1823,8 +1823,8 @@
     "text": "“I am going to the House of Death.",
     "translation": "“Tôi sắp đến Ngôi Nhà của Tử Thần.",
     "para": 73,
-    "viStart": 693.44,
-    "viEnd": 694.8
+    "viStart": 740.36,
+    "viEnd": 741.72
   },
   {
     "start": 1171.16,
@@ -1832,8 +1832,8 @@
     "text": "Death is the brother of Sleep, is he not?”",
     "translation": "Cái Chết là anh em ruột của Giấc Ngủ, phải không ngài?”",
     "para": 73,
-    "viStart": 694.94,
-    "viEnd": 696.9
+    "viStart": 742.02,
+    "viEnd": 743.98
   },
   {
     "start": 1174.6,
@@ -1841,8 +1841,8 @@
     "text": "And he kissed the Happy Prince on the lips, and fell down dead at his feet.",
     "translation": "Và chú hôn lên môi Hoàng tử Hạnh phúc, rồi rơi xuống chết ngay dưới chân ngài.",
     "para": 74,
-    "viStart": 697.04,
-    "viEnd": 700.04
+    "viStart": 744.48,
+    "viEnd": 747.48
   },
   {
     "start": 1180.62,
@@ -1850,8 +1850,8 @@
     "text": "At that moment a curious crack sounded inside the statue, as if something had broken.",
     "translation": "Đúng khoảnh khắc ấy, một tiếng rạn nứt kỳ lạ vang lên bên trong bức tượng, như thể có thứ gì đó vừa vỡ tan.",
     "para": 75,
-    "viStart": 700.18,
-    "viEnd": 704.26
+    "viStart": 747.98,
+    "viEnd": 752.06
   },
   {
     "start": 1187.2,
@@ -1859,8 +1859,8 @@
     "text": "The fact is that the leaden heart had snapped right in two.",
     "translation": "Sự thật là trái tim bằng chì đã vỡ làm đôi.",
     "para": 75,
-    "viStart": 704.4,
-    "viEnd": 706.16
+    "viStart": 752.36,
+    "viEnd": 754.12
   },
   {
     "start": 1193.78,
@@ -1868,8 +1868,8 @@
     "text": "It certainly was a dreadfully hard frost.",
     "translation": "Quả nhiên hôm ấy trời rét cắt da cắt thịt.",
     "para": 75,
-    "viStart": 706.3,
-    "viEnd": 707.86
+    "viStart": 754.42,
+    "viEnd": 755.98
   },
   {
     "start": 1194.5,
@@ -1877,8 +1877,8 @@
     "text": "Early the next morning the Mayor was walking in the square below in company with the Town Councillors.",
     "translation": "Sáng sớm hôm sau, ngài Thị trưởng đang tản bộ dưới quảng trường cùng các vị Nghị viên thành phố.",
     "para": 76,
-    "viStart": 708.0,
-    "viEnd": 711.44
+    "viStart": 756.48,
+    "viEnd": 759.92
   },
   {
     "start": 1202.08,
@@ -1886,8 +1886,8 @@
     "text": "As they passed the column he looked up at the statue: “Dear me!",
     "translation": "Khi đi ngang qua chiếc cột, ông ngước nhìn lên bức tượng: “Trời đất ơi!",
     "para": 76,
-    "viStart": 711.58,
-    "viEnd": 714.1
+    "viStart": 760.22,
+    "viEnd": 762.74
   },
   {
     "start": 1206.42,
@@ -1895,8 +1895,8 @@
     "text": "how shabby the Happy Prince looks!”",
     "translation": "Hoàng tử Hạnh phúc trông tồi tàn làm sao!”",
     "para": 76,
-    "viStart": 714.24,
-    "viEnd": 715.68
+    "viStart": 763.04,
+    "viEnd": 764.48
   },
   {
     "start": 1208.18,
@@ -1904,8 +1904,8 @@
     "text": "he said.",
     "translation": "ông nói.",
     "para": 76,
-    "viStart": 715.82,
-    "viEnd": 716.38
+    "viStart": 764.78,
+    "viEnd": 765.34
   },
   {
     "start": 1209.72,
@@ -1913,8 +1913,8 @@
     "text": "“How shabby indeed!”",
     "translation": "“Thật quá sức tồi tàn!”",
     "para": 77,
-    "viStart": 716.52,
-    "viEnd": 717.4
+    "viStart": 765.84,
+    "viEnd": 766.72
   },
   {
     "start": 1211.0,
@@ -1922,8 +1922,8 @@
     "text": "cried the Town Councillors, who always agreed with the Mayor; and they went up to look at it.",
     "translation": "các vị Nghị viên vốn lúc nào cũng hùa theo ngài Thị trưởng đồng thanh kêu lên; rồi họ tiến lại gần để xem xét.",
     "para": 77,
-    "viStart": 717.54,
-    "viEnd": 721.7
+    "viStart": 767.02,
+    "viEnd": 771.18
   },
   {
     "start": 1217.24,
@@ -1931,8 +1931,8 @@
     "text": "“The ruby has fallen out of his sword, his eyes are gone, and he is golden no longer,” said the Mayor in fact, “he is little better than a beggar!”",
     "translation": "“Viên hồng ngọc trên gươm đã rơi mất, đôi mắt cũng chẳng còn, mà lớp vàng cũng bay biến sạch,” ngài Thị trưởng nói, “kỳ thực, trông ngài ấy chẳng khá hơn một gã ăn mày là bao!”",
     "para": 78,
-    "viStart": 721.84,
-    "viEnd": 728.28
+    "viStart": 771.68,
+    "viEnd": 778.12
   },
   {
     "start": 1226.68,
@@ -1940,8 +1940,8 @@
     "text": "“Little better than a beggar,” said the Town Councillors.",
     "translation": "“Chẳng khá hơn một gã ăn mày là bao,” các vị Nghị viên lặp lại.",
     "para": 79,
-    "viStart": 728.42,
-    "viEnd": 730.82
+    "viStart": 778.62,
+    "viEnd": 781.02
   },
   {
     "start": 1230.5,
@@ -1949,8 +1949,8 @@
     "text": "“And here is actually a dead bird at his feet!”",
     "translation": "“Mà dưới chân ngài ấy lại còn có cả một con chim chết nữa chứ!”",
     "para": 80,
-    "viStart": 730.96,
-    "viEnd": 733.52
+    "viStart": 781.52,
+    "viEnd": 784.08
   },
   {
     "start": 1233.64,
@@ -1958,8 +1958,8 @@
     "text": "continued the Mayor.",
     "translation": "ngài Thị trưởng nói tiếp.",
     "para": 80,
-    "viStart": 733.66,
-    "viEnd": 734.54
+    "viStart": 784.38,
+    "viEnd": 785.26
   },
   {
     "start": 1234.94,
@@ -1967,8 +1967,8 @@
     "text": "“We must really issue a proclamation that birds are not to be allowed to die here.”",
     "translation": "“Chúng ta thực sự phải ban hành một sắc lệnh cấm chim chóc không được phép chết ở đây mới được.”",
     "para": 80,
-    "viStart": 734.68,
-    "viEnd": 737.92
+    "viStart": 785.56,
+    "viEnd": 788.8
   },
   {
     "start": 1240.42,
@@ -1976,8 +1976,8 @@
     "text": "And the Town Clerk made a note of the suggestion.",
     "translation": "Và viên Thư ký thành phố liền ghi chép lại đề xuất ấy.",
     "para": 80,
-    "viStart": 738.06,
-    "viEnd": 740.1
+    "viStart": 789.1,
+    "viEnd": 791.14
   },
   {
     "start": 1244.56,
@@ -1985,8 +1985,8 @@
     "text": "So they pulled down the statue of the Happy Prince.",
     "translation": "Thế là họ kéo đổ bức tượng Hoàng tử Hạnh phúc xuống.",
     "para": 81,
-    "viStart": 740.24,
-    "viEnd": 742.2
+    "viStart": 791.64,
+    "viEnd": 793.6
   },
   {
     "start": 1250.8,
@@ -1994,8 +1994,8 @@
     "text": "“As he is no longer beautiful he is no longer useful,” said the Art Professor at the University.",
     "translation": "“Vì ngài ấy không còn đẹp nữa nên cũng chẳng còn hữu dụng nữa,” vị Giáo sư Mỹ thuật ở trường Đại học tuyên bố.",
     "para": 81,
-    "viStart": 742.34,
-    "viEnd": 746.46
+    "viStart": 793.9,
+    "viEnd": 798.02
   },
   {
     "start": 1255.04,
@@ -2003,8 +2003,8 @@
     "text": "Then they melted the statue in a furnace, and the Mayor held a meeting of the Corporation to decide what was to be done with the metal.",
     "translation": "Sau đó họ đem nung chảy bức tượng trong lò luyện kim, và ngài Thị trưởng triệu tập một cuộc họp Hội đồng thành phố để quyết định xem nên làm gì với số kim loại ấy.",
     "para": 82,
-    "viStart": 746.6,
-    "viEnd": 752.44
+    "viStart": 798.52,
+    "viEnd": 804.36
   },
   {
     "start": 1262.88,
@@ -2012,8 +2012,8 @@
     "text": "“We must have another statue, of course,” he said, “and it shall be a statue of myself.”",
     "translation": "“Tất nhiên là chúng ta phải đúc một bức tượng khác,” ông ta nói, “và đó sẽ là tượng của chính ta.”",
     "para": 82,
-    "viStart": 752.58,
-    "viEnd": 756.1
+    "viStart": 804.66,
+    "viEnd": 808.18
   },
   {
     "start": 1269.62,
@@ -2021,8 +2021,8 @@
     "text": "“Of myself,” said each of the Town Councillors, and they quarrelled.",
     "translation": "“Của chính tôi mới đúng,” từng vị Nghị viên đều tranh phần, và họ cãi vã ầm ĩ.",
     "para": 83,
-    "viStart": 756.24,
-    "viEnd": 759.16
+    "viStart": 808.68,
+    "viEnd": 811.6
   },
   {
     "start": 1274.24,
@@ -2030,8 +2030,8 @@
     "text": "When I last heard of them they were quarrelling still.",
     "translation": "Lần cuối cùng tôi nghe tin về họ, họ vẫn còn đang cãi nhau.",
     "para": 83,
-    "viStart": 759.3,
-    "viEnd": 761.7
+    "viStart": 811.9,
+    "viEnd": 814.3
   },
   {
     "start": 1278.2,
@@ -2039,8 +2039,8 @@
     "text": "“What a strange thing!”",
     "translation": "“Thật là chuyện kỳ quái!”",
     "para": 84,
-    "viStart": 761.84,
-    "viEnd": 762.8
+    "viStart": 814.8,
+    "viEnd": 815.76
   },
   {
     "start": 1279.88,
@@ -2048,8 +2048,8 @@
     "text": "said the overseer of the workmen at the foundry.",
     "translation": "viên quản đốc xưởng đúc thốt lên.",
     "para": 84,
-    "viStart": 762.94,
-    "viEnd": 764.18
+    "viStart": 816.06,
+    "viEnd": 817.3
   },
   {
     "start": 1283.22,
@@ -2057,8 +2057,8 @@
     "text": "“This broken lead heart will not melt in the furnace.",
     "translation": "“Trái tim bằng chì vỡ đôi này không chịu tan chảy trong lò.",
     "para": 84,
-    "viStart": 764.32,
-    "viEnd": 766.6
+    "viStart": 817.6,
+    "viEnd": 819.88
   },
   {
     "start": 1286.3,
@@ -2066,8 +2066,8 @@
     "text": "We must throw it away.”",
     "translation": "Chúng ta đành vứt nó đi thôi.”",
     "para": 84,
-    "viStart": 766.74,
-    "viEnd": 768.02
+    "viStart": 820.18,
+    "viEnd": 821.46
   },
   {
     "start": 1288.54,
@@ -2075,8 +2075,8 @@
     "text": "So they threw it on a dust-heap where the dead Swallow was also lying.",
     "translation": "Thế là họ ném nó ra bãi rác, ngay chỗ xác chú chim Én nhỏ đang nằm.",
     "para": 84,
-    "viStart": 768.16,
-    "viEnd": 771.0
+    "viStart": 821.76,
+    "viEnd": 824.6
   },
   {
     "start": 1293.5,
@@ -2084,8 +2084,8 @@
     "text": "“Bring me the two most precious things in the city,” said God to one of His Angels; and the Angel brought Him the leaden heart and the dead bird.",
     "translation": "“Hãy mang về cho Ta hai vật quý giá nhất trong thành phố ấy,” Chúa Trời phán cùng một vị Thiên Thần của Người; và vị Thiên Thần đã mang về cho Người trái tim bằng chì và chú chim đã chết.",
     "para": 85,
-    "viStart": 771.14,
-    "viEnd": 777.58
+    "viStart": 825.1,
+    "viEnd": 831.54
   },
   {
     "start": 1303.92,
@@ -2093,8 +2093,8 @@
     "text": "“You have rightly chosen,” said God, “for in my garden of Paradise this little bird shall sing for evermore, and in my city of gold the Happy Prince shall praise me.”",
     "translation": "“Ngươi đã chọn thật đúng,” Chúa Trời phán, “bởi trong khu vườn Thiên Đàng của Ta, chú chim nhỏ này sẽ cất tiếng hót mãi mãi, còn trong thành phố bằng vàng của Ta, Hoàng tử Hạnh phúc sẽ ngợi ca Ta đời đời.”",
     "para": 86,
-    "viStart": 777.72,
-    "viEnd": 785.48
+    "viStart": 832.04,
+    "viEnd": 839.8
   },
   {
     "start": 1316.04,
@@ -2102,7 +2102,7 @@
     "text": "[Picture: Decorative graphic of two birds]",
     "translation": "[Tranh minh họa: Họa tiết trang trí hình đôi chim]",
     "para": 87,
-    "viStart": 785.62,
-    "viEnd": 787.42
+    "viStart": 840.3,
+    "viEnd": 842.1
   }
 ]

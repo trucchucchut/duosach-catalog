@@ -19,7 +19,7 @@
       "durationMs": 1318894,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_happy_prince/01_The_Happy_Prince.vi.mp3",
-      "durationMsVi": 787584
+      "durationMsVi": 842424
     },
     {
       "index": 2,
@@ -32,7 +32,7 @@
       "durationMs": 861239,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_happy_prince/02_The_Nightingale_and_the_Rose.vi.mp3",
-      "durationMsVi": 534480
+      "durationMsVi": 568872
     },
     {
       "index": 3,
@@ -45,7 +45,7 @@
       "durationMs": 599899,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_happy_prince/03_The_Selfish_Giant.vi.mp3",
-      "durationMsVi": 368808
+      "durationMsVi": 392928
     },
     {
       "index": 4,
@@ -58,7 +58,7 @@
       "durationMs": 1567695,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_happy_prince/04_The_Devoted_Friend.vi.mp3",
-      "durationMsVi": 927984
+      "durationMsVi": 989880
     },
     {
       "index": 5,
@@ -71,7 +71,7 @@
       "durationMs": 1753269,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_happy_prince/05_The_Remarkable_Rocket.vi.mp3",
-      "durationMsVi": 1048704
+      "durationMsVi": 1124568
     }
   ]
 }

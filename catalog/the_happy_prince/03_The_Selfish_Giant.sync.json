@@ -14,8 +14,8 @@
     "text": "[Picture: The Selfish Giant]",
     "translation": "[Minh họa: Gã khổng lồ ích kỷ]",
     "para": 1,
-    "viStart": 1.06,
-    "viEnd": 2.42
+    "viStart": 1.42,
+    "viEnd": 2.78
   },
   {
     "start": 24.52,
@@ -23,8 +23,8 @@
     "text": "EVERY afternoon, as they were coming from school, the children used to go and play in the Giant’s garden.",
     "translation": "Mỗi buổi chiều, trên đường tan học về, lũ trẻ thường rủ nhau vào chơi trong khu vườn của gã khổng lồ.",
     "para": 2,
-    "viStart": 2.56,
-    "viEnd": 6.32
+    "viStart": 3.28,
+    "viEnd": 7.04
   },
   {
     "start": 30.58,
@@ -32,8 +32,8 @@
     "text": "It was a large lovely garden, with soft green grass.",
     "translation": "Đó là một khu vườn rộng lớn và xinh đẹp, với thảm cỏ xanh mướt êm ái.",
     "para": 3,
-    "viStart": 6.46,
-    "viEnd": 9.38
+    "viStart": 7.54,
+    "viEnd": 10.46
   },
   {
     "start": 34.4,
@@ -41,8 +41,8 @@
     "text": "Here and there over the grass stood beautiful flowers like stars, and there were twelve peach-trees that in the spring-time broke out into delicate blossoms of pink and pearl, and in the autumn bore rich fruit.",
     "translation": "Khắp trên thảm cỏ, đây đó nở rộ những bông hoa đẹp tựa ngàn sao, lại có mười hai cây đào đến mùa xuân thì bung nở những đóa hoa mong manh sắc hồng pha ánh ngọc trai, còn vào mùa thu thì trĩu nặng quả ngọt.",
     "para": 3,
-    "viStart": 9.52,
-    "viEnd": 17.6
+    "viStart": 10.76,
+    "viEnd": 18.84
   },
   {
     "start": 46.86,
@@ -50,8 +50,8 @@
     "text": "The birds sat on the trees and sang so sweetly that the children used to stop their games in order to listen to them.",
     "translation": "Chim chóc đậu trên cành hót véo von ngọt ngào đến nỗi lũ trẻ thường dừng cả trò chơi để lắng nghe.",
     "para": 3,
-    "viStart": 17.74,
-    "viEnd": 21.5
+    "viStart": 19.14,
+    "viEnd": 22.9
   },
   {
     "start": 53.4,
@@ -59,8 +59,8 @@
     "text": "“How happy we are here!”",
     "translation": "“Ở đây chúng mình hạnh phúc biết bao!”",
     "para": 3,
-    "viStart": 21.64,
-    "viEnd": 23.0
+    "viStart": 23.2,
+    "viEnd": 24.56
   },
   {
     "start": 54.84,
@@ -68,8 +68,8 @@
     "text": "they cried to each other.",
     "translation": "chúng reo lên với nhau.",
     "para": 3,
-    "viStart": 23.14,
-    "viEnd": 24.1
+    "viStart": 24.86,
+    "viEnd": 25.82
   },
   {
     "start": 56.64,
@@ -77,8 +77,8 @@
     "text": "[Picture: Decorative graphic of children in garden]",
     "translation": "[Minh họa: Tranh trang trí cảnh lũ trẻ vui chơi trong khu vườn]",
     "para": 4,
-    "viStart": 24.24,
-    "viEnd": 26.6
+    "viStart": 26.32,
+    "viEnd": 28.68
   },
   {
     "start": 58.16,
@@ -86,8 +86,8 @@
     "text": "One day the Giant came back.",
     "translation": "Một ngày nọ, gã khổng lồ trở về.",
     "para": 5,
-    "viStart": 26.74,
-    "viEnd": 28.38
+    "viStart": 29.18,
+    "viEnd": 30.82
   },
   {
     "start": 60.64,
@@ -95,8 +95,8 @@
     "text": "He had been to visit his friend the Cornish ogre, and had stayed with him for seven years.",
     "translation": "Gã đã đi thăm người bạn là gã yêu tinh xứ Cornwall, và ở lại chơi với hắn suốt bảy năm trời.",
     "para": 5,
-    "viStart": 28.52,
-    "viEnd": 32.4
+    "viStart": 31.12,
+    "viEnd": 35.0
   },
   {
     "start": 66.4,
@@ -104,8 +104,8 @@
     "text": "After the seven years were over he had said all that he had to say, for his conversation was limited, and he determined to return to his own castle.",
     "translation": "Sau bảy năm ròng rã, gã đã nói hết mọi chuyện cần nói, bởi vốn liếng trò chuyện của gã cũng chẳng có bao nhiêu, nên gã quyết định quay về tòa lâu đài của mình.",
     "para": 5,
-    "viStart": 32.54,
-    "viEnd": 38.46
+    "viStart": 35.3,
+    "viEnd": 41.22
   },
   {
     "start": 75.86,
@@ -113,8 +113,8 @@
     "text": "When he arrived he saw the children playing in the garden.",
     "translation": "Khi về tới nơi, gã bắt gặp lũ trẻ đang vui chơi trong vườn.",
     "para": 5,
-    "viStart": 38.6,
-    "viEnd": 40.96
+    "viStart": 41.52,
+    "viEnd": 43.88
   },
   {
     "start": 79.68,
@@ -122,8 +122,8 @@
     "text": "“What are you doing here?”",
     "translation": "“Chúng bay đang làm gì ở đây hả?”",
     "para": 6,
-    "viStart": 41.1,
-    "viEnd": 42.5
+    "viStart": 44.38,
+    "viEnd": 45.78
   },
   {
     "start": 81.2,
@@ -131,8 +131,8 @@
     "text": "he cried in a very gruff voice, and the children ran away.",
     "translation": "gã quát lên bằng giọng vô cùng cộc cằn, khiến lũ trẻ hoảng hốt bỏ chạy tán loạn.",
     "para": 6,
-    "viStart": 42.64,
-    "viEnd": 45.68
+    "viStart": 46.08,
+    "viEnd": 49.12
   },
   {
     "start": 85.52,
@@ -140,8 +140,8 @@
     "text": "“My own garden is my own garden,” said the Giant; “any one can understand that, and I will allow nobody to play in it but myself.”",
     "translation": "“Vườn của ta là của riêng ta,” gã khổng lồ nói; “ai mà chẳng hiểu điều đó, và ta sẽ không cho phép bất kỳ kẻ nào vào chơi trong này ngoại trừ chính ta.”",
     "para": 7,
-    "viStart": 45.82,
-    "viEnd": 51.5
+    "viStart": 49.62,
+    "viEnd": 55.3
   },
   {
     "start": 93.86,
@@ -149,8 +149,8 @@
     "text": "So he built a high wall all round it, and put up a notice-board.",
     "translation": "Thế là gã xây một bức tường cao vây kín quanh vườn, rồi dựng lên một tấm biển cảnh báo.",
     "para": 7,
-    "viStart": 51.64,
-    "viEnd": 54.92
+    "viStart": 55.6,
+    "viEnd": 58.88
   },
   {
     "start": 97.84,
@@ -158,8 +158,8 @@
     "text": "TRESPASSERS",
     "translation": "KẺ XÂM NHẬP",
     "para": 8,
-    "viStart": 55.06,
-    "viEnd": 55.7
+    "viStart": 59.38,
+    "viEnd": 60.02
   },
   {
     "start": 99.94,
@@ -167,8 +167,8 @@
     "text": "WILL BE",
     "translation": "SẼ BỊ",
     "para": 9,
-    "viStart": 55.84,
-    "viEnd": 56.36
+    "viStart": 60.52,
+    "viEnd": 61.04
   },
   {
     "start": 100.62,
@@ -176,8 +176,8 @@
     "text": "PROSECUTED",
     "translation": "TRUY TỐ",
     "para": 10,
-    "viStart": 56.5,
-    "viEnd": 57.02
+    "viStart": 61.54,
+    "viEnd": 62.06
   },
   {
     "start": 102.14,
@@ -185,8 +185,8 @@
     "text": "He was a very selfish Giant.",
     "translation": "Gã quả là một gã khổng lồ vô cùng ích kỷ.",
     "para": 11,
-    "viStart": 57.16,
-    "viEnd": 58.88
+    "viStart": 62.56,
+    "viEnd": 64.28
   },
   {
     "start": 105.22,
@@ -194,8 +194,8 @@
     "text": "The poor children had now nowhere to play.",
     "translation": "Lũ trẻ tội nghiệp giờ đây chẳng còn chỗ nào để chơi nữa.",
     "para": 12,
-    "viStart": 59.02,
-    "viEnd": 61.3
+    "viStart": 64.78,
+    "viEnd": 67.06
   },
   {
     "start": 108.68,
@@ -203,8 +203,8 @@
     "text": "They tried to play on the road, but the road was very dusty and full of hard stones, and they did not like it.",
     "translation": "Chúng thử ra chơi ngoài đường cái, nhưng con đường đầy bụi bặm và lởm chởm đá cứng, nên chúng chẳng thích chút nào.",
     "para": 12,
-    "viStart": 61.44,
-    "viEnd": 65.64
+    "viStart": 67.36,
+    "viEnd": 71.56
   },
   {
     "start": 115.04,
@@ -212,8 +212,8 @@
     "text": "They used to wander round the high wall when their lessons were over, and talk about the beautiful garden inside.",
     "translation": "Mỗi khi tan học, chúng thường thơ thẩn đi quanh bức tường cao, nhắc nhau về khu vườn tuyệt đẹp bên trong.",
     "para": 12,
-    "viStart": 65.78,
-    "viEnd": 69.42
+    "viStart": 71.86,
+    "viEnd": 75.5
   },
   {
     "start": 122.82,
@@ -221,8 +221,8 @@
     "text": "“How happy we were there,” they said to each other.",
     "translation": "“Hồi ở trong đó chúng mình vui biết mấy,” chúng bảo nhau.",
     "para": 12,
-    "viStart": 69.56,
-    "viEnd": 71.8
+    "viStart": 75.8,
+    "viEnd": 78.04
   },
   {
     "start": 127.02,
@@ -230,8 +230,8 @@
     "text": "Then the Spring came, and all over the country there were little blossoms and little birds.",
     "translation": "Rồi mùa xuân đến, khắp miền quê đâu đâu cũng rực rỡ hoa nhỏ và ríu rít chim non.",
     "para": 13,
-    "viStart": 71.94,
-    "viEnd": 75.38
+    "viStart": 78.54,
+    "viEnd": 81.98
   },
   {
     "start": 132.48,
@@ -239,8 +239,8 @@
     "text": "Only in the garden of the Selfish Giant it was still winter.",
     "translation": "Chỉ riêng trong khu vườn của gã khổng lồ ích kỷ là vẫn còn mùa đông.",
     "para": 13,
-    "viStart": 75.52,
-    "viEnd": 78.24
+    "viStart": 82.28,
+    "viEnd": 85.0
   },
   {
     "start": 136.7,
@@ -248,8 +248,8 @@
     "text": "The birds did not care to sing in it as there were no children, and the trees forgot to blossom.",
     "translation": "Chim chóc chẳng buồn ghé vào hót vì không có bóng dáng trẻ thơ, còn cây cối cũng quên luôn việc đơm hoa.",
     "para": 13,
-    "viStart": 78.38,
-    "viEnd": 82.3
+    "viStart": 85.3,
+    "viEnd": 89.22
   },
   {
     "start": 143.34,
@@ -257,8 +257,8 @@
     "text": "Once a beautiful flower put its head out from the grass, but when it saw the notice-board it was so sorry for the children that it slipped back into the ground again, and went off to sleep.",
     "translation": "Có lần một bông hoa xinh đẹp thò đầu lên khỏi đám cỏ, nhưng vừa trông thấy tấm biển cảnh báo, nó thương lũ trẻ quá đỗi nên lại lặng lẽ rụt xuống lòng đất và chìm vào giấc ngủ.",
     "para": 13,
-    "viStart": 82.44,
-    "viEnd": 89.2
+    "viStart": 89.52,
+    "viEnd": 96.28
   },
   {
     "start": 154.16,
@@ -266,8 +266,8 @@
     "text": "The only people who were pleased were the Snow and the Frost.",
     "translation": "Những kẻ duy nhất lấy làm hả hê chỉ có Tuyết và Sương Giá.",
     "para": 13,
-    "viStart": 89.34,
-    "viEnd": 91.5
+    "viStart": 96.58,
+    "viEnd": 98.74
   },
   {
     "start": 158.12,
@@ -275,8 +275,8 @@
     "text": "“Spring has forgotten this garden,” they cried, “so we will live here all the year round.”",
     "translation": "“Mùa xuân đã bỏ quên khu vườn này rồi,” chúng reo lên, “vậy thì chúng ta sẽ ở lại đây quanh năm suốt tháng thôi.”",
     "para": 13,
-    "viStart": 91.64,
-    "viEnd": 95.84
+    "viStart": 99.04,
+    "viEnd": 103.24
   },
   {
     "start": 163.8,
@@ -284,8 +284,8 @@
     "text": "The Snow covered up the grass with her great white cloak, and the Frost painted all the trees silver.",
     "translation": "Tuyết phủ kín thảm cỏ bằng tấm áo choàng trắng muốt vĩ đại của nàng, còn Sương Giá thì quét lên mọi thân cây một lớp sơn bạc.",
     "para": 13,
-    "viStart": 95.98,
-    "viEnd": 100.78
+    "viStart": 103.54,
+    "viEnd": 108.34
   },
   {
     "start": 169.82,
@@ -293,8 +293,8 @@
     "text": "Then they invited the North Wind to stay with them, and he came.",
     "translation": "Rồi chúng mời Gió Bắc đến ở cùng, và gã liền kéo tới.",
     "para": 13,
-    "viStart": 100.92,
-    "viEnd": 103.2
+    "viStart": 108.64,
+    "viEnd": 110.92
   },
   {
     "start": 173.78,
@@ -302,8 +302,8 @@
     "text": "He was wrapped in furs, and he roared all day about the garden, and blew the chimney-pots down.",
     "translation": "Gã quấn mình trong lớp áo lông thú dày sụ, gào thét suốt ngày quanh khu vườn và thổi bay cả những ống khói trên mái nhà.",
     "para": 13,
-    "viStart": 103.34,
-    "viEnd": 107.98
+    "viStart": 111.22,
+    "viEnd": 115.86
   },
   {
     "start": 179.42,
@@ -311,8 +311,8 @@
     "text": "“This is a delightful spot,” he said, “we must ask the Hail on a visit.”",
     "translation": "“Chỗ này thú vị thật đấy,” gã nói, “chúng ta phải rủ Mưa Đá ghé chơi mới được.”",
     "para": 13,
-    "viStart": 108.12,
-    "viEnd": 111.24
+    "viStart": 116.16,
+    "viEnd": 119.28
   },
   {
     "start": 184.6,
@@ -320,8 +320,8 @@
     "text": "So the Hail came.",
     "translation": "Thế là Mưa Đá kéo đến.",
     "para": 13,
-    "viStart": 111.38,
-    "viEnd": 112.5
+    "viStart": 119.58,
+    "viEnd": 120.7
   },
   {
     "start": 186.44,
@@ -329,8 +329,8 @@
     "text": "Every day for three hours he rattled on the roof of the castle till he broke most of the slates, and then he ran round and round the garden as fast as he could go.",
     "translation": "Mỗi ngày suốt ba tiếng đồng hồ, gã gõ lộp bộp trên mái tòa lâu đài cho tới khi làm vỡ gần hết đám ngói đá, rồi chạy vòng quanh khu vườn nhanh hết sức có thể.",
     "para": 13,
-    "viStart": 112.64,
-    "viEnd": 118.72
+    "viStart": 121.0,
+    "viEnd": 127.08
   },
   {
     "start": 196.78,
@@ -338,8 +338,8 @@
     "text": "He was dressed in grey, and his breath was like ice.",
     "translation": "Gã mặc một bộ đồ màu xám, và hơi thở của gã lạnh buốt như băng.",
     "para": 13,
-    "viStart": 118.86,
-    "viEnd": 121.42
+    "viStart": 127.38,
+    "viEnd": 129.94
   },
   {
     "start": 201.76,
@@ -347,8 +347,8 @@
     "text": "“I cannot understand why the Spring is so late in coming,” said the Selfish Giant, as he sat at the window and looked out at his cold white garden; “I hope there will be a change in the weather.”",
     "translation": "“Ta không hiểu sao năm nay mùa xuân lại đến muộn thế này,” gã khổng lồ nói, khi ngồi bên cửa sổ nhìn ra khu vườn trắng xóa lạnh lẽo của mình; “hy vọng thời tiết sẽ sớm đổi khác.”",
     "para": 14,
-    "viStart": 121.56,
-    "viEnd": 128.24
+    "viStart": 130.44,
+    "viEnd": 137.12
   },
   {
     "start": 215.12,
@@ -356,8 +356,8 @@
     "text": "But the Spring never came, nor the Summer.",
     "translation": "Nhưng mùa xuân chẳng bao giờ đến, mà mùa hạ cũng biệt tăm.",
     "para": 15,
-    "viStart": 128.38,
-    "viEnd": 130.5
+    "viStart": 137.62,
+    "viEnd": 139.74
   },
   {
     "start": 218.24,
@@ -365,8 +365,8 @@
     "text": "The Autumn gave golden fruit to every garden, but to the Giant’s garden she gave none.",
     "translation": "Mùa thu ban tặng quả vàng cho mọi khu vườn khác, riêng khu vườn của gã khổng lồ thì nàng chẳng cho lấy một trái.",
     "para": 15,
-    "viStart": 130.64,
-    "viEnd": 134.88
+    "viStart": 140.04,
+    "viEnd": 144.28
   },
   {
     "start": 224.7,
@@ -374,8 +374,8 @@
     "text": "“He is too selfish,” she said.",
     "translation": "“Gã quá ích kỷ,” nàng bảo.",
     "para": 15,
-    "viStart": 135.02,
-    "viEnd": 136.26
+    "viStart": 144.58,
+    "viEnd": 145.82
   },
   {
     "start": 227.18,
@@ -383,8 +383,8 @@
     "text": "So it was always Winter there, and the North Wind, and the Hail, and the Frost, and the Snow danced about through the trees.",
     "translation": "Vậy nên nơi ấy quanh năm chỉ có mùa đông, với Gió Bắc, Mưa Đá, Sương Giá và Tuyết cùng nhau nhảy múa giữa những tán cây.",
     "para": 15,
-    "viStart": 136.4,
-    "viEnd": 141.16
+    "viStart": 146.12,
+    "viEnd": 150.88
   },
   {
     "start": 235.28,
@@ -392,8 +392,8 @@
     "text": "One morning the Giant was lying awake in bed when he heard some lovely music.",
     "translation": "Một buổi sáng nọ, gã khổng lồ đang nằm thức trên giường thì chợt nghe thấy tiếng nhạc vô cùng êm ái.",
     "para": 16,
-    "viStart": 141.3,
-    "viEnd": 144.9
+    "viStart": 151.38,
+    "viEnd": 154.98
   },
   {
     "start": 239.44,
@@ -401,8 +401,8 @@
     "text": "It sounded so sweet to his ears that he thought it must be the King’s musicians passing by.",
     "translation": "Âm thanh lọt vào tai gã ngọt ngào đến nỗi gã tưởng hẳn là dàn nhạc công của nhà vua đang đi ngang qua.",
     "para": 16,
-    "viStart": 145.04,
-    "viEnd": 149.24
+    "viStart": 155.28,
+    "viEnd": 159.48
   },
   {
     "start": 246.88,
@@ -410,8 +410,8 @@
     "text": "It was really only a little linnet singing outside his window, but it was so long since he had heard a bird sing in his garden that it seemed to him to be the most beautiful music in the world.",
     "translation": "Thực ra đó chỉ là một chú chim hồng tước nhỏ đang hót ngoài cửa sổ, nhưng đã quá lâu rồi gã mới lại được nghe tiếng chim hót trong vườn nhà, nên với gã đó dường như là bản nhạc tuyệt vời nhất trên đời.",
     "para": 16,
-    "viStart": 149.38,
-    "viEnd": 157.06
+    "viStart": 159.78,
+    "viEnd": 167.46
   },
   {
     "start": 259.72,
@@ -419,8 +419,8 @@
     "text": "Then the Hail stopped dancing over his head, and the North Wind ceased roaring, and a delicious perfume came to him through the open casement.",
     "translation": "Rồi Mưa Đá ngừng nhảy múa trên đầu gã, Gió Bắc thôi gào rít, và một làn hương thơm ngát theo khung cửa sổ đang mở ùa vào phòng.",
     "para": 16,
-    "viStart": 157.2,
-    "viEnd": 161.92
+    "viStart": 167.76,
+    "viEnd": 172.48
   },
   {
     "start": 269.5,
@@ -428,8 +428,8 @@
     "text": "“I believe the Spring has come at last,” said the Giant; and he jumped out of bed and looked out.",
     "translation": "“Ta tin là cuối cùng mùa xuân cũng đã đến rồi,” gã khổng lồ nói; rồi gã bật dậy khỏi giường và nhìn ra ngoài.",
     "para": 16,
-    "viStart": 162.06,
-    "viEnd": 166.38
+    "viStart": 172.78,
+    "viEnd": 177.1
   },
   {
     "start": 276.74,
@@ -437,8 +437,8 @@
     "text": "What did he see?",
     "translation": "Gã đã trông thấy cảnh tượng gì?",
     "para": 17,
-    "viStart": 166.52,
-    "viEnd": 167.8
+    "viStart": 177.6,
+    "viEnd": 178.88
   },
   {
     "start": 279.34,
@@ -446,8 +446,8 @@
     "text": "He saw a most wonderful sight.",
     "translation": "Gã trông thấy một khung cảnh kỳ diệu vô cùng.",
     "para": 18,
-    "viStart": 167.94,
-    "viEnd": 169.66
+    "viStart": 179.38,
+    "viEnd": 181.1
   },
   {
     "start": 283.08,
@@ -455,8 +455,8 @@
     "text": "Through a little hole in the wall the children had crept in, and they were sitting in the branches of the trees.",
     "translation": "Lũ trẻ đã chui qua một lỗ hổng nhỏ trên bức tường mà vào vườn, và đang ngồi vắt vẻo trên những cành cây.",
     "para": 18,
-    "viStart": 169.8,
-    "viEnd": 173.96
+    "viStart": 181.4,
+    "viEnd": 185.56
   },
   {
     "start": 289.18,
@@ -464,8 +464,8 @@
     "text": "In every tree that he could see there was a little child.",
     "translation": "Trên mỗi cái cây trong tầm mắt gã đều có một em bé.",
     "para": 18,
-    "viStart": 174.1,
-    "viEnd": 176.3
+    "viStart": 185.86,
+    "viEnd": 188.06
   },
   {
     "start": 292.26,
@@ -473,8 +473,8 @@
     "text": "And the trees were so glad to have the children back again that they had covered themselves with blossoms, and were waving their arms gently above the children’s heads.",
     "translation": "Cây cối mừng rỡ khi đón lũ trẻ trở về đến nỗi chúng phủ kín mình bằng hoa thơm, rồi khẽ khàng vẫy những cánh tay cành lá trên đầu lũ trẻ.",
     "para": 18,
-    "viStart": 176.44,
-    "viEnd": 181.88
+    "viStart": 188.36,
+    "viEnd": 193.8
   },
   {
     "start": 302.06,
@@ -482,8 +482,8 @@
     "text": "The birds were flying about and twittering with delight, and the flowers were looking up through the green grass and laughing.",
     "translation": "Chim chóc bay lượn ríu rít đầy hân hoan, còn hoa cỏ thì ngước nhìn lên từ thảm cỏ xanh và cười khúc khích.",
     "para": 18,
-    "viStart": 182.02,
-    "viEnd": 186.14
+    "viStart": 194.1,
+    "viEnd": 198.22
   },
   {
     "start": 308.94,
@@ -491,8 +491,8 @@
     "text": "It was a lovely scene, only in one corner it was still winter.",
     "translation": "Thật là một bức tranh tuyệt đẹp, duy chỉ có một góc vườn là vẫn còn chìm trong mùa đông.",
     "para": 18,
-    "viStart": 186.28,
-    "viEnd": 189.48
+    "viStart": 198.52,
+    "viEnd": 201.72
   },
   {
     "start": 314.24,
@@ -500,8 +500,8 @@
     "text": "It was the farthest corner of the garden, and in it was standing a little boy.",
     "translation": "Đó là góc xa nhất của khu vườn, nơi có một cậu bé nhỏ xíu đang đứng.",
     "para": 18,
-    "viStart": 189.62,
-    "viEnd": 192.3
+    "viStart": 202.02,
+    "viEnd": 204.7
   },
   {
     "start": 319.46,
@@ -509,8 +509,8 @@
     "text": "He was so small that he could not reach up to the branches of the tree, and he was wandering all round it, crying bitterly.",
     "translation": "Cậu bé nhỏ đến mức không thể với tới cành cây, cứ đi quanh gốc cây mãi mà khóc nức nở.",
     "para": 18,
-    "viStart": 192.44,
-    "viEnd": 195.84
+    "viStart": 205.0,
+    "viEnd": 208.4
   },
   {
     "start": 327.46,
@@ -518,8 +518,8 @@
     "text": "The poor tree was still quite covered with frost and snow, and the North Wind was blowing and roaring above it.",
     "translation": "Cái cây tội nghiệp vẫn phủ kín băng giá và tuyết trắng, còn Gió Bắc thì đang thổi mạnh và gào rít ngay phía trên.",
     "para": 18,
-    "viStart": 195.98,
-    "viEnd": 200.06
+    "viStart": 208.7,
+    "viEnd": 212.78
   },
   {
     "start": 334.18,
@@ -527,8 +527,8 @@
     "text": "“Climb up!",
     "translation": "“Trèo lên đi!",
     "para": 18,
-    "viStart": 200.2,
-    "viEnd": 200.84
+    "viStart": 213.08,
+    "viEnd": 213.72
   },
   {
     "start": 334.68,
@@ -536,8 +536,8 @@
     "text": "little boy,” said the Tree, and it bent its branches down as low as it could; but the boy was too tiny.",
     "translation": "cậu bé ơi,” cái Cây gọi, rồi cúi rạp cành xuống thấp hết mức có thể; nhưng cậu bé lại quá bé nhỏ.",
     "para": 18,
-    "viStart": 200.98,
-    "viEnd": 204.94
+    "viStart": 214.02,
+    "viEnd": 217.98
   },
   {
     "start": 342.62,
@@ -545,8 +545,8 @@
     "text": "And the Giant’s heart melted as he looked out.",
     "translation": "Nhìn cảnh ấy, trái tim gã khổng lồ chợt tan chảy.",
     "para": 19,
-    "viStart": 205.08,
-    "viEnd": 207.08
+    "viStart": 218.48,
+    "viEnd": 220.48
   },
   {
     "start": 345.96,
@@ -554,8 +554,8 @@
     "text": "“How selfish I have been!”",
     "translation": "“Ta đã ích kỷ biết nhường nào!”",
     "para": 19,
-    "viStart": 207.22,
-    "viEnd": 208.3
+    "viStart": 220.78,
+    "viEnd": 221.86
   },
   {
     "start": 347.32,
@@ -563,8 +563,8 @@
     "text": "he said; “now I know why the Spring would not come here.",
     "translation": "gã tự nhủ; “giờ thì ta đã hiểu vì sao mùa xuân không chịu ghé nơi này.",
     "para": 19,
-    "viStart": 208.44,
-    "viEnd": 211.12
+    "viStart": 222.16,
+    "viEnd": 224.84
   },
   {
     "start": 351.56,
@@ -572,8 +572,8 @@
     "text": "I will put that poor little boy on the top of the tree, and then I will knock down the wall, and my garden shall be the children’s playground for ever and ever.”",
     "translation": "Ta sẽ bế cậu bé tội nghiệp kia đặt lên ngọn cây, rồi ta sẽ phá sập bức tường này đi, và khu vườn của ta sẽ trở thành sân chơi của lũ trẻ mãi mãi về sau.”",
     "para": 19,
-    "viStart": 211.26,
-    "viEnd": 217.3
+    "viStart": 225.14,
+    "viEnd": 231.18
   },
   {
     "start": 361.18,
@@ -581,8 +581,8 @@
     "text": "He was really very sorry for what he had done.",
     "translation": "Gã thực sự ân hận vô cùng về những gì mình đã làm.",
     "para": 19,
-    "viStart": 217.44,
-    "viEnd": 219.56
+    "viStart": 231.48,
+    "viEnd": 233.6
   },
   {
     "start": 365.26,
@@ -590,8 +590,8 @@
     "text": "So he crept downstairs and opened the front door quite softly, and went out into the garden.",
     "translation": "Thế là gã rón rén bước xuống cầu thang, khẽ khàng mở cửa trước, rồi đi ra vườn.",
     "para": 20,
-    "viStart": 219.7,
-    "viEnd": 222.78
+    "viStart": 234.1,
+    "viEnd": 237.18
   },
   {
     "start": 371.36,
@@ -599,8 +599,8 @@
     "text": "But when the children saw him they were so frightened that they all ran away, and the garden became winter again.",
     "translation": "Nhưng vừa trông thấy gã, lũ trẻ sợ hãi quá đỗi liền bỏ chạy sạch, và khu vườn lập tức trở lại thành mùa đông.",
     "para": 20,
-    "viStart": 222.92,
-    "viEnd": 227.12
+    "viStart": 237.48,
+    "viEnd": 241.68
   },
   {
     "start": 379.28,
@@ -608,8 +608,8 @@
     "text": "Only the little boy did not run, for his eyes were so full of tears that he did not see the Giant coming.",
     "translation": "Chỉ riêng cậu bé nhỏ xíu kia là không chạy, vì đôi mắt cậu đẫm lệ đến nỗi chẳng nhìn thấy gã khổng lồ đang bước tới.",
     "para": 20,
-    "viStart": 227.26,
-    "viEnd": 231.82
+    "viStart": 241.98,
+    "viEnd": 246.54
   },
   {
     "start": 385.96,
@@ -617,8 +617,8 @@
     "text": "And the Giant stole up behind him and took him gently in his hand, and put him up into the tree.",
     "translation": "Gã khổng lồ nhẹ nhàng tiến lại từ phía sau, dịu dàng bế cậu bé lên tay, rồi đặt cậu lên cành cây.",
     "para": 20,
-    "viStart": 231.96,
-    "viEnd": 235.76
+    "viStart": 246.84,
+    "viEnd": 250.64
   },
   {
     "start": 392.06,
@@ -626,8 +626,8 @@
     "text": "And the tree broke at once into blossom, and the birds came and sang on it, and the little boy stretched out his two arms and flung them round the Giant’s neck, and kissed him.",
     "translation": "Tức thì cái cây bung nở đầy hoa, chim chóc bay về đậu trên cành cất tiếng hót, còn cậu bé thì giang đôi tay nhỏ xíu vòng qua cổ gã khổng lồ và hôn lên má gã.",
     "para": 20,
-    "viStart": 235.9,
-    "viEnd": 242.38
+    "viStart": 250.94,
+    "viEnd": 257.42
   },
   {
     "start": 402.14,
@@ -635,8 +635,8 @@
     "text": "And the other children, when they saw that the Giant was not wicked any longer, came running back, and with them came the Spring.",
     "translation": "Lũ trẻ khác thấy gã khổng lồ không còn hung dữ nữa liền ùa nhau chạy trở lại, và mùa xuân cũng theo chân chúng trở về.",
     "para": 20,
-    "viStart": 242.52,
-    "viEnd": 246.96
+    "viStart": 257.72,
+    "viEnd": 262.16
   },
   {
     "start": 410.54,
@@ -644,8 +644,8 @@
     "text": "“It is your garden now, little children,” said the Giant, and he took a great axe and knocked down the wall.",
     "translation": "“Từ nay khu vườn này là của các cháu đấy, các bé yêu ạ,” gã khổng lồ nói, rồi vác một chiếc rìu lớn ra đập tan bức tường.",
     "para": 20,
-    "viStart": 247.1,
-    "viEnd": 252.1
+    "viStart": 262.46,
+    "viEnd": 267.46
   },
   {
     "start": 417.78,
@@ -653,8 +653,8 @@
     "text": "And when the people were going to market at twelve o’clock they found the Giant playing with the children in the most beautiful garden they had ever seen.",
     "translation": "Và đến mười hai giờ trưa, khi người dân đi chợ ngang qua, họ thấy gã khổng lồ đang vui đùa cùng lũ trẻ trong khu vườn đẹp nhất mà họ từng trông thấy trong đời.",
     "para": 20,
-    "viStart": 252.24,
-    "viEnd": 258.08
+    "viStart": 267.76,
+    "viEnd": 273.6
   },
   {
     "start": 427.58,
@@ -662,8 +662,8 @@
     "text": "All day long they played, and in the evening they came to the Giant to bid him good-bye.",
     "translation": "Họ chơi đùa suốt cả ngày dài, và đến chiều tối, lũ trẻ tới chào tạm biệt gã khổng lồ.",
     "para": 21,
-    "viStart": 258.22,
-    "viEnd": 261.7
+    "viStart": 274.1,
+    "viEnd": 277.58
   },
   {
     "start": 433.9,
@@ -671,8 +671,8 @@
     "text": "“But where is your little companion?”",
     "translation": "“Nhưng người bạn nhỏ của các cháu đâu rồi?”",
     "para": 22,
-    "viStart": 261.84,
-    "viEnd": 263.32
+    "viStart": 278.08,
+    "viEnd": 279.56
   },
   {
     "start": 435.28,
@@ -680,8 +680,8 @@
     "text": "he said: “the boy I put into the tree.”",
     "translation": "gã hỏi: “cậu bé mà ta đã bế lên cây ấy.”",
     "para": 22,
-    "viStart": 263.46,
-    "viEnd": 265.42
+    "viStart": 279.86,
+    "viEnd": 281.82
   },
   {
     "start": 438.62,
@@ -689,8 +689,8 @@
     "text": "The Giant loved him the best because he had kissed him.",
     "translation": "Gã khổng lồ thương cậu bé ấy nhất, bởi cậu đã hôn gã.",
     "para": 22,
-    "viStart": 265.56,
-    "viEnd": 267.76
+    "viStart": 282.12,
+    "viEnd": 284.32
   },
   {
     "start": 442.5,
@@ -698,8 +698,8 @@
     "text": "“We don’t know,” answered the children; “he has gone away.”",
     "translation": "“Cháu không biết ạ,” lũ trẻ đáp; “bạn ấy đi mất rồi.”",
     "para": 23,
-    "viStart": 267.9,
-    "viEnd": 270.06
+    "viStart": 284.82,
+    "viEnd": 286.98
   },
   {
     "start": 446.68,
@@ -707,8 +707,8 @@
     "text": "“You must tell him to be sure and come here to-morrow,” said the Giant.",
     "translation": "“Các cháu nhớ bảo bạn ấy ngày mai nhất định phải quay lại đây nhé,” gã khổng lồ dặn.",
     "para": 24,
-    "viStart": 270.2,
-    "viEnd": 273.4
+    "viStart": 287.48,
+    "viEnd": 290.68
   },
   {
     "start": 450.66,
@@ -716,8 +716,8 @@
     "text": "But the children said that they did not know where he lived, and had never seen him before; and the Giant felt very sad.",
     "translation": "Nhưng lũ trẻ nói rằng chúng chẳng biết cậu sống ở đâu, và trước đó cũng chưa từng gặp cậu bao giờ; nghe vậy, gã khổng lồ thấy lòng buồn rười rượi.",
     "para": 24,
-    "viStart": 273.54,
-    "viEnd": 279.14
+    "viStart": 290.98,
+    "viEnd": 296.58
   },
   {
     "start": 459.34,
@@ -725,8 +725,8 @@
     "text": "Every afternoon, when school was over, the children came and played with the Giant.",
     "translation": "Mỗi buổi chiều tan học, lũ trẻ lại đến vui chơi cùng gã khổng lồ.",
     "para": 25,
-    "viStart": 279.28,
-    "viEnd": 281.92
+    "viStart": 297.08,
+    "viEnd": 299.72
   },
   {
     "start": 464.16,
@@ -734,8 +734,8 @@
     "text": "But the little boy whom the Giant loved was never seen again.",
     "translation": "Thế nhưng cậu bé mà gã khổng lồ thương yêu thì chẳng bao giờ xuất hiện nữa.",
     "para": 25,
-    "viStart": 282.06,
-    "viEnd": 284.82
+    "viStart": 300.02,
+    "viEnd": 302.78
   },
   {
     "start": 467.82,
@@ -743,8 +743,8 @@
     "text": "The Giant was very kind to all the children, yet he longed for his first little friend, and often spoke of him.",
     "translation": "Gã khổng lồ hết mực hiền từ với tất cả lũ trẻ, song lòng vẫn luôn thương nhớ người bạn nhỏ đầu tiên của mình và thường xuyên nhắc đến cậu.",
     "para": 25,
-    "viStart": 284.96,
-    "viEnd": 289.92
+    "viStart": 303.08,
+    "viEnd": 308.04
   },
   {
     "start": 475.92,
@@ -752,8 +752,8 @@
     "text": "“How I would like to see him!”",
     "translation": "“Ta mong được gặp lại cậu bé biết bao!”",
     "para": 25,
-    "viStart": 290.06,
-    "viEnd": 291.5
+    "viStart": 308.34,
+    "viEnd": 309.78
   },
   {
     "start": 477.6,
@@ -761,8 +761,8 @@
     "text": "he used to say.",
     "translation": "gã vẫn thường nói thế.",
     "para": 25,
-    "viStart": 291.64,
-    "viEnd": 292.6
+    "viStart": 310.08,
+    "viEnd": 311.04
   },
   {
     "start": 480.14,
@@ -770,8 +770,8 @@
     "text": "Years went over, and the Giant grew very old and feeble.",
     "translation": "Năm tháng trôi qua, gã khổng lồ trở nên vô cùng già nua và yếu ớt.",
     "para": 26,
-    "viStart": 292.74,
-    "viEnd": 295.54
+    "viStart": 311.54,
+    "viEnd": 314.34
   },
   {
     "start": 484.12,
@@ -779,8 +779,8 @@
     "text": "He could not play about any more, so he sat in a huge armchair, and watched the children at their games, and admired his garden.",
     "translation": "Gã không còn sức chạy nhảy vui đùa nữa, nên chỉ ngồi trong một chiếc ghế bành thật lớn, ngắm lũ trẻ chơi trò chơi và chiêm ngưỡng khu vườn của mình.",
     "para": 26,
-    "viStart": 295.68,
-    "viEnd": 301.0
+    "viStart": 314.64,
+    "viEnd": 319.96
   },
   {
     "start": 493.4,
@@ -788,8 +788,8 @@
     "text": "“I have many beautiful flowers,” he said; “but the children are the most beautiful flowers of all.”",
     "translation": "“Ta có rất nhiều loài hoa đẹp,” gã nói; “nhưng lũ trẻ mới chính là những bông hoa đẹp nhất trên đời.”",
     "para": 26,
-    "viStart": 301.14,
-    "viEnd": 304.94
+    "viStart": 320.26,
+    "viEnd": 324.06
   },
   {
     "start": 500.76,
@@ -797,8 +797,8 @@
     "text": "One winter morning he looked out of his window as he was dressing.",
     "translation": "Một buổi sáng mùa đông nọ, trong lúc đang mặc quần áo, gã nhìn ra ngoài cửa sổ.",
     "para": 27,
-    "viStart": 305.08,
-    "viEnd": 308.2
+    "viStart": 324.56,
+    "viEnd": 327.68
   },
   {
     "start": 504.86,
@@ -806,8 +806,8 @@
     "text": "He did not hate the Winter now, for he knew that it was merely the Spring asleep, and that the flowers were resting.",
     "translation": "Giờ đây gã không còn ghét mùa đông nữa, bởi gã biết rằng mùa đông chẳng qua chỉ là khi mùa xuân đang ngủ say, và hoa lá đang nghỉ ngơi mà thôi.",
     "para": 27,
-    "viStart": 308.34,
-    "viEnd": 313.94
+    "viStart": 327.98,
+    "viEnd": 333.58
   },
   {
     "start": 513.54,
@@ -815,8 +815,8 @@
     "text": "Suddenly he rubbed his eyes in wonder, and looked and looked.",
     "translation": "Chợt gã dụi mắt đầy kinh ngạc, rồi cứ nhìn mãi, nhìn mãi.",
     "para": 28,
-    "viStart": 314.08,
-    "viEnd": 316.36
+    "viStart": 334.08,
+    "viEnd": 336.36
   },
   {
     "start": 517.88,
@@ -824,8 +824,8 @@
     "text": "It certainly was a marvellous sight.",
     "translation": "Đó quả thực là một cảnh tượng kỳ diệu.",
     "para": 28,
-    "viStart": 316.5,
-    "viEnd": 318.1
+    "viStart": 336.66,
+    "viEnd": 338.26
   },
   {
     "start": 520.16,
@@ -833,8 +833,8 @@
     "text": "In the farthest corner of the garden was a tree quite covered with lovely white blossoms.",
     "translation": "Ở góc xa nhất của khu vườn có một cái cây phủ kín những đóa hoa trắng tuyệt đẹp.",
     "para": 28,
-    "viStart": 318.24,
-    "viEnd": 321.08
+    "viStart": 338.56,
+    "viEnd": 341.4
   },
   {
     "start": 526.32,
@@ -842,8 +842,8 @@
     "text": "Its branches were all golden, and silver fruit hung down from them, and underneath it stood the little boy he had loved.",
     "translation": "Cành cây đều bằng vàng ròng, treo lủng lẳng những trái quả bằng bạc, và đứng ngay dưới gốc cây chính là cậu bé mà gã hằng thương nhớ.",
     "para": 28,
-    "viStart": 321.22,
-    "viEnd": 326.18
+    "viStart": 341.7,
+    "viEnd": 346.66
   },
   {
     "start": 534.72,
@@ -851,8 +851,8 @@
     "text": "Downstairs ran the Giant in great joy, and out into the garden.",
     "translation": "Gã khổng lồ mừng rỡ khôn xiết, vội vã chạy xuống cầu thang rồi ùa ra vườn.",
     "para": 29,
-    "viStart": 326.32,
-    "viEnd": 329.4
+    "viStart": 347.16,
+    "viEnd": 350.24
   },
   {
     "start": 538.9,
@@ -860,8 +860,8 @@
     "text": "He hastened across the grass, and came near to the child.",
     "translation": "Gã rảo bước băng qua bãi cỏ, tiến lại gần bên đứa trẻ.",
     "para": 29,
-    "viStart": 329.54,
-    "viEnd": 331.82
+    "viStart": 350.54,
+    "viEnd": 352.82
   },
   {
     "start": 541.72,
@@ -869,8 +869,8 @@
     "text": "And when he came quite close his face grew red with anger, and he said, “Who hath dared to wound thee?”",
     "translation": "Và khi bước tới thật gần, khuôn mặt gã đỏ bừng lên vì giận dữ, gã hỏi: “Ai đã cả gan làm con bị thương thế này?”",
     "para": 29,
-    "viStart": 331.96,
-    "viEnd": 336.6
+    "viStart": 353.12,
+    "viEnd": 357.76
   },
   {
     "start": 548.64,
@@ -878,8 +878,8 @@
     "text": "For on the palms of the child’s hands were the prints of two nails, and the prints of two nails were on the little feet.",
     "translation": "Bởi vì trên hai lòng bàn tay của đứa trẻ in hằn hai dấu đinh, và trên đôi bàn chân nhỏ bé cũng có hai dấu đinh như thế.",
     "para": 29,
-    "viStart": 336.74,
-    "viEnd": 341.42
+    "viStart": 358.06,
+    "viEnd": 362.74
   },
   {
     "start": 556.24,
@@ -887,8 +887,8 @@
     "text": "“Who hath dared to wound thee?”",
     "translation": "“Ai đã cả gan làm con bị thương?”",
     "para": 30,
-    "viStart": 341.56,
-    "viEnd": 342.88
+    "viStart": 363.24,
+    "viEnd": 364.56
   },
   {
     "start": 558.06,
@@ -896,8 +896,8 @@
     "text": "cried the Giant; “tell me, that I may take my big sword and slay him.”",
     "translation": "gã khổng lồ gầm lên; “hãy nói cho ta biết, để ta vác thanh gươm lớn đi chém chết hắn.”",
     "para": 30,
-    "viStart": 343.02,
-    "viEnd": 346.42
+    "viStart": 364.86,
+    "viEnd": 368.26
   },
   {
     "start": 563.44,
@@ -905,8 +905,8 @@
     "text": "“Nay!”",
     "translation": "“Không đâu!”",
     "para": 31,
-    "viStart": 346.56,
-    "viEnd": 347.04
+    "viStart": 368.76,
+    "viEnd": 369.24
   },
   {
     "start": 563.86,
@@ -914,8 +914,8 @@
     "text": "answered the child; “but these are the wounds of Love.”",
     "translation": "đứa trẻ đáp; “đây chỉ là những vết thương của Tình Yêu.”",
     "para": 31,
-    "viStart": 347.18,
-    "viEnd": 349.18
+    "viStart": 369.54,
+    "viEnd": 371.54
   },
   {
     "start": 568.8,
@@ -923,8 +923,8 @@
     "text": "“Who art thou?”",
     "translation": "“Ngài là ai?”",
     "para": 32,
-    "viStart": 349.32,
-    "viEnd": 350.0
+    "viStart": 372.04,
+    "viEnd": 372.72
   },
   {
     "start": 569.7,
@@ -932,8 +932,8 @@
     "text": "said the Giant, and a strange awe fell on him, and he knelt before the little child.",
     "translation": "gã khổng lồ cất tiếng, một nỗi kính sợ lạ lùng chợt bao trùm lấy gã, và gã quỳ sụp xuống trước mặt đứa trẻ nhỏ bé ấy.",
     "para": 32,
-    "viStart": 350.14,
-    "viEnd": 354.86
+    "viStart": 373.02,
+    "viEnd": 377.74
   },
   {
     "start": 577.14,
@@ -941,8 +941,8 @@
     "text": "And the child smiled on the Giant, and said to him, “You let me play once in your garden, to-day you shall come with me to my garden, which is Paradise.”",
     "translation": "Và đứa trẻ mỉm cười nhìn gã khổng lồ, rồi bảo: “Xưa ông từng cho ta vui chơi một lần trong khu vườn của ông, hôm nay ông hãy cùng ta đến khu vườn của ta, đó chính là Thiên Đàng.”",
     "para": 33,
-    "viStart": 355.0,
-    "viEnd": 361.96
+    "viStart": 378.24,
+    "viEnd": 385.2
   },
   {
     "start": 588.54,
@@ -950,8 +950,8 @@
     "text": "And when the children ran in that afternoon, they found the Giant lying dead under the tree, all covered with white blossoms.",
     "translation": "Và chiều hôm ấy, khi lũ trẻ ùa vào, chúng thấy gã khổng lồ nằm chết dưới gốc cây, khắp mình phủ đầy những cánh hoa trắng muốt.",
     "para": 34,
-    "viStart": 362.1,
-    "viEnd": 366.9
+    "viStart": 385.7,
+    "viEnd": 390.5
   },
   {
     "start": 597.52,
@@ -959,7 +959,7 @@
     "text": "[Picture: Decorative graphic of wreath]",
     "translation": "[Minh họa: Tranh trang trí hình vòng hoa]",
     "para": 35,
-    "viStart": 367.04,
-    "viEnd": 368.64
+    "viStart": 391.0,
+    "viEnd": 392.6
   }
 ]
