@@ -108,7 +108,9 @@
       "sentenceCount": 117,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_08_ohenry_64kb.mp3",
       "durationMs": 659931,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/08_Man_About_Town.vi.mp3",
+      "durationMsVi": 437184
     },
     {
       "index": 9,
@@ -254,7 +256,9 @@
       "sentenceCount": 102,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_20_ohenry_64kb.mp3",
       "durationMs": 574770,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/20_The_Romance_of_a_Busy_Broker.vi.mp3",
+      "durationMsVi": 326784
     },
     {
       "index": 21,
