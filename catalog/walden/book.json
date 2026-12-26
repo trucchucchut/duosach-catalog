@@ -17,7 +17,9 @@
       "sentenceCount": 138,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c01_p01_64kb.mp3",
       "durationMs": 1816000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/walden/01_Economy_pt1.vi.mp3",
+      "durationMsVi": 881592
     },
     {
       "index": 2,
@@ -265,5 +267,6 @@
   "librivoxId": 549,
   "totalTime": "14:17:52",
   "whisperAligned": true,
-  "coverFile": "cover.jpg"
+  "coverFile": "cover.jpg",
+  "narratorVi": "Kim Thanh (VieNeu-TTS v3 Turbo · 2.0x)"
 }
