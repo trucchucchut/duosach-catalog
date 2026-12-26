@@ -82,7 +82,9 @@
       "sentenceCount": 113,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c02_p01_64kb.mp3",
       "durationMs": 1638000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/walden/02_Where_I_Lived_pt1.vi.mp3",
+      "durationMsVi": 797616
     },
     {
       "index": 7,
