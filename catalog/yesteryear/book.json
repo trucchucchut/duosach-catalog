@@ -34,9 +34,22 @@
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/02_Part_One_Part_2.vi.mp3",
       "durationMsVi": 598800
+    },
+    {
+      "index": 3,
+      "slug": "03_Part_One_Part_3",
+      "titleEn": "Part One: The Past (Part 3/4)",
+      "titleVi": "Phần 1: Quá khứ (Phần 3/4)",
+      "syncFile": "03_Part_One_Part_3.sync.json",
+      "sentenceCount": 164,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/03_Part_One_Part_3.mp3",
+      "durationMs": 751752,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/03_Part_One_Part_3.vi.mp3",
+      "durationMsVi": 649536
     }
   ],
-  "totalTime": "0:24:13",
+  "totalTime": "0:36:45",
   "whisperAligned": true,
   "coverFile": "cover.jpg"
 }
