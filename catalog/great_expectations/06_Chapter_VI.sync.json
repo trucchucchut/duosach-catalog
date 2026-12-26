@@ -4,174 +4,224 @@
     "end": 2.4,
     "text": "Chapter VI",
     "translation": "Chương 6",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 0.56
   },
   {
     "start": 28.06,
     "end": 40.3,
     "text": "My state of mind regarding the pilfering from which I had been so unexpectedly exonerated did not impel me to frank disclosure; but I hope it had some dregs of good at the bottom of it.",
     "translation": "Tâm trạng của tôi về vụ trộm vặt mà mình vừa bất ngờ được minh oan không thúc đẩy tôi thành thật thú nhận; nhưng tôi hy vọng tận đáy lòng nó vẫn còn chút cặn bã của điều thiện lương.",
-    "para": 1
+    "para": 1,
+    "viStart": 0.7,
+    "viEnd": 7.34
   },
   {
     "start": 40.62,
     "end": 48.28,
     "text": "I do not recall that I felt any tenderness of conscience in reference to Mrs. Joe, when the fear of being found out was lifted off me.",
     "translation": "Tôi không nhớ mình có chút cắn rứt lương tâm nào đối với Mrs. Joe, một khi nỗi sợ bị phát giác đã được trút bỏ khỏi vai.",
-    "para": 2
+    "para": 2,
+    "viStart": 7.48,
+    "viEnd": 12.2
   },
   {
     "start": 48.54,
     "end": 59.24,
     "text": "But I loved Joe,—perhaps for no better reason in those early days than because the dear fellow let me love him,—and, as to him, my inner self was not so easily composed.",
     "translation": "Nhưng tôi yêu quý Joe — có lẽ trong những ngày thơ ấu ấy chẳng vì lý do nào cao xa hơn việc con người hiền hậu ấy đã cho phép tôi yêu thương anh — và riêng với anh, lòng tôi không dễ gì yên ổn nổi.",
-    "para": 2
+    "para": 2,
+    "viStart": 12.34,
+    "viEnd": 19.82
   },
   {
     "start": 60.32,
     "end": 68.5,
     "text": "It was much upon my mind (particularly when I first saw him looking about for his file) that I ought to tell Joe the whole truth.",
     "translation": "Trong tâm trí tôi cứ canh cánh mãi, nhất là khi tôi thấy anh lần đầu tiên loay hoay tìm cây giũa của mình, rằng tôi nên nói cho Joe nghe toàn bộ sự thật.",
-    "para": 2
+    "para": 2,
+    "viStart": 19.96,
+    "viEnd": 25.76
   },
   {
     "start": 69.08,
     "end": 76.0,
     "text": "Yet I did not, and for the reason that I mistrusted that if I did, he would think me worse than I was.",
     "translation": "Thế nhưng tôi vẫn không nói, chỉ vì tôi e ngại rằng nếu mình thú nhận, anh sẽ nghĩ tôi còn tệ hại hơn con người thật của mình.",
-    "para": 2
+    "para": 2,
+    "viStart": 25.9,
+    "viEnd": 30.54
   },
   {
     "start": 76.62,
     "end": 86.72,
     "text": "The fear of losing Joe’s confidence, and of thenceforth sitting in the chimney corner at night staring drearily at my forever lost companion and friend, tied up my tongue.",
     "translation": "Nỗi sợ đánh mất lòng tin của Joe, và từ đó về sau phải ngồi thu lu nơi góc lò sưởi mỗi đêm mà nhìn đăm đăm đầy ảm đạm vào người bạn đồng hành đã vĩnh viễn mất đi ấy, đã khóa chặt miệng tôi lại.",
-    "para": 2
+    "para": 2,
+    "viStart": 30.68,
+    "viEnd": 38.28
   },
   {
     "start": 87.82,
     "end": 98.32,
     "text": "I morbidly represented to myself that if Joe knew it, I never afterwards could see him at the fireside feeling his fair whisker, without thinking that he was meditating on it.",
     "translation": "Tôi bệnh hoạn tự vẽ ra trong đầu rằng nếu Joe biết chuyện, sau này tôi sẽ chẳng bao giờ có thể nhìn anh ngồi bên bếp lửa vuốt chòm râu quai nón vàng nhạt của mình mà không nghĩ anh đang trầm ngâm về chuyện ấy.",
-    "para": 2
+    "para": 2,
+    "viStart": 38.42,
+    "viEnd": 45.74
   },
   {
     "start": 99.04,
     "end": 111.96,
     "text": "That, if Joe knew it, I never afterwards could see him glance, however casually, at yesterday’s meat or pudding when it came on to-day’s table, without thinking that he was debating whether I had been in the pantry.",
     "translation": "Rằng nếu Joe biết chuyện, sau này tôi sẽ chẳng bao giờ có thể thấy anh liếc mắt, dù vô tình đến đâu, về phía đĩa thịt hay bánh pudding thừa từ hôm qua dọn lên bàn hôm nay mà không nghĩ anh đang phân vân xem tôi có lẻn vào chạn thức ăn hay không.",
-    "para": 2
+    "para": 2,
+    "viStart": 45.88,
+    "viEnd": 55.22
   },
   {
     "start": 112.66,
     "end": 126.6,
     "text": "That, if Joe knew it, and at any subsequent period of our joint domestic life remarked that his beer was flat or thick, the conviction that he suspected tar in it, would bring a rush of blood to my face.",
     "translation": "Rằng nếu Joe biết chuyện, và ở bất kỳ thời điểm nào sau này trong đời sống chung dưới một mái nhà, anh buột miệng nhận xét bia của mình bị nhạt hay đục, thì nỗi tin chắc rằng anh đang nghi ngờ có hắc ín trong đó sẽ làm mặt tôi nóng bừng lên.",
-    "para": 2
+    "para": 2,
+    "viStart": 55.36,
+    "viEnd": 64.38
   },
   {
     "start": 127.54,
     "end": 134.72,
     "text": "In a word, I was too cowardly to do what I knew to be right, as I had been too cowardly to avoid doing what I knew to be wrong.",
     "translation": "Nói tóm lại, tôi quá hèn nhát để làm điều mình biết là đúng, cũng hệt như tôi từng quá hèn nhát để tránh làm điều mình biết là sai.",
-    "para": 2
+    "para": 2,
+    "viStart": 64.52,
+    "viEnd": 69.72
   },
   {
     "start": 135.58,
     "end": 142.6,
     "text": "I had had no intercourse with the world at that time, and I imitated none of its many inhabitants who act in this manner.",
     "translation": "Hồi ấy tôi chưa hề va chạm với thế sự, và tôi chẳng bắt chước ai trong vô số những con người trên đời vẫn hành xử theo lối ấy.",
-    "para": 2
+    "para": 2,
+    "viStart": 69.86,
+    "viEnd": 74.58
   },
   {
     "start": 143.5,
     "end": 148.7,
     "text": "Quite an untaught genius, I made the discovery of the line of action for myself.",
     "translation": "Thật đúng là một thiên tài chẳng cần ai dạy, tôi đã tự mình khám phá ra đường lối hành động đó.",
-    "para": 2
+    "para": 2,
+    "viStart": 74.72,
+    "viEnd": 78.12
   },
   {
     "start": 150.0,
     "end": 156.64,
     "text": "As I was sleepy before we were far away from the prison-ship, Joe took me on his back again and carried me home.",
     "translation": "Vì tôi đã buồn ngủ ríu mắt trước khi chúng tôi đi xa khỏi con tàu tù, Joe lại cõng tôi lên lưng và đưa về nhà.",
-    "para": 3
+    "para": 3,
+    "viStart": 78.26,
+    "viEnd": 82.58
   },
   {
     "start": 157.52,
     "end": 172.2,
     "text": "He must have had a tiresome journey of it, for Mr. Wopsle, being knocked up, was in such a very bad temper that if the Church had been thrown open, he would probably have excommunicated the whole expedition, beginning with Joe and myself.",
     "translation": "Chắc hẳn anh đã có một chặng đường mệt nhoài, bởi Mr. Wopsle, vốn đã kiệt sức, cáu kỉnh đến nỗi nếu Giáo hội có mở rộng cửa cho ông, chắc ông đã rút phép thông công cả đoàn thám hiểm, bắt đầu từ Joe và tôi.",
-    "para": 3
+    "para": 3,
+    "viStart": 82.72,
+    "viEnd": 91.04
   },
   {
     "start": 173.24,
     "end": 187.64,
     "text": "In his lay capacity, he persisted in sitting down in the damp to such an insane extent, that when his coat was taken off to be dried at the kitchen fire, the circumstantial evidence on his trousers would have hanged him, if it had been a capital offence.",
     "translation": "Với tư cách một giáo dân, ông cứ khăng khăng ngồi bệt xuống chỗ ẩm ướt một cách điên rồ đến mức khi áo khoác của ông được cởi ra hong bên bếp lửa, những bằng chứng gián tiếp trên quần ông đủ để đưa ông lên giá treo cổ nếu đó là một trọng tội.",
-    "para": 3
+    "para": 3,
+    "viStart": 91.18,
+    "viEnd": 99.96
   },
   {
     "start": 189.72,
     "end": 202.08,
     "text": "By that time, I was staggering on the kitchen floor like a little drunkard, through having been newly set upon my feet, and through having been fast asleep, and through waking in the heat and lights and noise of tongues.",
     "translation": "Đến lúc đó, tôi đứng lảo đảo trên sàn bếp như một gã say tí hon, vừa vì mới được đặt xuống đất, vừa vì đã ngủ say li bì, lại vừa bị đánh thức giữa hơi nóng, ánh đèn và tiếng người ồn ã.",
-    "para": 4
+    "para": 4,
+    "viStart": 100.1,
+    "viEnd": 107.5
   },
   {
     "start": 203.04,
     "end": 209.1,
     "text": "As I came to myself (with the aid of a heavy thump between the shoulders, and the restorative exclamation “Yah!",
     "translation": "Khi tôi vừa tỉnh táo lại, nhờ một cú đấm nặng trịch vào giữa hai bả vai kèm theo tiếng quát giúp hoàn hồn “Ái chà!",
-    "para": 4
+    "para": 4,
+    "viStart": 107.64,
+    "viEnd": 111.72
   },
   {
     "start": 210.48,
     "end": 212.64,
     "text": "Was there ever such a boy as this!”",
     "translation": "Trên đời này có thằng nhóc nào như thế này không cơ chứ!”",
-    "para": 4
+    "para": 4,
+    "viStart": 111.86,
+    "viEnd": 113.82
   },
   {
     "start": 212.64,
     "end": 222.3,
     "text": "from my sister,) I found Joe telling them about the convict’s confession, and all the visitors suggesting different ways by which he had got into the pantry.",
     "translation": "từ chị gái tôi, thì tôi thấy Joe đang kể cho mọi người nghe về lời thú tội của tên tù nhân, còn tất cả khách khứa đều thi nhau hiến kế giải thích xem hắn đã đột nhập vào chạn thức ăn bằng cách nào.",
-    "para": 4
+    "para": 4,
+    "viStart": 113.96,
+    "viEnd": 121.6
   },
   {
     "start": 223.14,
     "end": 247.7,
     "text": "Mr. Pumblechook made out, after carefully surveying the premises, that he had first got upon the roof of the forge, and had then got upon the roof of the house, and had then let himself down the kitchen chimney by a rope made of his bedding cut into strips; and as Mr. Pumblechook was very positive and drove his own chaise-cart—over everybody—it was agreed that it must be so.",
     "translation": "Sau khi xem xét kỹ lưỡng hiện trường, Mr. Pumblechook quả quyết rằng thoạt tiên hắn trèo lên mái lò rèn, rồi trèo sang mái nhà, sau đó thả mình tụt xuống ống khói bếp bằng một sợi dây bện từ chăn đệm xé nhỏ; và bởi Mr. Pumblechook rất đỗi quả quyết lại có xe ngựa riêng — sẵn sàng cán qua ý kiến của bất cứ ai — nên cả nhà đều nhất trí rằng hẳn phải là như vậy.",
-    "para": 4
+    "para": 4,
+    "viStart": 121.74,
+    "viEnd": 136.16
   },
   {
     "start": 248.7,
     "end": 252.32,
     "text": "Mr. Wopsle, indeed, wildly cried out, “No!”",
     "translation": "Thật ra Mr. Wopsle cũng có điên cuồng kêu lên: “Không!”",
-    "para": 4
+    "para": 4,
+    "viStart": 136.3,
+    "viEnd": 138.5
   },
   {
     "start": 252.68,
     "end": 270.56,
     "text": "with the feeble malice of a tired man; but, as he had no theory, and no coat on, he was unanimously set at naught,—not to mention his smoking hard behind, as he stood with his back to the kitchen fire to draw the damp out: which was not calculated to inspire confidence.",
     "translation": "với chút hằn học yếu ớt của một kẻ đã kiệt sức; nhưng vì ông chẳng có giả thuyết nào mà lại còn không mặc áo khoác, ông lập tức bị mọi người gạt phăng — chưa kể phía sau lưng ông đang bốc khói nghi ngút khi ông quay lưng vào bếp lửa để hong khô hơi ẩm: một hình ảnh chẳng lấy gì làm đáng tin cậy cho lắm.",
-    "para": 4
+    "para": 4,
+    "viStart": 138.64,
+    "viEnd": 149.98
   },
   {
     "start": 272.08,
     "end": 288.0,
     "text": "This was all I heard that night before my sister clutched me, as a slumberous offence to the company’s eyesight, and assisted me up to bed with such a strong hand that I seemed to have fifty boots on, and to be dangling them all against the edges of the stairs.",
     "translation": "Đó là tất cả những gì tôi nghe được đêm hôm ấy trước khi chị gái tôi tóm lấy tôi như thể một sự xúc phạm ngái ngủ trước mắt khách khứa, rồi dìu tôi lên giường bằng một bàn tay cứng rắn đến nỗi tôi có cảm giác mình đang đi tận năm mươi chiếc ủng và lê lết tất cả chúng lộc cộc dọc theo từng bậc cầu thang.",
-    "para": 5
+    "para": 5,
+    "viStart": 150.12,
+    "viEnd": 161.18
   },
   {
     "start": 288.92,
     "end": 300.96,
     "text": "My state of mind, as I have described it, began before I was up in the morning, and lasted long after the subject had died out, and had ceased to be mentioned saving on exceptional occasions.",
     "translation": "Tâm trạng của tôi, như tôi vừa miêu tả, bắt đầu từ trước cả khi tôi thức dậy vào sáng hôm sau, và kéo dài rất lâu sau khi câu chuyện ấy đã lắng xuống, chẳng còn ai nhắc tới nữa trừ những dịp thật đặc biệt.",
-    "para": 5
+    "para": 5,
+    "viStart": 161.32,
+    "viEnd": 169.16
   }
 ]

@@ -82,7 +82,9 @@
       "sentenceCount": 25,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_06_dickens_64kb.mp3",
       "durationMs": 310726,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/06_Chapter_VI.vi.mp3",
+      "durationMsVi": 169344
     },
     {
       "index": 7,
