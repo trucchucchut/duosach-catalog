@@ -4,951 +4,1223 @@
     "end": 23.04,
     "text": "Springtime à la Carte",
     "translation": "Mùa xuân trên thực đơn",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 0.96
   },
   {
     "start": 25.64,
     "end": 27.12,
     "text": "It was a day in March.",
     "translation": "Đó là một ngày tháng Ba.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.1,
+    "viEnd": 2.14
   },
   {
     "start": 27.8,
     "end": 30.98,
     "text": "Never, never begin a story this way when you write one.",
     "translation": "Khi viết truyện, đừng bao giờ, tuyệt đối đừng bao giờ mở đầu theo kiểu này.",
-    "para": 2
+    "para": 2,
+    "viStart": 2.28,
+    "viEnd": 4.88
   },
   {
     "start": 31.56,
     "end": 33.9,
     "text": "No opening could possibly be worse.",
     "translation": "Chẳng có cách mở bài nào tệ hơn thế được nữa.",
-    "para": 2
+    "para": 2,
+    "viStart": 5.02,
+    "viEnd": 6.7
   },
   {
     "start": 34.38,
     "end": 39.72,
     "text": "It is unimaginative, flat, dry and likely to consist of mere wind.",
     "translation": "Nó vừa thiếu trí tưởng tượng, nhạt nhẽo, khô khan lại dễ khiến người ta tưởng toàn là gió máy suông.",
-    "para": 2
+    "para": 2,
+    "viStart": 6.84,
+    "viEnd": 10.28
   },
   {
     "start": 40.28,
     "end": 42.32,
     "text": "But in this instance it is allowable.",
     "translation": "Nhưng trong trường hợp này thì có thể châm chước.",
-    "para": 2
+    "para": 2,
+    "viStart": 10.42,
+    "viEnd": 12.06
   },
   {
     "start": 42.94,
     "end": 53.4,
     "text": "For the following paragraph, which should have inaugurated the narrative, is too wildly extravagant and preposterous to be flaunted in the face of the reader without preparation.",
     "translation": "Bởi đoạn văn tiếp theo, vốn lẽ ra phải mở màn cho câu chuyện, lại quá đỗi hoang đường và kỳ quặc để phô bày thẳng trước mắt độc giả mà không có lấy một lời rào trước đón sau.",
-    "para": 2
+    "para": 2,
+    "viStart": 12.2,
+    "viEnd": 18.96
   },
   {
     "start": 54.42,
     "end": 56.3,
     "text": "Sarah was crying over her bill of fare.",
     "translation": "Sarah đang khóc trên tấm thực đơn của mình.",
-    "para": 3
+    "para": 3,
+    "viStart": 19.1,
+    "viEnd": 20.86
   },
   {
     "start": 57.5,
     "end": 60.64,
     "text": "Think of a New York girl shedding tears on the menu card!",
     "translation": "Hãy thử tưởng tượng một cô gái New York lại nhỏ lệ lên tấm thực đơn xem!",
-    "para": 4
+    "para": 4,
+    "viStart": 21.0,
+    "viEnd": 23.8
   },
   {
     "start": 61.04,
     "end": 72.9,
     "text": "To account for this you will be allowed to guess that the lobsters were all out, or that she had sworn ice-cream off during Lent, or that she had ordered onions, or that she had just come from a Hackett matinee.",
     "translation": "Để lý giải chuyện này, bạn được phép đoán rằng nhà hàng đã hết sạch tôm hùm, hoặc cô đã thề kiêng kem suốt Mùa Chay, hoặc cô vừa gọi món hành tây, hay cô mới đi xem suất diễn chiều của nam tài tử Hackett về.",
-    "para": 5
+    "para": 5,
+    "viStart": 23.94,
+    "viEnd": 31.5
   },
   {
     "start": 72.94,
     "end": 77.32,
     "text": "And then, all these theories being wrong, you will please let the story proceed.",
     "translation": "Và rồi, khi tất cả những giả thuyết ấy đều trật lất, xin bạn vui lòng để câu chuyện được tiếp diễn.",
-    "para": 5
+    "para": 5,
+    "viStart": 31.64,
+    "viEnd": 35.48
   },
   {
     "start": 77.84,
     "end": 84.8,
     "text": "The gentleman who announced that the world was an oyster which he with his sword would open made a larger hit than he deserved.",
     "translation": "Quý ông nào từng tuyên bố rằng thế giới này là một con hàu mà ông ta sẽ dùng thanh kiếm của mình để cạy mở đã nổi tiếng hơn mức ông ta xứng đáng.",
-    "para": 6
+    "para": 6,
+    "viStart": 35.62,
+    "viEnd": 41.06
   },
   {
     "start": 85.36,
     "end": 87.98,
     "text": "It is not difficult to open an oyster with a sword.",
     "translation": "Dùng kiếm mà cạy một con hàu thì có gì khó đâu.",
-    "para": 6
+    "para": 6,
+    "viStart": 41.2,
+    "viEnd": 43.16
   },
   {
     "start": 88.64,
     "end": 93.0,
     "text": "But did you ever notice any one try to open the terrestrial bivalve with a typewriter?",
     "translation": "Nhưng bạn đã bao giờ thấy ai cố cạy con hàu trần thế này bằng một chiếc máy đánh chữ chưa?",
-    "para": 6
+    "para": 6,
+    "viStart": 43.3,
+    "viEnd": 46.82
   },
   {
     "start": 93.7,
     "end": 96.48,
     "text": "Like to wait for a dozen raw opened that way?",
     "translation": "Bạn có muốn ngồi chờ cả tá hàu sống được cạy theo kiểu ấy không?",
-    "para": 6
+    "para": 6,
+    "viStart": 46.96,
+    "viEnd": 49.36
   },
   {
     "start": 97.66,
     "end": 105.26,
     "text": "Sarah had managed to pry apart the shells with her unhandy weapon far enough to nibble a wee bit at the cold and clammy world within.",
     "translation": "Sarah đã xoay xở cạy hé được hai mảnh vỏ bằng thứ vũ khí vụng về của mình, vừa đủ để nhấm nháp một chút xíu cái thế giới lạnh lẽo và nhớp nháp bên trong.",
-    "para": 7
+    "para": 7,
+    "viStart": 49.5,
+    "viEnd": 55.9
   },
   {
     "start": 105.98,
     "end": 113.34,
     "text": "She knew no more shorthand than if she had been a graduate in stenography just let slip upon the world by a business college.",
     "translation": "Cô mù tịt về tốc ký chẳng khác gì một sinh viên vừa tốt nghiệp khóa tốc ký ở trường thương mại mới bước chân ra đời.",
-    "para": 7
+    "para": 7,
+    "viStart": 56.04,
+    "viEnd": 60.36
   },
   {
     "start": 113.96,
     "end": 119.6,
     "text": "So, not being able to stenog, she could not enter that bright galaxy of office talent.",
     "translation": "Vì không biết tốc ký, cô không thể gia nhập dải ngân hà rực rỡ của giới nhân tài văn phòng.",
-    "para": 7
+    "para": 7,
+    "viStart": 60.5,
+    "viEnd": 63.78
   },
   {
     "start": 120.32,
     "end": 124.32,
     "text": "She was a free-lance typewriter and canvassed for odd jobs of copying.",
     "translation": "Cô làm thợ đánh máy tự do và đi gõ cửa khắp nơi tìm việc sao chép lặt vặt.",
-    "para": 7
+    "para": 7,
+    "viStart": 63.92,
+    "viEnd": 66.84
   },
   {
     "start": 125.2,
     "end": 132.36,
     "text": "The most brilliant and crowning feat of Sarah’s battle with the world was the deal she made with Schulenberg’s Home Restaurant.",
     "translation": "Chiến công rực rỡ và đỉnh cao nhất trong cuộc chiến sinh tồn của Sarah là bản hợp đồng cô ký được với Nhà hàng Gia đình của ông Schulenberg.",
-    "para": 8
+    "para": 8,
+    "viStart": 66.98,
+    "viEnd": 72.22
   },
   {
     "start": 133.2,
     "end": 138.58,
     "text": "The restaurant was next door to the old red brick in which she hall-roomed.",
     "translation": "Nhà hàng nằm ngay sát vách ngôi nhà gạch đỏ cũ kỹ nơi cô thuê một căn phòng nhỏ dọc hành lang.",
-    "para": 8
+    "para": 8,
+    "viStart": 72.36,
+    "viEnd": 75.96
   },
   {
     "start": 138.78,
     "end": 151.58,
     "text": "One evening after dining at Schulenberg’s 40-cent, five-course table d’hôte (served as fast as you throw the five baseballs at the coloured gentleman’s head) Sarah took away with her the bill of fare.",
     "translation": "Một buổi tối nọ, sau khi dùng bữa theo suất năm món giá bốn mươi xu tại quán ông Schulenberg (được bưng ra nhanh như tốc độ bạn ném năm quả bóng chày trong hội chợ), Sarah mang theo tấm thực đơn về phòng.",
-    "para": 8
+    "para": 8,
+    "viStart": 76.1,
+    "viEnd": 83.86
   },
   {
     "start": 152.18,
     "end": 164.98,
     "text": "It was written in an almost unreadable script neither English nor German, and so arranged that if you were not careful you began with a toothpick and rice pudding and ended with soup and the day of the week.",
     "translation": "Nó được viết bằng thứ chữ gần như không thể đọc nổi, chẳng ra tiếng Anh cũng chẳng ra tiếng Đức, lại sắp xếp rối rắm đến mức nếu không cẩn thận bạn sẽ bắt đầu bữa ăn bằng tăm xỉa răng với bánh gạo rồi kết thúc bằng súp và thứ ngày trong tuần.",
-    "para": 8
+    "para": 8,
+    "viStart": 84.0,
+    "viEnd": 93.58
   },
   {
     "start": 166.18,
     "end": 181.46,
     "text": "The next day Sarah showed Schulenberg a neat card on which the menu was beautifully typewritten with the viands temptingly marshalled under their right and proper heads from “hors d’oeuvre” to “not responsible for overcoats and umbrellas.”",
     "translation": "Hôm sau, Sarah đưa cho ông Schulenberg xem một tấm bìa gọn gàng, trên đó thực đơn được đánh máy đẹp mắt với các món ăn sắp xếp đầy hấp dẫn theo đúng chuyên mục tử tế từ “món khai vị” cho đến dòng “quán không chịu trách nhiệm về áo khoác và ô dù”.",
-    "para": 9
+    "para": 9,
+    "viStart": 93.72,
+    "viEnd": 103.18
   },
   {
     "start": 182.62,
     "end": 185.62,
     "text": "Schulenberg became a naturalised citizen on the spot.",
     "translation": "Ông Schulenberg lập tức trở thành một công dân nhập tịch đàng hoàng ngay tại chỗ.",
-    "para": 10
+    "para": 10,
+    "viStart": 103.32,
+    "viEnd": 106.08
   },
   {
     "start": 186.08,
     "end": 189.5,
     "text": "Before Sarah left him she had him willingly committed to an agreement.",
     "translation": "Trước khi Sarah rời đi, cô đã khiến ông vui vẻ gật đầu ký ngay một thỏa thuận.",
-    "para": 10
+    "para": 10,
+    "viStart": 106.22,
+    "viEnd": 109.58
   },
   {
     "start": 190.42,
     "end": 203.34,
     "text": "She was to furnish typewritten bills of fare for the twenty-one tables in the restaurant—a new bill for each day’s dinner, and new ones for breakfast and lunch as often as changes occurred in the food or as neatness required.",
     "translation": "Cô sẽ cung cấp thực đơn đánh máy cho hai mươi mốt chiếc bàn trong nhà hàng — mỗi ngày một thực đơn mới cho bữa tối, còn bữa sáng và bữa trưa thì thay mới bất cứ khi nào đổi món hoặc cần sự sạch đẹp.",
-    "para": 10
+    "para": 10,
+    "viStart": 109.72,
+    "viEnd": 117.0
   },
   {
     "start": 204.82,
     "end": 220.4,
     "text": "In return for this Schulenberg was to send three meals per diem to Sarah’s hall room by a waiter—an obsequious one if possible—and furnish her each afternoon with a pencil draft of what Fate had in store for Schulenberg’s customers on the morrow.",
     "translation": "Đổi lại, ông Schulenberg sẽ cho bồi bàn — nếu được thì là một anh chàng thật cung kính — mang ba bữa ăn mỗi ngày lên căn phòng nhỏ của Sarah, và mỗi buổi chiều gửi cho cô bản thảo viết bằng bút chì những gì Định Mệnh sắp sửa dọn ra cho thực khách nhà Schulenberg vào ngày hôm sau.",
-    "para": 11
+    "para": 11,
+    "viStart": 117.14,
+    "viEnd": 127.68
   },
   {
     "start": 221.54,
     "end": 224.02,
     "text": "Mutual satisfaction resulted from the agreement.",
     "translation": "Bản thỏa thuận mang lại sự hài lòng cho cả đôi bên.",
-    "para": 12
+    "para": 12,
+    "viStart": 127.82,
+    "viEnd": 129.9
   },
   {
     "start": 225.3,
     "end": 230.86,
     "text": "Schulenberg’s patrons now knew what the food they ate was called even if its nature sometimes puzzled them.",
     "translation": "Khách quen của nhà hàng Schulenberg giờ đây đã biết món mình đang ăn gọi là gì, dù đôi lúc bản chất của nó vẫn khiến họ hoang mang.",
-    "para": 12
+    "para": 12,
+    "viStart": 130.04,
+    "viEnd": 134.84
   },
   {
     "start": 231.42,
     "end": 236.38,
     "text": "And Sarah had food during a cold, dull winter, which was the main thing with her.",
     "translation": "Còn Sarah thì có cơm ăn suốt một mùa đông lạnh lẽo ảm đạm, và với cô đó mới là điều quan trọng nhất.",
-    "para": 12
+    "para": 12,
+    "viStart": 134.98,
+    "viEnd": 139.18
   },
   {
     "start": 236.38,
     "end": 241.02,
     "text": "And then the almanac lied, and said that spring had come.",
     "translation": "Rồi cuốn lịch vạn niên nói dối, tuyên bố rằng mùa xuân đã về.",
-    "para": 13
+    "para": 13,
+    "viStart": 139.32,
+    "viEnd": 141.64
   },
   {
     "start": 241.58,
     "end": 243.04,
     "text": "Spring comes when it comes.",
     "translation": "Mùa xuân chỉ đến khi nó thực sự đến.",
-    "para": 13
+    "para": 13,
+    "viStart": 141.78,
+    "viEnd": 143.22
   },
   {
     "start": 243.54,
     "end": 248.66,
     "text": "The frozen snows of January still lay like adamant in the crosstown streets.",
     "translation": "Những lớp tuyết đóng băng từ tháng Giêng vẫn nằm lì cứng như kim cương dọc các con phố ngang.",
-    "para": 13
+    "para": 13,
+    "viStart": 143.36,
+    "viEnd": 146.72
   },
   {
     "start": 249.32,
     "end": 255.38,
     "text": "The hand-organs still played “In the Good Old Summertime,” with their December vivacity and expression.",
     "translation": "Những chiếc đàn quay tay vẫn chơi bản “Mùa Hè Tươi Đẹp Năm Xưa” với vẻ sôi nổi và biểu cảm của tháng Mười Hai.",
-    "para": 13
+    "para": 13,
+    "viStart": 146.86,
+    "viEnd": 151.42
   },
   {
     "start": 256.24,
     "end": 259.44,
     "text": "Men began to make thirty-day notes to buy Easter dresses.",
     "translation": "Đàn ông bắt đầu ký giấy nợ ba mươi ngày để mua váy lễ Phục Sinh.",
-    "para": 13
+    "para": 13,
+    "viStart": 151.56,
+    "viEnd": 154.12
   },
   {
     "start": 260.26,
     "end": 261.5,
     "text": "Janitors shut off steam.",
     "translation": "Mấy tay gác cổng thì khóa luôn lò sưởi hơi nước.",
-    "para": 13
+    "para": 13,
+    "viStart": 154.26,
+    "viEnd": 155.98
   },
   {
     "start": 261.5,
     "end": 266.52,
     "text": "And when these things happen one may know that the city is still in the clutches of winter.",
     "translation": "Và khi những chuyện đó xảy ra, người ta biết thừa rằng thành phố vẫn đang nằm gọn trong móng vuốt của mùa đông.",
-    "para": 13
+    "para": 13,
+    "viStart": 156.12,
+    "viEnd": 160.0
   },
   {
     "start": 267.72,
     "end": 276.3,
     "text": "One afternoon Sarah shivered in her elegant hall bedroom; “house heated; scrupulously clean; conveniences; seen to be appreciated.”",
     "translation": "Một buổi chiều nọ, Sarah ngồi run cầm cập trong căn phòng hành lang thanh lịch của mình — nơi mà tờ quảng cáo ghi “nhà có sưởi; sạch sẽ tuyệt đối; đầy đủ tiện nghi; thấy là mê ngay”.",
-    "para": 14
+    "para": 14,
+    "viStart": 160.14,
+    "viEnd": 167.1
   },
   {
     "start": 277.02,
     "end": 279.96,
     "text": "She had no work to do except Schulenberg’s menu cards.",
     "translation": "Cô chẳng có việc gì làm ngoài đống thực đơn của ông Schulenberg.",
-    "para": 14
+    "para": 14,
+    "viStart": 167.24,
+    "viEnd": 169.52
   },
   {
     "start": 280.86,
     "end": 284.06,
     "text": "Sarah sat in her squeaky willow rocker, and looked out the window.",
     "translation": "Sarah ngồi trên chiếc ghế bập bênh bằng liễu kêu cót két và nhìn ra ngoài cửa sổ.",
-    "para": 14
+    "para": 14,
+    "viStart": 169.66,
+    "viEnd": 172.82
   },
   {
     "start": 284.92,
     "end": 291.56,
     "text": "The calendar on the wall kept crying to her: “Springtime is here, Sarah—springtime is here, I tell you.",
     "translation": "Tờ lịch treo trên tường cứ gọi cô không ngớt: “Mùa xuân đến rồi, Sarah ơi — tôi bảo cô là mùa xuân đến rồi mà.",
-    "para": 14
+    "para": 14,
+    "viStart": 172.96,
+    "viEnd": 177.28
   },
   {
     "start": 291.94,
     "end": 294.14,
     "text": "Look at me, Sarah, my figures show it.",
     "translation": "Nhìn tôi đi, Sarah, những con số trên mình tôi chứng minh điều đó.",
-    "para": 14
+    "para": 14,
+    "viStart": 177.42,
+    "viEnd": 179.9
   },
   {
     "start": 294.5,
     "end": 300.48,
     "text": "You’ve got a neat figure yourself, Sarah—a—nice springtime figure—why do you look out the window so sadly?”",
     "translation": "Cô cũng có một vóc dáng thon thả đấy chứ, Sarah — một vóc dáng mùa xuân tươi tắn — sao cô lại nhìn ra cửa sổ buồn rười rượi thế?”",
-    "para": 14
+    "para": 14,
+    "viStart": 180.04,
+    "viEnd": 185.04
   },
   {
     "start": 302.14,
     "end": 304.14,
     "text": "Sarah’s room was at the back of the house.",
     "translation": "Phòng của Sarah nằm ở phía sau ngôi nhà.",
-    "para": 15
+    "para": 15,
+    "viStart": 185.18,
+    "viEnd": 187.02
   },
   {
     "start": 304.74,
     "end": 309.86,
     "text": "Looking out the window she could see the windowless rear brick wall of the box factory on the next street.",
     "translation": "Nhìn ra cửa sổ, cô chỉ thấy bức tường gạch hậu không cửa sổ của xưởng làm hộp ở con phố bên cạnh.",
-    "para": 15
+    "para": 15,
+    "viStart": 187.16,
+    "viEnd": 190.96
   },
   {
     "start": 310.46,
     "end": 320.69,
     "text": "But the wall was clearest crystal; and Sarah was looking down a grassy lane shaded with cherry trees and elms and bordered with raspberry bushes and Cherokee roses.",
     "translation": "Thế nhưng bức tường ấy bỗng hóa thành pha lê trong suốt; và Sarah đang nhìn dọc theo một con đường cỏ xanh rợp bóng anh đào và cây du, hai bên viền những bụi mâm xôi và hoa hồng dại Cherokee.",
-    "para": 15
+    "para": 15,
+    "viStart": 191.1,
+    "viEnd": 198.5
   },
   {
     "start": 322.33,
     "end": 325.39,
     "text": "Spring’s real harbingers are too subtle for the eye and ear.",
     "translation": "Những sứ giả đích thực của mùa xuân vốn quá đỗi tinh tế đối với mắt thường và tai thường.",
-    "para": 16
+    "para": 16,
+    "viStart": 198.64,
+    "viEnd": 201.88
   },
   {
     "start": 326.05,
     "end": 340.77,
     "text": "Some must have the flowering crocus, the wood-starring dogwood, the voice of bluebird—even so gross a reminder as the farewell handshake of the retiring buckwheat and oyster before they can welcome the Lady in Green to their dull bosoms.",
     "translation": "Có những người phải đợi hoa nghệ tây nở, hoa sơn thù du rắc sao khắp rừng, tiếng chim xanh hót — thậm chí phải cần đến lời nhắc thô kệch như cái bắt tay giã biệt của bánh kiều mạch và hàu mùa đông — thì mới chịu đón Nàng Tiên Áo Xanh vào trái tim chậm chạp của mình.",
-    "para": 16
+    "para": 16,
+    "viStart": 202.02,
+    "viEnd": 211.92
   },
   {
     "start": 341.67,
     "end": 352.85,
     "text": "But to old earth’s choicest kin there come straight, sweet messages from his newest bride, telling them they shall be no stepchildren unless they choose to be.",
     "translation": "Nhưng với những đứa con cưng của đất mẹ già nua, những thông điệp ngọt ngào và trực tiếp từ cô dâu mới nhất của người sẽ tìm đến ngay, nhắn nhủ rằng họ sẽ chẳng bao giờ là con ghẻ trừ khi tự họ muốn thế.",
-    "para": 16
+    "para": 16,
+    "viStart": 212.06,
+    "viEnd": 219.62
   },
   {
     "start": 353.35,
     "end": 357.49,
     "text": "On the previous summer Sarah had gone into the country and loved a farmer.",
     "translation": "Mùa hè năm trước, Sarah đã về miền quê và đem lòng yêu một chàng nông dân.",
-    "para": 17
+    "para": 17,
+    "viStart": 219.76,
+    "viEnd": 222.96
   },
   {
     "start": 358.85,
     "end": 361.49,
     "text": "(In writing your story never hark back thus.",
     "translation": "(Khi viết truyện, đừng bao giờ kể ngược về quá khứ kiểu này.",
-    "para": 18
+    "para": 18,
+    "viStart": 223.1,
+    "viEnd": 225.18
   },
   {
     "start": 361.89,
     "end": 363.93,
     "text": "It is bad art, and cripples interest.",
     "translation": "Đó là nghệ thuật tồi và làm cụt hứng người đọc.",
-    "para": 18
+    "para": 18,
+    "viStart": 225.32,
+    "viEnd": 227.2
   },
   {
     "start": 364.53,
     "end": 366.31,
     "text": "Let it march, march.)",
     "translation": "Cứ để câu chuyện tiến tới, tiến tới đi.)",
-    "para": 18
+    "para": 18,
+    "viStart": 227.34,
+    "viEnd": 228.94
   },
   {
     "start": 367.51,
     "end": 369.89,
     "text": "Sarah stayed two weeks at Sunnybrook Farm.",
     "translation": "Sarah đã ở lại hai tuần tại Trang trại Sunnybrook.",
-    "para": 19
+    "para": 19,
+    "viStart": 229.08,
+    "viEnd": 231.12
   },
   {
     "start": 370.41,
     "end": 373.57,
     "text": "There she learned to love old Farmer Franklin’s son Walter.",
     "translation": "Ở đó, cô đã đem lòng yêu Walter, con trai bác nông dân già Franklin.",
-    "para": 19
+    "para": 19,
+    "viStart": 231.26,
+    "viEnd": 234.3
   },
   {
     "start": 374.25,
     "end": 377.85,
     "text": "Farmers have been loved and wedded and turned out to grass in less time.",
     "translation": "Cũng có khối chàng nông dân được yêu, cưới rồi bị đá ra đồng cỏ trong thời gian còn ngắn hơn thế.",
-    "para": 19
+    "para": 19,
+    "viStart": 234.44,
+    "viEnd": 237.88
   },
   {
     "start": 378.25,
     "end": 380.69,
     "text": "But young Walter Franklin was a modern agriculturist.",
     "translation": "Nhưng chàng Walter Franklin trẻ tuổi là một nhà nông học hiện đại.",
-    "para": 19
+    "para": 19,
+    "viStart": 238.02,
+    "viEnd": 240.54
   },
   {
     "start": 382.39,
     "end": 391.99,
     "text": "He had a telephone in his cow house, and he could figure up exactly what effect next year’s Canada wheat crop would have on potatoes planted in the dark of the moon.",
     "translation": "Anh lắp hẳn điện thoại trong chuồng bò, và anh có thể tính toán chính xác vụ lúa mì năm tới ở Canada sẽ ảnh hưởng ra sao đến những luống khoai tây trồng vào tuần trăng khuyết.",
-    "para": 19
+    "para": 19,
+    "viStart": 240.68,
+    "viEnd": 247.32
   },
   {
     "start": 393.59,
     "end": 398.23,
     "text": "It was in this shaded and raspberried lane that Walter had wooed and won her.",
     "translation": "Chính trên con đường rợp bóng cây và đầy bụi mâm xôi ấy, Walter đã tán tỉnh và chinh phục trái tim cô.",
-    "para": 20
+    "para": 20,
+    "viStart": 247.46,
+    "viEnd": 251.62
   },
   {
     "start": 398.81,
     "end": 402.85,
     "text": "And together they had sat and woven a crown of dandelions for her hair.",
     "translation": "Và hai người đã cùng ngồi bên nhau kết một vòng hoa bồ công anh đội lên tóc cô.",
-    "para": 20
+    "para": 20,
+    "viStart": 251.76,
+    "viEnd": 254.44
   },
   {
     "start": 403.21,
     "end": 414.13,
     "text": "He had immoderately praised the effect of the yellow blossoms against her brown tresses; and she had left the chaplet there, and walked back to the house swinging her straw sailor in her hands.",
     "translation": "Anh hết lời ca ngợi vẻ rực rỡ của những bông hoa vàng trên mái tóc nâu của cô; còn cô thì bỏ lại vòng hoa ở đó và đi bộ về nhà, tay đung đưa chiếc mũ cói thủy thủ.",
-    "para": 20
+    "para": 20,
+    "viStart": 254.58,
+    "viEnd": 261.1
   },
   {
     "start": 415.19,
     "end": 420.23,
     "text": "They were to marry in the spring—at the very first signs of spring, Walter said.",
     "translation": "Họ hẹn sẽ cưới nhau vào mùa xuân — ngay khi những dấu hiệu đầu tiên của mùa xuân xuất hiện, Walter đã nói vậy.",
-    "para": 21
+    "para": 21,
+    "viStart": 261.24,
+    "viEnd": 265.4
   },
   {
     "start": 420.87,
     "end": 423.77,
     "text": "And Sarah came back to the city to pound her typewriter.",
     "translation": "Và Sarah quay trở lại thành phố để tiếp tục gõ chiếc máy đánh chữ của mình.",
-    "para": 21
+    "para": 21,
+    "viStart": 265.54,
+    "viEnd": 268.38
   },
   {
     "start": 425.03,
     "end": 428.43,
     "text": "A knock at the door dispelled Sarah’s visions of that happy day.",
     "translation": "Một tiếng gõ cửa xua tan những mộng tưởng của Sarah về ngày hạnh phúc ấy.",
-    "para": 22
+    "para": 22,
+    "viStart": 268.52,
+    "viEnd": 271.32
   },
   {
     "start": 428.87,
     "end": 436.19,
     "text": "A waiter had brought the rough pencil draft of the Home Restaurant’s next day fare in old Schulenberg’s angular hand.",
     "translation": "Anh bồi bàn mang lên bản thảo viết bằng bút chì thực đơn ngày mai của Nhà hàng Gia đình với nét chữ góc cạnh của lão Schulenberg.",
-    "para": 22
+    "para": 22,
+    "viStart": 271.46,
+    "viEnd": 275.78
   },
   {
     "start": 436.95,
     "end": 440.47,
     "text": "Sarah sat down to her typewriter and slipped a card between the rollers.",
     "translation": "Sarah ngồi xuống bên máy đánh chữ và luồn một tấm bìa vào trục lăn.",
-    "para": 23
+    "para": 23,
+    "viStart": 275.92,
+    "viEnd": 278.6
   },
   {
     "start": 441.11,
     "end": 442.39,
     "text": "She was a nimble worker.",
     "translation": "Cô làm việc rất nhanh nhẹn.",
-    "para": 23
+    "para": 23,
+    "viStart": 278.74,
+    "viEnd": 279.82
   },
   {
     "start": 443.11,
     "end": 447.71,
     "text": "Generally in an hour and a half the twenty-one menu cards were written and ready.",
     "translation": "Thông thường chỉ mất một tiếng rưỡi là hai mươi mốt tấm thực đơn đã đánh xong đâu vào đấy.",
-    "para": 23
+    "para": 23,
+    "viStart": 279.96,
+    "viEnd": 283.28
   },
   {
     "start": 449.39,
     "end": 452.09,
     "text": "To-day there were more changes on the bill of fare than usual.",
     "translation": "Hôm nay thực đơn có nhiều thay đổi hơn thường lệ.",
-    "para": 24
+    "para": 24,
+    "viStart": 283.42,
+    "viEnd": 285.26
   },
   {
     "start": 452.83,
     "end": 460.11,
     "text": "The soups were lighter; pork was eliminated from the entrées, figuring only with Russian turnips among the roasts.",
     "translation": "Các món súp thanh đạm hơn; thịt lợn đã bị loại khỏi danh sách món chính, chỉ còn xuất hiện cùng củ cải Nga ở mục đồ nướng.",
-    "para": 24
+    "para": 24,
+    "viStart": 285.4,
+    "viEnd": 289.96
   },
   {
     "start": 460.91,
     "end": 464.27,
     "text": "The gracious spirit of spring pervaded the entire menu.",
     "translation": "Hơi thở dịu dàng của mùa xuân lan tỏa khắp toàn bộ thực đơn.",
-    "para": 24
+    "para": 24,
+    "viStart": 290.1,
+    "viEnd": 292.22
   },
   {
     "start": 465.09,
     "end": 471.55,
     "text": "Lamb, that lately capered on the greening hillsides, was becoming exploited with the sauce that commemorated its gambols.",
     "translation": "Thịt cừu non, mới hôm nào còn tung tăng trên những sườn đồi xanh mướt, nay đang được dọn ra cùng thứ nước sốt tưởng niệm những bước nhảy nhót của nó.",
-    "para": 24
+    "para": 24,
+    "viStart": 292.36,
+    "viEnd": 297.32
   },
   {
     "start": 472.63,
     "end": 477.63,
     "text": "The song of the oyster, though not silenced, was dimuendo con amore.",
     "translation": "Khúc ca của loài hàu, tuy chưa tắt hẳn, nhưng đã nhỏ dần đầy luyến lưu.",
-    "para": 24
+    "para": 24,
+    "viStart": 297.46,
+    "viEnd": 300.22
   },
   {
     "start": 478.95,
     "end": 483.89,
     "text": "The frying-pan seemed to be held, inactive, behind the beneficent bars of the broiler.",
     "translation": "Chiếc chảo rán dường như đã bị giam lỏng, nằm bất động sau những song sắt nhân từ của vỉ nướng.",
-    "para": 24
+    "para": 24,
+    "viStart": 300.36,
+    "viEnd": 303.92
   },
   {
     "start": 485.57,
     "end": 498.65,
     "text": "The pie list swelled; the richer puddings had vanished; the sausage, with his drapery wrapped about him, barely lingered in a pleasant thanatopsis with the buckwheats and the sweet but doomed maple.",
     "translation": "Danh sách bánh nướng phình to ra; mấy món bánh pudding béo ngậy đã biến mất; món xúc xích quấn mình trong lớp vỏ bọc cũng chỉ còn nán lại một khúc vãn ca êm đềm bên cạnh bánh kiều mạch và thứ si rô phong ngọt ngào nhưng đã đến ngày tận số.",
-    "para": 24
+    "para": 24,
+    "viStart": 304.06,
+    "viEnd": 313.32
   },
   {
     "start": 500.67,
     "end": 503.65,
     "text": "Sarah’s fingers danced like midges above a summer stream.",
     "translation": "Những ngón tay của Sarah nhảy múa như đàn muỗi vằn trên dòng suối mùa hạ.",
-    "para": 25
+    "para": 25,
+    "viStart": 313.46,
+    "viEnd": 316.1
   },
   {
     "start": 504.27,
     "end": 510.35,
     "text": "Down through the courses she worked, giving each item its position according to its length with an accurate eye.",
     "translation": "Cô đánh máy lần lượt qua từng mục món ăn, căn chỉnh vị trí từng dòng theo độ dài bằng một con mắt cực kỳ chuẩn xác.",
-    "para": 25
+    "para": 25,
+    "viStart": 316.24,
+    "viEnd": 320.32
   },
   {
     "start": 510.93,
     "end": 513.25,
     "text": "Just above the desserts came the list of vegetables.",
     "translation": "Ngay phía trên mục tráng miệng là danh sách các món rau.",
-    "para": 25
+    "para": 25,
+    "viStart": 320.46,
+    "viEnd": 322.58
   },
   {
     "start": 514.11,
     "end": 523.51,
     "text": "Carrots and peas, asparagus on toast, the perennial tomatoes and corn and succotash, lima beans, cabbage—and then—",
     "translation": "Cà rốt và đậu Hà Lan, măng tây ăn kèm bánh mì nướng, những món quen thuộc quanh năm như cà chua, ngô và đậu hầm succotash, đậu lima, bắp cải — và rồi —",
-    "para": 25
+    "para": 25,
+    "viStart": 322.72,
+    "viEnd": 329.28
   },
   {
     "start": 524.59,
     "end": 526.87,
     "text": "Sarah was crying over her bill of fare.",
     "translation": "Sarah bật khóc trên tấm thực đơn của mình.",
-    "para": 26
+    "para": 26,
+    "viStart": 329.42,
+    "viEnd": 331.02
   },
   {
     "start": 527.67,
     "end": 532.89,
     "text": "Tears from the depths of some divine despair rose in her heart and gathered to her eyes.",
     "translation": "Những giọt nước mắt từ tận đáy sâu của một nỗi tuyệt vọng thiêng liêng dâng trào trong tim và đọng đầy khóe mắt cô.",
-    "para": 26
+    "para": 26,
+    "viStart": 331.16,
+    "viEnd": 335.2
   },
   {
     "start": 532.89,
     "end": 540.45,
     "text": "Down went her head on the little typewriter stand; and the keyboard rattled a dry accompaniment to her moist sobs.",
     "translation": "Cô gục đầu xuống chiếc bàn đặt máy đánh chữ nhỏ bé; và bàn phím kêu lạch cạch khô khốc phụ họa cho những tiếng nức nở ướt đẫm của cô.",
-    "para": 26
+    "para": 26,
+    "viStart": 335.34,
+    "viEnd": 340.34
   },
   {
     "start": 541.79,
     "end": 567.55,
     "text": "For she had received no letter from Walter in two weeks, and the next item on the bill of fare was dandelions—dandelions with some kind of egg—but bother the egg!—dandelions, with whose golden blooms Walter had crowned her his queen of love and future bride—dandelions, the harbingers of spring, her sorrow’s crown of sorrow—reminder of her happiest days.",
     "translation": "Bởi suốt hai tuần nay cô chẳng nhận được lá thư nào từ Walter, vậy mà món tiếp theo trên thực đơn lại là rau bồ công anh — bồ công anh ăn kèm món trứng gì đó — mặc kệ quả trứng đi! — chính là hoa bồ công anh, loài hoa vàng rực mà Walter đã kết thành vương miện tôn cô làm nữ hoàng tình yêu và cô dâu tương lai — bồ công anh, sứ giả của mùa xuân, chiếc vương miện đau thương nhất trong nỗi đau của cô — lời nhắc nhở về những ngày tháng hạnh phúc nhất đời.",
-    "para": 27
+    "para": 27,
+    "viStart": 340.48,
+    "viEnd": 357.48
   },
   {
     "start": 568.89,
     "end": 582.93,
     "text": "Madam, I dare you to smile until you suffer this test: Let the Marechal Niel roses that Percy brought you on the night you gave him your heart be served as a salad with French dressing before your eyes at a Schulenberg table d’hôte.",
     "translation": "Thưa quý bà, tôi thách bà mỉm cười nổi nếu chưa từng trải qua thử thách này: Hãy thử tưởng tượng những đóa hồng Marechal Niel mà chàng Percy tặng bà vào đêm bà trao trái tim cho chàng lại bị đem ra làm món sa lát rưới sốt Pháp bày ngay trước mắt bà trên bàn ăn nhà ông Schulenberg xem.",
-    "para": 28
+    "para": 28,
+    "viStart": 357.62,
+    "viEnd": 368.64
   },
   {
     "start": 583.69,
     "end": 591.67,
     "text": "Had Juliet so seen her love tokens dishonoured the sooner would she have sought the lethean herbs of the good apothecary.",
     "translation": "Giá mà nàng Juliet từng thấy kỷ vật tình yêu của mình bị sỉ nhục đến thế thì hẳn nàng đã tìm đến thảo dược quên sầu của ông thầy thuốc tốt bụng sớm hơn nhiều rồi.",
-    "para": 28
+    "para": 28,
+    "viStart": 368.78,
+    "viEnd": 374.62
   },
   {
     "start": 593.03,
     "end": 594.59,
     "text": "But what a witch is Spring!",
     "translation": "Nhưng Mùa Xuân mới thật là một mụ phù thủy tài tình làm sao!",
-    "para": 29
+    "para": 29,
+    "viStart": 374.76,
+    "viEnd": 377.12
   },
   {
     "start": 595.01,
     "end": 599.07,
     "text": "Into the great cold city of stone and iron a message had to be sent.",
     "translation": "Vào giữa thành phố đá và sắt lạnh lẽo rộng lớn này, một thông điệp cần phải được gửi đi.",
-    "para": 29
+    "para": 29,
+    "viStart": 377.26,
+    "viEnd": 380.46
   },
   {
     "start": 599.63,
     "end": 605.63,
     "text": "There was none to convey it but the little hardy courier of the fields with his rough green coat and modest air.",
     "translation": "Chẳng có ai chuyển nó đi ngoài chú lính liên lạc bé nhỏ kiên cường của đồng nội trong chiếc áo khoác xanh thô ráp và dáng vẻ khiêm nhường.",
-    "para": 29
+    "para": 29,
+    "viStart": 380.6,
+    "viEnd": 385.56
   },
   {
     "start": 606.33,
     "end": 613.77,
     "text": "He is a true soldier of fortune, this dent-de-lion—this lion’s tooth, as the French chefs call him.",
     "translation": "Hắn đúng là một gã lính đánh thuê đích thực, cái anh chàng dent-de-lion — răng sư tử, như các đầu bếp Pháp vẫn gọi.",
-    "para": 29
+    "para": 29,
+    "viStart": 385.7,
+    "viEnd": 390.34
   },
   {
     "start": 614.65,
     "end": 626.47,
     "text": "Flowered, he will assist at love-making, wreathed in my lady’s nut-brown hair; young and callow and unblossomed, he goes into the boiling pot and delivers the word of his sovereign mistress.",
     "translation": "Khi nở hoa, hắn phụ giúp chuyện yêu đương, kết vòng trên mái tóc nâu hạt dẻ của giai nhân; khi còn non nớt xanh rờn chưa kịp trổ bông, hắn nhảy thẳng vào nồi nước sôi để chuyển lời của nữ hoàng tối cao của mình.",
-    "para": 29
+    "para": 29,
+    "viStart": 390.48,
+    "viEnd": 398.48
   },
   {
     "start": 627.67,
     "end": 629.87,
     "text": "By and by Sarah forced back her tears.",
     "translation": "Một lát sau, Sarah nén nước mắt lại.",
-    "para": 30
+    "para": 30,
+    "viStart": 398.62,
+    "viEnd": 400.34
   },
   {
     "start": 630.31,
     "end": 631.53,
     "text": "The cards must be written.",
     "translation": "Những tấm thực đơn vẫn phải hoàn thành.",
-    "para": 30
+    "para": 30,
+    "viStart": 400.48,
+    "viEnd": 401.96
   },
   {
     "start": 631.93,
     "end": 644.13,
     "text": "But, still in a faint, golden glow from her dandeleonine dream, she fingered the typewriter keys absently for a little while, with her mind and heart in the meadow lane with her young farmer.",
     "translation": "Nhưng vẫn còn đắm chìm trong ánh sáng vàng nhạt dịu êm từ giấc mơ bồ công anh, cô lơ đãng gõ lên các phím máy đánh chữ một lúc, tâm trí và trái tim vẫn đang lạc bước nơi con đường đồng cỏ bên chàng nông dân trẻ của mình.",
-    "para": 30
+    "para": 30,
+    "viStart": 402.1,
+    "viEnd": 410.58
   },
   {
     "start": 644.69,
     "end": 651.79,
     "text": "But soon she came swiftly back to the rock-bound lanes of Manhattan, and the typewriter began to rattle and jump like a strike-breaker’s motor car.",
     "translation": "Thế rồi cô nhanh chóng quay trở lại với những con phố lát đá của Manhattan, và chiếc máy đánh chữ lại bắt đầu nhảy chồm chồm kêu lạch cạch như chiếc ô tô của đám phá đình công.",
-    "para": 30
+    "para": 30,
+    "viStart": 410.72,
+    "viEnd": 417.28
   },
   {
     "start": 654.71,
     "end": 659.41,
     "text": "At 6 o’clock the waiter brought her dinner and carried away the typewritten bill of fare.",
     "translation": "Đúng sáu giờ, anh bồi bàn mang bữa tối lên cho cô và lấy xấp thực đơn đã đánh máy đi.",
-    "para": 31
+    "para": 31,
+    "viStart": 417.42,
+    "viEnd": 420.9
   },
   {
     "start": 660.17,
     "end": 666.71,
     "text": "When Sarah ate she set aside, with a sigh, the dish of dandelions with its crowning ovarious accompaniment.",
     "translation": "Khi dùng bữa, Sarah thở dài đẩy sang một bên đĩa rau bồ công anh với phần trứng luộc đặt chễm chệ phía trên.",
-    "para": 31
+    "para": 31,
+    "viStart": 421.04,
+    "viEnd": 425.24
   },
   {
     "start": 667.71,
     "end": 677.99,
     "text": "As this dark mass had been transformed from a bright and love-indorsed flower to be an ignominious vegetable, so had her summer hopes wilted and perished.",
     "translation": "Cũng như mớ rau tối màu kia đã bị biến hóa từ loài hoa rực rỡ chứng nhân của tình yêu thành một thứ rau tầm thường đáng hổ thẹn, những hy vọng mùa hè của cô cũng đã héo úa và tàn lụi.",
-    "para": 31
+    "para": 31,
+    "viStart": 425.38,
+    "viEnd": 432.66
   },
   {
     "start": 678.81,
     "end": 691.23,
     "text": "Love may, as Shakespeare said, feed on itself: but Sarah could not bring herself to eat the dandelions that had graced, as ornaments, the first spiritual banquet of her heart’s true affection.",
     "translation": "Tình yêu có thể, như Shakespeare từng nói, tự nuôi sống chính mình; nhưng Sarah không tài nào ép mình ăn nổi những cọng bồ công anh từng điểm tô cho bữa tiệc tinh thần đầu tiên của mối tình chân thành trong trái tim cô.",
-    "para": 31
+    "para": 31,
+    "viStart": 432.8,
+    "viEnd": 440.56
   },
   {
     "start": 692.41,
     "end": 712.57,
     "text": "At 7:30 the couple in the next room began to quarrel: the man in the room above sought for A on his flute; the gas went a little lower; three coal wagons started to unload—the only sound of which the phonograph is jealous; cats on the back fences slowly retreated toward Mukden.",
     "translation": "Lúc bảy giờ rưỡi, đôi vợ chồng phòng bên bắt đầu cãi vã; gã đàn ông ở phòng trên ra sức thổi nốt La trên cây sáo; ngọn đèn ga dịu xuống một chút; ba chiếc xe chở than bắt đầu trút hàng — thứ âm thanh duy nhất khiến chiếc máy hát đĩa phải ghen tị; lũ mèo trên hàng rào sau nhà chậm rãi rút lui về phía Mukden.",
-    "para": 32
+    "para": 32,
+    "viStart": 440.7,
+    "viEnd": 452.12
   },
   {
     "start": 713.07,
     "end": 716.27,
     "text": "By these signs Sarah knew that it was time for her to read.",
     "translation": "Nhờ những dấu hiệu ấy, Sarah biết đã đến giờ đọc sách của mình.",
-    "para": 32
+    "para": 32,
+    "viStart": 452.26,
+    "viEnd": 454.82
   },
   {
     "start": 716.81,
     "end": 724.83,
     "text": "She got out “The Cloister and the Hearth,” the best non-selling book of the month, settled her feet on her trunk, and began to wander with Gerard.",
     "translation": "Cô lấy cuốn “Tu viện và Lò sưởi”, cuốn sách bán ế nhất trong tháng, gác chân lên chiếc rương và bắt đầu phiêu lưu cùng chàng Gerard.",
-    "para": 32
+    "para": 32,
+    "viStart": 454.96,
+    "viEnd": 459.8
   },
   {
     "start": 726.59,
     "end": 727.99,
     "text": "The front door bell rang.",
     "translation": "Chuông cửa trước vang lên.",
-    "para": 33
+    "para": 33,
+    "viStart": 459.94,
+    "viEnd": 460.82
   },
   {
     "start": 728.43,
     "end": 730.35,
     "text": "The landlady answered it.",
     "translation": "Bà chủ nhà ra mở cửa.",
-    "para": 33
+    "para": 33,
+    "viStart": 460.96,
+    "viEnd": 461.96
   },
   {
     "start": 730.69,
     "end": 734.05,
     "text": "Sarah left Gerard and Denys treed by a bear and listened.",
     "translation": "Sarah bỏ mặc Gerard và Denys đang bị gấu dồn lên cây để lắng tai nghe.",
-    "para": 33
+    "para": 33,
+    "viStart": 462.1,
+    "viEnd": 465.42
   },
   {
     "start": 734.85,
     "end": 737.37,
     "text": "Oh, yes; you would, just as she did!",
     "translation": "Ồ, phải đấy; bạn cũng sẽ làm y như cô ấy thôi!",
-    "para": 33
+    "para": 33,
+    "viStart": 465.56,
+    "viEnd": 467.84
   },
   {
     "start": 738.43,
     "end": 746.33,
     "text": "And then a strong voice was heard in the hall below, and Sarah jumped for her door, leaving the book on the floor and the first round easily the bear’s.",
     "translation": "Và rồi một giọng nói trầm ấm vang lên dưới hành lang, thế là Sarah lao phắt ra cửa, đánh rơi cuốn sách xuống sàn và dễ dàng nhường hiệp một cho con gấu.",
-    "para": 34
+    "para": 34,
+    "viStart": 467.98,
+    "viEnd": 474.14
   },
   {
     "start": 747.71,
     "end": 748.97,
     "text": "You have guessed it.",
     "translation": "Bạn đoán trúng phóc rồi đấy.",
-    "para": 34
+    "para": 34,
+    "viStart": 474.28,
+    "viEnd": 475.32
   },
   {
     "start": 748.97,
     "end": 757.61,
     "text": "She reached the top of the stairs just as her farmer came up, three at a jump, and reaped and garnered her, with nothing left for the gleaners.",
     "translation": "Cô vừa bước tới đầu cầu thang đúng lúc chàng nông dân của cô nhảy một phát ba bậc lao lên, gặt hái và ôm trọn lấy cô, chẳng chừa lại chút gì cho những kẻ đi mót.",
-    "para": 34
+    "para": 34,
+    "viStart": 475.46,
+    "viEnd": 481.42
   },
   {
     "start": 758.25,
     "end": 760.23,
     "text": "“Why haven’t you written—oh, why?”",
     "translation": "“Sao anh không viết thư — ôi, sao thế hả anh?”",
-    "para": 35
+    "para": 35,
+    "viStart": 481.56,
+    "viEnd": 483.36
   },
   {
     "start": 760.25,
     "end": 760.73,
     "text": "cried Sarah.",
     "translation": "Sarah kêu lên.",
-    "para": 35
+    "para": 35,
+    "viStart": 483.5,
+    "viEnd": 484.34
   },
   {
     "start": 761.75,
     "end": 764.77,
     "text": "“New York is a pretty large town,” said Walter Franklin.",
     "translation": "“New York là một thành phố rộng lớn lắm em ạ,” Walter Franklin nói.",
-    "para": 36
+    "para": 36,
+    "viStart": 484.48,
+    "viEnd": 487.04
   },
   {
     "start": 765.09,
     "end": 767.23,
     "text": "“I came in a week ago to your old address.",
     "translation": "“Một tuần trước anh đã lên tận địa chỉ cũ của em.",
-    "para": 36
+    "para": 36,
+    "viStart": 487.18,
+    "viEnd": 489.02
   },
   {
     "start": 767.57,
     "end": 769.43,
     "text": "I found that you went away on a Thursday.",
     "translation": "Anh nghe nói em dọn đi vào một ngày thứ Năm.",
-    "para": 36
+    "para": 36,
+    "viStart": 489.16,
+    "viEnd": 490.96
   },
   {
     "start": 770.11,
     "end": 774.33,
     "text": "That consoled some; it eliminated the possible Friday bad luck.",
     "translation": "Điều đó cũng an ủi anh đôi chút; ít ra nó loại trừ được vận xui ngày thứ Sáu.",
-    "para": 36
+    "para": 36,
+    "viStart": 491.1,
+    "viEnd": 494.02
   },
   {
     "start": 774.65,
     "end": 778.89,
     "text": "But it didn’t prevent my hunting for you with police and otherwise ever since!",
     "translation": "Nhưng từ hôm đó đến giờ anh vẫn phải nhờ cả cảnh sát lẫn đủ mọi cách để tìm em khắp nơi!",
-    "para": 36
+    "para": 36,
+    "viStart": 494.16,
+    "viEnd": 497.84
   },
   {
     "start": 779.39,
     "end": 780.79,
     "text": "“I wrote!”",
     "translation": "“Em có viết thư mà!”",
-    "para": 37
+    "para": 37,
+    "viStart": 497.98,
+    "viEnd": 498.86
   },
   {
     "start": 780.79,
     "end": 781.59,
     "text": "said Sarah, vehemently.",
     "translation": "Sarah nói đầy quả quyết.",
-    "para": 37
+    "para": 37,
+    "viStart": 499.0,
+    "viEnd": 500.08
   },
   {
     "start": 782.03,
     "end": 783.45,
     "text": "“Never got it!”",
     "translation": "“Anh chẳng hề nhận được!”",
-    "para": 38
+    "para": 38,
+    "viStart": 500.22,
+    "viEnd": 501.14
   },
   {
     "start": 783.79,
     "end": 785.49,
     "text": "“Then how did you find me?”",
     "translation": "“Thế làm sao anh tìm ra em?”",
-    "para": 39
+    "para": 39,
+    "viStart": 501.28,
+    "viEnd": 502.48
   },
   {
     "start": 785.79,
     "end": 788.51,
     "text": "The young farmer smiled a springtime smile.",
     "translation": "Chàng nông dân trẻ nở một nụ cười rạng rỡ như mùa xuân.",
-    "para": 40
+    "para": 40,
+    "viStart": 502.62,
+    "viEnd": 504.74
   },
   {
     "start": 789.27,
     "end": 793.05,
     "text": "“I dropped into that Home Restaurant next door this evening,” said he.",
     "translation": "“Tối nay anh ghé vào Nhà hàng Gia đình ngay bên cạnh ăn tối,” anh kể.",
-    "para": 41
+    "para": 41,
+    "viStart": 504.88,
+    "viEnd": 507.88
   },
   {
     "start": 793.07,
     "end": 797.73,
     "text": "“I don’t care who knows it; I like a dish of some kind of greens at this time of the year.",
     "translation": "“Mặc kệ ai nghĩ sao thì nghĩ; tầm này trong năm anh rất thích ăn một đĩa rau xanh gì đó.",
-    "para": 41
+    "para": 41,
+    "viStart": 508.02,
+    "viEnd": 511.3
   },
   {
     "start": 798.41,
     "end": 803.23,
     "text": "I ran my eye down that nice typewritten bill of fare looking for something in that line.",
     "translation": "Anh lướt mắt dọc theo tấm thực đơn đánh máy xinh xắn ấy để tìm món rau.",
-    "para": 41
+    "para": 41,
+    "viStart": 511.44,
+    "viEnd": 514.2
   },
   {
     "start": 803.73,
     "end": 808.45,
     "text": "When I got below cabbage I turned my chair over and hollered for the proprietor.",
     "translation": "Vừa đọc tới dòng dưới món bắp cải là anh hất tung ghế lên rồi réo ầm ông chủ quán.",
-    "para": 41
+    "para": 41,
+    "viStart": 514.34,
+    "viEnd": 517.94
   },
   {
     "start": 808.87,
     "end": 810.35,
     "text": "He told me where you lived.”",
     "translation": "Ông ấy chỉ cho anh biết chỗ em ở.”",
-    "para": 41
+    "para": 41,
+    "viStart": 518.08,
+    "viEnd": 519.52
   },
   {
     "start": 811.11,
     "end": 813.03,
     "text": "“I remember,” sighed Sarah, happily.",
     "translation": "“Em nhớ rồi,” Sarah thở dài hạnh phúc.",
-    "para": 42
+    "para": 42,
+    "viStart": 519.66,
+    "viEnd": 521.22
   },
   {
     "start": 813.51,
     "end": 815.65,
     "text": "“That was dandelions below cabbage.”",
     "translation": "“Dưới món bắp cải là món rau bồ công anh.”",
-    "para": 42
+    "para": 42,
+    "viStart": 521.36,
+    "viEnd": 523.0
   },
   {
     "start": 816.73,
     "end": 823.31,
     "text": "“I’d know that cranky capital W way above the line that your typewriter makes anywhere in the world,” said Franklin.",
     "translation": "“Cái chữ W viết hoa dở chứng lúc nào cũng nhảy cao hơn dòng do chiếc máy đánh chữ của em gõ ra thì đi đâu trên thế giới này anh cũng nhận ra ngay,” Franklin nói.",
-    "para": 43
+    "para": 43,
+    "viStart": 523.14,
+    "viEnd": 529.3
   },
   {
     "start": 824.25,
     "end": 828.05,
     "text": "“Why, there’s no W in dandelions,” said Sarah, in surprise.",
     "translation": "“Ủa, chữ bồ công anh làm gì có chữ W đâu anh,” Sarah ngạc nhiên hỏi.",
-    "para": 44
+    "para": 44,
+    "viStart": 529.44,
+    "viEnd": 532.52
   },
   {
     "start": 829.27,
     "end": 833.19,
     "text": "The young man drew the bill of fare from his pocket, and pointed to a line.",
     "translation": "Chàng trai trẻ rút tấm thực đơn từ trong túi ra và chỉ tay vào một dòng.",
-    "para": 45
+    "para": 45,
+    "viStart": 532.66,
+    "viEnd": 535.58
   },
   {
     "start": 834.47,
     "end": 837.93,
     "text": "Sarah recognised the first card she had typewritten that afternoon.",
     "translation": "Sarah nhận ra ngay tấm bìa đầu tiên cô đã đánh máy chiều hôm đó.",
-    "para": 46
+    "para": 46,
+    "viStart": 535.72,
+    "viEnd": 538.32
   },
   {
     "start": 839.19,
     "end": 843.47,
     "text": "There was still the rayed splotch in the upper right-hand corner where a tear had fallen.",
     "translation": "Ở góc trên bên phải vẫn còn vết loang hình tia nắng nơi một giọt nước mắt đã rơi xuống.",
-    "para": 46
+    "para": 46,
+    "viStart": 538.46,
+    "viEnd": 541.66
   },
   {
     "start": 843.99,
     "end": 854.07,
     "text": "But over the spot where one should have read the name of the meadow plant, the clinging memory of their golden blossoms had allowed her fingers to strike strange keys.",
     "translation": "Nhưng ngay tại chỗ đáng lẽ phải ghi tên loài cây đồng cỏ kia, ký ức bám riết về những đóa hoa vàng đã khiến những ngón tay cô gõ nhầm sang những phím chữ kỳ lạ.",
-    "para": 46
+    "para": 46,
+    "viStart": 541.8,
+    "viEnd": 547.72
   },
   {
     "start": 855.11,
     "end": 858.79,
     "text": "Between the red cabbage and the stuffed green peppers was the item:",
     "translation": "Nằm giữa món bắp cải đỏ và món ớt xanh nhồi thịt là dòng chữ:",
-    "para": 47
+    "para": 47,
+    "viStart": 547.86,
+    "viEnd": 550.42
   },
   {
     "start": 859.57,
     "end": 863.49,
     "text": "“DEAREST WALTER, WITH HARD-BOILED EGG.”",
     "translation": "“WALTER YÊU DẤU NHẤT ĐỜI, ĂN KÈM TRỨNG LUỘC CHÍN KỸ.”",
-    "para": 48
+    "para": 48,
+    "viStart": 550.56,
+    "viEnd": 552.64
   }
 ]

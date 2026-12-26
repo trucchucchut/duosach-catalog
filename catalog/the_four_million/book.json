@@ -166,7 +166,9 @@
       "sentenceCount": 136,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_14_ohenry_64kb.mp3",
       "durationMs": 869274,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/14_Springtime_a_la_Carte.vi.mp3",
+      "durationMsVi": 552816
     },
     {
       "index": 15,
