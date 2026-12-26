@@ -69,7 +69,9 @@
       "sentenceCount": 202,
       "audioUrl": "https://archive.org/download/on_liberty_librivox/on_liberty_4_mill_64kb.mp3",
       "durationMs": 3018000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/on_liberty/04_Limits_to_Authority_of_Society.vi.mp3",
+      "durationMsVi": 1957704
     },
     {
       "index": 6,
