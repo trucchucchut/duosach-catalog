@@ -196,7 +196,9 @@
       "sentenceCount": 111,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_16_ohenry_64kb.mp3",
       "durationMs": 665780,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/16_From_the_Cabbys_Seat.vi.mp3",
+      "durationMsVi": 413040
     },
     {
       "index": 17,
