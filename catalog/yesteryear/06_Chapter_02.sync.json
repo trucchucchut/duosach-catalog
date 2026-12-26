@@ -1,0 +1,731 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.869,
+    "text": "I WAS SEVENTEEN YEARS OLD when I left my family for the first time.",
+    "translation": "TÔI MƯỜI BẢY TUỔI khi lần đầu tiên rời xa gia đình.",
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.88
+  },
+  {
+    "start": 4.169,
+    "end": 8.095,
+    "text": "I was going to college in Boston. Harvard University.",
+    "translation": "Tôi chuẩn bị lên đại học ở Boston. Đại học Harvard.",
+    "para": 0,
+    "viStart": 2.18,
+    "viEnd": 4.3
+  },
+  {
+    "start": 8.395,
+    "end": 11.067,
+    "text": "Remember what I said about being disciplined? Yeah.",
+    "translation": "Còn nhớ những gì tôi nói về tính kỷ luật chứ? Đúng vậy đấy.",
+    "para": 0,
+    "viStart": 4.6,
+    "viEnd": 7.04
+  },
+  {
+    "start": 11.367,
+    "end": 22.43,
+    "text": "By the time I was twelve, I was practically running my weekly Sunday school lessons while the actual teacher—some neighborhood dad who reeked of booze and liked to hit on the girls in the confirmation class above us—slept off his hangover in the back.",
+    "translation": "Năm mười hai tuổi, tôi gần như tự mình điều hành các buổi học trường Chúa nhật hằng tuần trong khi người giảng dạy thực sự—một ông bố trong xóm nồng nặc mùi rượu và thích tán tỉnh mấy cô gái ở lớp thêm sức trên chúng tôi—nằm ngủ bù giải rượu ở cuối phòng.",
+    "para": 0,
+    "viStart": 7.34,
+    "viEnd": 16.38
+  },
+  {
+    "start": 22.73,
+    "end": 25.037,
+    "text": "Sharp as a tack, my father used to say about me.",
+    "translation": "Sắc bén như mũi đinh, cha tôi từng hay nói về tôi như thế.",
+    "para": 0,
+    "viStart": 16.68,
+    "viEnd": 19.08
+  },
+  {
+    "start": 25.337,
+    "end": 27.354,
+    "text": "Be careful, or you might get pricked.",
+    "translation": "Cẩn thận đấy, không là bị châm cho chảy máu bây giờ.",
+    "para": 0,
+    "viStart": 19.38,
+    "viEnd": 21.5
+  },
+  {
+    "start": 27.654,
+    "end": 31.995,
+    "text": "And then he would laugh, and laugh, and laugh.",
+    "translation": "Và rồi ông sẽ cười, cười, và cứ thế cười.",
+    "para": 0,
+    "viStart": 21.8,
+    "viEnd": 23.64
+  },
+  {
+    "start": 32.495,
+    "end": 34.767,
+    "text": "That’s all I remember about my father.",
+    "translation": "Đó là tất cả những gì tôi nhớ về cha mình.",
+    "para": 1,
+    "viStart": 24.14,
+    "viEnd": 25.86
+  },
+  {
+    "start": 35.067,
+    "end": 35.98,
+    "text": "He died when I was ten.",
+    "translation": "Ông mất năm tôi lên mười.",
+    "para": 1,
+    "viStart": 26.16,
+    "viEnd": 27.16
+  },
+  {
+    "start": 36.28,
+    "end": 44.149,
+    "text": "At least that’s what my mother told my sister and me to say when we moved to our new town in the southwestern corner of Idaho, four hours away from where we’d grown up.",
+    "translation": "Ít nhất thì đó là điều mẹ dặn chị em tôi phải nói khi chúng tôi chuyển đến thị trấn mới ở góc tây nam bang Idaho, cách nơi chúng tôi lớn lên bốn tiếng lái xe.",
+    "para": 1,
+    "viStart": 27.46,
+    "viEnd": 33.46
+  },
+  {
+    "start": 44.449,
+    "end": 46.427,
+    "text": "Tell the teachers your father is no longer with us.",
+    "translation": "Hãy nói với thầy cô rằng cha các con không còn ở bên chúng ta nữa.",
+    "para": 1,
+    "viStart": 33.76,
+    "viEnd": 36.24
+  },
+  {
+    "start": 46.727,
+    "end": 54.09,
+    "text": "You had to give it to her with that rhetorical sleight of hand: she wasn’t lying, she hadn’t committed a sin, he was—technically!—no longer with us.",
+    "translation": "Phải công nhận mẹ tôi rất tài tình với màn đánh tráo ngôn từ đó: bà không hề nói dối, bà không hề phạm tội, ông ấy—về mặt kỹ thuật!—đúng là không còn ở bên chúng tôi nữa.",
+    "para": 1,
+    "viStart": 36.54,
+    "viEnd": 43.42
+  },
+  {
+    "start": 54.39,
+    "end": 62.434,
+    "text": "With that phrase, my teachers would come to their own conclusions, and the conclusion would not be that Eliza Heller’s husband had fled the state with a woman from his local bowling league.",
+    "translation": "Với câu nói ấy, thầy cô của tôi sẽ tự rút ra kết luận riêng, và kết luận đó chắc chắn sẽ không phải là chồng của Eliza Heller đã bỏ trốn khỏi bang cùng một người đàn bà trong giải bowling địa phương.",
+    "para": 1,
+    "viStart": 43.72,
+    "viEnd": 51.56
+  },
+  {
+    "start": 62.934,
+    "end": 68.933,
+    "text": "Now the works of the flesh are evident: sexual immorality, impurity, sensuality …",
+    "translation": "Những việc làm của xác thịt thì rõ ràng lắm: gian dâm, ô uế, buông tuồng...",
+    "para": 2,
+    "viStart": 52.06,
+    "viEnd": 55.18
+  },
+  {
+    "start": 69.433,
+    "end": 74.009,
+    "text": "Even at a young age, my mother’s logic checked out to me. Daddy’s dead. So sad!",
+    "translation": "Ngay từ khi còn nhỏ, logic của mẹ tôi nghe vẫn hoàn toàn hợp lý. Bố mất rồi. Buồn quá!",
+    "para": 3,
+    "viStart": 55.68,
+    "viEnd": 59.28
+  },
+  {
+    "start": 74.309,
+    "end": 76.318,
+    "text": "May he rest in peace, amen.",
+    "translation": "Cầu cho ông ấy yên nghỉ, amen.",
+    "para": 3,
+    "viStart": 59.58,
+    "viEnd": 61.02
+  },
+  {
+    "start": 76.618,
+    "end": 83.589,
+    "text": "My father was the kind of man who called a woman smart only when it worked as a beer-soaked punch line for his friends at a party.",
+    "translation": "Cha tôi là kiểu đàn ông chỉ khen một người phụ nữ thông minh khi câu đó có thể dùng làm màn tấu hài sặc mùi bia bọt cho đám bạn ông ở các bữa tiệc.",
+    "para": 3,
+    "viStart": 61.32,
+    "viEnd": 66.68
+  },
+  {
+    "start": 83.889,
+    "end": 95.124,
+    "text": "I’d be lying if I said I missed him, but I did what my mother said, because this was the world I was born into: a world where good Christian women moonlighted as crisis managers for their good Christian men.",
+    "translation": "Nói rằng tôi nhớ ông thì là nói dối, nhưng tôi vẫn làm theo lời mẹ, bởi đó là thế giới nơi tôi sinh ra: một thế giới mà những người phụ nữ Cơ Đốc mẫu mực kiêm luôn vai trò chuyên gia xử lý khủng hoảng cho những người đàn ông Cơ Đốc mẫu mực của họ.",
+    "para": 3,
+    "viStart": 66.98,
+    "viEnd": 76.38
+  },
+  {
+    "start": 95.424,
+    "end": 101.107,
+    "text": "The rules were laid out at Church service and Sunday school and over the dinner table each night: the job of a woman was threefold.",
+    "translation": "Các quy tắc được vạch ra ở buổi lễ nhà thờ, trường Chúa nhật và bên bàn ăn tối mỗi đêm: bổn phận của người phụ nữ có ba điều.",
+    "para": 3,
+    "viStart": 76.68,
+    "viEnd": 81.52
+  },
+  {
+    "start": 101.407,
+    "end": 104.203,
+    "text": "Be a mother, be a wife, and keep the household clean.",
+    "translation": "Làm mẹ, làm vợ, và giữ gìn nhà cửa sạch sẽ.",
+    "para": 3,
+    "viStart": 81.82,
+    "viEnd": 84.02
+  },
+  {
+    "start": 104.503,
+    "end": 106.035,
+    "text": "Oh—and don’t forget to smile!",
+    "translation": "À—và đừng quên mỉm cười nữa nhé!",
+    "para": 3,
+    "viStart": 84.32,
+    "viEnd": 85.72
+  },
+  {
+    "start": 106.535,
+    "end": 119.347,
+    "text": "And so I came of age in a small mountain town, no grandparents or cousins to speak of, with a single mother who steadfastly refused the best efforts of other women in church to set her up on dates, since she was technically already married.",
+    "translation": "Và thế là tôi lớn lên ở một thị trấn nhỏ miền núi, chẳng có ông bà hay anh chị em họ hàng nào đáng kể, bên cạnh một người mẹ đơn thân luôn kiên quyết từ chối mọi nỗ lực mai mối nhiệt tình của những người phụ nữ khác trong nhà thờ, bởi về mặt kỹ thuật thì bà vẫn đang có chồng.",
+    "para": 4,
+    "viStart": 86.22,
+    "viEnd": 96.66
+  },
+  {
+    "start": 119.647,
+    "end": 122.322,
+    "text": "By day, she was a secretary at a local law firm.",
+    "translation": "Ban ngày, bà làm thư ký cho một văn phòng luật địa phương.",
+    "para": 4,
+    "viStart": 96.96,
+    "viEnd": 99.08
+  },
+  {
+    "start": 122.622,
+    "end": 128.053,
+    "text": "By night, she crocheted baby sweaters, socks, and hats for the women in our neighborhood.",
+    "translation": "Ban đêm, bà móc áo len, tất và mũ trẻ sơ sinh cho các bà mẹ trong khu phố.",
+    "para": 4,
+    "viStart": 99.38,
+    "viEnd": 102.78
+  },
+  {
+    "start": 128.353,
+    "end": 133.569,
+    "text": "Since the families in our church popped out five to nine children on average, business was always booming.",
+    "translation": "Vì các gia đình trong nhà thờ chúng tôi trung bình sinh từ năm đến chín đứa con, công việc làm ăn của bà lúc nào cũng phát đạt.",
+    "para": 4,
+    "viStart": 103.08,
+    "viEnd": 107.64
+  },
+  {
+    "start": 133.869,
+    "end": 135.178,
+    "text": "The bills were always paid on time.",
+    "translation": "Các hóa đơn luôn được thanh toán đúng hạn.",
+    "para": 4,
+    "viStart": 107.94,
+    "viEnd": 109.58
+  },
+  {
+    "start": 135.478,
+    "end": 141.487,
+    "text": "My mother’s carpal tunnel syndrome flared up monthly, but the pain, she said, was worth it for such a good American childhood.",
+    "translation": "Hội chứng ống cổ tay của mẹ tôi cứ hằng tháng lại tái phát, nhưng bà bảo cơn đau ấy hoàn toàn xứng đáng để đổi lấy một tuổi thơ kiểu Mỹ tốt đẹp đến thế.",
+    "para": 4,
+    "viStart": 109.88,
+    "viEnd": 115.92
+  },
+  {
+    "start": 141.787,
+    "end": 150.312,
+    "text": "Even so, we were not the kind of household that could afford worldly luxuries like tuition—which is why, when the full-ride offer came in the mail, there was nothing my mother could say except, “Oh my.”",
+    "translation": "Dù vậy, gia đình chúng tôi không phải kiểu có thể chi trả cho những thứ xa xỉ trần thế như học phí đại học—đó là lý do khi giấy báo học bổng toàn phần được gửi đến qua đường bưu điện, mẹ tôi chẳng thể thốt nên lời nào ngoài câu: “Ôi trời ơi.”",
+    "para": 4,
+    "viStart": 116.22,
+    "viEnd": 125.58
+  },
+  {
+    "start": 150.812,
+    "end": 154.472,
+    "text": "It was surprising to my mother that I wouldn’t want to go to the honors program at our state university.",
+    "translation": "Mẹ tôi thấy ngạc nhiên khi tôi không muốn theo học chương trình danh dự tại đại học công lập của bang.",
+    "para": 5,
+    "viStart": 126.08,
+    "viEnd": 129.32
+  },
+  {
+    "start": 154.772,
+    "end": 163.033,
+    "text": "Surprising, more generally speaking, that I would want to venture outward into the world, when the world so clearly had lost its way.",
+    "translation": "Nói rộng hơn, bà ngạc nhiên khi tôi muốn dấn thân ra thế giới bên ngoài, trong khi thế giới đó rõ ràng đã lầm đường lạc lối.",
+    "para": 5,
+    "viStart": 129.62,
+    "viEnd": 134.38
+  },
+  {
+    "start": 163.333,
+    "end": 166.657,
+    "text": "Out in the coastal cities, nuclear families were an endangered species.",
+    "translation": "Ở những thành phố ven biển ngoài kia, gia đình hạt nhân là một giống loài đang có nguy cơ tuyệt chủng.",
+    "para": 5,
+    "viStart": 134.68,
+    "viEnd": 138.28
+  },
+  {
+    "start": 166.957,
+    "end": 173.194,
+    "text": "Children ran barefoot in the streets while their fathers philandered in third-floor walk-ups and their mothers smoked crack on the stoops.",
+    "translation": "Trẻ con chạy chân trần ngoài phố trong khi cha chúng trăng hoa trong mấy căn hộ tầng ba không thang máy còn mẹ chúng thì ngồi hút thuốc phiện đá ngay trên bậc thềm.",
+    "para": 5,
+    "viStart": 138.58,
+    "viEnd": 144.5
+  },
+  {
+    "start": 173.494,
+    "end": 175.947,
+    "text": "Some women didn’t know they were women anymore.",
+    "translation": "Một số phụ nữ chẳng còn biết mình là phụ nữ nữa.",
+    "para": 5,
+    "viStart": 144.8,
+    "viEnd": 146.64
+  },
+  {
+    "start": 176.247,
+    "end": 178.392,
+    "text": "Some men didn’t know they were men.",
+    "translation": "Một số đàn ông chẳng còn biết mình là đàn ông.",
+    "para": 5,
+    "viStart": 146.94,
+    "viEnd": 148.78
+  },
+  {
+    "start": 178.692,
+    "end": 181.653,
+    "text": "The birth rate was plummeting. Humanity was self-immolating.",
+    "translation": "Tỷ lệ sinh đang lao dốc không phanh. Nhân loại đang tự thiêu rụi chính mình.",
+    "para": 5,
+    "viStart": 149.08,
+    "viEnd": 152.12
+  },
+  {
+    "start": 181.953,
+    "end": 183.187,
+    "text": "The white race was going extinct.",
+    "translation": "Chủng tộc da trắng đang đứng bên bờ vực tuyệt chủng.",
+    "para": 5,
+    "viStart": 152.42,
+    "viEnd": 154.3
+  },
+  {
+    "start": 183.687,
+    "end": 189.38,
+    "text": "These were the prayers my mother sent to the Lord each night while I packed for school down the hall: Keep her safe, Lord.",
+    "translation": "Đó là những lời cầu nguyện mẹ tôi dâng lên Chúa mỗi đêm trong lúc tôi thu dọn hành lý nhập học ở cuối hành lang: Xin Chúa giữ gìn con bé bình an.",
+    "para": 6,
+    "viStart": 154.8,
+    "viEnd": 160.32
+  },
+  {
+    "start": 189.68,
+    "end": 190.828,
+    "text": "Lead her from temptation.",
+    "translation": "Đừng để nó sa chước cám dỗ.",
+    "para": 6,
+    "viStart": 160.62,
+    "viEnd": 161.9
+  },
+  {
+    "start": 191.128,
+    "end": 192.455,
+    "text": "Deliver her from evil.",
+    "translation": "Xin cứu nó khỏi sự dữ.",
+    "para": 6,
+    "viStart": 162.2,
+    "viEnd": 163.24
+  },
+  {
+    "start": 192.755,
+    "end": 194.964,
+    "text": "In the name of the Father, the Son, and Holy Spirit—",
+    "translation": "Nhân danh Cha, và Con, và Thánh Thần—",
+    "para": 6,
+    "viStart": 163.54,
+    "viEnd": 165.02
+  },
+  {
+    "start": 195.464,
+    "end": 197.841,
+    "text": "At the airport, my mother and sister hugged me goodbye.",
+    "translation": "Tại sân bay, mẹ và chị gái ôm tạm biệt tôi.",
+    "para": 7,
+    "viStart": 165.52,
+    "viEnd": 167.32
+  },
+  {
+    "start": 198.341,
+    "end": 202.379,
+    "text": "“Don’t do cocaine,” my sister, Abigail, said fearfully.",
+    "translation": "“Đừng chơi cocaine đấy,” chị gái tôi, Abigail, nói với giọng đầy sợ hãi.",
+    "para": 8,
+    "viStart": 167.82,
+    "viEnd": 171.18
+  },
+  {
+    "start": 202.679,
+    "end": 208.747,
+    "text": "She was two years older than me, with a heart-shaped face, wide Bambi eyes, and a crumb of a diamond ring on her finger.",
+    "translation": "Chị hơn tôi hai tuổi, khuôn mặt hình trái tim, đôi mắt to tròn như nai Bambi, và trên ngón tay đeo một chiếc nhẫn kim cương bé như hạt bụi.",
+    "para": 8,
+    "viStart": 171.48,
+    "viEnd": 176.88
+  },
+  {
+    "start": 209.047,
+    "end": 215.046,
+    "text": "She was engaged to her high school sweetheart, a pimple-faced corn dog of a young man with a bad temper. Bryce.",
+    "translation": "Chị đã đính hôn với mối tình thời trung học, một gã thanh niên mặt đầy mụn trông như cây xúc xích tẩm bột lại còn nóng tính. Tên là Bryce.",
+    "para": 8,
+    "viStart": 177.18,
+    "viEnd": 182.7
+  },
+  {
+    "start": 215.346,
+    "end": 217.793,
+    "text": "Together they were enrolled at the local community college.",
+    "translation": "Hai người cùng nhau theo học tại trường cao đẳng cộng đồng địa phương.",
+    "para": 8,
+    "viStart": 183.0,
+    "viEnd": 185.24
+  },
+  {
+    "start": 218.093,
+    "end": 226.503,
+    "text": "Abigail had no intentions of ever leaving our hometown, or of reading a book that was written by someone whose name was not Paul or David or John.",
+    "translation": "Abigail chẳng hề có ý định rời khỏi quê nhà, hay đọc bất kỳ cuốn sách nào được viết bởi một tác giả không mang tên Paul, David hay John.",
+    "para": 8,
+    "viStart": 185.54,
+    "viEnd": 190.58
+  },
+  {
+    "start": 227.003,
+    "end": 230.326,
+    "text": "“Remember, Nattie,” my mother said, “just remember to be kind.",
+    "translation": "“Nhớ nhé, Nattie,” mẹ tôi nói, “nhớ phải sống tử tế đấy.",
+    "para": 9,
+    "viStart": 191.08,
+    "viEnd": 193.64
+  },
+  {
+    "start": 230.626,
+    "end": 233.371,
+    "text": "Her expression was bright with piousness, almost oily with it.",
+    "translation": "Vẻ mặt bà sáng bừng lên nét ngoan đạo, bóng loáng đến mức gần như nhờn nhợt.",
+    "para": 9,
+    "viStart": 193.94,
+    "viEnd": 196.74
+  },
+  {
+    "start": 233.671,
+    "end": 250.685,
+    "text": "She kept glancing around at the other Idaho families in the ticketing area, nearly all of whom were dressed like us, in long prairie dresses with hair braided down their backs, and nearly all of whom were larger than us by a factor of two or three.",
+    "translation": "Bà cứ liên tục liếc nhìn xung quanh mấy gia đình Idaho khác trong khu vực làm thủ tục, hầu hết đều ăn mặc giống chúng tôi—váy dài kiểu thảo nguyên, tóc tết buông sau lưng—và hầu hết đều đông người gấp đôi hoặc gấp ba nhà chúng tôi.",
+    "para": 9,
+    "viStart": 197.04,
+    "viEnd": 205.56
+  },
+  {
+    "start": 250.985,
+    "end": 259.728,
+    "text": "Nearby, a woman led a line of eight children to the baggage drop, a fat stack of passports in her hands, an expression of beatific exhaustion on her face.",
+    "translation": "Ngay gần đó, một người phụ nữ đang dẫn một hàng tám đứa trẻ đến quầy ký gửi hành lý, tay cầm một xấp hộ chiếu dày cộp, gương mặt ánh lên vẻ mệt mỏi đầy phước lành.",
+    "para": 9,
+    "viStart": 205.86,
+    "viEnd": 212.26
+  },
+  {
+    "start": 260.028,
+    "end": 263.303,
+    "text": "My mother watched them pass, her face almost naked with regret.",
+    "translation": "Mẹ tôi dõi theo họ đi ngang qua, gương mặt gần như lộ rõ sự tiếc nuối trần trụi.",
+    "para": 9,
+    "viStart": 212.56,
+    "viEnd": 215.72
+  },
+  {
+    "start": 263.603,
+    "end": 267.234,
+    "text": "In our community, a family with only two children was suspiciously small.",
+    "translation": "Trong cộng đồng của chúng tôi, một gia đình chỉ có hai đứa con bị coi là ít một cách đáng ngờ.",
+    "para": 9,
+    "viStart": 216.02,
+    "viEnd": 219.34
+  },
+  {
+    "start": 267.534,
+    "end": 269.49,
+    "text": "The opposite of blessed.",
+    "translation": "Trái ngược hoàn toàn với sự ban phước.",
+    "para": 9,
+    "viStart": 219.64,
+    "viEnd": 220.96
+  },
+  {
+    "start": 269.79,
+    "end": 271.92,
+    "text": "Well, what could you do?",
+    "translation": "Chà, biết làm sao được?",
+    "para": 9,
+    "viStart": 221.26,
+    "viEnd": 222.34
+  },
+  {
+    "start": 272.22,
+    "end": 273.575,
+    "text": "Her husband was no longer with us.",
+    "translation": "Chồng bà không còn ở bên chúng tôi nữa mà.",
+    "para": 9,
+    "viStart": 222.64,
+    "viEnd": 224.16
+  },
+  {
+    "start": 274.075,
+    "end": 277.902,
+    "text": "“Everyone believes in something,” she said, still watching the family.",
+    "translation": "“Ai cũng tin vào một điều gì đó,” bà nói, mắt vẫn dõi theo gia đình kia.",
+    "para": 10,
+    "viStart": 224.66,
+    "viEnd": 227.54
+  },
+  {
+    "start": 278.202,
+    "end": 280.652,
+    "text": "“You can reach anyone if you show them kindness.”",
+    "translation": "“Con có thể chạm tới bất kỳ ai nếu con đối xử tử tế với họ.”",
+    "para": 10,
+    "viStart": 227.84,
+    "viEnd": 230.4
+  },
+  {
+    "start": 281.152,
+    "end": 281.868,
+    "text": "“I know, Mother.”",
+    "translation": "“Con biết rồi, thưa mẹ.”",
+    "para": 11,
+    "viStart": 230.9,
+    "viEnd": 231.94
+  },
+  {
+    "start": 282.368,
+    "end": 286.628,
+    "text": "Her attention snapped back to me. “I’m serious, Nattie. Be nice.”",
+    "translation": "Sự chú ý của bà lập tức quay ngoắt về phía tôi. “Mẹ nói nghiêm túc đấy, Nattie. Phải cư xử dễ mến vào.”",
+    "para": 12,
+    "viStart": 232.44,
+    "viEnd": 236.76
+  },
+  {
+    "start": 287.128,
+    "end": 288.062,
+    "text": "I swallowed a hiss.",
+    "translation": "Tôi nuốt ngược một tiếng rít vào trong.",
+    "para": 13,
+    "viStart": 237.26,
+    "viEnd": 238.62
+  },
+  {
+    "start": 288.362,
+    "end": 297.212,
+    "text": "I didn’t want to fight, but it was a low blow for her to end the goodbye on this, the greatest shame of both of our lives: I was not, and had never been, a very social girl.",
+    "translation": "Tôi không muốn cãi vã, nhưng thật quá đáng khi bà lại kết thúc buổi chia tay bằng chuyện này—nỗi xấu hổ lớn nhất trong cuộc đời cả hai mẹ con tôi: tôi không phải, và chưa bao giờ là, một cô gái hòa đồng.",
+    "para": 13,
+    "viStart": 238.92,
+    "viEnd": 246.2
+  },
+  {
+    "start": 297.512,
+    "end": 309.909,
+    "text": "I was polite and well-mannered, I was reliable and hardworking and clever—concerningly so, my mother would say to women at church, when she thought I couldn’t hear—but extroverted? Not so much. Friends?",
+    "translation": "Tôi lễ phép và có giáo dục, tôi đáng tin cậy, chăm chỉ và thông minh—đến mức đáng lo ngại, mẹ tôi vẫn hay nói với mấy bà ở nhà thờ mỗi khi bà tưởng tôi không nghe thấy—nhưng hướng ngoại ư? Không hẳn. Bạn bè ư?",
+    "para": 13,
+    "viStart": 246.5,
+    "viEnd": 254.66
+  },
+  {
+    "start": 310.209,
+    "end": 311.587,
+    "text": "Technically none to speak of.",
+    "translation": "Về mặt kỹ thuật thì chẳng có lấy một người đáng kể.",
+    "para": 13,
+    "viStart": 254.96,
+    "viEnd": 256.88
+  },
+  {
+    "start": 312.087,
+    "end": 313.569,
+    "text": "“It’s not going to be a problem,” I said.",
+    "translation": "“Sẽ không có vấn đề gì đâu,” tôi nói.",
+    "para": 14,
+    "viStart": 257.38,
+    "viEnd": 258.94
+  },
+  {
+    "start": 313.869,
+    "end": 316.536,
+    "text": "I meant it, though not in the way I knew she would take it.",
+    "translation": "Tôi nói thật lòng, dù không theo cái nghĩa mà tôi biết mẹ sẽ hiểu.",
+    "para": 14,
+    "viStart": 259.24,
+    "viEnd": 261.76
+  },
+  {
+    "start": 316.836,
+    "end": 329.71,
+    "text": "This was, secretly, why I was going to Boston: I was going to a school and a city where intellect would matter much more than being likable.",
+    "translation": "Thầm kín trong lòng, đó chính là lý do tôi đến Boston: tôi đang tới một ngôi trường và một thành phố nơi trí tuệ quan trọng hơn nhiều so với việc tỏ ra dễ mến.",
+    "para": 14,
+    "viStart": 262.06,
+    "viEnd": 268.1
+  },
+  {
+    "start": 330.01,
+    "end": 337.552,
+    "text": "Bostonians, as far as I could tell from what I’d read at our desktop computer back home, were famously smart and famously uninterested in pleasantries.",
+    "translation": "Người Boston, theo những gì tôi đọc được trên chiếc máy tính để bàn ở nhà, nổi tiếng là thông minh và cũng nổi tiếng là chẳng buồn bận tâm đến mấy câu xã giao khách sáo.",
+    "para": 14,
+    "viStart": 268.4,
+    "viEnd": 274.72
+  },
+  {
+    "start": 337.852,
+    "end": 340.271,
+    "text": "That kind of world was undoubtedly the one where I belonged.",
+    "translation": "Thế giới kiểu đó chắc chắn là nơi tôi thuộc về.",
+    "para": 14,
+    "viStart": 275.02,
+    "viEnd": 276.9
+  },
+  {
+    "start": 340.771,
+    "end": 345.239,
+    "text": "I hugged my sister and mother one more time, then I gathered my bags and marched forward to the security line.",
+    "translation": "Tôi ôm chị gái và mẹ thêm một lần nữa, rồi gom hành lý và sải bước tiến về hàng kiểm tra an ninh.",
+    "para": 15,
+    "viStart": 277.4,
+    "viEnd": 281.04
+  },
+  {
+    "start": 345.539,
+    "end": 349.926,
+    "text": "As I inched along, I felt an urge to turn around and wave to my family one more time.",
+    "translation": "Khi nhích từng bước lên phía trước, tôi bỗng thấy thôi thúc muốn quay đầu lại vẫy tay chào gia đình thêm lần nữa.",
+    "para": 15,
+    "viStart": 281.34,
+    "viEnd": 285.26
+  },
+  {
+    "start": 350.226,
+    "end": 355.39,
+    "text": "But then I thought of Gomorrah, of what happens to women who look over their shoulders at the world they leave behind.",
+    "translation": "Nhưng rồi tôi chợt nhớ đến thành Gomorrah, nhớ đến kết cục của những người đàn bà dám ngoái nhìn lại thế giới mà họ bỏ sau lưng.",
+    "para": 15,
+    "viStart": 285.56,
+    "viEnd": 290.16
+  },
+  {
+    "start": 355.89,
+    "end": 359.764,
+    "text": "… the Lord rained down burning sulfur on Sodom and Gomorrah …",
+    "translation": "...Đức Chúa giáng mưa diêm sinh và lửa xuống Sodom và Gomorrah...",
+    "para": 16,
+    "viStart": 290.66,
+    "viEnd": 293.26
+  },
+  {
+    "start": 360.064,
+    "end": 367.698,
+    "text": "Thus He overthrew those cities and the entire plain, destroying all those living in the cities—and also the vegetation in the land.",
+    "translation": "Ngài hủy diệt những thành ấy cùng cả vùng đồng bằng, tiêu diệt hết thảy cư dân trong thành—và cả cây cỏ trên mặt đất.",
+    "para": 16,
+    "viStart": 293.56,
+    "viEnd": 297.96
+  },
+  {
+    "start": 367.998,
+    "end": 370.709,
+    "text": "But Lot’s wife looked back, and she became a pillar of salt.",
+    "translation": "Nhưng vợ ông Lot quay đầu nhìn lại, và bà hóa thành tượng muối.",
+    "para": 16,
+    "viStart": 298.26,
+    "viEnd": 300.54
+  },
+  {
+    "start": 371.209,
+    "end": 372.56,
+    "text": "Don’t look back, don’t look back.",
+    "translation": "Đừng ngoái lại, đừng ngoái lại.",
+    "para": 17,
+    "viStart": 301.04,
+    "viEnd": 302.28
+  },
+  {
+    "start": 373.06,
+    "end": 377.24,
+    "text": "What happened to the women in the Bible who looked forward, though? What about them?",
+    "translation": "Thế còn những người phụ nữ trong Kinh Thánh nhìn về phía trước thì sao nhỉ? Họ ra sao?",
+    "para": 18,
+    "viStart": 302.78,
+    "viEnd": 305.9
+  },
+  {
+    "start": 377.74,
+    "end": 382.672,
+    "text": "I couldn’t remember, but there was something about the notion that felt instinctively wrong to me.",
+    "translation": "Tôi không nhớ nổi, nhưng có điều gì đó trong ý nghĩ ấy khiến tôi theo bản năng cảm thấy sai trái.",
+    "para": 19,
+    "viStart": 306.4,
+    "viEnd": 309.92
+  },
+  {
+    "start": 382.972,
+    "end": 386.229,
+    "text": "It sniffed of greed and felt worryingly close to witchcraft.",
+    "translation": "Nó phảng phất mùi tham lam và có cảm giác gần với tà thuật một cách đáng lo ngại.",
+    "para": 19,
+    "viStart": 310.22,
+    "viEnd": 313.26
+  },
+  {
+    "start": 386.729,
+    "end": 392.065,
+    "text": "Do not turn to mediums or necromancers; do not seek them out, and so make yourselves unclean by them …",
+    "translation": "Đừng tìm đến bọn đồng cốt hay thầy bói; chớ cầu hỏi chúng kẻo bị ô uế vì chúng...",
+    "para": 20,
+    "viStart": 313.76,
+    "viEnd": 316.96
+  },
+  {
+    "start": 392.565,
+    "end": 393.65,
+    "text": "Best not to take the risk.",
+    "translation": "Tốt nhất là đừng mạo hiểm.",
+    "para": 21,
+    "viStart": 317.46,
+    "viEnd": 318.58
+  },
+  {
+    "start": 393.95,
+    "end": 404.732,
+    "text": "And so I found a seat at my departure gate and stared pointedly at the carpet, determined not to look forward or backward until the flight attendants called for my group number and the rest of my life began.",
+    "translation": "Và thế là tôi tìm một chỗ ngồi ở cổng khởi hành, chăm chú nhìn xuống tấm thảm trải sàn, quyết tâm không nhìn tới trước cũng chẳng ngoái lại sau cho đến khi tiếp viên gọi đến số nhóm của mình và phần đời còn lại của tôi chính thức bắt đầu.",
+    "para": 21,
+    "viStart": 318.88,
+    "viEnd": 327.84
+  }
+]

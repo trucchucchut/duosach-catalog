@@ -73,9 +73,22 @@
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/05_Chapter_01.vi.mp3",
       "durationMsVi": 853080
+    },
+    {
+      "index": 6,
+      "slug": "06_Chapter_02",
+      "titleEn": "Chapter 2",
+      "titleVi": "Chương 2",
+      "syncFile": "06_Chapter_02.sync.json",
+      "sentenceCount": 81,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/06_Chapter_02.mp3",
+      "durationMs": 404784,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/06_Chapter_02.vi.mp3",
+      "durationMsVi": 327864
     }
   ],
-  "totalTime": "1:05:22",
+  "totalTime": "1:12:07",
   "whisperAligned": true,
   "coverFile": "cover.jpg"
 }
