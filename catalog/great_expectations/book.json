@@ -134,7 +134,9 @@
       "sentenceCount": 136,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_10_dickens_64kb.mp3",
       "durationMs": 987794,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/10_Chapter_X.vi.mp3",
+      "durationMsVi": 592392
     },
     {
       "index": 11,
@@ -443,7 +445,9 @@
       "sentenceCount": 111,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_37_dickens_64kb.mp3",
       "durationMs": 1122899,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/37_Chapter_XXXVII.vi.mp3",
+      "durationMsVi": 643368
     },
     {
       "index": 38,
