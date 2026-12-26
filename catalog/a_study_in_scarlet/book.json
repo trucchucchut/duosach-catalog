@@ -160,7 +160,9 @@
       "sentenceCount": 166,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_12_doyle_64kb.mp3",
       "durationMs": 1334000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_study_in_scarlet/12_Part2_Ch5_The_Avenging_Angels.vi.mp3",
+      "durationMsVi": 783216
     },
     {
       "index": 13,
