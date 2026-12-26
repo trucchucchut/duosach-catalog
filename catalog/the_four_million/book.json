@@ -82,7 +82,9 @@
       "sentenceCount": 164,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_06_ohenry_64kb.mp3",
       "durationMs": 762880,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/06_A_Service_of_Love.vi.mp3",
+      "durationMsVi": 555048
     },
     {
       "index": 7,
