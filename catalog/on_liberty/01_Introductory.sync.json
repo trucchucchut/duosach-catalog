@@ -4,1014 +4,1304 @@
     "end": 19.43,
     "text": "Chapter I: Introductory",
     "translation": "Chương I: Dẫn nhập",
-    "para": 0
+    "para": 0,
+    "viStart": 0.023,
+    "viEnd": 0.875
   },
   {
     "start": 23.4,
     "end": 47.22,
     "text": "The subject of this Essay is not the so-called Liberty of the Will, so unfortunately opposed to the misnamed doctrine of Philosophical Necessity; but Civil, or Social Liberty: the nature and limits of the power which can be legitimately exercised by society over the individual.",
     "translation": "Chủ đề của bài tiểu luận này không phải là cái gọi là Tự do Ý chí, vốn bị đặt đối lập một cách đáng tiếc với học thuyết mang tên sai lạc là Tất yếu Triết học; mà là Tự do Dân sự, hay Tự do Xã hội: bản chất và giới hạn của quyền lực mà xã hội có thể thực thi một cách chính đáng đối với cá nhân.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.135,
+    "viEnd": 13.217
   },
   {
     "start": 47.22,
     "end": 66.96,
     "text": "A question seldom stated, and hardly ever discussed, in general terms, but which profoundly influences the practical controversies of the age by its latent presence, and is likely soon to make itself recognised as the vital question of the future.",
     "translation": "Đó là một vấn đề ít khi được nêu lên, và hầu như chưa bao giờ được thảo luận một cách tổng quát, nhưng lại ảnh hưởng sâu sắc đến các cuộc tranh luận thực tiễn của thời đại thông qua sự hiện diện tiềm ẩn của nó, và nhiều khả năng sẽ sớm được nhìn nhận như vấn đề sống còn của tương lai.",
-    "para": 1
+    "para": 1,
+    "viStart": 13.477,
+    "viEnd": 23.547
   },
   {
     "start": 68.2,
     "end": 91.4,
     "text": "It is so far from being new, that in a certain sense, it has divided mankind, almost from the remotest ages; but in the stage of progress into which the more civilised portions of the species have now entered, it presents itself under new conditions, and requires a different and more fundamental treatment.",
     "translation": "Vấn đề này hoàn toàn không mới, đến mức theo một nghĩa nào đó, nó đã chia rẽ nhân loại gần như từ những thời đại xa xưa nhất; nhưng ở giai đoạn tiến bộ mà những bộ phận văn minh hơn của loài người hiện đã bước vào, nó xuất hiện dưới những điều kiện mới và đòi hỏi một cách xử lý khác biệt, căn bản hơn.",
-    "para": 2
+    "para": 2,
+    "viStart": 23.807,
+    "viEnd": 35.005
   },
   {
     "start": 93.52,
     "end": 107.5,
     "text": "The struggle between Liberty and Authority is the most conspicuous feature in the portions of history with which we are earliest familiar, particularly in that of Greece, Rome, and England.",
     "translation": "Cuộc đấu tranh giữa Tự do và Quyền uy là đặc điểm nổi bật nhất trong những giai đoạn lịch sử mà chúng ta quen thuộc sớm nhất, đặc biệt là trong lịch sử Hy Lạp, La Mã và Anh quốc.",
-    "para": 3
+    "para": 3,
+    "viStart": 35.265,
+    "viEnd": 41.822
   },
   {
     "start": 108.68,
     "end": 116.14,
     "text": "But in old times this contest was between subjects, or some classes of subjects, and the government.",
     "translation": "Nhưng vào thời xưa, cuộc tranh chấp này diễn ra giữa thần dân, hoặc một số tầng lớp thần dân, với chính quyền.",
-    "para": 4
+    "para": 4,
+    "viStart": 42.082,
+    "viEnd": 46.208
   },
   {
     "start": 117.46,
     "end": 122.72,
     "text": "By liberty, was meant protection against the tyranny of the political rulers.",
     "translation": "Tự do, khi ấy, có nghĩa là sự bảo vệ chống lại sự chuyên chế của các nhà cai trị chính trị.",
-    "para": 5
+    "para": 5,
+    "viStart": 46.468,
+    "viEnd": 49.989
   },
   {
     "start": 123.8,
     "end": 134.56,
     "text": "The rulers were conceived (except in some of the popular governments of Greece) as in a necessarily antagonistic position to the people whom they ruled.",
     "translation": "Các nhà cai trị được quan niệm (ngoại trừ ở một số chính quyền dân chủ của Hy Lạp) như đứng ở một vị thế tất yếu đối kháng với nhân dân mà họ cai trị.",
-    "para": 5
+    "para": 5,
+    "viStart": 50.249,
+    "viEnd": 56.293
   },
   {
     "start": 135.42,
     "end": 161.86,
     "text": "They consisted of a governing One, or a governing tribe or caste, who derived their authority from inheritance or conquest, who, at all events, did not hold it at the pleasure of the governed, and whose supremacy men did not venture, perhaps did not desire, to contest, whatever precautions might be taken against its oppressive exercise.",
     "translation": "Họ bao gồm một cá nhân cầm quyền, hoặc một bộ tộc hay đẳng cấp cầm quyền, những người có được quyền uy từ thừa kế hoặc chinh phục, những người dù thế nào cũng không nắm giữ quyền lực theo ý muốn của người bị trị, và quyền tối thượng của họ không ai dám, thậm chí có lẽ không ai muốn thách thức, bất kể người ta có thực hiện những biện pháp phòng ngừa nào chống lại việc thực thi quyền lực ấy một cách áp bức.",
-    "para": 5
+    "para": 5,
+    "viStart": 56.553,
+    "viEnd": 70.922
   },
   {
     "start": 163.06,
     "end": 176.0,
     "text": "Their power was regarded as necessary, but also as highly dangerous; as a weapon which they would attempt to use against their subjects, no less than against external enemies.",
     "translation": "Quyền lực của họ được xem là cần thiết, nhưng cũng vô cùng nguy hiểm; như một thứ vũ khí mà họ sẽ tìm cách sử dụng chống lại thần dân của mình, không kém gì chống lại kẻ thù bên ngoài.",
-    "para": 6
+    "para": 6,
+    "viStart": 71.182,
+    "viEnd": 77.902
   },
   {
     "start": 177.28,
     "end": 190.66,
     "text": "To prevent the weaker members of the community from being preyed upon by innumerable vultures, it was needful that there should be an animal of prey stronger than the rest, commissioned to keep them down.",
     "translation": "Để ngăn những thành viên yếu thế hơn của cộng đồng khỏi bị vô số loài kền kền xâu xé, cần phải có một loài thú săn mồi mạnh hơn tất cả những loài khác, được giao nhiệm vụ kiềm chế chúng.",
-    "para": 7
+    "para": 7,
+    "viStart": 78.162,
+    "viEnd": 85.133
   },
   {
     "start": 191.5,
     "end": 205.26,
     "text": "But as the king of the vultures would be no less bent upon preying on the flock than any of the minor harpies, it was indispensable to be in a perpetual attitude of defence against his beak and claws.",
     "translation": "Nhưng vì chúa tể của loài kền kền cũng sẽ rắp tâm săn mồi trên đàn gia súc chẳng kém gì bất kỳ loài chim ác nhỏ bé nào, nên điều không thể thiếu là phải luôn ở trong tư thế phòng vệ trước mỏ và móng vuốt của nó.",
-    "para": 7
+    "para": 7,
+    "viStart": 85.393,
+    "viEnd": 93.435
   },
   {
     "start": 206.66,
     "end": 219.12,
     "text": "The aim, therefore, of patriots, was to set limits to the power which the ruler should be suffered to exercise over the community; and this limitation was what they meant by liberty.",
     "translation": "Do đó, mục tiêu của những người yêu nước là đặt ra giới hạn cho quyền lực mà nhà cai trị được phép thực thi đối với cộng đồng; và sự giới hạn này chính là điều họ muốn nói đến khi dùng từ tự do.",
-    "para": 8
+    "para": 8,
+    "viStart": 93.695,
+    "viEnd": 100.942
   },
   {
     "start": 220.44,
     "end": 222.3,
     "text": "It was attempted in two ways.",
     "translation": "Điều này được thực hiện theo hai cách.",
-    "para": 9
+    "para": 9,
+    "viStart": 101.202,
+    "viEnd": 102.446
   },
   {
     "start": 222.88,
     "end": 244.44,
     "text": "First, by obtaining a recognition of certain immunities, called political liberties or rights, which it was to be regarded as a breach of duty in the ruler to infringe, and which if he did infringe, specific resistance, or general rebellion, was held to be justifiable.",
     "translation": "Thứ nhất, bằng cách giành được sự công nhận đối với một số quyền miễn trừ nhất định, gọi là các quyền tự do hay quyền chính trị, mà việc nhà cai trị xâm phạm chúng bị coi là vi phạm bổn phận, và nếu ông ta xâm phạm, thì sự phản kháng cụ thể hoặc cuộc nổi dậy toàn diện được coi là chính đáng.",
-    "para": 9
+    "para": 9,
+    "viStart": 102.706,
+    "viEnd": 113.948
   },
   {
     "start": 245.88,
     "end": 266.28,
     "text": "A second, and generally a later expedient, was the establishment of constitutional checks; by which the consent of the community, or of a body of some sort, supposed to represent its interests, was made a necessary condition to some of the more important acts of the governing power.",
     "translation": "Một biện pháp thứ hai, và nhìn chung xuất hiện muộn hơn, là việc thiết lập các cơ chế kiểm soát hiến định; theo đó sự đồng thuận của cộng đồng, hoặc của một cơ quan nào đó được cho là đại diện cho lợi ích của cộng đồng, trở thành điều kiện bắt buộc đối với một số hành vi quan trọng hơn của quyền lực cầm quyền.",
-    "para": 10
+    "para": 10,
+    "viStart": 114.208,
+    "viEnd": 125.416
   },
   {
     "start": 266.28,
     "end": 276.86,
     "text": "To the first of these modes of limitation, the ruling power, in most European countries, was compelled, more or less, to submit.",
     "translation": "Đối với phương thức giới hạn thứ nhất, quyền lực cầm quyền ở hầu hết các quốc gia châu Âu ít nhiều đều buộc phải khuất phục.",
-    "para": 10
+    "para": 10,
+    "viStart": 125.676,
+    "viEnd": 130.006
   },
   {
     "start": 278.12,
     "end": 290.6,
     "text": "It was not so with the second; and to attain this, or when already in some degree possessed, to attain it more completely, became everywhere the principal object of the lovers of liberty.",
     "translation": "Nhưng với phương thức thứ hai thì không như vậy; và việc đạt được nó, hoặc khi đã sở hữu ở một mức độ nào đó thì đạt được nó một cách trọn vẹn hơn, đã trở thành mục tiêu hàng đầu ở khắp nơi của những người yêu tự do.",
-    "para": 11
+    "para": 11,
+    "viStart": 130.266,
+    "viEnd": 138.227
   },
   {
     "start": 291.66,
     "end": 308.12,
     "text": "And so long as mankind were content to combat one enemy by another, and to be ruled by a master, on condition of being guaranteed more or less efficaciously against his tyranny, they did not carry their aspirations beyond this point.",
     "translation": "Và chừng nào nhân loại còn bằng lòng với việc dùng kẻ thù này chống lại kẻ thù khác, và chịu để một ông chủ cai trị với điều kiện được bảo đảm ít nhiều hiệu quả trước sự chuyên chế của ông ta, họ đã không đẩy khát vọng của mình đi xa hơn điểm này.",
-    "para": 11
+    "para": 11,
+    "viStart": 138.488,
+    "viEnd": 147.243
   },
   {
     "start": 309.42,
     "end": 323.82,
     "text": "A time, however, came, in the progress of human affairs, when men ceased to think it a necessity of nature that their governors should be an independent power, opposed in interest to themselves.",
     "translation": "Tuy nhiên, một thời điểm đã đến trong tiến trình của các vấn đề nhân sinh, khi con người không còn coi việc các nhà cai trị phải là một quyền lực độc lập, có lợi ích đối lập với chính mình, là một tất yếu của tự nhiên nữa.",
-    "para": 12
+    "para": 12,
+    "viStart": 147.503,
+    "viEnd": 155.58
   },
   {
     "start": 325.34,
     "end": 334.96,
     "text": "It appeared to them much better that the various magistrates of the State should be their tenants or delegates, revocable at their pleasure.",
     "translation": "Đối với họ, sẽ tốt hơn nhiều nếu các quan chức khác nhau của Nhà nước chỉ là những người thuê mướn hay đại biểu của họ, có thể bị bãi miễn theo ý muốn của họ.",
-    "para": 13
+    "para": 13,
+    "viStart": 155.84,
+    "viEnd": 161.962
   },
   {
     "start": 336.14,
     "end": 345.12,
     "text": "In that way alone, it seemed, could they have complete security that the powers of government would never be abused to their disadvantage.",
     "translation": "Họ nghĩ rằng chỉ bằng cách đó, họ mới có thể có được sự bảo đảm hoàn toàn rằng quyền lực của chính quyền sẽ không bao giờ bị lạm dụng gây bất lợi cho họ.",
-    "para": 14
+    "para": 14,
+    "viStart": 162.222,
+    "viEnd": 168.1
   },
   {
     "start": 346.84,
     "end": 366.88,
     "text": "By degrees, this new demand for elective and temporary rulers became the prominent object of the exertions of the popular party, wherever any such party existed; and superseded, to a considerable extent, the previous efforts to limit the power of rulers.",
     "translation": "Dần dần, yêu sách mới này về các nhà cai trị do bầu cử và có nhiệm kỳ đã trở thành mục tiêu nổi bật trong các nỗ lực của phe bình dân, ở bất cứ nơi đâu có phe phái như vậy tồn tại; và ở một mức độ đáng kể, nó đã thay thế những nỗ lực trước đây nhằm giới hạn quyền lực của các nhà cai trị.",
-    "para": 15
+    "para": 15,
+    "viStart": 168.36,
+    "viEnd": 179.754
   },
   {
     "start": 368.5,
     "end": 383.32,
     "text": "As the struggle proceeded for making the ruling power emanate from the periodical choice of the ruled, some persons began to think that too much importance had been attached to the limitation of the power itself.",
     "translation": "Khi cuộc đấu tranh nhằm làm cho quyền lực cầm quyền bắt nguồn từ sự lựa chọn định kỳ của người bị trị tiến triển, một số người bắt đầu nghĩ rằng người ta đã đặt quá nhiều tầm quan trọng vào việc giới hạn bản thân quyền lực.",
-    "para": 16
+    "para": 16,
+    "viStart": 180.014,
+    "viEnd": 188.092
   },
   {
     "start": 384.42,
     "end": 392.9,
     "text": "That (it might seem) was a resource against rulers whose interests were habitually opposed to those of the people.",
     "translation": "Điều đó (có vẻ như vậy) chỉ là một phương sách chống lại những nhà cai trị có lợi ích thường xuyên đối lập với lợi ích của nhân dân.",
-    "para": 16
+    "para": 16,
+    "viStart": 188.352,
+    "viEnd": 192.989
   },
   {
     "start": 393.72,
     "end": 404.2,
     "text": "What was now wanted was, that the rulers should be identified with the people; that their interest and will should be the interest and will of the nation.",
     "translation": "Điều cần thiết bây giờ là các nhà cai trị phải đồng nhất với nhân dân; lợi ích và ý chí của họ phải là lợi ích và ý chí của quốc dân.",
-    "para": 16
+    "para": 16,
+    "viStart": 193.249,
+    "viEnd": 198.368
   },
   {
     "start": 405.16,
     "end": 409.12,
     "text": "The nation did not need to be protected against its own will.",
     "translation": "Quốc dân không cần được bảo vệ chống lại chính ý chí của mình.",
-    "para": 16
+    "para": 16,
+    "viStart": 198.628,
+    "viEnd": 200.873
   },
   {
     "start": 410.04,
     "end": 413.6,
     "text": "There was no fear of its tyrannising over itself.",
     "translation": "Không có nỗi lo nào về việc nó tự chuyên chế đối với chính mình.",
-    "para": 17
+    "para": 17,
+    "viStart": 201.133,
+    "viEnd": 203.452
   },
   {
     "start": 414.62,
     "end": 426.48,
     "text": "Let the rulers be effectually responsible to it, promptly removable by it, and it could afford to trust them with power of which it could itself dictate the use to be made.",
     "translation": "Hãy để các nhà cai trị thực sự chịu trách nhiệm trước quốc dân, có thể bị quốc dân bãi miễn nhanh chóng, và quốc dân có thể yên tâm trao cho họ thứ quyền lực mà chính nó có thể định đoạt cách sử dụng.",
-    "para": 17
+    "para": 17,
+    "viStart": 203.712,
+    "viEnd": 210.997
   },
   {
     "start": 427.98,
     "end": 436.16,
     "text": "Their power was but the nation's own power, concentrated, and in a form convenient for exercise.",
     "translation": "Quyền lực của họ chẳng qua chỉ là quyền lực của chính quốc dân, được tập trung lại và đặt trong một hình thức thuận tiện để thực thi.",
-    "para": 18
+    "para": 18,
+    "viStart": 211.257,
+    "viEnd": 215.663
   },
   {
     "start": 437.44,
     "end": 449.52,
     "text": "This mode of thought, or rather perhaps of feeling, was common among the last generation of European liberalism, in the Continental section of which it still apparently predominates.",
     "translation": "Lối tư duy này, hay đúng hơn có lẽ là lối cảm nhận này, từng phổ biến trong thế hệ trước của chủ nghĩa tự do châu Âu, mà ở nhánh lục địa của nó dường như lối tư duy ấy vẫn còn chiếm ưu thế.",
-    "para": 19
+    "para": 19,
+    "viStart": 215.923,
+    "viEnd": 222.969
   },
   {
     "start": 450.68,
     "end": 464.92,
     "text": "Those who admit any limit to what a government may do, except in the case of such governments as they think ought not to exist, stand out as brilliant exceptions among the political thinkers of the Continent.",
     "translation": "Những ai thừa nhận bất kỳ giới hạn nào đối với những gì một chính quyền có thể làm, ngoại trừ trường hợp những chính quyền mà họ cho rằng không nên tồn tại, đều nổi bật lên như những ngoại lệ xuất sắc trong giới tư tưởng chính trị ở lục địa châu Âu.",
-    "para": 20
+    "para": 20,
+    "viStart": 223.229,
+    "viEnd": 232.234
   },
   {
     "start": 466.26,
     "end": 477.16,
     "text": "A similar tone of sentiment might by this time have been prevalent in our own country, if the circumstances which for a time encouraged it, had continued unaltered.",
     "translation": "Một sắc thái tình cảm tương tự có lẽ đến nay cũng đã phổ biến ở đất nước chúng ta, nếu những hoàn cảnh từng nhất thời khuyến khích nó vẫn tiếp tục không thay đổi.",
-    "para": 21
+    "para": 21,
+    "viStart": 232.494,
+    "viEnd": 238.263
   },
   {
     "start": 479.46,
     "end": 492.7,
     "text": "But, in political and philosophical theories, as well as in persons, success discloses faults and infirmities which failure might have concealed from observation.",
     "translation": "Nhưng trong các học thuyết chính trị và triết học, cũng như ở con người, thành công thường phơi bày những khiếm khuyết và điểm yếu mà thất bại có thể đã che khuất khỏi sự quan sát.",
-    "para": 22
+    "para": 22,
+    "viStart": 238.523,
+    "viEnd": 244.648
   },
   {
     "start": 494.24,
     "end": 509.58,
     "text": "The notion, that the people have no need to limit their power over themselves, might seem axiomatic, when popular government was a thing only dreamed about, or read of as having existed at some distant period of the past.",
     "translation": "Quan niệm cho rằng nhân dân không cần giới hạn quyền lực của chính mình đối với bản thân có vẻ như là một tiên đề hiển nhiên, khi chính quyền nhân dân mới chỉ là điều được mơ ước, hoặc được đọc thấy như đã từng tồn tại trong một thời kỳ xa xăm nào đó của quá khứ.",
-    "para": 23
+    "para": 23,
+    "viStart": 244.908,
+    "viEnd": 254.62
   },
   {
     "start": 509.58,
     "end": 536.54,
     "text": "Neither was that notion necessarily disturbed by such temporary aberrations as those of the French Revolution, the worst of which were the work of a usurping few, and which, in any case, belonged, not to the permanent working of popular institutions, but to a sudden and convulsive outbreak against monarchical and aristocratic despotism.",
     "translation": "Quan niệm đó cũng không nhất thiết bị lay chuyển bởi những lệch lạc nhất thời như trong cuộc Cách mạng Pháp, mà những biểu hiện tồi tệ nhất là tác phẩm của một nhóm nhỏ tiếm quyền, và dù trong trường hợp nào, cũng không thuộc về sự vận hành thường trực của các thiết chế nhân dân, mà là một cơn bùng phát đột ngột và dữ dội chống lại nền chuyên chế quân chủ và quý tộc.",
-    "para": 23
+    "para": 23,
+    "viStart": 254.88,
+    "viEnd": 268.214
   },
   {
     "start": 536.54,
     "end": 560.98,
     "text": "In time, however, a democratic republic came to occupy a large portion of the earth's surface, and made itself felt as one of the most powerful members of the community of nations; and elective and responsible government became subject to the observations and criticisms which wait upon a great existing fact.",
     "translation": "Tuy nhiên, theo thời gian, một nền cộng hòa dân chủ đã chiếm giữ một phần rộng lớn trên bề mặt trái đất, và khẳng định vị thế như một trong những thành viên hùng mạnh nhất của cộng đồng các quốc gia; và chính quyền dân cử có trách nhiệm đã trở thành đối tượng của những quan sát và phê phán luôn đi kèm với một thực tế vĩ đại hiện hữu.",
-    "para": 23
+    "para": 23,
+    "viStart": 268.474,
+    "viEnd": 280.921
   },
   {
     "start": 561.7,
     "end": 572.7,
     "text": "It was now perceived that such phrases as \"self-government,\" and \"the power of the people over themselves,\" do not express the true state of the case.",
     "translation": "Bấy giờ người ta mới nhận ra rằng những cụm từ như \"tự quản\" và \"quyền lực của nhân dân đối với chính mình\" không phản ánh đúng thực trạng của vấn đề.",
-    "para": 23
+    "para": 23,
+    "viStart": 281.181,
+    "viEnd": 286.342
   },
   {
     "start": 573.52,
     "end": 588.8,
     "text": "The \"people\" who exercise the power are not always the same people with those over whom it is exercised; and the \"self-government\" spoken of is not the government of each by himself, but of each by all the rest.",
     "translation": "\"Nhân dân\" thực thi quyền lực không phải lúc nào cũng là cùng những con người mà quyền lực ấy được thực thi lên họ; và cái \"tự quản\" được nói đến không phải là sự cai quản của mỗi người đối với chính mình, mà là của tất cả những người còn lại đối với mỗi người.",
-    "para": 24
+    "para": 24,
+    "viStart": 286.602,
+    "viEnd": 296.201
   },
   {
     "start": 588.8,
     "end": 615.74,
     "text": "The will of the people, moreover, practically means, the will of the most numerous or the most active part of the people; the majority, or those who succeed in making themselves accepted as the majority: the people, consequently, may desire to oppress a part of their number; and precautions are as much needed against this, as against any other abuse of power.",
     "translation": "Hơn nữa, ý chí của nhân dân trên thực tế có nghĩa là ý chí của bộ phận đông đảo nhất hoặc tích cực nhất trong nhân dân; tức là số đông, hoặc những người thành công trong việc khiến mình được chấp nhận là số đông: do đó, nhân dân có thể muốn áp bức một bộ phận trong chính hàng ngũ của mình; và các biện pháp phòng ngừa chống lại điều này cũng cần thiết chẳng kém gì chống lại bất kỳ sự lạm dụng quyền lực nào khác.",
-    "para": 24
+    "para": 24,
+    "viStart": 296.461,
+    "viEnd": 311.259
   },
   {
     "start": 615.74,
     "end": 631.42,
     "text": "The limitation, therefore, of the power of government over individuals, loses none of its importance when the holders of power are regularly accountable to the community, that is, to the strongest party therein.",
     "translation": "Vì vậy, việc giới hạn quyền lực của chính quyền đối với cá nhân chẳng hề mất đi chút tầm quan trọng nào khi những người nắm giữ quyền lực thường xuyên chịu trách nhiệm trước cộng đồng, tức là trước phe phái mạnh nhất trong cộng đồng đó.",
-    "para": 24
+    "para": 24,
+    "viStart": 311.519,
+    "viEnd": 319.525
   },
   {
     "start": 632.58,
     "end": 663.94,
     "text": "This view of things, recommending itself equally to the intelligence of thinkers and to the inclination of those important classes in European society to whose real or supposed interests democracy is adverse, has had no difficulty in establishing itself; and in political speculations \"the tyranny of the majority\" is now generally included among the evils against which society requires to be on its guard.",
     "translation": "Cách nhìn nhận này, vốn tự nó vừa thuyết phục được trí tuệ của các nhà tư tưởng vừa phù hợp với khuynh hướng của những giai cấp quan trọng trong xã hội châu Âu mà lợi ích thực sự hay tưởng tượng của họ bị nền dân chủ gây bất lợi, đã không gặp khó khăn gì trong việc khẳng định vị thế; và trong các suy tư chính trị, \"sự chuyên chế của số đông\" hiện nay thường được xếp vào hàng những tệ nạn mà xã hội cần phải cảnh giác.",
-    "para": 25
+    "para": 25,
+    "viStart": 319.785,
+    "viEnd": 335.543
   },
   {
     "start": 666.34,
     "end": 678.34,
     "text": "Like other tyrannies, the tyranny of the majority was at first, and is still vulgarly, held in dread, chiefly as operating through the acts of the public authorities.",
     "translation": "Giống như các hình thức chuyên chế khác, sự chuyên chế của số đông ban đầu, và hiện nay vẫn thường bị số đông đại chúng khiếp sợ, chủ yếu ở khía cạnh nó vận hành thông qua các hành vi của nhà chức trách công quyền.",
-    "para": 26
+    "para": 26,
+    "viStart": 335.803,
+    "viEnd": 343.414
   },
   {
     "start": 679.44,
     "end": 697.08,
     "text": "But reflecting persons perceived that when society is itself the tyrant — society collectively, over the separate individuals who compose it — its means of tyrannising are not restricted to the acts which it may do by the hands of its political functionaries.",
     "translation": "Nhưng những người biết suy ngẫm đã nhận ra rằng khi bản thân xã hội là kẻ chuyên chế — xã hội với tư cách một tập thể áp đặt lên từng cá nhân riêng lẻ cấu thành nên nó — thì các phương tiện chuyên chế của nó không chỉ giới hạn ở những hành vi mà nó có thể thực hiện thông qua bàn tay của các viên chức chính trị.",
-    "para": 26
+    "para": 26,
+    "viStart": 343.674,
+    "viEnd": 355.708
   },
   {
     "start": 699.02,
     "end": 733.86,
     "text": "Society can and does execute its own mandates: and if it issues wrong mandates instead of right, or any mandates at all in things with which it ought not to meddle, it practises a social tyranny more formidable than many kinds of political oppression, since, though not usually upheld by such extreme penalties, it leaves fewer means of escape, penetrating much more deeply into the details of life, and enslaving the soul itself.",
     "translation": "Xã hội có thể và thực sự đang tự thi hành các mệnh lệnh của mình: và nếu nó ban hành những mệnh lệnh sai trái thay vì đúng đắn, hoặc bất kỳ mệnh lệnh nào trong những việc mà nó không nên can thiệp, thì nó đang thực hành một thứ chuyên chế xã hội còn đáng sợ hơn nhiều loại áp bức chính trị, bởi vì dù thường không được hậu thuẫn bởi những hình phạt cực đoan như vậy, nó lại để lại ít lối thoát hơn, thâm nhập sâu hơn nhiều vào các chi tiết của đời sống, và nô dịch chính linh hồn con người.",
-    "para": 27
+    "para": 27,
+    "viStart": 355.968,
+    "viEnd": 373.921
   },
   {
     "start": 735.06,
     "end": 773.22,
     "text": "Protection, therefore, against the tyranny of the magistrate is not enough: there needs protection also against the tyranny of the prevailing opinion and feeling; against the tendency of society to impose, by other means than civil penalties, its own ideas and practices as rules of conduct on those who dissent from them; to fetter the development, and, if possible, prevent the formation, of any individuality not in harmony with its ways, and compel all characters to fashion themselves upon the model of its own.",
     "translation": "Do đó, chỉ bảo vệ chống lại sự chuyên chế của nhà cầm quyền là chưa đủ: còn cần sự bảo vệ chống lại sự chuyên chế của dư luận và tình cảm thống trị; chống lại khuynh hướng của xã hội muốn áp đặt, bằng những phương tiện khác ngoài các hình phạt dân sự, các tư tưởng và tập quán của chính nó làm quy tắc ứng xử lên những người bất đồng với chúng; nhằm trói buộc sự phát triển, và nếu có thể, ngăn chặn sự hình thành của bất kỳ cá tính nào không hài hòa với lề lối của nó, và ép buộc mọi tính cách phải uốn nắn theo khuôn mẫu của riêng nó.",
-    "para": 28
+    "para": 28,
+    "viStart": 374.181,
+    "viEnd": 393.996
   },
   {
     "start": 774.18,
     "end": 793.7,
     "text": "There is a limit to the legitimate interference of collective opinion with individual independence: and to find that limit, and maintain it against encroachment, is as indispensable to a good condition of human affairs, as protection against political despotism.",
     "translation": "Có một giới hạn cho sự can thiệp chính đáng của dư luận tập thể vào nền độc lập của cá nhân: và việc tìm ra giới hạn ấy, cũng như bảo vệ nó khỏi sự xâm lấn, là điều không thể thiếu cho một tình trạng tốt đẹp của các vấn đề nhân sinh, cũng quan trọng hệt như sự bảo vệ chống lại nền chuyên chế chính trị.",
-    "para": 28
+    "para": 28,
+    "viStart": 394.256,
+    "viEnd": 405.386
   },
   {
     "start": 796.02,
     "end": 816.44,
     "text": "But though this proposition is not likely to be contested in general terms, the practical question, where to place the limit — how to make the fitting adjustment between individual independence and social control — is a subject on which nearly everything remains to be done.",
     "translation": "Nhưng mặc dù mệnh đề này khó có thể bị bác bỏ trên bình diện tổng quát, song câu hỏi thực tiễn về việc đặt giới hạn ấy ở đâu — làm thế nào để tạo ra sự điều chỉnh thích hợp giữa độc lập cá nhân và sự kiểm soát của xã hội — lại là một chủ đề mà hầu như mọi việc vẫn còn bỏ ngỏ.",
-    "para": 29
+    "para": 29,
+    "viStart": 405.646,
+    "viEnd": 416.167
   },
   {
     "start": 817.52,
     "end": 826.32,
     "text": "All that makes existence valuable to any one, depends on the enforcement of restraints upon the actions of other people.",
     "translation": "Tất cả những gì làm cho sự tồn tại trở nên có giá trị đối với bất kỳ ai đều phụ thuộc vào việc thực thi những ràng buộc đối với hành động của người khác.",
-    "para": 29
+    "para": 29,
+    "viStart": 416.427,
+    "viEnd": 421.982
   },
   {
     "start": 827.14,
     "end": 837.62,
     "text": "Some rules of conduct, therefore, must be imposed, by law in the first place, and by opinion on many things which are not fit subjects for the operation of law.",
     "translation": "Do đó, một số quy tắc ứng xử nhất định phải được áp đặt, trước hết bằng pháp luật, và bằng dư luận đối với nhiều vấn đề không thích hợp cho sự vận hành của pháp luật.",
-    "para": 29
+    "para": 29,
+    "viStart": 422.242,
+    "viEnd": 428.404
   },
   {
     "start": 838.72,
     "end": 853.26,
     "text": "What these rules should be, is the principal question in human affairs; but if we except a few of the most obvious cases, it is one of those which least progress has been made in resolving.",
     "translation": "Những quy tắc đó nên là gì là câu hỏi chủ yếu trong các vấn đề nhân sinh; nhưng nếu ngoại trừ một vài trường hợp hiển nhiên nhất, đó lại là một trong những câu hỏi mà người ta đạt được ít tiến bộ nhất trong việc giải quyết.",
-    "para": 29
+    "para": 29,
+    "viStart": 428.664,
+    "viEnd": 436.539
   },
   {
     "start": 854.52,
     "end": 865.54,
     "text": "No two ages, and scarcely any two countries, have decided it alike; and the decision of one age or country is a wonder to another.",
     "translation": "Không có hai thời đại nào, và hầu như không có hai quốc gia nào, quyết định vấn đề đó giống nhau; và quyết định của thời đại này hay quốc gia này lại là điều kỳ lạ đối với thời đại hay quốc gia khác.",
-    "para": 30
+    "para": 30,
+    "viStart": 436.799,
+    "viEnd": 444.486
   },
   {
     "start": 866.52,
     "end": 876.24,
     "text": "Yet the people of any given age and country no more suspect any difficulty in it, than if it were a subject on which mankind had always been agreed.",
     "translation": "Thế nhưng người dân của bất kỳ thời đại và quốc gia cụ thể nào cũng chẳng mảy may nghi ngờ có sự khó khăn nào trong đó, cứ như thể đó là một chủ đề mà nhân loại từ trước đến nay vẫn luôn đồng thuận.",
-    "para": 30
+    "para": 30,
+    "viStart": 444.746,
+    "viEnd": 451.993
   },
   {
     "start": 877.3,
     "end": 883.34,
     "text": "The rules which obtain among themselves appear to them self-evident and self-justifying.",
     "translation": "Những quy tắc hiện hành trong cộng đồng của chính họ hiện ra trước mắt họ như thể tự nhiên hiển nhiên và tự thân chính đáng.",
-    "para": 30
+    "para": 30,
+    "viStart": 452.253,
+    "viEnd": 456.811
   },
   {
     "start": 884.48,
     "end": 899.6,
     "text": "This all but universal illusion is one of the examples of the magical influence of custom, which is not only, as the proverb says, a second nature, but is continually mistaken for the first.",
     "translation": "Ảo giác gần như phổ quát này là một trong những ví dụ về ảnh hưởng kỳ diệu của tập quán, thứ không chỉ là một bản tính thứ hai như tục ngữ vẫn nói, mà còn liên tục bị nhầm lẫn là bản tính thứ nhất.",
-    "para": 30
+    "para": 30,
+    "viStart": 457.071,
+    "viEnd": 464.72
   },
   {
     "start": 901.16,
     "end": 923.38,
     "text": "The effect of custom, in preventing any misgiving respecting the rules of conduct which mankind impose on one another, is all the more complete because the subject is one on which it is not generally considered necessary that reasons should be given, either by one person to others, or by each to himself.",
     "translation": "Tác động của tập quán, trong việc ngăn chặn mọi mối nghi ngại liên quan đến các quy tắc ứng xử mà loài người áp đặt lên nhau, càng trở nên trọn vẹn hơn bởi vì đây là một chủ đề mà nhìn chung người ta không coi là cần thiết phải đưa ra lý lẽ, dù là người này đối với người khác, hay mỗi người đối với chính mình.",
-    "para": 31
+    "para": 31,
+    "viStart": 464.98,
+    "viEnd": 476.617
   },
   {
     "start": 924.5,
     "end": 941.44,
     "text": "People are accustomed to believe, and have been encouraged in the belief by some who aspire to the character of philosophers, that their feelings, on subjects of this nature, are better than reasons, and render reasons unnecessary.",
     "translation": "Người ta quen tin rằng, và còn được củng cố niềm tin ấy bởi một số người tự nhận mang tư cách triết gia, rằng cảm xúc của họ về những chủ đề có bản chất như thế này thì tốt hơn cả lý lẽ, và khiến lý lẽ trở nên thừa thãi.",
-    "para": 31
+    "para": 31,
+    "viStart": 476.877,
+    "viEnd": 485.278
   },
   {
     "start": 942.46,
     "end": 958.64,
     "text": "The practical principle which guides them to their opinions on the regulation of human conduct, is the feeling in each person's mind that everybody should be required to act as he, and those with whom he sympathises, would like them to act.",
     "translation": "Nguyên tắc thực tiễn dẫn dắt họ đến những quan điểm về việc điều chỉnh hành vi con người là cảm giác trong tâm trí mỗi người rằng mọi người đều phải bị buộc hành động theo cách mà bản thân anh ta, cùng những người đồng cảm với anh ta, muốn họ hành động.",
-    "para": 31
+    "para": 31,
+    "viStart": 485.538,
+    "viEnd": 494.467
   },
   {
     "start": 959.36,
     "end": 985.78,
     "text": "No one, indeed, acknowledges to himself that his standard of judgment is his own liking; but an opinion on a point of conduct, not supported by reasons, can only count as one person's preference; and if the reasons, when given, are a mere appeal to a similar preference felt by other people, it is still only many people's liking instead of one.",
     "translation": "Quả thực, không ai tự thừa nhận với chính mình rằng tiêu chuẩn phán xét của mình chỉ là sở thích cá nhân; nhưng một quan điểm về một điểm ứng xử không được nâng đỡ bởi lý lẽ thì chỉ có thể được tính là sở thích của một người; và nếu các lý lẽ, khi được đưa ra, chỉ là sự viện dẫn đơn thuần đến một sở thích tương tự mà những người khác cũng cảm thấy, thì đó vẫn chỉ là sở thích của nhiều người thay vì của một người.",
-    "para": 31
+    "para": 31,
+    "viStart": 494.727,
+    "viEnd": 510.203
   },
   {
     "start": 986.68,
     "end": 1009.04,
     "text": "To an ordinary man, however, his own preference, thus supported, is not only a perfectly satisfactory reason, but the only one he generally has for any of his notions of morality, taste, or propriety, which are not expressly written in his religious creed; and his chief guide in the interpretation even of that.",
     "translation": "Tuy nhiên, đối với một người bình thường, sở thích của chính anh ta khi được nâng đỡ theo cách đó không chỉ là một lý do hoàn toàn thỏa đáng, mà thường là lý do duy nhất anh ta có cho bất kỳ quan niệm nào về đạo đức, thị hiếu hay phép tắc không được ghi rõ trong tín điều tôn giáo của mình; và thậm chí còn là kim chỉ nam chính của anh ta trong việc diễn giải chính tín điều đó.",
-    "para": 32
+    "para": 32,
+    "viStart": 510.463,
+    "viEnd": 524.191
   },
   {
     "start": 1010.48,
     "end": 1027.58,
     "text": "Men's opinions, accordingly, on what is laudable or blamable, are affected by all the multifarious causes which influence their wishes in regard to the conduct of others, and which are as numerous as those which determine their wishes on any other subject.",
     "translation": "Theo đó, quan điểm của con người về điều gì đáng khen hay đáng chê bị chi phối bởi muôn vàn nguyên nhân tác động đến mong muốn của họ đối với hành vi của người khác, và những nguyên nhân này cũng nhiều như những nguyên nhân quyết định mong muốn của họ về bất kỳ chủ đề nào khác.",
-    "para": 33
+    "para": 33,
+    "viStart": 524.451,
+    "viEnd": 533.85
   },
   {
     "start": 1029.14,
     "end": 1054.44,
     "text": "Sometimes their reason — at other times their prejudices or superstitions: often their social affections, not seldom their anti-social ones, their envy or jealousy, their arrogance or contemptuousness: but most commonly, their desires or fears for themselves — their legitimate or illegitimate self-interest.",
     "translation": "Đôi khi là lý trí của họ — lúc khác là định kiến hay mê tín: thường là tình cảm xã hội của họ, nhưng chẳng ít khi là những tình cảm phản xã hội, sự đố kỵ hay ghen ghét, sự kiêu ngạo hay khinh miệt: nhưng phổ biến nhất là những ham muốn hay nỗi sợ hãi cho chính bản thân họ — tức tư lợi chính đáng hoặc bất chính đáng của họ.",
-    "para": 34
+    "para": 34,
+    "viStart": 534.11,
+    "viEnd": 546.44
   },
   {
     "start": 1055.9,
     "end": 1066.48,
     "text": "Wherever there is an ascendant class, a large portion of the morality of the country emanates from its class interests, and its feelings of class superiority.",
     "translation": "Bất cứ nơi nào có một giai cấp thống trị, một phần lớn nền đạo đức của đất nước đó bắt nguồn từ lợi ích giai cấp và cảm giác về sự ưu việt giai cấp của nó.",
-    "para": 35
+    "para": 35,
+    "viStart": 546.7,
+    "viEnd": 552.577
   },
   {
     "start": 1067.66,
     "end": 1096.88,
     "text": "The morality between Spartans and Helots, between planters and negroes, between princes and subjects, between nobles and roturiers, between men and women, has been for the most part the creation of these class interests and feelings: and the sentiments thus generated, react in turn upon the moral feelings of the members of the ascendant class, in their relations among themselves.",
     "translation": "Nền đạo đức giữa người Sparta và nô lệ Helot, giữa chủ đồn điền và người da đen, giữa quân vương và thần dân, giữa quý tộc và thường dân, giữa đàn ông và phụ nữ, phần lớn là sản phẩm của những lợi ích và tình cảm giai cấp này: và những tình cảm nảy sinh như vậy lại tác động ngược trở lại lên tình cảm đạo đức của các thành viên thuộc giai cấp thống trị trong quan hệ giữa chính họ với nhau.",
-    "para": 36
+    "para": 36,
+    "viStart": 552.837,
+    "viEnd": 566.96
   },
   {
     "start": 1098.26,
     "end": 1114.84,
     "text": "Where, on the other hand, a class, formerly ascendant, has lost its ascendancy, or where its ascendancy is unpopular, the prevailing moral sentiments frequently bear the impress of an impatient dislike of superiority.",
     "translation": "Ngược lại, ở những nơi mà một giai cấp từng thống trị đã đánh mất vị thế thống trị, hoặc nơi vị thế thống trị của nó không được lòng dân, những tình cảm đạo đức phổ biến thường mang dấu ấn của sự ác cảm nóng nảy đối với mọi sự ưu việt.",
-    "para": 37
+    "para": 37,
+    "viStart": 567.22,
+    "viEnd": 575.658
   },
   {
     "start": 1116.34,
     "end": 1136.4,
     "text": "Another grand determining principle of the rules of conduct, both in act and forbearance, which have been enforced by law or opinion, has been the servility of mankind towards the supposed preferences or aversions of their temporal masters, or of their gods.",
     "translation": "Một nguyên lý quyết định to lớn khác của các quy tắc ứng xử, cả trong việc phải làm lẫn việc phải kiêng tránh, vốn được thực thi bởi pháp luật hoặc dư luận, là tính nô lệ khúm núm của loài người trước những sở thích hay ác cảm được giả định của các ông chủ trần thế, hoặc của các vị thần của họ.",
-    "para": 38
+    "para": 38,
+    "viStart": 575.918,
+    "viEnd": 586.237
   },
   {
     "start": 1137.6,
     "end": 1150.86,
     "text": "This servility, though essentially selfish, is not hypocrisy; it gives rise to perfectly genuine sentiments of abhorrence; it made men burn magicians and heretics.",
     "translation": "Tính khúm núm này, dù về bản chất là ích kỷ, nhưng không phải là sự đạo đức giả; nó làm nảy sinh những tình cảm ghê tởm hoàn toàn chân thực; chính nó đã khiến con người thiêu sống các pháp sư và những kẻ dị giáo.",
-    "para": 39
+    "para": 39,
+    "viStart": 586.497,
+    "viEnd": 594.463
   },
   {
     "start": 1151.88,
     "end": 1188.18,
     "text": "Among so many baser influences, the general and obvious interests of society have of course had a share, and a large one, in the direction of the moral sentiments: less, however, as a matter of reason, and on their own account, than as a consequence of the sympathies and antipathies which grew out of them: and sympathies and antipathies which had little or nothing to do with the interests of society, have made themselves felt in the establishment of moralities with quite as great force.",
     "translation": "Giữa biết bao ảnh hưởng thấp kém như vậy, những lợi ích chung và hiển nhiên của xã hội dĩ nhiên cũng có một phần, và là một phần lớn, trong việc định hướng các tình cảm đạo đức: tuy nhiên, ít phải với tư cách một vấn đề của lý trí và vì chính bản thân những lợi ích ấy, mà nhiều hơn với tư cách hệ quả của những cảm tình và ác cảm nảy sinh từ chúng: và những cảm tình và ác cảm vốn hầu như không dính dáng gì đến lợi ích của xã hội cũng đã khẳng định sức mạnh ngang ngửa như thế trong việc thiết lập các chuẩn mực đạo đức.",
-    "para": 39
+    "para": 39,
+    "viStart": 594.723,
+    "viEnd": 614.003
   },
   {
     "start": 1190.74,
     "end": 1206.46,
     "text": "The likings and dislikings of society, or of some powerful portion of it, are thus the main thing which has practically determined the rules laid down for general observance, under the penalties of law or opinion.",
     "translation": "Những ưa thích và ghét bỏ của xã hội, hay của một bộ phận quyền lực nào đó trong xã hội, do vậy là yếu tố chính trên thực tế đã quyết định các quy tắc được đặt ra để mọi người tuân thủ, dưới các hình phạt của pháp luật hoặc dư luận.",
-    "para": 40
+    "para": 40,
+    "viStart": 614.263,
+    "viEnd": 623.225
   },
   {
     "start": 1206.46,
     "end": 1221.34,
     "text": "And in general, those who have been in advance of society in thought and feeling have left this condition of things unassailed in principle, however they may have come into conflict with it in some of its details.",
     "translation": "Và nói chung, những người đi trước xã hội về tư tưởng và tình cảm vẫn để nguyên tình trạng này mà không tấn công nó về mặt nguyên tắc, cho dù họ có thể xung đột với nó ở một vài chi tiết.",
-    "para": 40
+    "para": 40,
+    "viStart": 623.485,
+    "viEnd": 630.316
   },
   {
     "start": 1222.6,
     "end": 1236.16,
     "text": "They have occupied themselves rather in inquiring what things society ought to like or dislike, than in questioning whether its likings or dislikings should be a law to individuals.",
     "translation": "Họ bận tâm vào việc tìm hiểu xem xã hội nên thích hay ghét những điều gì, hơn là đặt câu hỏi liệu sự thích hay ghét của xã hội có nên trở thành luật lệ đối với các cá nhân hay không.",
-    "para": 41
+    "para": 41,
+    "viStart": 630.576,
+    "viEnd": 637.578
   },
   {
     "start": 1237.08,
     "end": 1251.3,
     "text": "They preferred endeavouring to alter the feelings of mankind on the particular points on which they were themselves heretical, rather than make common cause in defence of freedom, with heretics generally.",
     "translation": "Họ thích nỗ lực thay đổi tình cảm của nhân loại ở những điểm cụ thể mà chính họ bị coi là dị giáo, hơn là liên kết chung một mặt trận với những người dị giáo nói chung để bảo vệ tự do.",
-    "para": 41
+    "para": 41,
+    "viStart": 637.838,
+    "viEnd": 644.719
   },
   {
     "start": 1252.18,
     "end": 1283.06,
     "text": "The only case in which the higher ground has been taken on principle and maintained with consistency, by any but an individual here and there, is that of religious belief: a case instructive in many ways, and not least so as forming a most striking instance of the fallibility of what is called the moral sense: for the odium theologicum, in a sincere bigot, is one of the most unequivocal cases of moral feeling.",
     "translation": "Trường hợp duy nhất mà lập trường cao hơn được xác lập trên cơ sở nguyên tắc và duy trì một cách nhất quán, bởi bất kỳ nhóm nào ngoài một vài cá nhân rải rác đây đó, là trường hợp của tín ngưỡng tôn giáo: một trường hợp mang lại nhiều bài học theo nhiều cách, và không kém phần quan trọng là nó tạo thành một minh chứng nổi bật nhất về tính dễ sai lầm của cái gọi là lương tri đạo đức: bởi lẽ lòng thù hận thần học (odium theologicum) ở một kẻ cuồng tín chân thành là một trong những biểu hiện rõ rệt nhất của tình cảm đạo đức.",
-    "para": 41
+    "para": 41,
+    "viStart": 644.979,
+    "viEnd": 665.062
   },
   {
     "start": 1284.18,
     "end": 1296.74,
     "text": "Those who first broke the yoke of what called itself the Universal Church, were in general as little willing to permit difference of religious opinion as that church itself.",
     "translation": "Những người đầu tiên phá vỡ ách thống trị của cái tự xưng là Giáo hội Phổ quát nhìn chung cũng ít sẵn lòng cho phép sự khác biệt về quan điểm tôn giáo chẳng kém gì chính giáo hội đó.",
-    "para": 41
+    "para": 41,
+    "viStart": 665.322,
+    "viEnd": 672.119
   },
   {
     "start": 1297.66,
     "end": 1323.46,
     "text": "But when the heat of the conflict was over, without giving a complete victory to any party, and each church or sect was reduced to limit its hopes to retaining possession of the ground it already occupied; minorities, seeing that they had no chance of becoming majorities, were under the necessity of pleading to those whom they could not convert, for permission to differ.",
     "translation": "Nhưng khi sức nóng của cuộc xung đột qua đi mà không đem lại chiến thắng trọn vẹn cho bất kỳ bên nào, và mỗi giáo hội hay giáo phái buộc phải giới hạn hy vọng của mình vào việc giữ vững mảnh đất mình đang chiếm giữ; các nhóm thiểu số, thấy rằng mình không có cơ hội trở thành đa số, buộc phải cầu xin những người mà họ không thể cải đạo cho phép mình được khác biệt.",
-    "para": 42
+    "para": 42,
+    "viStart": 672.379,
+    "viEnd": 685.787
   },
   {
     "start": 1324.76,
     "end": 1341.12,
     "text": "It is accordingly on this battle-field, almost solely, that the rights of the individual against society have been asserted on broad grounds of principle, and the claim of society to exercise authority over dissentients, openly controverted.",
     "translation": "Theo đó, hầu như chỉ trên chiến trường này, quyền của cá nhân chống lại xã hội mới được khẳng định trên những cơ sở nguyên tắc rộng lớn, và yêu sách của xã hội đòi thực thi quyền uy đối với những người bất đồng quan điểm mới bị phản bác công khai.",
-    "para": 43
+    "para": 43,
+    "viStart": 686.047,
+    "viEnd": 695.046
   },
   {
     "start": 1343.0,
     "end": 1360.18,
     "text": "The great writers to whom the world owes what religious liberty it possesses, have mostly asserted freedom of conscience as an indefeasible right, and denied absolutely that a human being is accountable to others for his religious belief.",
     "translation": "Các tác gia vĩ đại mà thế giới mang ơn vì nền tự do tôn giáo hiện có phần lớn đều khẳng định tự do lương tâm là một quyền bất khả xâm phạm, và phủ nhận tuyệt đối việc một con người phải chịu trách nhiệm trước người khác về tín ngưỡng tôn giáo của mình.",
-    "para": 44
+    "para": 44,
+    "viStart": 695.306,
+    "viEnd": 704.515
   },
   {
     "start": 1361.48,
     "end": 1382.5,
     "text": "Yet so natural to mankind is intolerance in whatever they really care about, that religious freedom has hardly anywhere been practically realised, except where religious indifference, which dislikes to have its peace disturbed by theological quarrels, has added its weight to the scale.",
     "translation": "Thế nhưng sự bất khoan dung trong bất cứ điều gì mà con người thực sự quan tâm lại tự nhiên đối với nhân loại đến mức tự do tôn giáo hầu như chưa từng được hiện thực hóa ở đâu, ngoại trừ ở những nơi mà sự thờ ơ với tôn giáo — vốn không thích sự yên bình của mình bị quấy rầy bởi các cuộc tranh cãi thần học — đã đặt thêm sức nặng của nó lên cán cân.",
-    "para": 45
+    "para": 45,
+    "viStart": 704.775,
+    "viEnd": 717.614
   },
   {
     "start": 1384.14,
     "end": 1394.76,
     "text": "In the minds of almost all religious persons, even in the most tolerant countries, the duty of toleration is admitted with tacit reserves.",
     "translation": "Trong tâm trí của hầu hết những người sùng đạo, ngay cả ở những quốc gia khoan dung nhất, bổn phận khoan dung vẫn chỉ được thừa nhận kèm theo những bảo lưu ngầm.",
-    "para": 46
+    "para": 46,
+    "viStart": 717.874,
+    "viEnd": 723.424
   },
   {
     "start": 1396.26,
     "end": 1419.94,
     "text": "One person will bear with dissent in matters of church government, but not of dogma; another can tolerate everybody, short of a Papist or a Unitarian; another, every one who believes in revealed religion; a few extend their charity a little further, but stop at the belief in a God and in a future state.",
     "translation": "Một người sẽ chấp nhận sự bất đồng trong các vấn đề về tổ chức giáo hội, nhưng không chấp nhận trong giáo điều; người khác có thể khoan dung với tất cả mọi người, trừ tín đồ Công giáo La Mã hay phái Nhất vị luận; người khác nữa chỉ khoan dung với bất kỳ ai tin vào tôn giáo mặc khải; một số ít mở rộng lòng bác ái xa hơn một chút, nhưng dừng lại ở niềm tin vào Thượng đế và thế giới bên kia.",
-    "para": 47
+    "para": 47,
+    "viStart": 723.684,
+    "viEnd": 738.016
   },
   {
     "start": 1420.84,
     "end": 1429.88,
     "text": "Wherever the sentiment of the majority is still genuine and intense, it is found to have abated little of its claim to be obeyed.",
     "translation": "Bất cứ nơi nào tình cảm của số đông vẫn còn chân thực và mãnh liệt, người ta đều thấy nó hầu như không hề giảm bớt yêu sách đòi hỏi phải được tuân phục.",
-    "para": 47
+    "para": 47,
+    "viStart": 738.276,
+    "viEnd": 743.609
   },
   {
     "start": 1433.5,
     "end": 1469.1,
     "text": "In England, from the peculiar circumstances of our political history, though the yoke of opinion is perhaps heavier, that of law is lighter, than in most other countries of Europe; and there is considerable jealousy of direct interference, by the legislative or the executive power, with private conduct; not so much from any just regard for the independence of the individual, as from the still subsisting habit of looking on the government as representing an opposite interest to the public.",
     "translation": "Ở nước Anh, do những hoàn cảnh đặc thù trong lịch sử chính trị của chúng ta, mặc dù ách thống trị của dư luận có lẽ nặng nề hơn, nhưng ách thống trị của pháp luật lại nhẹ hơn so với hầu hết các nước châu Âu khác; và tồn tại sự cảnh giác đáng kể đối với sự can thiệp trực tiếp của quyền lập pháp hay hành pháp vào hành vi riêng tư; không hẳn vì sự tôn trọng đúng đắn đối với nền độc lập của cá nhân, mà vì thói quen vẫn còn tồn tại là nhìn nhận chính quyền như đại diện cho một lợi ích đối lập với công chúng.",
-    "para": 48
+    "para": 48,
+    "viStart": 743.869,
+    "viEnd": 762.789
   },
   {
     "start": 1470.44,
     "end": 1478.2,
     "text": "The majority have not yet learnt to feel the power of the government their power, or its opinions their opinions.",
     "translation": "Số đông vẫn chưa học cách cảm nhận quyền lực của chính quyền là quyền lực của chính mình, hay quan điểm của chính quyền là quan điểm của chính mình.",
-    "para": 49
+    "para": 49,
+    "viStart": 763.049,
+    "viEnd": 768.213
   },
   {
     "start": 1479.12,
     "end": 1489.08,
     "text": "When they do so, individual liberty will probably be as much exposed to invasion from the government, as it already is from public opinion.",
     "translation": "Khi họ làm vậy, tự do cá nhân có lẽ sẽ đứng trước nguy cơ bị xâm phạm từ phía chính quyền chẳng kém gì từ phía dư luận như hiện nay.",
-    "para": 49
+    "para": 49,
+    "viStart": 768.473,
+    "viEnd": 773.595
   },
   {
     "start": 1489.98,
     "end": 1525.8,
     "text": "But, as yet, there is a considerable amount of feeling ready to be called forth against any attempt of the law to control individuals in things in which they have not hitherto been accustomed to be controlled by it; and this with very little discrimination as to whether the matter is, or is not, within the legitimate sphere of legal control; insomuch that the feeling, highly salutary on the whole, is perhaps quite as often misplaced as well grounded in the particular instances of its application.",
     "translation": "Nhưng cho đến lúc này, vẫn còn một lượng tình cảm đáng kể sẵn sàng trỗi dậy chống lại bất kỳ nỗ lực nào của pháp luật nhằm kiểm soát cá nhân trong những việc mà trước nay họ chưa quen bị pháp luật kiểm soát; và điều này diễn ra với rất ít sự phân biệt xem vấn đề đó có thuộc hay không thuộc phạm vi chính đáng của sự kiểm soát pháp lý; đến mức thứ tình cảm nhìn chung rất lành mạnh ấy có lẽ thường bị đặt nhầm chỗ cũng nhiều như khi có cơ sở vững chắc trong các trường hợp áp dụng cụ thể.",
-    "para": 49
+    "para": 49,
+    "viStart": 773.855,
+    "viEnd": 791.613
   },
   {
     "start": 1527.12,
     "end": 1537.0,
     "text": "There is, in fact, no recognised principle by which the propriety or impropriety of government interference is customarily tested.",
     "translation": "Trên thực tế, không có nguyên tắc nào được thừa nhận để người ta thường dùng làm thước đo kiểm tra tính thích đáng hay không thích đáng của sự can thiệp của chính quyền.",
-    "para": 50
+    "para": 50,
+    "viStart": 791.873,
+    "viEnd": 797.523
   },
   {
     "start": 1537.98,
     "end": 1541.44,
     "text": "People decide according to their personal preferences.",
     "translation": "Người ta quyết định theo sở thích cá nhân của mình.",
-    "para": 50
+    "para": 50,
+    "viStart": 797.783,
+    "viEnd": 799.5
   },
   {
     "start": 1542.88,
     "end": 1563.98,
     "text": "Some, whenever they see any good to be done, or evil to be remedied, would willingly instigate the government to undertake the business; while others prefer to bear almost any amount of social evil, rather than add one to the departments of human interests amenable to governmental control.",
     "translation": "Một số người, hễ thấy có điều tốt nào cần làm hay tệ nạn nào cần khắc phục, đều sẵn sàng xúi giục chính quyền đứng ra đảm nhận việc đó; trong khi những người khác thà chịu đựng hầu như bất kỳ mức độ tệ nạn xã hội nào còn hơn là thêm dù chỉ một lĩnh vực lợi ích nhân sinh vào diện chịu sự kiểm soát của chính quyền.",
-    "para": 51
+    "para": 51,
+    "viStart": 799.76,
+    "viEnd": 811.719
   },
   {
     "start": 1565.22,
     "end": 1599.12,
     "text": "And men range themselves on one or the other side in any particular case, according to this general direction of their sentiments; or according to the degree of interest which they feel in the particular thing which it is proposed that the government should do, or according to the belief they entertain that the government would, or would not, do it in the manner they prefer; but very rarely on account of any opinion to which they consistently adhere, as to what things are fit to be done by a government.",
     "translation": "Và người ta tự xếp mình về phía này hay phía kia trong bất kỳ trường hợp cụ thể nào theo chiều hướng tình cảm chung này; hoặc theo mức độ quan tâm của họ đối với việc cụ thể đang được đề xuất để chính quyền làm, hoặc theo niềm tin của họ rằng chính quyền sẽ làm hay không làm việc đó theo cách họ ưa thích; nhưng rất hiếm khi dựa trên một quan điểm mà họ kiên trì theo đuổi về việc những gì là thích hợp để một chính quyền thực hiện.",
-    "para": 52
+    "para": 52,
+    "viStart": 811.979,
+    "viEnd": 827.78
   },
   {
     "start": 1600.12,
     "end": 1619.14,
     "text": "And it seems to me that in consequence of this absence of rule or principle, one side is at present as often wrong as the other; the interference of government is, with about equal frequency, improperly invoked and improperly condemned.",
     "translation": "Và đối với tôi, dường như do sự vắng bóng của quy tắc hay nguyên tắc này mà hiện nay bên nào cũng thường sai ngang nhau; sự can thiệp của chính quyền bị viện đến một cách không thích đáng và bị lên án một cách không thích đáng với tần suất xấp xỉ như nhau.",
-    "para": 52
+    "para": 52,
+    "viStart": 828.04,
+    "viEnd": 837.078
   },
   {
     "start": 1620.9,
     "end": 1643.84,
     "text": "The object of this Essay is to assert one very simple principle, as entitled to govern absolutely the dealings of society with the individual in the way of compulsion and control, whether the means used be physical force in the form of legal penalties, or the moral coercion of public opinion.",
     "translation": "Mục đích của bài tiểu luận này là khẳng định một nguyên tắc rất đơn giản, xứng đáng chi phối tuyệt đối cách ứng xử của xã hội đối với cá nhân trên phương diện cưỡng chế và kiểm soát, bất kể phương tiện được sử dụng là vũ lực vật chất dưới hình thức các hình phạt pháp lý hay sự cưỡng ép tinh thần của dư luận.",
-    "para": 53
+    "para": 53,
+    "viStart": 837.338,
+    "viEnd": 848.377
   },
   {
     "start": 1643.84,
     "end": 1659.76,
     "text": "That principle is, that the sole end for which mankind are warranted, individually or collectively, in interfering with the liberty of action of any of their number, is self-protection.",
     "translation": "Nguyên tắc đó là: mục đích duy nhất mà nhân loại được quyền, với tư cách cá nhân hay tập thể, can thiệp vào quyền tự do hành động của bất kỳ thành viên nào trong số mình, là sự tự vệ.",
-    "para": 53
+    "para": 53,
+    "viStart": 848.637,
+    "viEnd": 855.712
   },
   {
     "start": 1661.08,
     "end": 1672.62,
     "text": "That the only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others.",
     "translation": "Rằng mục đích duy nhất mà quyền lực có thể được thực thi một cách chính đáng đối với bất kỳ thành viên nào của một cộng đồng văn minh, trái với ý muốn của người đó, là để ngăn ngừa tổn hại cho người khác.",
-    "para": 54
+    "para": 54,
+    "viStart": 855.972,
+    "viEnd": 863.333
   },
   {
     "start": 1673.94,
     "end": 1679.68,
     "text": "His own good, either physical or moral, is not a sufficient warrant.",
     "translation": "Lợi ích của chính người đó, dù là về thể chất hay tinh thần, không phải là lý do đầy đủ.",
-    "para": 55
+    "para": 55,
+    "viStart": 863.593,
+    "viEnd": 867.041
   },
   {
     "start": 1680.66,
     "end": 1696.36,
     "text": "He cannot rightfully be compelled to do or forbear because it will be better for him to do so, because it will make him happier, because, in the opinions of others, to do so would be wise, or even right.",
     "translation": "Người đó không thể bị cưỡng ép một cách chính đáng phải làm hay kiêng làm một việc chỉ vì làm thế sẽ tốt hơn cho anh ta, vì điều đó sẽ khiến anh ta hạnh phúc hơn, hay vì theo quan điểm của người khác, làm thế là khôn ngoan, hoặc thậm chí là đúng đắn.",
-    "para": 55
+    "para": 55,
+    "viStart": 867.301,
+    "viEnd": 876.708
   },
   {
     "start": 1697.36,
     "end": 1711.82,
     "text": "These are good reasons for remonstrating with him, or reasoning with him, or persuading him, or entreating him, but not for compelling him, or visiting him with any evil in case he do otherwise.",
     "translation": "Đó là những lý do chính đáng để can ngăn anh ta, hoặc lý lẽ với anh ta, hoặc thuyết phục anh ta, hoặc khẩn nài anh ta, nhưng không phải để cưỡng ép anh ta, hay giáng xuống anh ta bất kỳ tai họa nào nếu anh ta làm khác đi.",
-    "para": 55
+    "para": 55,
+    "viStart": 876.968,
+    "viEnd": 885.493
   },
   {
     "start": 1713.02,
     "end": 1722.86,
     "text": "To justify that, the conduct from which it is desired to deter him must be calculated to produce evil to some one else.",
     "translation": "Để biện minh cho điều đó, hành vi mà người ta muốn ngăn cản anh ta phải có khả năng gây ra tổn hại cho một người nào khác.",
-    "para": 56
+    "para": 56,
+    "viStart": 885.753,
+    "viEnd": 889.917
   },
   {
     "start": 1723.84,
     "end": 1731.8,
     "text": "The only part of the conduct of any one, for which he is amenable to society, is that which concerns others.",
     "translation": "Phần duy nhất trong hành vi của bất kỳ ai mà người đó phải chịu trách nhiệm trước xã hội là phần liên quan đến người khác.",
-    "para": 56
+    "para": 56,
+    "viStart": 890.177,
+    "viEnd": 894.419
   },
   {
     "start": 1732.74,
     "end": 1739.92,
     "text": "In the part which merely concerns himself, his independence is, of right, absolute.",
     "translation": "Trong phần chỉ liên quan đến chính bản thân mình, sự độc lập của người đó, xét về mặt quyền, là tuyệt đối.",
-    "para": 56
+    "para": 56,
+    "viStart": 894.679,
+    "viEnd": 898.884
   },
   {
     "start": 1739.92,
     "end": 1747.48,
     "text": "Over himself, over his own body and mind, the individual is sovereign.",
     "translation": "Đối với chính bản thân mình, đối với thân thể và tâm trí của chính mình, cá nhân là chủ quyền tối cao.",
-    "para": 56
+    "para": 56,
+    "viStart": 899.144,
+    "viEnd": 902.911
   },
   {
     "start": 1749.38,
     "end": 1758.42,
     "text": "It is, perhaps, hardly necessary to say that this doctrine is meant to apply only to human beings in the maturity of their faculties.",
     "translation": "Có lẽ hầu như không cần phải nói rằng học thuyết này chỉ nhằm áp dụng cho những con người đang ở độ chín muồi của các năng lực.",
-    "para": 57
+    "para": 57,
+    "viStart": 903.171,
+    "viEnd": 908.13
   },
   {
     "start": 1759.12,
     "end": 1767.0,
     "text": "We are not speaking of children, or of young persons below the age which the law may fix as that of manhood or womanhood.",
     "translation": "Chúng ta không nói đến trẻ em, hay những người trẻ tuổi dưới độ tuổi mà pháp luật có thể quy định là tuổi trưởng thành của nam giới hay nữ giới.",
-    "para": 57
+    "para": 57,
+    "viStart": 908.39,
+    "viEnd": 913.665
   },
   {
     "start": 1767.64,
     "end": 1777.5,
     "text": "Those who are still in a state to require being taken care of by others, must be protected against their own actions as well as against external injury.",
     "translation": "Những người vẫn đang trong tình trạng cần được người khác chăm sóc phải được bảo vệ khỏi chính hành động của họ cũng như khỏi những tổn hại từ bên ngoài.",
-    "para": 57
+    "para": 57,
+    "viStart": 913.925,
+    "viEnd": 919.09
   },
   {
     "start": 1778.58,
     "end": 1789.46,
     "text": "For the same reason, we may leave out of consideration those backward states of society in which the race itself may be considered as in its nonage.",
     "translation": "Vì cùng một lý do, chúng ta có thể gác sang một bên những trạng thái lạc hậu của xã hội mà ở đó bản thân chủng tộc có thể được coi là đang ở tuổi vị thành niên.",
-    "para": 57
+    "para": 57,
+    "viStart": 919.35,
+    "viEnd": 925.187
   },
   {
     "start": 1790.48,
     "end": 1811.54,
     "text": "The early difficulties in the way of spontaneous progress are so great, that there is seldom any choice of means for overcoming them; and a ruler full of the spirit of improvement is warranted in the use of any expedients that will attain an end, perhaps otherwise unattainable.",
     "translation": "Những khó khăn ban đầu trên con đường tiến bộ tự phát lớn đến mức hiếm khi có sự lựa chọn phương tiện để vượt qua chúng; và một nhà cai trị tràn đầy tinh thần cải tiến được quyền sử dụng bất kỳ phương sách nào có thể đạt tới mục đích mà nếu không dùng chúng thì có lẽ không thể đạt được.",
-    "para": 58
+    "para": 58,
+    "viStart": 925.447,
+    "viEnd": 936.16
   },
   {
     "start": 1812.7,
     "end": 1825.9,
     "text": "Despotism is a legitimate mode of government in dealing with barbarians, provided the end be their improvement, and the means justified by actually effecting that end.",
     "translation": "Chế độ chuyên chế là một phương thức cai trị chính đáng khi đối xử với các dân tộc man di, miễn là mục đích là sự tiến bộ của họ, và các phương tiện được biện minh bằng việc thực sự đạt được mục đích đó.",
-    "para": 59
+    "para": 59,
+    "viStart": 936.42,
+    "viEnd": 944.067
   },
   {
     "start": 1826.94,
     "end": 1839.72,
     "text": "Liberty, as a principle, has no application to any state of things anterior to the time when mankind have become capable of being improved by free and equal discussion.",
     "translation": "Tự do, với tư cách một nguyên tắc, không có chỗ áp dụng cho bất kỳ trạng thái sự việc nào trước thời điểm nhân loại đã trở nên có khả năng tiến bộ nhờ sự thảo luận tự do và bình đẳng.",
-    "para": 59
+    "para": 59,
+    "viStart": 944.327,
+    "viEnd": 951.26
   },
   {
     "start": 1840.72,
     "end": 1850.52,
     "text": "Until then, there is nothing for them but implicit obedience to an Akbar or a Charlemagne, if they are so fortunate as to find one.",
     "translation": "Cho đến lúc đó, chẳng có gì dành cho họ ngoài sự phục tùng tuyệt đối trước một Akbar hay một Charlemagne, nếu họ đủ may mắn để tìm thấy một vị như vậy.",
-    "para": 59
+    "para": 59,
+    "viStart": 951.52,
+    "viEnd": 957.436
   },
   {
     "start": 1851.3,
     "end": 1881.9,
     "text": "But as soon as mankind have attained the capacity of being guided to their own improvement by conviction or persuasion (a period long since reached in all nations with whom we need here concern ourselves), compulsion, either in the direct form or in that of pains and penalties for non-compliance, is no longer admissible as a means to their own good, and justifiable only for the security of others.",
     "translation": "Nhưng ngay khi nhân loại đã đạt được năng lực tự dẫn dắt mình đến sự tiến bộ thông qua sự thuyết phục hay tin phục (một giai đoạn đã đạt được từ lâu ở tất cả các quốc gia mà chúng ta cần quan tâm ở đây), thì sự cưỡng chế, dù dưới hình thức trực tiếp hay dưới hình thức đau đớn và hình phạt cho việc không tuân thủ, không còn có thể chấp nhận được như một phương tiện cho lợi ích của chính họ nữa, mà chỉ chính đáng vì sự an toàn của những người khác.",
-    "para": 59
+    "para": 59,
+    "viStart": 957.696,
+    "viEnd": 974.023
   },
   {
     "start": 1884.22,
     "end": 1897.12,
     "text": "It is proper to state that I forego any advantage which could be derived to my argument from the idea of abstract right, as a thing independent of utility.",
     "translation": "Cần phải nói rõ rằng tôi từ bỏ mọi lợi thế có thể rút ra cho lập luận của mình từ ý niệm về quyền trừu tượng, như một thứ độc lập với tính hữu ích.",
-    "para": 60
+    "para": 60,
+    "viStart": 974.283,
+    "viEnd": 980.042
   },
   {
     "start": 1898.12,
     "end": 1913.04,
     "text": "I regard utility as the ultimate appeal on all ethical questions; but it must be utility in the largest sense, grounded on the permanent interests of man as a progressive being.",
     "translation": "Tôi coi tính hữu ích là thẩm quyền tối hậu cho mọi vấn đề đạo đức; nhưng đó phải là tính hữu ích theo nghĩa rộng lớn nhất, đặt nền tảng trên những lợi ích lâu dài của con người với tư cách một sinh thể biết tiến bộ.",
-    "para": 60
+    "para": 60,
+    "viStart": 980.302,
+    "viEnd": 987.742
   },
   {
     "start": 1914.1,
     "end": 1928.56,
     "text": "Those interests, I contend, authorise the subjection of individual spontaneity to external control, only in respect to those actions of each, which concern the interest of other people.",
     "translation": "Tôi khẳng định rằng những lợi ích đó chỉ cho phép đặt tính tự phát của cá nhân dưới sự kiểm soát từ bên ngoài đối với những hành động của mỗi người có liên quan đến lợi ích của người khác.",
-    "para": 60
+    "para": 60,
+    "viStart": 988.002,
+    "viEnd": 994.406
   },
   {
     "start": 1929.7,
     "end": 1942.08,
     "text": "If any one does an act hurtful to others, there is a primâ facie case for punishing him, by law, or, where legal penalties are not safely applicable, by general disapprobation.",
     "translation": "Nếu bất kỳ ai làm một hành vi gây hại cho người khác, thì hiển nhiên có cơ sở ban đầu (primâ facie) để trừng phạt người đó, bằng pháp luật, hoặc ở nơi các hình phạt pháp lý không thể áp dụng an toàn thì bằng sự phản đối chung của xã hội.",
-    "para": 60
+    "para": 60,
+    "viStart": 994.666,
+    "viEnd": 1003.628
   },
   {
     "start": 1944.36,
     "end": 1987.48,
     "text": "There are also many positive acts for the benefit of others, which he may rightfully be compelled to perform; such as, to give evidence in a court of justice; to bear his fair share in the common defence, or in any other joint work necessary to the interest of the society of which he enjoys the protection; and to perform certain acts of individual beneficence, such as saving a fellow-creature's life, or interposing to protect the defenceless against ill-usage, things which whenever it is obviously a man's duty to do, he may rightfully be made responsible to society for not doing.",
     "translation": "Cũng có nhiều hành vi tích cực vì lợi ích của người khác mà người đó có thể bị cưỡng ép một cách chính đáng phải thực hiện; chẳng hạn như làm chứng trước tòa án; gánh vác phần công bằng của mình trong công cuộc phòng thủ chung, hoặc trong bất kỳ công việc chung nào khác cần thiết cho lợi ích của xã hội mà anh ta được hưởng sự bảo vệ; và thực hiện một số hành vi nhân ái cá nhân nhất định, như cứu mạng đồng loại, hoặc can thiệp bảo vệ kẻ yếu thế khỏi bị ngược đãi — những việc mà bất cứ khi nào rõ ràng là bổn phận của một người phải làm, thì anh ta có thể bị buộc chịu trách nhiệm trước xã hội một cách chính đáng nếu không làm.",
-    "para": 61
+    "para": 61,
+    "viStart": 1003.888,
+    "viEnd": 1025.769
   },
   {
     "start": 1988.74,
     "end": 2000.2,
     "text": "A person may cause evil to others not only by his actions but by his inaction, and in either case he is justly accountable to them for the injury.",
     "translation": "Một người có thể gây ra tổn hại cho người khác không chỉ bằng hành động mà còn bằng sự không hành động của mình, và trong cả hai trường hợp anh ta đều phải chịu trách nhiệm một cách công bằng trước họ về tổn hại đó.",
-    "para": 62
+    "para": 62,
+    "viStart": 1026.029,
+    "viEnd": 1033.867
   },
   {
     "start": 2001.66,
     "end": 2008.76,
     "text": "The latter case, it is true, requires a much more cautious exercise of compulsion than the former.",
     "translation": "Đúng là trường hợp sau đòi hỏi sự thực thi cưỡng chế thận trọng hơn nhiều so với trường hợp trước.",
-    "para": 63
+    "para": 63,
+    "viStart": 1034.127,
+    "viEnd": 1037.538
   },
   {
     "start": 2009.84,
     "end": 2021.67,
     "text": "To make any one answerable for doing evil to others, is the rule; to make him answerable for not preventing evil, is, comparatively speaking, the exception.",
     "translation": "Bắt bất kỳ ai chịu trách nhiệm vì đã gây hại cho người khác là quy tắc; bắt anh ta chịu trách nhiệm vì đã không ngăn ngừa tổn hại, nói một cách tương đối, là ngoại lệ.",
-    "para": 63
+    "para": 63,
+    "viStart": 1037.798,
+    "viEnd": 1044.353
   },
   {
     "start": 2023.49,
     "end": 2029.01,
     "text": "Yet there are many cases clear enough and grave enough to justify that exception.",
     "translation": "Tuy nhiên có nhiều trường hợp đủ rõ ràng và đủ nghiêm trọng để biện minh cho ngoại lệ đó.",
-    "para": 64
+    "para": 64,
+    "viStart": 1044.613,
+    "viEnd": 1047.979
   },
   {
     "start": 2030.29,
     "end": 2044.27,
     "text": "In all things which regard the external relations of the individual, he is de jure amenable to those whose interests are concerned, and if need be, to society as their protector.",
     "translation": "Trong mọi việc liên quan đến các mối quan hệ bên ngoài của cá nhân, về mặt pháp lý (de jure) anh ta phải chịu trách nhiệm trước những người có lợi ích liên quan, và nếu cần thiết, trước xã hội với tư cách người bảo vệ họ.",
-    "para": 65
+    "para": 65,
+    "viStart": 1048.239,
+    "viEnd": 1056.077
   },
   {
     "start": 2045.69,
     "end": 2077.49,
     "text": "There are often good reasons for not holding him to the responsibility; but these reasons must arise from the special expediencies of the case: either because it is a kind of case in which he is on the whole likely to act better, when left to his own discretion, than when controlled in any way in which society have it in their power to control him; or because the attempt to exercise control would produce other evils, greater than those which it would prevent.",
     "translation": "Thường có những lý do chính đáng để không truy cứu trách nhiệm của anh ta; nhưng những lý do này phải xuất phát từ những tính toán thực tiễn đặc thù của trường hợp đó: hoặc vì đó là loại trường hợp mà nhìn chung anh ta có khả năng hành động tốt hơn khi được để tự quyết, so với khi bị kiểm soát theo bất kỳ cách nào mà xã hội có quyền lực để kiểm soát anh ta; hoặc vì nỗ lực thực thi sự kiểm soát sẽ gây ra những tác hại khác lớn hơn những tác hại mà nó ngăn ngừa được.",
-    "para": 66
+    "para": 66,
+    "viStart": 1056.337,
+    "viEnd": 1073.508
   },
   {
     "start": 2078.47,
     "end": 2104.13,
     "text": "When such reasons as these preclude the enforcement of responsibility, the conscience of the agent himself should step into the vacant judgment seat, and protect those interests of others which have no external protection; judging himself all the more rigidly, because the case does not admit of his being made accountable to the judgment of his fellow-creatures.",
     "translation": "Khi những lý do như vậy ngăn cản việc thực thi trách nhiệm, lương tâm của chính chủ thể hành động phải bước lên chiếc ghế phán xét còn bỏ trống ấy, và bảo vệ những lợi ích của người khác vốn không có sự bảo vệ từ bên ngoài; tự phán xét mình càng nghiêm khắc hơn, bởi vì trường hợp đó không cho phép anh ta bị buộc phải chịu trách nhiệm trước sự phán xét của đồng loại.",
-    "para": 66
+    "para": 66,
+    "viStart": 1073.768,
+    "viEnd": 1086.932
   },
   {
     "start": 2105.77,
     "end": 2131.43,
     "text": "But there is a sphere of action in which society, as distinguished from the individual, has, if any, only an indirect interest; comprehending all that portion of a person's life and conduct which affects only himself, or if it also affects others, only with their free, voluntary, and undeceived consent and participation.",
     "translation": "Nhưng có một lĩnh vực hành động mà trong đó xã hội, khi phân biệt với cá nhân, nếu có cũng chỉ có một mối quan tâm gián tiếp; bao gồm toàn bộ phần đời sống và hành vi của một người chỉ ảnh hưởng đến chính bản thân người đó, hoặc nếu có ảnh hưởng đến người khác thì chỉ với sự đồng thuận và tham gia tự do, tự nguyện và không bị lừa dối của họ.",
-    "para": 67
+    "para": 67,
+    "viStart": 1087.192,
+    "viEnd": 1100.163
   },
   {
     "start": 2132.91,
     "end": 2150.97,
     "text": "When I say only himself, I mean directly, and in the first instance: for whatever affects himself, may affect others through himself; and the objection which may be grounded on this contingency, will receive consideration in the sequel.",
     "translation": "Khi tôi nói chỉ ảnh hưởng đến chính mình, ý tôi là một cách trực tiếp và ngay từ đầu: bởi vì bất cứ điều gì ảnh hưởng đến bản thân người đó cũng có thể ảnh hưởng đến người khác thông qua chính người đó; và sự phản bác có thể đặt nền tảng trên khả năng này sẽ được xem xét trong phần tiếp theo.",
-    "para": 68
+    "para": 68,
+    "viStart": 1100.423,
+    "viEnd": 1110.776
   },
   {
     "start": 2152.21,
     "end": 2156.01,
     "text": "This, then, is the appropriate region of human liberty.",
     "translation": "Vậy thì, đây chính là địa hạt thích hợp của tự do con người.",
-    "para": 69
+    "para": 69,
+    "viStart": 1111.036,
+    "viEnd": 1113.206
   },
   {
     "start": 2156.93,
     "end": 2179.89,
     "text": "It comprises, first, the inward domain of consciousness; demanding liberty of conscience, in the most comprehensive sense; liberty of thought and feeling; absolute freedom of opinion and sentiment on all subjects, practical or speculative, scientific, moral, or theological.",
     "translation": "Thứ nhất, nó bao gồm lãnh địa nội tâm của ý thức; đòi hỏi tự do lương tâm theo nghĩa toàn diện nhất; tự do tư tưởng và tình cảm; tự do tuyệt đối về quan điểm và cảm xúc đối với mọi chủ đề, dù thực tiễn hay suy biện, khoa học, đạo đức hay thần học.",
-    "para": 69
+    "para": 69,
+    "viStart": 1113.466,
+    "viEnd": 1123.385
   },
   {
     "start": 2181.61,
     "end": 2207.71,
     "text": "The liberty of expressing and publishing opinions may seem to fall under a different principle, since it belongs to that part of the conduct of an individual which concerns other people; but, being almost of as much importance as the liberty of thought itself, and resting in great part on the same reasons, is practically inseparable from it.",
     "translation": "Quyền tự do bày tỏ và công bố quan điểm có vẻ thuộc về một nguyên tắc khác, vì nó thuộc về phần hành vi của cá nhân có liên quan đến người khác; nhưng vì nó có tầm quan trọng gần như ngang bằng với chính tự do tư tưởng, và phần lớn dựa trên cùng những lý do đó, nên trên thực tế không thể tách rời khỏi tự do tư tưởng.",
-    "para": 70
+    "para": 70,
+    "viStart": 1123.645,
+    "viEnd": 1135.454
   },
   {
     "start": 2209.11,
     "end": 2236.21,
     "text": "Secondly, the principle requires liberty of tastes and pursuits; of framing the plan of our life to suit our own character; of doing as we like, subject to such consequences as may follow: without impediment from our fellow-creatures, so long as what we do does not harm them, even though they should think our conduct foolish, perverse, or wrong.",
     "translation": "Thứ hai, nguyên tắc này đòi hỏi quyền tự do về thị hiếu và theo đuổi mục tiêu; tự do hoạch định kế hoạch cuộc đời sao cho phù hợp với tính cách của chính mình; tự do làm những gì mình thích, tự chịu những hệ quả có thể xảy ra: không bị cản trở bởi đồng loại, miễn là những gì chúng ta làm không gây hại cho họ, ngay cả khi họ cho rằng hành vi của chúng ta là ngu ngốc, ngang trái hay sai lầm.",
-    "para": 71
+    "para": 71,
+    "viStart": 1135.714,
+    "viEnd": 1150.47
   },
   {
     "start": 2237.51,
     "end": 2259.63,
     "text": "Thirdly, from this liberty of each individual, follows the liberty, within the same limits, of combination among individuals; freedom to unite, for any purpose not involving harm to others: the persons combining being supposed to be of full age, and not forced or deceived.",
     "translation": "Thứ ba, từ quyền tự do này của mỗi cá nhân, suy ra quyền tự do, trong cùng những giới hạn ấy, về việc kết hợp giữa các cá nhân; tự do liên kết vì bất kỳ mục đích nào không bao gồm việc gây hại cho người khác: với giả định rằng những người tham gia liên kết đều đã đủ tuổi trưởng thành, và không bị cưỡng ép hay lừa dối.",
-    "para": 72
+    "para": 72,
+    "viStart": 1150.73,
+    "viEnd": 1162.932
   },
   {
     "start": 2261.89,
     "end": 2277.69,
     "text": "No society in which these liberties are not, on the whole, respected, is free, whatever may be its form of government; and none is completely free in which they do not exist absolute and unqualified.",
     "translation": "Không có xã hội nào mà trong đó những quyền tự do này nhìn chung không được tôn trọng lại là một xã hội tự do, bất kể hình thức chính quyền của nó là gì; và không có xã hội nào hoàn toàn tự do nếu trong đó chúng không tồn tại một cách tuyệt đối và vô điều kiện.",
-    "para": 73
+    "para": 73,
+    "viStart": 1163.192,
+    "viEnd": 1173.151
   },
   {
     "start": 2278.41,
     "end": 2292.65,
     "text": "The only freedom which deserves the name, is that of pursuing our own good in our own way, so long as we do not attempt to deprive others of theirs, or impede their efforts to obtain it.",
     "translation": "Thứ tự do duy nhất xứng đáng với tên gọi ấy là tự do theo đuổi điều tốt đẹp của riêng chúng ta theo cách riêng của chúng ta, miễn là chúng ta không tìm cách tước đoạt điều tốt đẹp của người khác, hay cản trở nỗ lực đạt được nó của họ.",
-    "para": 73
+    "para": 73,
+    "viStart": 1173.411,
+    "viEnd": 1181.849
   },
   {
     "start": 2293.45,
     "end": 2299.89,
     "text": "Each is the proper guardian of his own health, whether bodily, or mental and spiritual.",
     "translation": "Mỗi người là người giám hộ thích hợp cho sức khỏe của chính mình, dù là về thể chất, hay về tinh thần và tâm linh.",
-    "para": 73
+    "para": 73,
+    "viStart": 1182.109,
+    "viEnd": 1186.347
   },
   {
     "start": 2300.91,
     "end": 2311.93,
     "text": "Mankind are greater gainers by suffering each other to live as seems good to themselves, than by compelling each to live as seems good to the rest.",
     "translation": "Nhân loại được lợi nhiều hơn khi để cho mỗi người sống theo cách có vẻ tốt đẹp đối với chính họ, hơn là ép buộc mỗi người sống theo cách có vẻ tốt đẹp đối với những người còn lại.",
-    "para": 73
+    "para": 73,
+    "viStart": 1186.607,
+    "viEnd": 1193.129
   },
   {
     "start": 2313.89,
     "end": 2329.77,
     "text": "Though this doctrine is anything but new, and, to some persons, may have the air of a truism, there is no doctrine which stands more directly opposed to the general tendency of existing opinion and practice.",
     "translation": "Mặc dù học thuyết này hoàn toàn không mới, và đối với một số người có thể mang dáng vẻ của một chân lý hiển nhiên, nhưng không có học thuyết nào đứng ở thế đối lập trực diện hơn với khuynh hướng chung của dư luận và thực tiễn hiện hành.",
-    "para": 74
+    "para": 74,
+    "viStart": 1193.389,
+    "viEnd": 1201.675
   },
   {
     "start": 2330.99,
     "end": 2343.33,
     "text": "Society has expended fully as much effort in the attempt (according to its lights) to compel people to conform to its notions of personal, as of social excellence.",
     "translation": "Xã hội đã bỏ ra nỗ lực chẳng kém gì nhau trong việc (theo nhận thức của riêng nó) ép buộc con người tuân theo các quan niệm của nó về sự hoàn thiện cá nhân cũng như về sự hoàn thiện xã hội.",
-    "para": 75
+    "para": 75,
+    "viStart": 1201.935,
+    "viEnd": 1209.054
   },
   {
     "start": 2344.49,
     "end": 2394.75,
     "text": "The ancient commonwealths thought themselves entitled to practise, and the ancient philosophers countenanced, the regulation of every part of private conduct by public authority, on the ground that the State had a deep interest in the whole bodily and mental discipline of every one of its citizens; a mode of thinking which may have been admissible in small republics surrounded by powerful enemies, in constant peril of being subverted by foreign attack or internal commotion, and to which even a short interval of relaxed energy and self-command might so easily be fatal, that they could not afford to wait for the salutary permanent effects of freedom.",
     "translation": "Các nước cộng hòa cổ đại tự cho mình có quyền thực hành, và các triết gia cổ đại cũng tán đồng, việc điều chỉnh mọi phần trong đời sống riêng tư bằng quyền lực công cộng, dựa trên lý do rằng Nhà nước có mối quan tâm sâu sắc đến toàn bộ kỷ luật thể chất và tinh thần của mỗi công dân; một lối tư duy có thể đã từng chấp nhận được ở các nước cộng hòa nhỏ bé bị vây quanh bởi những kẻ thù hùng mạnh, luôn trong tình trạng hiểm nguy bị lật đổ bởi ngoại xâm hay nội loạn, và đối với chúng, ngay cả một khoảng thời gian ngắn lơi lỏng nghị lực và tự chủ cũng có thể dễ dàng trở nên chí mạng, đến nỗi chúng không đủ khả năng chờ đợi những tác động lâu dài đầy lợi ích của tự do.",
-    "para": 76
+    "para": 76,
+    "viStart": 1209.314,
+    "viEnd": 1234.714
   },
   {
     "start": 2395.69,
     "end": 2454.13,
     "text": "In the modern world, the greater size of political communities, and above all, the separation between spiritual and temporal authority (which placed the direction of men's consciences in other hands than those which controlled their worldly affairs), prevented so great an interference by law in the details of private life; but the engines of moral repression have been wielded more strenuously against divergence from the reigning opinion in self-regarding, than even in social matters; religion, the most powerful of the elements which have entered into the formation of moral feeling, having almost always been governed either by the ambition of a hierarchy, seeking control over every department of human conduct, or by the spirit of Puritanism.",
     "translation": "Trong thế giới hiện đại, quy mô lớn hơn của các cộng đồng chính trị, và trên hết là sự tách biệt giữa quyền lực tinh thần và quyền lực thế tục (vốn đặt việc dẫn dắt lương tâm con người vào những bàn tay khác với những bàn tay kiểm soát công việc trần thế của họ), đã ngăn cản sự can thiệp quá lớn của pháp luật vào các chi tiết của đời sống riêng tư; nhưng các bộ máy đàn áp tinh thần lại được vận dụng quyết liệt hơn nữa để chống lại sự lệch khỏi quan điểm thống trị trong các vấn đề liên quan đến bản thân, thậm chí còn mạnh hơn cả trong các vấn đề xã hội; bởi tôn giáo, yếu tố mạnh mẽ nhất trong các yếu tố góp phần hình thành tình cảm đạo đức, hầu như luôn bị chi phối hoặc bởi tham vọng của một tầng lớp giáo phẩm muốn kiểm soát mọi lĩnh vực hành vi con người, hoặc bởi tinh thần Thanh giáo.",
-    "para": 76
+    "para": 76,
+    "viStart": 1234.974,
+    "viEnd": 1264.101
   },
   {
     "start": 2455.03,
     "end": 2470.09,
     "text": "And some of those modern reformers who have placed themselves in strongest opposition to the religions of the past, have been noway behind either churches or sects in their assertion of the right of spiritual domination: M.",
     "translation": "Và một số nhà cải cách hiện đại vốn tự đặt mình vào thế đối lập quyết liệt nhất với các tôn giáo quá khứ cũng chẳng hề kém cạnh các giáo hội hay giáo phái nào trong việc khẳng định quyền thống trị tinh thần: M.",
-    "para": 76
+    "para": 76,
+    "viStart": 1264.361,
+    "viEnd": 1272.0
   },
   {
     "start": 2472.69,
     "end": 2497.69,
     "text": "Comte, in particular, whose social system, as unfolded in his Traité de Politique Positive, aims at establishing (though by moral more than by legal appliances) a despotism of society over the individual, surpassing anything contemplated in the political ideal of the most rigid disciplinarian among the ancient philosophers.",
     "translation": "Comte, cụ thể là người có hệ thống xã hội được trình bày trong tác phẩm Traité de Politique Positive nhằm thiết lập (dù bằng các biện pháp tinh thần nhiều hơn là pháp lý) một nền chuyên chế của xã hội đối với cá nhân, vượt xa bất cứ điều gì từng được hình dung trong lý tưởng chính trị của nhà kỷ luật hà khắc nhất trong số các triết gia cổ đại.",
-    "para": 77
+    "para": 77,
+    "viStart": 1272.26,
+    "viEnd": 1284.819
   },
   {
     "start": 2499.47,
     "end": 2538.91,
     "text": "Apart from the peculiar tenets of individual thinkers, there is also in the world at large an increasing inclination to stretch unduly the powers of society over the individual, both by the force of opinion and even by that of legislation: and as the tendency of all the changes taking place in the world is to strengthen society, and diminish the power of the individual, this encroachment is not one of the evils which tend spontaneously to disappear, but, on the contrary, to grow more and more formidable.",
     "translation": "Ngoài những giáo thuyết riêng biệt của từng nhà tư tưởng, trên thế giới nói chung cũng đang có một khuynh hướng ngày càng gia tăng muốn kéo giãn quá mức quyền lực của xã hội đối với cá nhân, cả bằng sức mạnh của dư luận lẫn bằng sức mạnh của pháp luật: và vì khuynh hướng của mọi biến đổi đang diễn ra trên thế giới là củng cố xã hội và làm suy giảm sức mạnh của cá nhân, nên sự xâm lấn này không phải là một trong những tệ nạn có xu hướng tự biến mất, mà trái lại, ngày càng trở nên đáng gờm hơn.",
-    "para": 78
+    "para": 78,
+    "viStart": 1285.079,
+    "viEnd": 1303.284
   },
   {
     "start": 2540.39,
     "end": 2582.61,
     "text": "The disposition of mankind, whether as rulers or as fellow-citizens to impose their own opinions and inclinations as a rule of conduct on others, is so energetically supported by some of the best and by some of the worst feelings incident to human nature, that it is hardly ever kept under restraint by anything but want of power; and as the power is not declining, but growing, unless a strong barrier of moral conviction can be raised against the mischief, we must expect, in the present circumstances of the world, to see it increase.",
     "translation": "Khuynh hướng của con người, dù với tư cách nhà cai trị hay đồng bào, muốn áp đặt quan điểm và sở thích của chính mình làm quy tắc ứng xử lên người khác, được hậu thuẫn mạnh mẽ bởi một số tình cảm tốt đẹp nhất cũng như một số tình cảm tồi tệ nhất gắn liền với bản tính con người, đến mức nó hầu như không bao giờ bị kiềm chế bởi điều gì khác ngoài sự thiếu hụt quyền lực; và vì quyền lực ấy không hề suy giảm mà đang gia tăng, nên trừ phi có thể dựng lên một bức tường thành vững chắc của niềm xác tín đạo đức để chống lại tai họa này, trong hoàn cảnh hiện nay của thế giới, chúng ta phải dự liệu rằng nó sẽ còn tiếp tục gia tăng.",
-    "para": 79
+    "para": 79,
+    "viStart": 1303.544,
+    "viEnd": 1327.501
   },
   {
     "start": 2584.49,
     "end": 2605.55,
     "text": "It will be convenient for the argument, if, instead of at once entering upon the general thesis, we confine ourselves in the first instance to a single branch of it, on which the principle here stated is, if not fully, yet to a certain point, recognised by the current opinions.",
     "translation": "Sẽ thuận tiện cho lập luận nếu, thay vì đi ngay vào luận đề tổng quát, trước tiên chúng ta giới hạn mình trong một nhánh duy nhất của nó, nơi nguyên tắc được nêu ở đây tuy chưa hoàn toàn nhưng ít ra ở một mức độ nhất định đã được các quan điểm đương thời thừa nhận.",
-    "para": 80
+    "para": 80,
+    "viStart": 1327.761,
+    "viEnd": 1337.236
   },
   {
     "start": 2606.43,
     "end": 2615.65,
     "text": "This one branch is the Liberty of Thought: from which it is impossible to separate the cognate liberty of speaking and of writing.",
     "translation": "Nhánh duy nhất đó là Tự do Tư tưởng: từ đó không thể tách rời quyền tự do đồng hành là tự do ngôn luận và tự do viết lách.",
-    "para": 80
+    "para": 80,
+    "viStart": 1337.496,
+    "viEnd": 1342.089
   },
   {
     "start": 2617.03,
     "end": 2644.47,
     "text": "Although these liberties, to some considerable amount, form part of the political morality of all countries which profess religious toleration and free institutions, the grounds, both philosophical and practical, on which they rest, are perhaps not so familiar to the general mind, nor so thoroughly appreciated by many even of the leaders of opinion, as might have been expected.",
     "translation": "Mặc dù những quyền tự do này, ở một mức độ đáng kể nào đó, đã tạo thành một phần của nền đạo đức chính trị ở tất cả các quốc gia tuyên xưng sự khoan dung tôn giáo và các thiết chế tự do, nhưng những nền tảng — cả về triết học lẫn thực tiễn — mà chúng dựa vào có lẽ lại không quen thuộc với tâm trí đại chúng, cũng như không được thấu hiểu sâu sắc bởi ngay cả nhiều người dẫn dắt dư luận như người ta có thể kỳ vọng.",
-    "para": 81
+    "para": 81,
+    "viStart": 1342.349,
+    "viEnd": 1358.068
   },
   {
     "start": 2645.69,
     "end": 2660.83,
     "text": "Those grounds, when rightly understood, are of much wider application than to only one division of the subject, and a thorough consideration of this part of the question will be found the best introduction to the remainder.",
     "translation": "Những nền tảng đó, khi được hiểu đúng, có phạm vi ứng dụng rộng lớn hơn nhiều so với chỉ một bộ phận của chủ đề, và việc xem xét thấu đáo phần này của vấn đề sẽ là phần dẫn nhập tốt nhất cho phần còn lại.",
-    "para": 82
+    "para": 82,
+    "viStart": 1358.328,
+    "viEnd": 1366.167
   },
   {
     "start": 2662.15,
     "end": 2677.25,
     "text": "Those to whom nothing which I am about to say will be new, may therefore, I hope, excuse me, if on a subject which for now three centuries has been so often discussed, I venture on one discussion more.",
     "translation": "Do đó, tôi hy vọng những ai không thấy điều gì mới mẻ trong những gì tôi sắp trình bày sẽ lượng thứ cho tôi, nếu về một chủ đề suốt ba thế kỷ qua đã được thảo luận biết bao lần, tôi lại mạo muội tiến hành thêm một cuộc thảo luận nữa.",
-    "para": 83
+    "para": 83,
+    "viStart": 1366.427,
+    "viEnd": 1375.67
   }
 ]
