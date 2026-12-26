@@ -121,7 +121,9 @@
       "sentenceCount": 189,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c04_64kb.mp3",
       "durationMs": 3024000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/walden/04_Sounds.vi.mp3",
+      "durationMsVi": 1399704
     },
     {
       "index": 10,
