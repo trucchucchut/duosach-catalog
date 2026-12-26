@@ -1,0 +1,982 @@
+[
+  {
+    "start": 22.64,
+    "end": 25.1,
+    "text": "The Brief Début of Tildy",
+    "translation": "Màn ra mắt ngắn ngủi của Tildy",
+    "para": 0
+  },
+  {
+    "start": 26.26,
+    "end": 31.16,
+    "text": "If you do not know Bogle’s Chop House and Family Restaurant it is your loss.",
+    "translation": "Nếu bạn chưa biết Quán Thịt Nướng và Nhà Hàng Gia Đình Bogle thì thật là thiệt thòi cho bạn.",
+    "para": 1
+  },
+  {
+    "start": 31.76,
+    "end": 39.2,
+    "text": "For if you are one of the fortunate ones who dine expensively you should be interested to know how the other half consumes provisions.",
+    "translation": "Bởi nếu bạn thuộc về số những người may mắn thường dùng bữa đắt đỏ, bạn hẳn sẽ hứng thú muốn biết nửa kia của thiên hạ nạp lương thực ra sao.",
+    "para": 1
+  },
+  {
+    "start": 40.14,
+    "end": 50.12,
+    "text": "And if you belong to the half to whom waiters’ checks are things of moment, you should know Bogle’s, for there you get your money’s worth—in quantity, at least.",
+    "translation": "Còn nếu bạn thuộc về nửa mà tờ hóa đơn của người phục vụ là chuyện hệ trọng, bạn càng nên biết đến quán Bogle, vì ở đó bạn nhận được giá trị xứng đáng với đồng tiền bỏ ra—ít nhất là xét về số lượng.",
+    "para": 1
+  },
+  {
+    "start": 51.66,
+    "end": 58.94,
+    "text": "Bogle’s is situated in that highway of bourgeoisie, that boulevard of Brown-Jones-and-Robinson, Eighth Avenue.",
+    "translation": "Quán Bogle tọa lạc trên đại lộ của giới bình dân, con đường lớn của tầng lớp thường dân trăm họ: Đại lộ Số Tám.",
+    "para": 2
+  },
+  {
+    "start": 60.02,
+    "end": 63.52,
+    "text": "There are two rows of tables in the room, six in each row.",
+    "translation": "Trong phòng có hai dãy bàn, mỗi dãy sáu cái.",
+    "para": 2
+  },
+  {
+    "start": 64.18,
+    "end": 69.24,
+    "text": "On each table is a caster-stand, containing cruets of condiments and seasons.",
+    "translation": "Trên mỗi bàn đặt một khay đựng các lọ gia vị và nước chấm.",
+    "para": 2
+  },
+  {
+    "start": 70.22,
+    "end": 76.62,
+    "text": "From the pepper cruet you may shake a cloud of something tasteless and melancholy, like volcanic dust.",
+    "translation": "Từ lọ hạt tiêu, bạn có thể rắc ra một đám mây thứ gì đó nhạt nhẽo và ủ dột tựa bụi núi lửa.",
+    "para": 2
+  },
+  {
+    "start": 76.62,
+    "end": 79.96,
+    "text": "From the salt cruet you may expect nothing.",
+    "translation": "Từ lọ muối, bạn chẳng nên trông mong điều gì.",
+    "para": 2
+  },
+  {
+    "start": 80.6,
+    "end": 89.32,
+    "text": "Though a man should extract a sanguinary stream from the pallid turnip, yet will his prowess be balked when he comes to wrest salt from Bogle’s cruets.",
+    "translation": "Dẫu một người có đủ tài vắt ra dòng máu đỏ từ củ cải trắng nhợt, bản lĩnh của anh ta vẫn phải chào thua khi định lắc ra hạt muối từ mấy cái lọ nhà Bogle.",
+    "para": 2
+  },
+  {
+    "start": 91.22,
+    "end": 98.66,
+    "text": "Also upon each table stands the counterfeit of that benign sauce made “from the recipe of a nobleman in India.”",
+    "translation": "Ngoài ra, trên mỗi bàn còn đặt một chai nhái thứ nước xốt trứ danh làm “theo công thức của một nhà quý tộc ở Ấn Độ.”",
+    "para": 2
+  },
+  {
+    "start": 99.46,
+    "end": 107.32,
+    "text": "At the cashier’s desk sits Bogle, cold, sordid, slow, smouldering, and takes your money.",
+    "translation": "Ngồi ở bàn thu ngân là lão Bogle—lạnh lùng, bẩn thỉu, chậm chạp, lầm lì—thu tiền của bạn.",
+    "para": 3
+  },
+  {
+    "start": 108.1,
+    "end": 115.4,
+    "text": "Behind a mountain of toothpicks he makes your change, files your check, and ejects at you, like a toad, a word about the weather.",
+    "translation": "Sau một ngọn núi tăm xỉa răng, lão thối tiền lẻ cho bạn, ghim tờ hóa đơn vào cọc, rồi phun ra về phía bạn như một con cóc một câu nhận xét về thời tiết.",
+    "para": 3
+  },
+  {
+    "start": 116.12,
+    "end": 121.1,
+    "text": "Beyond a corroboration of his meteorological statement you would better not venture.",
+    "translation": "Ngoài việc gật gù tán đồng nhận định khí tượng của lão ra, tốt nhất bạn đừng dại mà nói thêm gì.",
+    "para": 3
+  },
+  {
+    "start": 121.9,
+    "end": 130.4,
+    "text": "You are not Bogle’s friend; you are a fed, transient customer, and you and he may not meet again until the blowing of Gabriel’s dinner horn.",
+    "translation": "Bạn không phải bạn bè của Bogle; bạn chỉ là một thực khách đã ăn no rồi đi, và có khi hai người chẳng bao giờ gặp lại nhau cho tới ngày thiên thần Gabriel thổi tù và gọi ăn tối.",
+    "para": 3
+  },
+  {
+    "start": 130.98,
+    "end": 133.9,
+    "text": "So take your change and go—to the devil if you like.",
+    "translation": "Vậy nên hãy cầm tiền thối rồi đi đi—đi gặp quỷ cũng mặc xác bạn.",
+    "para": 3
+  },
+  {
+    "start": 134.58,
+    "end": 136.16,
+    "text": "There you have Bogle’s sentiments.",
+    "translation": "Tâm tình của lão Bogle đại khái là như thế đấy.",
+    "para": 3
+  },
+  {
+    "start": 137.62,
+    "end": 141.98,
+    "text": "The needs of Bogle’s customers were supplied by two waitresses and a Voice.",
+    "translation": "Nhu cầu của thực khách tại quán Bogle do hai cô hầu bàn và một Giọng Nói đảm nhiệm.",
+    "para": 4
+  },
+  {
+    "start": 142.74,
+    "end": 145.38,
+    "text": "One of the waitresses was named Aileen.",
+    "translation": "Một trong hai cô hầu bàn tên là Aileen.",
+    "para": 4
+  },
+  {
+    "start": 146.0,
+    "end": 150.32,
+    "text": "She was tall, beautiful, lively, gracious and learned in persiflage.",
+    "translation": "Cô cao ráo, xinh đẹp, hoạt bát, duyên dáng và bậc thầy về tài đối đáp trào phúng.",
+    "para": 4
+  },
+  {
+    "start": 151.9,
+    "end": 153.24,
+    "text": "Her other name?",
+    "translation": "Còn họ của cô ư?",
+    "para": 4
+  },
+  {
+    "start": 154.08,
+    "end": 158.58,
+    "text": "There was no more necessity for another name at Bogle’s than there was for finger-bowls.",
+    "translation": "Ở quán Bogle, họ tên đầy đủ cũng thừa thãi y như bát nước rửa tay vậy.",
+    "para": 4
+  },
+  {
+    "start": 160.1,
+    "end": 162.36,
+    "text": "The name of the other waitress was Tildy.",
+    "translation": "Tên của cô hầu bàn kia là Tildy.",
+    "para": 5
+  },
+  {
+    "start": 163.12,
+    "end": 164.6,
+    "text": "Why do you suggest Matilda?",
+    "translation": "Sao bạn lại đoán là Matilda chứ?",
+    "para": 5
+  },
+  {
+    "start": 165.28,
+    "end": 167.56,
+    "text": "Please listen this time—Tildy—Tildy.",
+    "translation": "Lần này làm ơn nghe cho kỹ nhé—Tildy—chỉ Tildy thôi.",
+    "para": 5
+  },
+  {
+    "start": 169.04,
+    "end": 173.82,
+    "text": "Tildy was dumpy, plain-faced, and too anxious to please to please.",
+    "translation": "Tildy người thấp đậm, nhan sắc tầm thường, và quá nôn nóng muốn làm vừa lòng người khác đến mức chẳng làm ai vừa lòng nổi.",
+    "para": 5
+  },
+  {
+    "start": 174.7,
+    "end": 180.34,
+    "text": "Repeat the last clause to yourself once or twice, and make the acquaintance of the duplicate infinite.",
+    "translation": "Hãy nhẩm lại vế cuối một hai lần để làm quen với phép lặp đầy éo le ấy.",
+    "para": 5
+  },
+  {
+    "start": 181.3,
+    "end": 183.14,
+    "text": "The Voice at Bogle’s was invisible.",
+    "translation": "Giọng Nói ở quán Bogle thì vô hình.",
+    "para": 6
+  },
+  {
+    "start": 183.86,
+    "end": 187.56,
+    "text": "It came from the kitchen, and did not shine in the way of originality.",
+    "translation": "Nó vọng ra từ trong bếp, và chẳng lấy gì làm xuất sắc về mặt sáng tạo.",
+    "para": 6
+  },
+  {
+    "start": 188.18,
+    "end": 195.86,
+    "text": "It was a heathen Voice, and contented itself with vain repetitions of exclamations emitted by the waitresses concerning food.",
+    "translation": "Đó là một Giọng Nói ngoại đạo, chỉ bằng lòng với việc lặp lại vô vị những tiếng hô gọi món của hai cô hầu bàn.",
+    "para": 6
+  },
+  {
+    "start": 197.22,
+    "end": 200.6,
+    "text": "Will it tire you to be told again that Aileen was beautiful?",
+    "translation": "Bạn có thấy chán không nếu bị nhắc lại lần nữa rằng Aileen rất xinh đẹp?",
+    "para": 7
+  },
+  {
+    "start": 201.26,
+    "end": 209.28,
+    "text": "Had she donned a few hundred dollars’ worth of clothes and joined the Easter parade, and had you seen her, you would have hastened to say so yourself.",
+    "translation": "Giá mà cô khoác lên người bộ váy áo đáng giá vài trăm đô la rồi hòa vào cuộc diễu hành lễ Phục Sinh, và giá bạn trông thấy cô, chính bạn cũng sẽ vội vàng thốt lên như thế thôi.",
+    "para": 7
+  },
+  {
+    "start": 210.24,
+    "end": 212.4,
+    "text": "The customers at Bogle’s were her slaves.",
+    "translation": "Thực khách ở quán Bogle đều là nô lệ dưới chân cô.",
+    "para": 8
+  },
+  {
+    "start": 213.16,
+    "end": 215.72,
+    "text": "Six tables full she could wait upon at once.",
+    "translation": "Cô có thể phục vụ một lúc sáu bàn chật kín khách.",
+    "para": 8
+  },
+  {
+    "start": 216.36,
+    "end": 223.48,
+    "text": "They who were in a hurry restrained their impatience for the joy of merely gazing upon her swiftly moving, graceful figure.",
+    "translation": "Những kẻ đang vội vã cũng nén lại cơn sốt ruột chỉ để được thỏa mắt ngắm nhìn dáng hình uyển chuyển thoăn thoắt của cô.",
+    "para": 8
+  },
+  {
+    "start": 224.2,
+    "end": 229.36,
+    "text": "They who had finished eating ate more that they might continue in the light of her smiles.",
+    "translation": "Những kẻ đã ăn xong vẫn gọi thêm để được tiếp tục tắm mình trong ánh sáng nụ cười của cô.",
+    "para": 8
+  },
+  {
+    "start": 230.12,
+    "end": 235.22,
+    "text": "Every man there—and they were mostly men—tried to make his impression upon her.",
+    "translation": "Mọi gã đàn ông ở đó—mà khách thì hầu hết là đàn ông—đều cố gây ấn tượng với cô.",
+    "para": 8
+  },
+  {
+    "start": 236.68,
+    "end": 240.5,
+    "text": "Aileen could successfully exchange repartee against a dozen at once.",
+    "translation": "Aileen có thể đối đáp tung hứng thắng lợi cùng lúc với cả tá người.",
+    "para": 9
+  },
+  {
+    "start": 240.88,
+    "end": 246.36,
+    "text": "And every smile that she sent forth lodged, like pellets from a scatter-gun, in as many hearts.",
+    "translation": "Và mỗi nụ cười cô gửi trao đều găm trúng, như đạn ghém bắn ra từ khẩu súng săn, vào ngần ấy trái tim.",
+    "para": 9
+  },
+  {
+    "start": 247.32,
+    "end": 261.04,
+    "text": "And all this while she would be performing astounding feats with orders of pork and beans, pot roasts, ham-and, sausage-and-the-wheats, and any quantity of things on the iron and in the pan and straight up and on the side.",
+    "translation": "Trong suốt lúc đó, cô vẫn thực hiện những kỳ tích đáng kinh ngạc với nào thịt lợn hầm đậu, thịt om nồi, giăm bông trứng, xúc xích bánh kếp, cùng đủ thứ món nướng trên vỉ, chiên trong chảo, ốp la nguyên quả hay dọn kèm đĩa phụ.",
+    "para": 9
+  },
+  {
+    "start": 261.52,
+    "end": 270.96,
+    "text": "With all this feasting and flirting and merry exchange of wit Bogle’s came mighty near being a salon, with Aileen for its Madame Récamier.",
+    "translation": "Với tất cả những màn tiệc tùng, tán tỉnh và đấu trí vui nhộn ấy, quán Bogle suýt chút nữa đã thành một phòng trà thượng lưu, với Aileen trong vai bà hoàng Madame Récamier.",
+    "para": 9
+  },
+  {
+    "start": 271.82,
+    "end": 276.42,
+    "text": "If the transients were entranced by the fascinating Aileen, the regulars were her adorers.",
+    "translation": "Nếu khách vãng lai đã mê mẩn trước Aileen quyến rũ, thì đám khách quen chính là những tín đồ tôn thờ cô.",
+    "para": 10
+  },
+  {
+    "start": 277.82,
+    "end": 280.66,
+    "text": "There was much rivalry among many of the steady customers.",
+    "translation": "Giữa nhiều vị khách ruột luôn âm ỉ sự kèn cựa gay gắt.",
+    "para": 10
+  },
+  {
+    "start": 281.96,
+    "end": 284.06,
+    "text": "Aileen could have had an engagement every evening.",
+    "translation": "Aileen thừa sức có hẹn hò vào mọi buổi tối trong tuần.",
+    "para": 10
+  },
+  {
+    "start": 284.84,
+    "end": 288.44,
+    "text": "At least twice a week some one took her to a theatre or to a dance.",
+    "translation": "Ít nhất mỗi tuần hai lần có người đưa cô đi xem kịch hoặc đi khiêu vũ.",
+    "para": 10
+  },
+  {
+    "start": 288.44,
+    "end": 296.16,
+    "text": "One stout gentleman whom she and Tildy had privately christened “The Hog” presented her with a turquoise ring.",
+    "translation": "Một quý ông béo phệ mà cô và Tildy lén đặt biệt danh là “Con Heo” đã tặng cô một chiếc nhẫn ngọc lam.",
+    "para": 10
+  },
+  {
+    "start": 296.78,
+    "end": 305.88,
+    "text": "Another one known as “Freshy,” who rode on the Traction Company’s repair wagon, was going to give her a poodle as soon as his brother got the hauling contract in the Ninth.",
+    "translation": "Một gã khác mang biệt danh “Lém Lỉnh”, làm việc trên xe sửa chữa của Công ty Xe điện, hứa sẽ tặng cô một con chó xù ngay khi anh trai gã trúng thầu vận tải ở khu Chín.",
+    "para": 10
+  },
+  {
+    "start": 306.66,
+    "end": 314.24,
+    "text": "And the man who always ate spareribs and spinach and said he was a stock broker asked her to go to “Parsifal” with him.",
+    "translation": "Còn gã đàn ông lúc nào cũng ăn sườn nướng với rau chân vịt và tự xưng là môi giới chứng khoán thì mời cô cùng đi xem “Parsifal”.",
+    "para": 10
+  },
+  {
+    "start": 314.24,
+    "end": 325.2,
+    "text": "“I don’t know where this place is,” said Aileen while talking it over with Tildy, “but the wedding-ring’s got to be on before I put a stitch into a travelling dress—ain’t that right?",
+    "translation": "“Tớ chẳng biết cái chỗ đó ở đâu,” Aileen nói khi bàn bạc với Tildy, “nhưng nhẫn cưới phải đeo vào tay trước đã rồi tớ mới chịu khâu lấy một mũi cho bộ váy đi du lịch—có đúng không nào?",
+    "para": 11
+  },
+  {
+    "start": 325.38,
+    "end": 326.32,
+    "text": "Well, I guess!”",
+    "translation": "Tớ đoán chuẩn quá còn gì!”",
+    "para": 11
+  },
+  {
+    "start": 326.84,
+    "end": 327.88,
+    "text": "But, Tildy!",
+    "translation": "Thế còn Tildy!",
+    "para": 12
+  },
+  {
+    "start": 328.62,
+    "end": 333.52,
+    "text": "In steaming, chattering, cabbage-scented Bogle’s there was almost a heart tragedy.",
+    "translation": "Trong quán Bogle nghi ngút khói, ồn ào tiếng nói cười và sực nức mùi bắp cải ấy, gần như đang diễn ra một bi kịch trái tim.",
+    "para": 13
+  },
+  {
+    "start": 334.7,
+    "end": 342.62,
+    "text": "Tildy with the blunt nose, the hay-coloured hair, the freckled skin, the bag-o’-meal figure, had never had an admirer.",
+    "translation": "Tildy với chiếc mũi tẹt, mái tóc màu rơm khô, làn da tàn nhang và vóc dáng tròn ủng như bao bột mì, chưa bao giờ có lấy một người ngưỡng mộ.",
+    "para": 13
+  },
+  {
+    "start": 342.62,
+    "end": 352.02,
+    "text": "Not a man followed her with his eyes when she went to and fro in the restaurant save now and then when they glared with the beast-hunger for food.",
+    "translation": "Chẳng người đàn ông nào dõi mắt theo cô khi cô đi lại trong quán, trừ những lúc họ trừng mắt nhìn vì cơn đói cồn cào thèm đồ ăn.",
+    "para": 13
+  },
+  {
+    "start": 352.52,
+    "end": 356.36,
+    "text": "None of them bantered her gaily to coquettish interchanges of wit.",
+    "translation": "Chẳng ai vui vẻ trêu ghẹo cô để khơi mào những màn đối đáp lả lơi hóm hỉnh.",
+    "para": 13
+  },
+  {
+    "start": 357.02,
+    "end": 365.64,
+    "text": "None of them loudly “jollied” her of mornings as they did Aileen, accusing her, when the eggs were slow in coming, of late hours in the company of envied swains.",
+    "translation": "Chẳng ai oang oang chọc ghẹo cô mỗi buổi sáng như họ vẫn làm với Aileen, buộc tội cô mỗi khi trứng dọn ra chậm là do tối qua thức khuya hẹn hò với những chàng si tình đáng ghen tị.",
+    "para": 13
+  },
+  {
+    "start": 366.54,
+    "end": 373.62,
+    "text": "No one had ever given her a turquoise ring or invited her upon a voyage to mysterious, distant “Parsifal.”",
+    "translation": "Chưa một ai từng tặng cô chiếc nhẫn ngọc lam hay mời cô du hành tới xứ “Parsifal” xa xôi bí ẩn.",
+    "para": 13
+  },
+  {
+    "start": 374.02,
+    "end": 377.14,
+    "text": "Tildy was a good waitress, and the men tolerated her.",
+    "translation": "Tildy là một cô hầu bàn giỏi giang, và đám đàn ông chấp nhận sự hiện diện của cô.",
+    "para": 14
+  },
+  {
+    "start": 377.46,
+    "end": 388.66,
+    "text": "They who sat at her tables spoke to her briefly with quotations from the bill of fare; and then raised their voices in honeyed and otherwise-flavoured accents, eloquently addressed to the fair Aileen.",
+    "translation": "Những người ngồi ở bàn cô phụ trách chỉ nói với cô vài câu ngắn ngủi trích từ thực đơn; rồi lập tức cất cao giọng ngọt như mật cùng đủ thứ âm điệu hoa mỹ để hướng về phía nàng Aileen xinh đẹp.",
+    "para": 14
+  },
+  {
+    "start": 389.34,
+    "end": 398.9,
+    "text": "They writhed in their chairs to gaze around and over the impending form of Tildy, that Aileen’s pulchritude might season and make ambrosia of their bacon and eggs.",
+    "translation": "Họ vặn vẹo người trên ghế để ngó vòng qua và vượt lên trên thân hình đồ sộ của Tildy, cốt sao cho nhan sắc của Aileen có thể nêm nếm và biến đĩa thịt xông khói trứng chiên của họ thành cao lương mỹ vị.",
+    "para": 14
+  },
+  {
+    "start": 400.12,
+    "end": 405.0,
+    "text": "And Tildy was content to be the unwooed drudge if Aileen could receive the flattery and the homage.",
+    "translation": "Và Tildy cũng cam lòng làm kẻ phục dịch chẳng ai đoái hoài miễn là Aileen nhận được những lời tán tụng và tôn sùng.",
+    "para": 15
+  },
+  {
+    "start": 405.68,
+    "end": 407.98,
+    "text": "The blunt nose was loyal to the short Grecian.",
+    "translation": "Chiếc mũi tẹt hết lòng trung thành với chiếc mũi Hy Lạp thanh tú.",
+    "para": 15
+  },
+  {
+    "start": 408.52,
+    "end": 416.38,
+    "text": "She was Aileen’s friend; and she was glad to see her rule hearts and wean the attention of men from smoking pot-pie and lemon meringue.",
+    "translation": "Cô là bạn của Aileen; và cô lấy làm mừng khi thấy bạn mình thống trị những trái tim và kéo sự chú ý của đám đàn ông ra khỏi đĩa bánh thịt hầm bốc khói hay bánh chanh phủ kem.",
+    "para": 15
+  },
+  {
+    "start": 417.14,
+    "end": 427.38,
+    "text": "But deep below our freckles and hay-coloured hair the unhandsomest of us dream of a prince or a princess, not vicarious, but coming to us alone.",
+    "translation": "Thế nhưng sâu thẳm bên dưới những đốm tàn nhang và mái tóc màu rơm khô, ngay cả kẻ kém sắc nhất trong chúng ta cũng mơ về một chàng hoàng tử hay một nàng công chúa—không phải qua người khác, mà đến với riêng mình thôi.",
+    "para": 15
+  },
+  {
+    "start": 428.38,
+    "end": 436.28,
+    "text": "There was a morning when Aileen tripped in to work with a slightly bruised eye; and Tildy’s solicitude was almost enough to heal any optic.",
+    "translation": "Có một buổi sáng Aileen nhún nhảy bước vào chỗ làm với một bên mắt hơi bầm tím; và sự ân cần lo lắng của Tildy gần như đủ sức chữa lành mọi đôi mắt trên đời.",
+    "para": 16
+  },
+  {
+    "start": 436.94,
+    "end": 441.66,
+    "text": "“Fresh guy,” explained Aileen, “last night as I was going home at Twenty-third and Sixth.",
+    "translation": "“Một gã xấc xược,” Aileen giải thích, “tối qua lúc tớ đang đi bộ về nhà ở góc phố Hai Mươi Ba và Đại lộ Sáu.",
+    "para": 17
+  },
+  {
+    "start": 443.28,
+    "end": 445.28,
+    "text": "Sashayed up, so he did, and made a break.",
+    "translation": "Hắn cứ ưỡn ẹo tiến lại gần rồi giở trò sàm sỡ.",
+    "para": 17
+  },
+  {
+    "start": 445.74,
+    "end": 452.04,
+    "text": "I turned him down, cold, and he made a sneak; but followed me down to Eighteenth, and tried his hot air again.",
+    "translation": "Tớ từ chối thẳng thừng lạnh tanh, thế là hắn lủi đi; nhưng hắn vẫn bám theo tớ tận phố Mười Tám rồi lại giở giọng ba hoa.",
+    "para": 17
+  },
+  {
+    "start": 452.04,
+    "end": 452.72,
+    "text": "Gee!",
+    "translation": "Trời đất ơi!",
+    "para": 17
+  },
+  {
+    "start": 452.72,
+    "end": 455.04,
+    "text": "but I slapped him a good one, side of the face.",
+    "translation": "tớ tát cho hắn một cái nảy đom đóm bên má.",
+    "para": 17
+  },
+  {
+    "start": 455.62,
+    "end": 456.88,
+    "text": "Then he give me that eye.",
+    "translation": "Thế là hắn đấm cho tớ một phát vào mắt thế này đây.",
+    "para": 17
+  },
+  {
+    "start": 457.02,
+    "end": 458.14,
+    "text": "Does it look real awful, Til?",
+    "translation": "Trông có kinh khủng lắm không, Til?",
+    "para": 17
+  },
+  {
+    "start": 458.62,
+    "end": 463.74,
+    "text": "I should hate that Mr. Nicholson should see it when he comes in for his tea and toast at ten.”",
+    "translation": "Tớ ghét cay ghét đắng nếu ông Nicholson trông thấy khi ông ấy vào dùng trà và bánh mì nướng lúc mười giờ.”",
+    "para": 17
+  },
+  {
+    "start": 465.2,
+    "end": 467.2,
+    "text": "Tildy listened to the adventure with breathless admiration.",
+    "translation": "Tildy lắng nghe cuộc phiêu lưu ấy với niềm ngưỡng mộ đến nín thở.",
+    "para": 18
+  },
+  {
+    "start": 467.8,
+    "end": 469.86,
+    "text": "No man had ever tried to follow her.",
+    "translation": "Chưa từng có người đàn ông nào thử đi theo cô.",
+    "para": 18
+  },
+  {
+    "start": 470.16,
+    "end": 472.9,
+    "text": "She was safe abroad at any hour of the twenty-four.",
+    "translation": "Cô ra đường giờ nào trong hai mươi bốn tiếng cũng đều an toàn tuyệt đối.",
+    "para": 18
+  },
+  {
+    "start": 473.74,
+    "end": 478.6,
+    "text": "What bliss it must have been to have had a man follow one and black one’s eye for love!",
+    "translation": "Phải hạnh phúc biết bao khi có một người đàn ông bám theo mình rồi đánh bầm mắt mình vì tình yêu!",
+    "para": 18
+  },
+  {
+    "start": 480.28,
+    "end": 486.66,
+    "text": "Among the customers at Bogle’s was a young man named Seeders, who worked in a laundry office.",
+    "translation": "Trong số khách hàng ở quán Bogle có một chàng thanh niên tên là Seeders, làm việc tại văn phòng một tiệm giặt là.",
+    "para": 19
+  },
+  {
+    "start": 487.6,
+    "end": 493.02,
+    "text": "Mr. Seeders was thin and had light hair, and appeared to have been recently rough-dried and starched.",
+    "translation": "Anh Seeders người gầy gò, tóc sáng màu, trông cứ như vừa mới được phơi khô sơ rồi hồ bột cứng đờ.",
+    "para": 19
+  },
+  {
+    "start": 493.76,
+    "end": 503.62,
+    "text": "He was too diffident to aspire to Aileen’s notice; so he usually sat at one of Tildy’s tables, where he devoted himself to silence and boiled weakfish.",
+    "translation": "Anh quá nhút nhát để dám mơ tới sự chú ý của Aileen; nên anh thường ngồi ở một trong những chiếc bàn của Tildy, nơi anh dồn hết tâm trí cho sự im lặng và món cá đù luộc.",
+    "para": 19
+  },
+  {
+    "start": 504.98,
+    "end": 508.78,
+    "text": "One day when Mr. Seeders came in to dinner he had been drinking beer.",
+    "translation": "Một ngày nọ, khi anh Seeders bước vào ăn tối thì trong người đã có hơi bia.",
+    "para": 20
+  },
+  {
+    "start": 509.6,
+    "end": 511.86,
+    "text": "There were only two or three customers in the restaurant.",
+    "translation": "Lúc đó trong quán chỉ có hai ba thực khách.",
+    "para": 20
+  },
+  {
+    "start": 512.62,
+    "end": 528.18,
+    "text": "When Mr. Seeders had finished his weakfish he got up, put his arm around Tildy’s waist, kissed her loudly and impudently, walked out upon the street, snapped his fingers in the direction of the laundry, and hied himself to play pennies in the slot machines at the Amusement Arcade.",
+    "translation": "Khi anh Seeders ăn xong món cá đù, anh đứng dậy, vòng tay ôm ngang eo Tildy, hôn cô một cái thật kêu và táo tợn, rồi bước thẳng ra phố, búng tay một cái về hướng tiệm giặt là và rảo bước đi thả xu chơi máy đánh bạc ở Khu Vui Chơi.",
+    "para": 20
+  },
+  {
+    "start": 529.0,
+    "end": 531.4,
+    "text": "For a few moments Tildy stood petrified.",
+    "translation": "Trong vài khoảnh khắc, Tildy đứng chôn chân như hóa đá.",
+    "para": 21
+  },
+  {
+    "start": 531.96,
+    "end": 535.96,
+    "text": "Then she was aware of Aileen shaking at her an arch forefinger, and saying:",
+    "translation": "Rồi cô chợt nhận ra Aileen đang giơ ngón trỏ lắc lắc đầy tinh nghịch về phía mình và nói:",
+    "para": 21
+  },
+  {
+    "start": 536.34,
+    "end": 538.06,
+    "text": "“Why, Til, you naughty girl!",
+    "translation": "“Ôi chà, Til, cái cô bé hư đốn này!",
+    "para": 22
+  },
+  {
+    "start": 538.34,
+    "end": 539.64,
+    "text": "Ain’t you getting to be awful, Miss Slyboots!",
+    "translation": "Cậu bắt đầu ghê gớm rồi đấy nhé, cô nàng ranh ma!",
+    "para": 22
+  },
+  {
+    "start": 541.08,
+    "end": 543.64,
+    "text": "First thing I know you’ll be stealing some of my fellows.",
+    "translation": "Chẳng mấy chốc cậu lại cuỗm mất mấy anh chàng của tớ mất thôi.",
+    "para": 22
+  },
+  {
+    "start": 544.2,
+    "end": 545.88,
+    "text": "I must keep an eye on you, my lady.”",
+    "translation": "Tớ phải để mắt tới cậu mới được, quý cô ạ.”",
+    "para": 22
+  },
+  {
+    "start": 546.8,
+    "end": 549.58,
+    "text": "Another thing dawned upon Tildy’s recovering wits.",
+    "translation": "Một điều khác cũng lóe sáng trong tâm trí đang dần tỉnh táo lại của Tildy.",
+    "para": 23
+  },
+  {
+    "start": 550.06,
+    "end": 555.68,
+    "text": "In a moment she had advanced from a hopeless, lowly admirer to be an Eve-sister of the potent Aileen.",
+    "translation": "Chỉ trong tích tắc, cô đã thăng hạng từ một kẻ hâm mộ thấp hèn vô vọng lên thành chị em cùng dòng dõi Eva với nàng Aileen quyền năng.",
+    "para": 23
+  },
+  {
+    "start": 556.16,
+    "end": 564.64,
+    "text": "She herself was now a man-charmer, a mark for Cupid, a Sabine who must be coy when the Romans were at their banquet boards.",
+    "translation": "Bản thân cô giờ đây đã là một mỹ nhân làm say lòng đàn ông, một mục tiêu cho thần Ái Tình, một nàng thiếu nữ Sabine cần phải giữ kẽ e ấp khi các chiến binh La Mã đang ngồi bên bàn tiệc.",
+    "para": 23
+  },
+  {
+    "start": 565.96,
+    "end": 566.32,
+    "text": "Man had found her waist achievable and her lips desirable.",
+    "translation": "Đàn ông đã thấy vòng eo cô đáng ôm và đôi môi cô đáng hôn.",
+    "para": 23
+  },
+  {
+    "start": 566.32,
+    "end": 569.72,
+    "text": "The sudden and amatory Seeders had, as it were, performed for her a miraculous piece of one-day laundry work.",
+    "translation": "Anh chàng Seeders bộc phát và đa tình kia, nói cách khác, đã thực hiện cho cô một công trình giặt ủi thần kỳ chỉ trong một ngày.",
+    "para": 23
+  },
+  {
+    "start": 570.4,
+    "end": 580.32,
+    "text": "He had taken the sackcloth of her uncomeliness, had washed, dried, starched and ironed it, and returned it to her sheer embroidered lawn—the robe of Venus herself.",
+    "translation": "Anh ta đã lấy chiếc áo vải bố thô kệch của sự kém sắc nơi cô, đem giặt giũ, phơi khô, hồ bột, là phẳng phiu, rồi trả lại cho cô một tấm vải lanh thêu mỏng tang—chính là chiếc áo choàng của nữ thần Vệ Nữ.",
+    "para": 23
+  },
+  {
+    "start": 580.32,
+    "end": 585.28,
+    "text": "The freckles on Tildy’s cheeks merged into a rosy flush.",
+    "translation": "Những đốm tàn nhang trên má Tildy hòa tan vào một làn ửng hồng rạng rỡ.",
+    "para": 24
+  },
+  {
+    "start": 585.92,
+    "end": 588.92,
+    "text": "Now both Circe and Psyche peeped from her brightened eyes.",
+    "translation": "Giờ đây cả nàng phù thủy Circe lẫn mỹ nhân Psyche đều lấp ló trong đôi mắt bừng sáng của cô.",
+    "para": 24
+  },
+  {
+    "start": 589.82,
+    "end": 594.38,
+    "text": "Not even Aileen herself had been publicly embraced and kissed in the restaurant.",
+    "translation": "Ngay cả chính Aileen cũng chưa từng được ôm hôn công khai ngay giữa quán ăn thế này.",
+    "para": 24
+  },
+  {
+    "start": 595.9,
+    "end": 598.16,
+    "text": "Tildy could not keep the delightful secret.",
+    "translation": "Tildy không tài nào giữ kín được bí mật tuyệt vời ấy.",
+    "para": 25
+  },
+  {
+    "start": 598.7,
+    "end": 601.64,
+    "text": "When trade was slack she went and stood at Bogle’s desk.",
+    "translation": "Khi quán vãn khách, cô bước tới đứng trước bàn thu ngân của lão Bogle.",
+    "para": 25
+  },
+  {
+    "start": 602.28,
+    "end": 606.78,
+    "text": "Her eyes were shining; she tried not to let her words sound proud and boastful.",
+    "translation": "Đôi mắt cô sáng long lanh; cô cố gắng không để giọng mình nghe có vẻ kiêu hãnh và khoe khoang.",
+    "para": 25
+  },
+  {
+    "start": 606.78,
+    "end": 609.52,
+    "text": "“A gentleman insulted me to-day,” she said.",
+    "translation": "“Hôm nay có một quý ông đã sàm sỡ tôi,” cô nói.",
+    "para": 26
+  },
+  {
+    "start": 609.96,
+    "end": 612.52,
+    "text": "“He hugged me around the waist and kissed me.”",
+    "translation": "“Ông ấy ôm ngang eo tôi rồi hôn tôi.”",
+    "para": 26
+  },
+  {
+    "start": 612.74,
+    "end": 613.34,
+    "text": "“That so?”",
+    "translation": "“Thế cơ à?”",
+    "para": 27
+  },
+  {
+    "start": 613.34,
+    "end": 615.56,
+    "text": "said Bogle, cracking open his business armour.",
+    "translation": "Bogle đáp, để lộ một kẽ hở trên lớp giáp thương nhân lạnh lùng của lão.",
+    "para": 27
+  },
+  {
+    "start": 616.44,
+    "end": 618.96,
+    "text": "“After this week you get a dollar a week more.”",
+    "translation": "“Qua tuần này cô được tăng thêm một đô la mỗi tuần.”",
+    "para": 27
+  },
+  {
+    "start": 619.4,
+    "end": 629.02,
+    "text": "At the next regular meal when Tildy set food before customers with whom she had acquaintance she said to each of them modestly, as one whose merit needed no bolstering:",
+    "translation": "Đến bữa ăn chính kế tiếp, khi Tildy dọn đồ ăn cho những vị khách quen biết, cô khiêm tốn nói với từng người như một bậc danh giá chẳng cần ai tâng bốc:",
+    "para": 28
+  },
+  {
+    "start": 629.84,
+    "end": 632.02,
+    "text": "“A gentleman insulted me to-day in the restaurant.",
+    "translation": "“Hôm nay có một quý ông đã sàm sỡ tôi ngay trong quán ăn này.",
+    "para": 29
+  },
+  {
+    "start": 632.54,
+    "end": 635.06,
+    "text": "He put his arm around my waist and kissed me.”",
+    "translation": "Ông ấy vòng tay ôm ngang eo tôi rồi hôn tôi.”",
+    "para": 29
+  },
+  {
+    "start": 635.8,
+    "end": 648.54,
+    "text": "The diners accepted the revelation in various ways—some incredulously, some with congratulations; others turned upon her the stream of badinage that had hitherto been directed at Aileen alone.",
+    "translation": "Các thực khách đón nhận tiết lộ ấy theo đủ mọi cách—kẻ bán tín bán nghi, người chúc mừng nồng nhiệt; số khác thì chuyển sang trút lên cô dòng lời trêu ghẹo bông đùa mà trước nay vốn chỉ dành riêng cho Aileen.",
+    "para": 30
+  },
+  {
+    "start": 649.86,
+    "end": 658.46,
+    "text": "And Tildy’s heart swelled in her bosom, for she saw at last the towers of Romance rise above the horizon of the grey plain in which she had for so long travelled.",
+    "translation": "Và trái tim Tildy phồng lên trong lồng ngực, bởi cuối cùng cô cũng trông thấy những tòa tháp của xứ Lãng Mạn nhô lên khỏi đường chân trời của cánh đồng xám xịt mà cô đã lê bước bấy lâu nay.",
+    "para": 30
+  },
+  {
+    "start": 659.58,
+    "end": 662.94,
+    "text": "For two days Mr. Seeders came not again.",
+    "translation": "Suốt hai ngày liền, anh Seeders không quay lại.",
+    "para": 31
+  },
+  {
+    "start": 663.32,
+    "end": 667.72,
+    "text": "During that time Tildy established herself firmly as a woman to be wooed.",
+    "translation": "Trong khoảng thời gian đó, Tildy đã khẳng định vững chắc vị thế của một người phụ nữ đáng được săn đón.",
+    "para": 31
+  },
+  {
+    "start": 668.12,
+    "end": 673.2,
+    "text": "She bought ribbons, and arranged her hair like Aileen’s, and tightened her waist two inches.",
+    "translation": "Cô mua ruy-băng, bới tóc giống kiểu của Aileen, và siết chặt vòng eo vào thêm năm phân.",
+    "para": 31
+  },
+  {
+    "start": 674.08,
+    "end": 679.62,
+    "text": "She had a thrilling but delightful fear that Mr. Seeders would rush in suddenly and shoot her with a pistol.",
+    "translation": "Cô ôm ấp một nỗi sợ hãi hồi hộp nhưng ngọt ngào rằng anh Seeders sẽ bất thần xông vào và rút súng lục bắn cô.",
+    "para": 31
+  },
+  {
+    "start": 680.3,
+    "end": 685.46,
+    "text": "He must have loved her desperately; and impulsive lovers are always blindly jealous.",
+    "translation": "Hẳn anh ta phải yêu cô điên cuồng lắm; mà những kẻ si tình bốc đồng thì lúc nào chẳng ghen tuông mù quáng.",
+    "para": 31
+  },
+  {
+    "start": 686.36,
+    "end": 688.88,
+    "text": "Even Aileen had not been shot at with a pistol.",
+    "translation": "Ngay cả Aileen cũng chưa từng bị ai cầm súng lục bắn.",
+    "para": 32
+  },
+  {
+    "start": 689.52,
+    "end": 697.46,
+    "text": "And then Tildy rather hoped that he would not shoot at her, for she was always loyal to Aileen; and she did not want to overshadow her friend.",
+    "translation": "Thế rồi Tildy lại thầm mong anh ta đừng bắn mình, bởi cô vốn luôn trung thành với Aileen; và cô không muốn làm lu mờ bạn mình.",
+    "para": 32
+  },
+  {
+    "start": 699.04,
+    "end": 703.8,
+    "text": "At 4 o’clock on the afternoon of the third day Mr. Seeders came in.",
+    "translation": "Vào bốn giờ chiều ngày thứ ba, anh Seeders bước vào quán.",
+    "para": 33
+  },
+  {
+    "start": 704.04,
+    "end": 705.72,
+    "text": "There were no customers at the tables.",
+    "translation": "Lúc đó chẳng có thực khách nào ngồi ở bàn.",
+    "para": 33
+  },
+  {
+    "start": 706.5,
+    "end": 712.72,
+    "text": "At the back end of the restaurant Tildy was refilling the mustard pots and Aileen was quartering pies.",
+    "translation": "Ở cuối quán, Tildy đang châm thêm mù tạt vào mấy cái lọ còn Aileen đang cắt bánh nướng làm tư.",
+    "para": 33
+  },
+  {
+    "start": 713.38,
+    "end": 715.44,
+    "text": "Mr. Seeders walked back to where they stood.",
+    "translation": "Anh Seeders bước thẳng xuống chỗ hai cô đang đứng.",
+    "para": 33
+  },
+  {
+    "start": 716.5,
+    "end": 721.34,
+    "text": "Tildy looked up and saw him, gasped, and pressed the mustard spoon against her heart.",
+    "translation": "Tildy ngước lên trông thấy anh, hít mạnh một hơi, rồi áp chiếc thìa mù tạt lên ngực.",
+    "para": 34
+  },
+  {
+    "start": 722.1,
+    "end": 731.06,
+    "text": "A red hair-bow was in her hair; she wore Venus’s Eighth Avenue badge, the blue bead necklace with the swinging silver symbolic heart.",
+    "translation": "Trên tóc cô cài một chiếc nơ đỏ; trên cổ cô đeo huy hiệu của nữ thần Vệ Nữ vùng Đại lộ Số Tám—chuỗi hạt màu xanh lam gắn mặt trái tim bằng bạc đung đưa đầy biểu tượng.",
+    "para": 34
+  },
+  {
+    "start": 732.04,
+    "end": 734.04,
+    "text": "Mr. Seeders was flushed and embarrassed.",
+    "translation": "Anh Seeders đỏ bừng mặt đầy ngượng nghịu.",
+    "para": 35
+  },
+  {
+    "start": 734.92,
+    "end": 739.96,
+    "text": "He plunged one hand into his hip pocket and the other into a fresh pumpkin pie.",
+    "translation": "Anh thọc một tay vào túi quần sau còn tay kia thì thọc thẳng vào một chiếc bánh bí ngô mới ra lò.",
+    "para": 35
+  },
+  {
+    "start": 741.16,
+    "end": 744.82,
+    "text": "“Miss Tildy,” said he, “I want to apologise for what I done the other evenin’.",
+    "translation": "“Cô Tildy à,” anh nói, “tôi muốn xin lỗi cô về chuyện tôi đã làm tối hôm nọ.",
+    "para": 36
+  },
+  {
+    "start": 745.68,
+    "end": 749.44,
+    "text": "Tell you the truth, I was pretty well tanked up or I wouldn’t of done it.",
+    "translation": "Nói thật với cô, hôm ấy tôi say khướt rồi chứ không thì đời nào tôi làm thế.",
+    "para": 36
+  },
+  {
+    "start": 749.64,
+    "end": 752.16,
+    "text": "I wouldn’t do no lady that a-way when I was sober.",
+    "translation": "Lúc tỉnh táo tôi chẳng bao giờ đối xử với quý cô nào như vậy cả.",
+    "para": 36
+  },
+  {
+    "start": 752.8,
+    "end": 759.92,
+    "text": "So I hope, Miss Tildy, you’ll accept my ’pology, and believe that I wouldn’t of done it if I’d known what I was doin’ and hadn’t of been drunk.”",
+    "translation": "Vậy nên tôi mong cô Tildy rộng lòng tha thứ, và tin rằng tôi sẽ chẳng đời nào làm thế nếu tôi biết mình đang làm gì và không bị say rượu.”",
+    "para": 36
+  },
+  {
+    "start": 759.92,
+    "end": 767.36,
+    "text": "With this handsome plea Mr. Seeders backed away, and departed, feeling that reparation had been made.",
+    "translation": "Sau lời biện bạch đường hoàng ấy, anh Seeders bước giật lùi rồi chuồn thẳng, cảm thấy mình đã chuộc lỗi vẹn toàn.",
+    "para": 37
+  },
+  {
+    "start": 768.52,
+    "end": 782.62,
+    "text": "But behind the convenient screen Tildy had thrown herself flat upon a table among the butter chips and the coffee cups, and was sobbing her heart out—out and back again to the grey plain wherein travel they with blunt noses and hay-coloured hair.",
+    "translation": "Nhưng đằng sau tấm bình phong tiện lợi, Tildy đã gục rạp người xuống một chiếc bàn giữa những đĩa bơ nhỏ và tách cà phê, nức nở khóc cạn cả cõi lòng—khóc để rồi quay trở về cánh đồng xám xịt nơi những người mũi tẹt tóc màu rơm vẫn lầm lũi bước đi.",
+    "para": 38
+  },
+  {
+    "start": 783.22,
+    "end": 787.4,
+    "text": "From her knot she had torn the red hair-bow and cast it upon the floor.",
+    "translation": "Cô đã giật phăng chiếc nơ đỏ khỏi búi tóc và ném nó xuống sàn.",
+    "para": 38
+  },
+  {
+    "start": 789.04,
+    "end": 799.36,
+    "text": "Seeders she despised utterly; she had but taken his kiss as that of a pioneer and prophetic prince who might have set the clocks going and the pages to running in fairyland.",
+    "translation": "Cô khinh bỉ Seeders tận xương tủy; cô vốn chỉ coi nụ hôn của anh ta như nụ hôn của chàng hoàng tử tiên phong mang điềm lành, người có thể làm đồng hồ chạy lại và đám thị đồng rộn ràng trở lại trong xứ sở thần tiên.",
+    "para": 38
+  },
+  {
+    "start": 799.9,
+    "end": 808.76,
+    "text": "But the kiss had been maudlin and unmeant; the court had not stirred at the false alarm; she must forevermore remain the Sleeping Beauty.",
+    "translation": "Nhưng nụ hôn ấy chỉ là trò sướt mướt vô ý thức; cả triều đình chẳng hề động đậy trước hồi chuông báo động giả; cô đành mãi mãi ở lại làm Nàng Công Chúa Ngủ Trong Rừng.",
+    "para": 38
+  },
+  {
+    "start": 809.98,
+    "end": 811.32,
+    "text": "Yet not all was lost.",
+    "translation": "Tuy vậy, không phải mọi thứ đều đã mất.",
+    "para": 39
+  },
+  {
+    "start": 812.2,
+    "end": 818.3,
+    "text": "Aileen’s arm was around her; and Tildy’s red hand groped among the butter chips till it found the warm clasp of her friend’s.",
+    "translation": "Vòng tay Aileen đang ôm lấy vai cô; và bàn tay đỏ ửng của Tildy mò mẫm giữa những đĩa bơ nhỏ cho tới khi tìm thấy cái nắm tay ấm áp của người bạn thân.",
+    "para": 39
+  },
+  {
+    "start": 819.56,
+    "end": 823.24,
+    "text": "“Don’t you fret, Til,” said Aileen, who did not understand entirely.",
+    "translation": "“Đừng buồn nữa, Til,” Aileen an ủi, dù cô chưa hiểu hết đầu đuôi.",
+    "para": 40
+  },
+  {
+    "start": 823.8,
+    "end": 827.12,
+    "text": "“That turnip-faced little clothespin of a Seeders ain’t worth it.",
+    "translation": "“Cái thằng Seeders mặt như củ cải, người như cái kẹp quần áo ấy chẳng đáng đâu.",
+    "para": 40
+  },
+  {
+    "start": 827.5,
+    "end": 833.9,
+    "text": "He ain’t anything of a gentleman or he wouldn’t ever of apologised.”",
+    "translation": "Hắn chẳng ra dáng quý ông chút nào, chứ nếu phải thì đời nào hắn lại đi xin lỗi.”",
+    "para": 40
+  }
+]
