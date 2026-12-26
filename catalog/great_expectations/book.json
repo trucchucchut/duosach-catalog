@@ -19,7 +19,7 @@
       "durationMs": 764160,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/01_Chapter_I.vi.mp3",
-      "durationMsVi": 417840
+      "durationMsVi": 444600
     },
     {
       "index": 2,
@@ -32,7 +32,7 @@
       "durationMs": 1358759,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/02_Chapter_II.vi.mp3",
-      "durationMsVi": 777792
+      "durationMsVi": 818616
     },
     {
       "index": 3,
@@ -45,7 +45,7 @@
       "durationMs": 768000,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/03_Chapter_III.vi.mp3",
-      "durationMsVi": 451920
+      "durationMsVi": 480480
     },
     {
       "index": 4,
@@ -58,7 +58,7 @@
       "durationMs": 1391151,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/04_Chapter_IV.vi.mp3",
-      "durationMsVi": 818304
+      "durationMsVi": 856176
     },
     {
       "index": 5,
@@ -71,7 +71,7 @@
       "durationMs": 1571082,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/05_Chapter_V.vi.mp3",
-      "durationMsVi": 970440
+      "durationMsVi": 1025376
     },
     {
       "index": 6,
@@ -84,7 +84,7 @@
       "durationMs": 310726,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/06_Chapter_VI.vi.mp3",
-      "durationMsVi": 169344
+      "durationMsVi": 174312
     },
     {
       "index": 7,
@@ -95,7 +95,9 @@
       "sentenceCount": 219,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_07_dickens_64kb.mp3",
       "durationMs": 1670870,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/07_Chapter_VII.vi.mp3",
+      "durationMsVi": 968640
     },
     {
       "index": 8,
@@ -361,7 +363,7 @@
       "durationMs": 876016,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/31_Chapter_XXXI.vi.mp3",
-      "durationMsVi": 497616
+      "durationMsVi": 519648
     },
     {
       "index": 32,
@@ -374,7 +376,7 @@
       "durationMs": 871862,
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/32_Chapter_XXXII.vi.mp3",
-      "durationMsVi": 530232
+      "durationMsVi": 559608
     },
     {
       "index": 33,
@@ -385,7 +387,9 @@
       "sentenceCount": 140,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_33_dickens_64kb.mp3",
       "durationMs": 1096150,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/33_Chapter_XXXIII.vi.mp3",
+      "durationMsVi": 682536
     },
     {
       "index": 34,
@@ -396,7 +400,9 @@
       "sentenceCount": 90,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_34_dickens_64kb.mp3",
       "durationMs": 927007,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/34_Chapter_XXXIV.vi.mp3",
+      "durationMsVi": 552024
     },
     {
       "index": 35,

@@ -107,19 +107,6 @@
       "coverFile": "cover.jpg"
     },
     {
-      "id": "great_expectations",
-      "titleEn": "Great Expectations",
-      "titleVi": "Những Kỳ Vọng Lớn Lao",
-      "author": "Charles Dickens",
-      "year": 1861,
-      "category": "Classic Fiction",
-      "level": "C1",
-      "chapterCount": 59,
-      "sentenceCount": 9909,
-      "totalDurationMs": 73752483,
-      "coverFile": "cover.jpg"
-    },
-    {
       "id": "the_four_million",
       "titleEn": "The Four Million",
       "titleVi": "Bốn Triệu Người",
@@ -169,6 +156,19 @@
       "chapterCount": 17,
       "sentenceCount": 1963,
       "totalDurationMs": 12409761,
+      "coverFile": "cover.jpg"
+    },
+    {
+      "id": "great_expectations",
+      "titleEn": "Great Expectations",
+      "titleVi": "Những Kỳ Vọng Lớn Lao",
+      "author": "Charles Dickens",
+      "year": 1861,
+      "category": "Classic Fiction",
+      "level": "C1",
+      "chapterCount": 59,
+      "sentenceCount": 9909,
+      "totalDurationMs": 73752483,
       "coverFile": "cover.jpg"
     }
   ]
