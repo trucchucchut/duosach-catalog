@@ -4,881 +4,1133 @@
     "end": 2.22,
     "text": "Chapter XXXII",
     "translation": "Chương 32",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 0.72
   },
   {
     "start": 28.5,
     "end": 43.9,
     "text": "One day when I was busy with my books and Mr. Pocket, I received a note by the post, the mere outside of which threw me into a great flutter; for, though I had never seen the handwriting in which it was addressed, I divined whose hand it was.",
     "translation": "Một ngày nọ, khi tôi đang bận rộn với sách vở cùng ông Pocket, tôi nhận được một bức thư ngắn qua đường bưu điện, chỉ mới nhìn nét chữ bên ngoài thôi đã khiến lòng tôi xốn xang dữ dội; bởi dù chưa từng thấy nét chữ đề địa chỉ ấy bao giờ, tôi vẫn linh cảm được đó là bút tích của ai.",
-    "para": 1
+    "para": 1,
+    "viStart": 0.86,
+    "viEnd": 11.32
   },
   {
     "start": 44.48,
     "end": 52.82,
     "text": "It had no set beginning, as Dear Mr. Pip, or Dear Pip, or Dear Sir, or Dear Anything, but ran thus:—",
     "translation": "Bức thư chẳng có lời mở đầu khuôn phép nào, không Thưa anh Pip kính mến, không Pip thân mến, không Thưa ngài, chẳng có một tiếng thân mến nào cả, mà chỉ viết thẳng thế này:",
-    "para": 1
+    "para": 1,
+    "viStart": 11.46,
+    "viEnd": 17.54
   },
   {
     "start": 53.5,
     "end": 57.96,
     "text": "“I am to come to London the day after to-morrow by the midday coach.",
     "translation": "“Ngày kia tôi sẽ lên London bằng chuyến xe ngựa buổi trưa.",
-    "para": 2
+    "para": 2,
+    "viStart": 17.68,
+    "viEnd": 19.88
   },
   {
     "start": 58.7,
     "end": 61.22,
     "text": "I believe it was settled you should meet me?",
     "translation": "Tôi tin đã thu xếp sẵn rằng anh sẽ ra đón tôi phải không?",
-    "para": 2
+    "para": 2,
+    "viStart": 20.02,
+    "viEnd": 22.3
   },
   {
     "start": 61.56,
     "end": 66.74,
     "text": "At all events Miss Havisham has that impression, and I write in obedience to it.",
     "translation": "Dù sao đi nữa thì bà Havisham cũng đinh ninh như thế, và tôi viết thư này để vâng theo ý bà.",
-    "para": 2
+    "para": 2,
+    "viStart": 22.44,
+    "viEnd": 26.08
   },
   {
     "start": 67.12,
     "end": 68.58,
     "text": "She sends you her regard.",
     "translation": "Bà gửi lời hỏi thăm anh.",
-    "para": 2
+    "para": 2,
+    "viStart": 26.22,
+    "viEnd": 27.34
   },
   {
     "start": 69.18,
     "end": 70.5,
     "text": "“Yours, ESTELLA.”",
     "translation": "“Của anh, ESTELLA.”",
-    "para": 3
+    "para": 3,
+    "viStart": 27.48,
+    "viEnd": 29.0
   },
   {
     "start": 72.4,
     "end": 81.16,
     "text": "If there had been time, I should probably have ordered several suits of clothes for this occasion; but as there was not, I was fain to be content with those I had.",
     "translation": "Giá mà còn thời gian, chắc hẳn tôi đã đặt may ngay vài bộ quần áo mới cho dịp này; nhưng vì không kịp nữa, tôi đành bằng lòng với những bộ mình sẵn có.",
-    "para": 4
+    "para": 4,
+    "viStart": 29.14,
+    "viEnd": 35.06
   },
   {
     "start": 81.16,
     "end": 86.86,
     "text": "My appetite vanished instantly, and I knew no peace or rest until the day arrived.",
     "translation": "Cảm giác ngon miệng của tôi lập tức biến mất, và tôi chẳng còn biết đến yên ổn hay nghỉ ngơi cho đến tận khi ngày ấy tới.",
-    "para": 4
+    "para": 4,
+    "viStart": 35.2,
+    "viEnd": 39.96
   },
   {
     "start": 87.58,
     "end": 98.78,
     "text": "Not that its arrival brought me either; for, then I was worse than ever, and began haunting the coach-office in Wood Street, Cheapside, before the coach had left the Blue Boar in our town.",
     "translation": "Không phải khi ngày ấy tới thì tôi có được sự yên ổn hay nghỉ ngơi nào đâu; trái lại, lúc ấy tôi còn bồn chồn hơn bao giờ hết, và bắt đầu lảng vảng quanh trạm xe ngựa trên phố Wood, khu Cheapside, từ trước cả khi cỗ xe ngựa kịp rời khỏi khách sạn Blue Boar ở thị trấn quê tôi.",
-    "para": 4
+    "para": 4,
+    "viStart": 40.1,
+    "viEnd": 50.8
   },
   {
     "start": 99.32,
     "end": 117.74,
     "text": "For all that I knew this perfectly well, I still felt as if it were not safe to let the coach-office be out of my sight longer than five minutes at a time; and in this condition of unreason I had performed the first half-hour of a watch of four or five hours, when Wemmick ran against me.",
     "translation": "Dẫu thừa biết rõ điều đó, tôi vẫn cứ cảm thấy thật không an toàn nếu rời mắt khỏi trạm xe ngựa quá năm phút mỗi lần; và trong trạng thái mất hết lý trí ấy, tôi mới chỉ đi qua nửa giờ đầu tiên của cuộc canh chừng kéo dài bốn năm tiếng đồng hồ thì tình cờ chạm trán Wemmick.",
-    "para": 4
+    "para": 4,
+    "viStart": 50.94,
+    "viEnd": 61.52
   },
   {
     "start": 120.34,
     "end": 123.6,
     "text": "“Halloa, Mr. Pip,” said he; “how do you do?",
     "translation": "“Chào cậu Pip,” ông lên tiếng; “cậu có khỏe không?",
-    "para": 5
+    "para": 5,
+    "viStart": 61.66,
+    "viEnd": 63.54
   },
   {
     "start": 124.06,
     "end": 126.36,
     "text": "I should hardly have thought this was your beat.”",
     "translation": "Tôi thật chẳng ngờ đây lại là địa bàn đi dạo của cậu.”",
-    "para": 5
+    "para": 5,
+    "viStart": 63.68,
+    "viEnd": 65.8
   },
   {
     "start": 127.2,
     "end": 133.68,
     "text": "I explained that I was waiting to meet somebody who was coming up by coach, and I inquired after the Castle and the Aged.",
     "translation": "Tôi giải thích rằng mình đang đợi đón một người từ quê lên bằng xe ngựa, rồi hỏi thăm tình hình tòa Lâu đài và cụ Aged.",
-    "para": 6
+    "para": 6,
+    "viStart": 65.94,
+    "viEnd": 70.62
   },
   {
     "start": 135.06,
     "end": 139.2,
     "text": "“Both flourishing thankye,” said Wemmick, “and particularly the Aged.",
     "translation": "“Cả hai đều rất ổn, cảm ơn cậu,” Wemmick đáp, “nhất là cụ Aged.",
-    "para": 7
+    "para": 7,
+    "viStart": 70.76,
+    "viEnd": 73.56
   },
   {
     "start": 140.18,
     "end": 141.54,
     "text": "He’s in wonderful feather.",
     "translation": "Cụ đang khỏe khoắn phơi phới lắm.",
-    "para": 7
+    "para": 7,
+    "viStart": 73.7,
+    "viEnd": 74.94
   },
   {
     "start": 142.08,
     "end": 143.92,
     "text": "He’ll be eighty-two next birthday.",
     "translation": "Sinh nhật tới cụ sẽ tròn tám mươi hai tuổi.",
-    "para": 7
+    "para": 7,
+    "viStart": 75.08,
+    "viEnd": 76.88
   },
   {
     "start": 144.76,
     "end": 152.22,
     "text": "I have a notion of firing eighty-two times, if the neighbourhood shouldn’t complain, and that cannon of mine should prove equal to the pressure.",
     "translation": "Tôi đang có ý định bắn tám mươi hai phát đại bác, nếu hàng xóm không phiền hà và khẩu pháo của tôi chịu nổi sức ép ấy.",
-    "para": 7
+    "para": 7,
+    "viStart": 77.02,
+    "viEnd": 81.62
   },
   {
     "start": 153.04,
     "end": 154.94,
     "text": "However, this is not London talk.",
     "translation": "Thôi, chuyện này không phải chuyện để nói ở London.",
-    "para": 7
+    "para": 7,
+    "viStart": 81.76,
+    "viEnd": 83.76
   },
   {
     "start": 155.56,
     "end": 157.2,
     "text": "Where do you think I am going to?”",
     "translation": "Cậu đoán xem tôi đang đi đâu nào?”",
-    "para": 7
+    "para": 7,
+    "viStart": 83.9,
+    "viEnd": 85.18
   },
   {
     "start": 158.04,
     "end": 158.94,
     "text": "“To the office?”",
     "translation": "“Đến văn phòng ạ?”",
-    "para": 8
+    "para": 8,
+    "viStart": 85.32,
+    "viEnd": 86.2
   },
   {
     "start": 159.54,
     "end": 161.82,
     "text": "said I, for he was tending in that direction.",
     "translation": "tôi hỏi, vì thấy ông đang đi theo hướng ấy.",
-    "para": 8
+    "para": 8,
+    "viStart": 86.34,
+    "viEnd": 88.1
   },
   {
     "start": 162.44,
     "end": 167.1,
     "text": "“Next thing to it,” returned Wemmick, “I am going to Newgate.",
     "translation": "“Gần như thế,” Wemmick đáp, “tôi đang tới nhà tù Newgate.",
-    "para": 9
+    "para": 9,
+    "viStart": 88.24,
+    "viEnd": 90.64
   },
   {
     "start": 167.68,
     "end": 177.94,
     "text": "We are in a banker’s-parcel case just at present, and I have been down the road taking a squint at the scene of action, and thereupon must have a word or two with our client.”",
     "translation": "Hiện chúng tôi đang theo một vụ trộm bưu kiện ngân hàng, tôi vừa đi dọc đường ngó nghiêng hiện trường vụ án một chút, và nhân đó phải vào trao đổi đôi lời với thân chủ.”",
-    "para": 9
+    "para": 9,
+    "viStart": 90.78,
+    "viEnd": 96.54
   },
   {
     "start": 179.2,
     "end": 181.1,
     "text": "“Did your client commit the robbery?”",
     "translation": "“Thân chủ của ông có thực sự phạm tội cướp không?”",
-    "para": 10
+    "para": 10,
+    "viStart": 96.68,
+    "viEnd": 98.4
   },
   {
     "start": 181.76,
     "end": 182.46,
     "text": "I asked.",
     "translation": "tôi hỏi.",
-    "para": 10
+    "para": 10,
+    "viStart": 98.54,
+    "viEnd": 99.06
   },
   {
     "start": 183.34,
     "end": 187.4,
     "text": "“Bless your soul and body, no,” answered Wemmick, very drily.",
     "translation": "“Trời đất ơi, tất nhiên là không,” Wemmick đáp, giọng cực kỳ khô khốc.",
-    "para": 11
+    "para": 11,
+    "viStart": 99.2,
+    "viEnd": 102.12
   },
   {
     "start": 188.42,
     "end": 190.22,
     "text": "“But he is accused of it.",
     "translation": "“Nhưng hắn bị buộc tội như thế.",
-    "para": 11
+    "para": 11,
+    "viStart": 102.26,
+    "viEnd": 103.54
   },
   {
     "start": 190.62,
     "end": 192.32,
     "text": "So might you or I be.",
     "translation": "Cậu hay tôi cũng có thể bị buộc tội vậy.",
-    "para": 11
+    "para": 11,
+    "viStart": 103.68,
+    "viEnd": 105.28
   },
   {
     "start": 192.88,
     "end": 195.52,
     "text": "Either of us might be accused of it, you know.”",
     "translation": "Ai trong hai chúng ta cũng có thể bị buộc tội đó, cậu biết mà.”",
-    "para": 11
+    "para": 11,
+    "viStart": 105.42,
+    "viEnd": 107.94
   },
   {
     "start": 196.32,
     "end": 199.08,
     "text": "“Only neither of us is,” I remarked.",
     "translation": "“Chỉ có điều cả hai chúng ta đều không bị,” tôi nhận xét.",
-    "para": 12
+    "para": 12,
+    "viStart": 108.08,
+    "viEnd": 110.24
   },
   {
     "start": 199.08,
     "end": 201.08,
     "text": "“Yah!”",
     "translation": "“Chà!”",
-    "para": 13
+    "para": 13,
+    "viStart": 110.38,
+    "viEnd": 110.74
   },
   {
     "start": 201.08,
     "end": 205.94,
     "text": "said Wemmick, touching me on the breast with his forefinger; “you’re a deep one, Mr. Pip!",
     "translation": "Wemmick thốt lên, giơ ngón trỏ chấm nhẹ vào ngực tôi; “cậu sâu sắc thật đấy, cậu Pip ạ!",
-    "para": 13
+    "para": 13,
+    "viStart": 110.88,
+    "viEnd": 114.56
   },
   {
     "start": 206.26,
     "end": 207.9,
     "text": "Would you like to have a look at Newgate?",
     "translation": "Cậu có muốn ghé vào xem nhà tù Newgate một chút không?",
-    "para": 13
+    "para": 13,
+    "viStart": 114.7,
+    "viEnd": 116.82
   },
   {
     "start": 209.78,
     "end": 211.4,
     "text": "Have you time to spare?”",
     "translation": "Cậu có dư thời gian chứ?”",
-    "para": 13
+    "para": 13,
+    "viStart": 116.96,
+    "viEnd": 117.96
   },
   {
     "start": 212.02,
     "end": 222.24,
     "text": "I had so much time to spare, that the proposal came as a relief, notwithstanding its irreconcilability with my latent desire to keep my eye on the coach-office.",
     "translation": "Tôi dư thời gian nhiều đến mức lời đề nghị ấy đến như một sự giải thoát, bất chấp việc nó hoàn toàn trái ngược với khao khát âm thầm muốn dán mắt vào trạm xe ngựa của tôi.",
-    "para": 14
+    "para": 14,
+    "viStart": 118.1,
+    "viEnd": 124.46
   },
   {
     "start": 222.92,
     "end": 239.8,
     "text": "Muttering that I would make the inquiry whether I had time to walk with him, I went into the office, and ascertained from the clerk with the nicest precision and much to the trying of his temper, the earliest moment at which the coach could be expected,—which I knew beforehand, quite as well as he.",
     "translation": "Lầm bầm rằng để tôi vào hỏi xem mình có đủ thời gian đi cùng ông không, tôi bước vào văn phòng trạm xe, và hỏi dò viên thư ký với độ chính xác tỉ mỉ đến mức thử thách lòng kiên nhẫn của anh ta, về thời điểm sớm nhất mà cỗ xe ngựa có thể tới — điều mà tôi đã biết sẵn từ trước, rõ chẳng kém gì anh ta.",
-    "para": 14
+    "para": 14,
+    "viStart": 124.6,
+    "viEnd": 136.54
   },
   {
     "start": 240.46,
     "end": 248.86,
     "text": "I then rejoined Mr. Wemmick, and affecting to consult my watch, and to be surprised by the information I had received, accepted his offer.",
     "translation": "Rồi tôi quay ra gặp lại ông Wemmick, làm bộ rút đồng hồ ra xem và tỏ vẻ ngạc nhiên trước thông tin vừa nhận được, đoạn nhận lời đi cùng ông.",
-    "para": 14
+    "para": 14,
+    "viStart": 136.68,
+    "viEnd": 142.16
   },
   {
     "start": 249.94,
     "end": 259.34,
     "text": "We were at Newgate in a few minutes, and we passed through the lodge where some fetters were hanging up on the bare walls among the prison rules, into the interior of the jail.",
     "translation": "Chỉ vài phút sau chúng tôi đã có mặt ở Newgate, và băng qua phòng gác cổng — nơi mấy bộ xiềng xích treo lủng lẳng trên những bức tường trơ trụi xen lẫn các bảng nội quy nhà tù — để bước vào bên trong nhà giam.",
-    "para": 15
+    "para": 15,
+    "viStart": 142.3,
+    "viEnd": 149.82
   },
   {
     "start": 260.28,
     "end": 272.84,
     "text": "At that time jails were much neglected, and the period of exaggerated reaction consequent on all public wrongdoing—and which is always its heaviest and longest punishment—was still far off.",
     "translation": "Thời bấy giờ các nhà tù vô cùng xập xệ, bị bỏ bê, và thời kỳ phản ứng thái quá sau mọi sai phạm công cộng — thứ bao giờ cũng trở thành hình phạt nặng nề và dai dẳng nhất — vẫn còn ở rất xa.",
-    "para": 15
+    "para": 15,
+    "viStart": 149.96,
+    "viEnd": 157.6
   },
   {
     "start": 272.84,
     "end": 284.6,
     "text": "So, felons were not lodged and fed better than soldiers (to say nothing of paupers), and seldom set fire to their prisons with the excusable object of improving the flavour of their soup.",
     "translation": "Bởi thế, bọn trọng phạm chẳng được ăn ở tốt hơn binh lính (chứ đừng nói đến dân nghèo), và hiếm khi nổi lửa đốt trại giam chỉ với cái cớ dễ thông cảm là muốn cải thiện hương vị nồi súp.",
-    "para": 15
+    "para": 15,
+    "viStart": 157.74,
+    "viEnd": 164.9
   },
   {
     "start": 285.38,
     "end": 300.78,
     "text": "It was visiting time when Wemmick took me in, and a potman was going his rounds with beer; and the prisoners, behind bars in yards, were buying beer, and talking to friends; and a frowzy, ugly, disorderly, depressing scene it was.",
     "translation": "Khi Wemmick dẫn tôi vào thì đang là giờ thăm nuôi, một anh hầu quán đang đi vòng quanh bán bia; các tù nhân đứng sau song sắt ngoài sân vừa mua bia vừa trò chuyện với bạn bè; cả khung cảnh trông thật hôi hám, xấu xí, lộn xộn và u ám.",
-    "para": 15
+    "para": 15,
+    "viStart": 165.04,
+    "viEnd": 173.86
   },
   {
     "start": 301.76,
     "end": 307.62,
     "text": "It struck me that Wemmick walked among the prisoners much as a gardener might walk among his plants.",
     "translation": "Tôi chợt nhận ra Wemmick bước đi giữa đám tù nhân chẳng khác nào một người làm vườn đi dạo giữa những luống cây của mình.",
-    "para": 16
+    "para": 16,
+    "viStart": 174.0,
+    "viEnd": 178.48
   },
   {
     "start": 308.32,
     "end": 314.96,
     "text": "This was first put into my head by his seeing a shoot that had come up in the night, and saying, “What, Captain Tom?",
     "translation": "Ý nghĩ này nảy ra trong đầu tôi ngay khi ông trông thấy một chồi non mới nhú lên trong đêm và cất tiếng: “Ô kìa, Đại úy Tom?",
-    "para": 16
+    "para": 16,
+    "viStart": 178.62,
+    "viEnd": 183.38
   },
   {
     "start": 315.2,
     "end": 316.18,
     "text": "Are you there?",
     "translation": "Anh cũng ở đây à?",
-    "para": 16
+    "para": 16,
+    "viStart": 183.52,
+    "viEnd": 184.44
   },
   {
     "start": 316.6,
     "end": 317.08,
     "text": "Ah, indeed!”",
     "translation": "À, ra thế!”",
-    "para": 16
+    "para": 16,
+    "viStart": 184.58,
+    "viEnd": 185.42
   },
   {
     "start": 318.02,
     "end": 321.34,
     "text": "and also, “Is that Black Bill behind the cistern?",
     "translation": "và rồi lại nói: “Có phải Bill Đen nấp sau bể nước kia không?",
-    "para": 16
+    "para": 16,
+    "viStart": 185.56,
+    "viEnd": 187.92
   },
   {
     "start": 321.8,
     "end": 325.44,
     "text": "Why I didn’t look for you these two months; how do you find yourself?”",
     "translation": "Chà, hai tháng nay tôi đâu có trông đợi gặp anh; dạo này anh thấy trong người thế nào?”",
-    "para": 16
+    "para": 16,
+    "viStart": 188.06,
+    "viEnd": 191.58
   },
   {
     "start": 326.44,
     "end": 346.16,
     "text": "Equally in his stopping at the bars and attending to anxious whisperers,—always singly,—Wemmick with his post-office in an immovable state, looked at them while in conference, as if he were taking particular notice of the advance they had made, since last observed, towards coming out in full blow at their trial.",
     "translation": "Tương tự, khi ông dừng lại bên các chấn song sắt để lắng nghe từng người một thì thầm đầy lo âu — lúc nào cũng chỉ tiếp từng người riêng lẻ — Wemmick, với cái miệng hòm thư bất động, nhìn họ suốt buổi bàn bạc như thể đang đặc biệt chú ý xem từ lần gặp trước đến nay họ đã nảy nở được bao nhiêu, chuẩn bị bung nở rực rỡ vào ngày ra tòa.",
-    "para": 16
+    "para": 16,
+    "viStart": 191.72,
+    "viEnd": 204.34
   },
   {
     "start": 347.36,
     "end": 359.18,
     "text": "He was highly popular, and I found that he took the familiar department of Mr. Jaggers’s business; though something of the state of Mr. Jaggers hung about him too, forbidding approach beyond certain limits.",
     "translation": "Ông rất được lòng mọi người, và tôi nhận thấy ông đảm trách mảng công việc gần gũi, thân mật hơn trong văn phòng của ông Jaggers; dẫu vậy quanh ông vẫn phảng phất ít nhiều uy thế của ông Jaggers, ngăn không cho ai dám vượt quá một giới hạn nhất định.",
-    "para": 17
+    "para": 17,
+    "viStart": 204.48,
+    "viEnd": 213.46
   },
   {
     "start": 360.0,
     "end": 372.8,
     "text": "His personal recognition of each successive client was comprised in a nod, and in his settling his hat a little easier on his head with both hands, and then tightening the post-office, and putting his hands in his pockets.",
     "translation": "Cách ông chào đón từng thân chủ nối tiếp nhau gói gọn trong một cái gật đầu, hai tay chỉnh lại vành mũ cho thoải mái hơn một chút, rồi mím chặt cái miệng hòm thư lại và đút hai tay vào túi quần.",
-    "para": 17
+    "para": 17,
+    "viStart": 213.6,
+    "viEnd": 220.92
   },
   {
     "start": 373.58,
     "end": 386.48,
     "text": "In one or two instances there was a difficulty respecting the raising of fees, and then Mr. Wemmick, backing as far as possible from the insufficient money produced, said, “it’s no use, my boy.",
     "translation": "Trong một hai trường hợp có khó khăn về việc xoay xở tiền thù lao, ông Wemmick liền lùi ra xa hết mức có thể khỏi khoản tiền thiếu hụt đưa tới, rồi nói: “Vô ích thôi, anh bạn ạ.",
-    "para": 17
+    "para": 17,
+    "viStart": 221.06,
+    "viEnd": 227.82
   },
   {
     "start": 386.48,
     "end": 387.7,
     "text": "I’m only a subordinate.",
     "translation": "Tôi chỉ là cấp dưới.",
-    "para": 17
+    "para": 17,
+    "viStart": 227.96,
+    "viEnd": 228.84
   },
   {
     "start": 388.12,
     "end": 389.52,
     "text": "I can’t take it.",
     "translation": "Tôi không thể nhận đâu.",
-    "para": 17
+    "para": 17,
+    "viStart": 228.98,
+    "viEnd": 229.98
   },
   {
     "start": 389.76,
     "end": 392.0,
     "text": "Don’t go on in that way with a subordinate.",
     "translation": "Đừng có nài nỉ một kẻ cấp dưới như thế.",
-    "para": 17
+    "para": 17,
+    "viStart": 230.12,
+    "viEnd": 231.64
   },
   {
     "start": 392.48,
     "end": 409.62,
     "text": "If you are unable to make up your quantum, my boy, you had better address yourself to a principal; there are plenty of principals in the profession, you know, and what is not worth the while of one, may be worth the while of another; that’s my recommendation to you, speaking as a subordinate.",
     "translation": "Nếu anh không gom đủ khoản tiền quy định, anh bạn ạ, tốt hơn hết anh cứ tìm gặp một vị luật sư chính; trong nghề này thiếu gì luật sư chính, anh biết đấy, cái gì không bõ công người này thì có khi lại bõ công người khác; đó là lời khuyên của tôi dành cho anh, với tư cách là một kẻ cấp dưới.",
-    "para": 17
+    "para": 17,
+    "viStart": 231.78,
+    "viEnd": 242.56
   },
   {
     "start": 410.4,
     "end": 412.28,
     "text": "Don’t try on useless measures.",
     "translation": "Đừng phí công làm những chuyện vô ích.",
-    "para": 17
+    "para": 17,
+    "viStart": 242.7,
+    "viEnd": 243.98
   },
   {
     "start": 412.9,
     "end": 413.96,
     "text": "Why should you?",
     "translation": "Làm thế để được gì cơ chứ?",
-    "para": 17
+    "para": 17,
+    "viStart": 244.12,
+    "viEnd": 245.32
   },
   {
     "start": 414.4,
     "end": 415.62,
     "text": "Now, who’s next?”",
     "translation": "Nào, ai tiếp theo?”",
-    "para": 17
+    "para": 17,
+    "viStart": 245.46,
+    "viEnd": 246.38
   },
   {
     "start": 417.18,
     "end": 423.58,
     "text": "Thus, we walked through Wemmick’s greenhouse, until he turned to me and said, “Notice the man I shall shake hands with.”",
     "translation": "Cứ thế, chúng tôi đi dạo xuyên qua nhà kính trồng cây của Wemmick, cho đến khi ông quay sang tôi dặn: “Hãy để ý người mà tôi sắp bắt tay nhé.”",
-    "para": 18
+    "para": 18,
+    "viStart": 246.52,
+    "viEnd": 251.92
   },
   {
     "start": 424.52,
     "end": 429.76,
     "text": "I should have done so, without the preparation, as he had shaken hands with no one yet.",
     "translation": "Chẳng cần ông dặn trước tôi cũng sẽ để ý, bởi từ nãy đến giờ ông chưa hề bắt tay một ai cả.",
-    "para": 18
+    "para": 18,
+    "viStart": 252.06,
+    "viEnd": 255.66
   },
   {
     "start": 430.6,
     "end": 458.78,
     "text": "Almost as soon as he had spoken, a portly upright man (whom I can see now, as I write) in a well-worn olive-coloured frock-coat, with a peculiar pallor overspreading the red in his complexion, and eyes that went wandering about when he tried to fix them, came up to a corner of the bars, and put his hand to his hat—which had a greasy and fatty surface like cold broth—with a half-serious and half-jocose military salute.",
     "translation": "Gần như ngay khi ông vừa dứt lời, một người đàn ông vạm vỡ, dáng đứng thẳng thớm (người mà ngay lúc viết những dòng này tôi vẫn còn hình dung rõ mồn một) mặc chiếc áo khoác dài màu xanh ô-liu đã sờn cũ, nước da đỏ au phủ một lớp tái nhợt kỳ lạ, đôi mắt cứ đảo quanh không yên mỗi khi cố nhìn thẳng vào đâu đó, bước tới một góc chấn song sắt, đưa tay chạm lên vành chiếc mũ — bóng nhẫy và đóng váng mỡ như bát nước dùng nguội — làm một động tác chào kiểu nhà binh nửa nghiêm trang nửa đùa cợt.",
-    "para": 19
+    "para": 19,
+    "viStart": 255.8,
+    "viEnd": 274.08
   },
   {
     "start": 460.18,
     "end": 461.38,
     "text": "“Colonel, to you!”",
     "translation": "“Chào Đại tá!”",
-    "para": 20
+    "para": 20,
+    "viStart": 274.22,
+    "viEnd": 274.9
   },
   {
     "start": 461.7,
     "end": 463.82,
     "text": "said Wemmick; “how are you, Colonel?”",
     "translation": "Wemmick nói; “ông thế nào rồi, Đại tá?”",
-    "para": 20
+    "para": 20,
+    "viStart": 275.04,
+    "viEnd": 276.88
   },
   {
     "start": 464.82,
     "end": 466.08,
     "text": "“All right, Mr. Wemmick.”",
     "translation": "“Vẫn ổn, thưa ông Wemmick.”",
-    "para": 21
+    "para": 21,
+    "viStart": 277.02,
+    "viEnd": 278.14
   },
   {
     "start": 468.04,
     "end": 472.1,
     "text": "“Everything was done that could be done, but the evidence was too strong for us, Colonel.”",
     "translation": "“Mọi việc có thể làm đều đã làm cả rồi, nhưng chứng cứ chống lại ta quá đanh thép, Đại tá ạ.”",
-    "para": 22
+    "para": 22,
+    "viStart": 278.28,
+    "viEnd": 281.84
   },
   {
     "start": 473.32,
     "end": 477.42,
     "text": "“Yes, it was too strong, sir,—but I don’t care.”",
     "translation": "“Đúng, quá đanh thép, thưa ông — nhưng tôi chẳng bận tâm đâu.”",
-    "para": 23
+    "para": 23,
+    "viStart": 281.98,
+    "viEnd": 284.34
   },
   {
     "start": 478.4,
     "end": 481.96,
     "text": "“No, no,” said Wemmick, coolly, “you don’t care.”",
     "translation": "“Không, không,” Wemmick đáp thản nhiên, “ông không bận tâm đâu.”",
-    "para": 24
+    "para": 24,
+    "viStart": 284.48,
+    "viEnd": 287.08
   },
   {
     "start": 482.6,
     "end": 486.18,
     "text": "Then, turning to me, “Served His Majesty this man.",
     "translation": "Rồi quay sang tôi, ông giới thiệu: “Người này từng phục vụ Đức Vua đấy.",
-    "para": 24
+    "para": 24,
+    "viStart": 287.22,
+    "viEnd": 289.82
   },
   {
     "start": 486.4,
     "end": 489.12,
     "text": "Was a soldier in the line and bought his discharge.”",
     "translation": "Từng là lính chính quy rồi tự mua suất giải ngũ.”",
-    "para": 24
+    "para": 24,
+    "viStart": 289.96,
+    "viEnd": 291.76
   },
   {
     "start": 489.7,
     "end": 491.52,
     "text": "I said, “Indeed?”",
     "translation": "Tôi thốt lên: “Thế cơ ạ?”",
-    "para": 25
+    "para": 25,
+    "viStart": 291.9,
+    "viEnd": 292.98
   },
   {
     "start": 492.12,
     "end": 500.28,
     "text": "and the man’s eyes looked at me, and then looked over my head, and then looked all round me, and then he drew his hand across his lips and laughed.",
     "translation": "và đôi mắt người đàn ông ấy nhìn tôi, rồi nhìn vượt qua đỉnh đầu tôi, rồi nhìn khắp xung quanh tôi, đoạn ông ta đưa tay quệt ngang môi và bật cười.",
-    "para": 25
+    "para": 25,
+    "viStart": 293.12,
+    "viEnd": 298.96
   },
   {
     "start": 502.14,
     "end": 506.66,
     "text": "“I think I shall be out of this on Monday, sir,” he said to Wemmick.",
     "translation": "“Tôi nghĩ thứ Hai này mình sẽ thoát khỏi chốn này thôi, thưa ông,” ông ta nói với Wemmick.",
-    "para": 26
+    "para": 26,
+    "viStart": 299.1,
+    "viEnd": 302.5
   },
   {
     "start": 507.78,
     "end": 511.24,
     "text": "“Perhaps,” returned my friend, “but there’s no knowing.”",
     "translation": "“Có lẽ thế,” bạn tôi đáp, “nhưng chưa biết chắc được đâu.”",
-    "para": 27
+    "para": 27,
+    "viStart": 302.64,
+    "viEnd": 304.72
   },
   {
     "start": 512.16,
     "end": 519.62,
     "text": "“I am glad to have the chance of bidding you good-bye, Mr. Wemmick,” said the man, stretching out his hand between two bars.",
     "translation": "“Tôi rất vui vì có dịp chào tạm biệt ông, ông Wemmick,” người đàn ông nói, luồn bàn tay qua giữa hai thanh sắt.",
-    "para": 28
+    "para": 28,
+    "viStart": 304.86,
+    "viEnd": 309.42
   },
   {
     "start": 521.48,
     "end": 523.54,
     "text": "“Thankye,” said Wemmick, shaking hands with him.",
     "translation": "“Cảm ơn ông,” Wemmick nói, bắt lấy tay ông ta.",
-    "para": 29
+    "para": 29,
+    "viStart": 309.56,
+    "viEnd": 311.6
   },
   {
     "start": 523.72,
     "end": 524.78,
     "text": "“Same to you, Colonel.”",
     "translation": "“Chúc ông cũng vậy, Đại tá.”",
-    "para": 29
+    "para": 29,
+    "viStart": 311.74,
+    "viEnd": 312.98
   },
   {
     "start": 526.52,
     "end": 539.7,
     "text": "“If what I had upon me when taken had been real, Mr. Wemmick,” said the man, unwilling to let his hand go, “I should have asked the favour of your wearing another ring—in acknowledgment of your attentions.”",
     "translation": "“Giá mà thứ họ tìm thấy trong người tôi lúc bị bắt là đồ thật, thưa ông Wemmick,” người đàn ông nói, lòng quyến luyến chưa muốn buông tay, “tôi hẳn đã xin ông nhận đeo thêm một chiếc nhẫn nữa — để tỏ lòng biết ơn sự tận tâm của ông.”",
-    "para": 30
+    "para": 30,
+    "viStart": 313.12,
+    "viEnd": 321.78
   },
   {
     "start": 540.8,
     "end": 543.78,
     "text": "“I’ll accept the will for the deed,” said Wemmick.",
     "translation": "“Tôi xin nhận tấm lòng ấy như đã nhận lễ vật rồi,” Wemmick đáp.",
-    "para": 31
+    "para": 31,
+    "viStart": 321.92,
+    "viEnd": 324.64
   },
   {
     "start": 544.86,
     "end": 548.2,
     "text": "“By the by; you were quite a pigeon-fancier.”",
     "translation": "“Nhân tiện đây; ông từng rất mê nuôi bồ câu nhỉ.”",
-    "para": 31
+    "para": 31,
+    "viStart": 324.78,
+    "viEnd": 326.62
   },
   {
     "start": 548.56,
     "end": 550.1,
     "text": "The man looked up at the sky.",
     "translation": "Người đàn ông ngước mắt nhìn lên bầu trời.",
-    "para": 31
+    "para": 31,
+    "viStart": 326.76,
+    "viEnd": 328.28
   },
   {
     "start": 550.74,
     "end": 553.1,
     "text": "“I am told you had a remarkable breed of tumblers.",
     "translation": "“Tôi nghe nói ông có giống bồ câu nhào lộn tuyệt đẹp lắm.",
-    "para": 31
+    "para": 31,
+    "viStart": 328.42,
+    "viEnd": 330.62
   },
   {
     "start": 554.28,
     "end": 559.36,
     "text": "Could you commission any friend of yours to bring me a pair, if you’ve no further use for ’em?”",
     "translation": "Ông có thể nhờ người bạn nào mang tặng tôi một cặp không, nếu ông không còn dùng đến chúng nữa?”",
-    "para": 31
+    "para": 31,
+    "viStart": 330.76,
+    "viEnd": 334.16
   },
   {
     "start": 560.36,
     "end": 562.28,
     "text": "“It shall be done, sir.”",
     "translation": "“Việc đó sẽ được thu xếp ngay, thưa ông.”",
-    "para": 32
+    "para": 32,
+    "viStart": 334.3,
+    "viEnd": 335.82
   },
   {
     "start": 562.96,
     "end": 566.66,
     "text": "“All right,” said Wemmick, “they shall be taken care of.",
     "translation": "“Tốt lắm,” Wemmick nói, “chúng sẽ được chăm sóc tử tế.",
-    "para": 33
+    "para": 33,
+    "viStart": 335.96,
+    "viEnd": 338.32
   },
   {
     "start": 567.2,
     "end": 568.14,
     "text": "Good-afternoon, Colonel.",
     "translation": "Chào buổi chiều, Đại tá.",
-    "para": 33
+    "para": 33,
+    "viStart": 338.46,
+    "viEnd": 339.54
   },
   {
     "start": 568.52,
     "end": 569.08,
     "text": "Good-bye!”",
     "translation": "Tạm biệt ông!”",
-    "para": 33
+    "para": 33,
+    "viStart": 339.68,
+    "viEnd": 340.24
   },
   {
     "start": 569.92,
     "end": 575.9,
     "text": "They shook hands again, and as we walked away Wemmick said to me, “A Coiner, a very good workman.",
     "translation": "Họ bắt tay nhau lần nữa, và khi chúng tôi bước đi, Wemmick bảo tôi: “Một tay làm tiền giả, tay nghề cực giỏi đấy.",
-    "para": 33
+    "para": 33,
+    "viStart": 340.38,
+    "viEnd": 345.18
   },
   {
     "start": 575.9,
     "end": 581.7,
     "text": "The Recorder’s report is made to-day, and he is sure to be executed on Monday.",
     "translation": "Hôm nay bản báo cáo của Tòa án đã trình lên rồi, và chắc chắn thứ Hai này ông ta sẽ bị xử tử.",
-    "para": 33
+    "para": 33,
+    "viStart": 345.32,
+    "viEnd": 349.04
   },
   {
     "start": 582.3,
     "end": 588.04,
     "text": "Still you see, as far as it goes, a pair of pigeons are portable property all the same.”",
     "translation": "Dẫu sao cậu thấy đấy, xét cho cùng thì một cặp bồ câu vẫn cứ là tài sản gọn nhẹ thôi.”",
-    "para": 33
+    "para": 33,
+    "viStart": 349.18,
+    "viEnd": 352.62
   },
   {
     "start": 588.98,
     "end": 599.8,
     "text": "With that, he looked back, and nodded at this dead plant, and then cast his eyes about him in walking out of the yard, as if he were considering what other pot would go best in its place.",
     "translation": "Nói đoạn, ông ngoái lại gật đầu với cái cây sắp tàn lụi kia, rồi đưa mắt nhìn quanh quất lúc bước ra khỏi sân tù, như thể đang cân nhắc xem nên đặt chậu cây nào khác vào thế chỗ thì hợp nhất.",
-    "para": 33
+    "para": 33,
+    "viStart": 352.76,
+    "viEnd": 360.28
   },
   {
     "start": 600.86,
     "end": 611.14,
     "text": "As we came out of the prison through the lodge, I found that the great importance of my guardian was appreciated by the turnkeys, no less than by those whom they held in charge.",
     "translation": "Khi chúng tôi qua phòng gác cổng ra khỏi nhà tù, tôi nhận thấy tầm vóc lớn lao của người giám hộ mình cũng được đám cai ngục nể trọng chẳng kém gì những kẻ bị họ giam giữ.",
-    "para": 34
+    "para": 34,
+    "viStart": 360.42,
+    "viEnd": 367.18
   },
   {
     "start": 612.12,
     "end": 626.4,
     "text": "“Well, Mr. Wemmick,” said the turnkey, who kept us between the two studded and spiked lodge gates, and who carefully locked one before he unlocked the other, “what’s Mr. Jaggers going to do with that water-side murder?",
     "translation": "“Nào, ông Wemmick,” gã cai ngục — kẻ giữ chúng tôi đứng giữa hai lớp cổng sắt đóng đinh tán và chông nhọn, cẩn thận khóa chặt cánh này xong mới chịu mở cánh kia — cất tiếng hỏi: “ông Jaggers định xử lý vụ án mạng bên bờ sông thế nào đây?",
-    "para": 34
+    "para": 34,
+    "viStart": 367.32,
+    "viEnd": 376.26
   },
   {
     "start": 627.02,
     "end": 632.24,
     "text": "Is he going to make it manslaughter, or what’s he going to make of it?”",
     "translation": "Ông ấy định xoay thành tội ngộ sát, hay định xoay kiểu gì?”",
-    "para": 34
+    "para": 34,
+    "viStart": 376.4,
+    "viEnd": 378.76
   },
   {
     "start": 632.24,
     "end": 634.76,
     "text": "“Why don’t you ask him?”",
     "translation": "“Sao anh không tự đi mà hỏi ông ấy?”",
-    "para": 35
+    "para": 35,
+    "viStart": 378.9,
+    "viEnd": 380.42
   },
   {
     "start": 635.42,
     "end": 635.94,
     "text": "returned Wemmick.",
     "translation": "Wemmick đáp lại.",
-    "para": 35
+    "para": 35,
+    "viStart": 380.56,
+    "viEnd": 381.36
   },
   {
     "start": 637.2,
     "end": 639.54,
     "text": "“O yes, I dare say!”",
     "translation": "“Ồ vâng, tôi dám lắm đấy!”",
-    "para": 36
+    "para": 36,
+    "viStart": 381.5,
+    "viEnd": 382.66
   },
   {
     "start": 639.54,
     "end": 640.62,
     "text": "said the turnkey.",
     "translation": "gã cai ngục cười khẩy.",
-    "para": 36
+    "para": 36,
+    "viStart": 382.8,
+    "viEnd": 383.8
   },
   {
     "start": 641.62,
     "end": 648.3,
     "text": "“Now, that’s the way with them here, Mr. Pip,” remarked Wemmick, turning to me with his post-office elongated.",
     "translation": "“Đấy, ở đây họ cứ thế đấy, cậu Pip ạ,” Wemmick quay sang tôi nhận xét, cái miệng hòm thư kéo dài ra.",
-    "para": 37
+    "para": 37,
+    "viStart": 383.94,
+    "viEnd": 388.3
   },
   {
     "start": 649.02,
     "end": 655.22,
     "text": "“They don’t mind what they ask of me, the subordinate; but you’ll never catch ’em asking any questions of my principal.”",
     "translation": "“Họ chẳng ngại hỏi tôi — kẻ cấp dưới này — bất cứ chuyện gì; nhưng cậu sẽ chẳng bao giờ bắt gặp họ dám mở miệng hỏi luật sư chính của tôi nửa lời đâu.”",
-    "para": 37
+    "para": 37,
+    "viStart": 388.44,
+    "viEnd": 394.24
   },
   {
     "start": 657.02,
     "end": 663.7,
     "text": "“Is this young gentleman one of the ’prentices or articled ones of your office?”",
     "translation": "“Cậu thanh niên này là một trong những học việc hay tập sự ở văn phòng ông đấy à?”",
-    "para": 38
+    "para": 38,
+    "viStart": 394.38,
+    "viEnd": 397.38
   },
   {
     "start": 663.7,
     "end": 665.68,
     "text": "asked the turnkey, with a grin at Mr. Wemmick’s humour.",
     "translation": "gã cai ngục hỏi, nhe răng cười trước câu nói dí dỏm của ông Wemmick.",
-    "para": 38
+    "para": 38,
+    "viStart": 397.52,
+    "viEnd": 400.16
   },
   {
     "start": 667.72,
     "end": 669.9,
     "text": "“There he goes again, you see!”",
     "translation": "“Đấy, cậu thấy chưa, hắn lại thế nữa rồi!”",
-    "para": 39
+    "para": 39,
+    "viStart": 400.3,
+    "viEnd": 402.02
   },
   {
     "start": 671.0,
     "end": 672.26,
     "text": "cried Wemmick, “I told you so!",
     "translation": "Wemmick kêu lên: “Tôi đã bảo mà!",
-    "para": 39
+    "para": 39,
+    "viStart": 402.16,
+    "viEnd": 403.56
   },
   {
     "start": 672.84,
     "end": 676.4,
     "text": "Asks another question of the subordinate before his first is dry!",
     "translation": "Câu hỏi trước chưa ráo mực đã lại hỏi kẻ cấp dưới câu khác ngay!",
-    "para": 39
+    "para": 39,
+    "viStart": 403.7,
+    "viEnd": 406.06
   },
   {
     "start": 676.82,
     "end": 680.18,
     "text": "Well, supposing Mr. Pip is one of them?”",
     "translation": "Thế giả sử cậu Pip đúng là người của văn phòng tôi thì sao nào?”",
-    "para": 39
+    "para": 39,
+    "viStart": 406.2,
+    "viEnd": 408.8
   },
   {
     "start": 680.9,
     "end": 687.66,
     "text": "“Why then,” said the turnkey, grinning again, “he knows what Mr. Jaggers is.”",
     "translation": "“À thế thì,” gã cai ngục lại nhe răng cười, “cậu ấy thừa biết ông Jaggers là người thế nào rồi.”",
-    "para": 40
+    "para": 40,
+    "viStart": 408.94,
+    "viEnd": 412.82
   },
   {
     "start": 687.66,
     "end": 690.78,
     "text": "“Yah!”",
     "translation": "“Hừ!”",
-    "para": 41
+    "para": 41,
+    "viStart": 412.96,
+    "viEnd": 413.32
   },
   {
     "start": 690.78,
     "end": 699.12,
     "text": "cried Wemmick, suddenly hitting out at the turnkey in a facetious way, “you’re dumb as one of your own keys when you have to do with my principal, you know you are.",
     "translation": "Wemmick kêu lên, bất ngờ vung tay đấm đùa vào gã cai ngục một cái: “Đứng trước ông chủ tôi thì anh câm như hến, câm như chùm chìa khóa của anh ấy, anh thừa biết thế mà.",
-    "para": 41
+    "para": 41,
+    "viStart": 413.46,
+    "viEnd": 419.9
   },
   {
     "start": 699.64,
     "end": 704.82,
     "text": "Let us out, you old fox, or I’ll get him to bring an action against you for false imprisonment.”",
     "translation": "Mở cửa cho chúng tôi ra đi, con cáo già kia, không tôi bảo ông ấy kiện anh tội giam giữ người trái phép bây giờ.”",
-    "para": 41
+    "para": 41,
+    "viStart": 420.04,
+    "viEnd": 424.4
   },
   {
     "start": 705.94,
     "end": 713.66,
     "text": "The turnkey laughed, and gave us good day, and stood laughing at us over the spikes of the wicket when we descended the steps into the street.",
     "translation": "Gã cai ngục bật cười khanh khách, chúc chúng tôi một ngày tốt lành, rồi đứng tựa bên trên hàng chông nhọn của cánh cửa nhỏ cười nhìn theo lúc chúng tôi bước xuống bậc thềm ra phố.",
-    "para": 42
+    "para": 42,
+    "viStart": 424.54,
+    "viEnd": 430.62
   },
   {
     "start": 714.74,
     "end": 726.94,
     "text": "“Mind you, Mr. Pip,” said Wemmick, gravely in my ear, as he took my arm to be more confidential; “I don’t know that Mr. Jaggers does a better thing than the way in which he keeps himself so high.",
     "translation": "“Cậu nhớ lấy lời tôi, cậu Pip,” Wemmick nói nhỏ đầy nghiêm trang vào tai tôi, khoác lấy cánh tay tôi để tỏ vẻ thân tình hơn; “tôi không biết ông Jaggers có làm được việc gì hay hơn cách ông ấy giữ mình cao vời vợi đến thế hay không.",
-    "para": 43
+    "para": 43,
+    "viStart": 430.76,
+    "viEnd": 439.42
   },
   {
     "start": 727.38,
     "end": 729.04,
     "text": "He’s always so high.",
     "translation": "Lúc nào ông ấy cũng ở tít trên cao.",
-    "para": 43
+    "para": 43,
+    "viStart": 439.56,
+    "viEnd": 441.04
   },
   {
     "start": 729.4,
     "end": 733.02,
     "text": "His constant height is of a piece with his immense abilities.",
     "translation": "Cái vẻ cao ngạo thường trực ấy ăn khớp hoàn toàn với tài năng phi thường của ông ấy.",
-    "para": 43
+    "para": 43,
+    "viStart": 441.18,
+    "viEnd": 444.22
   },
   {
     "start": 733.84,
     "end": 741.08,
     "text": "That Colonel durst no more take leave of him, than that turnkey durst ask him his intentions respecting a case.",
     "translation": "Tay Đại tá kia không dám chào từ biệt ông ấy, cũng như gã cai ngục kia chẳng dám hỏi ông ấy định liệu vụ án ra sao.",
-    "para": 43
+    "para": 43,
+    "viStart": 444.36,
+    "viEnd": 448.92
   },
   {
     "start": 741.78,
     "end": 749.66,
     "text": "Then, between his height and them, he slips in his subordinate,—don’t you see?—and so he has ’em, soul and body.”",
     "translation": "Thế rồi, chen vào khoảng trống giữa vị thế cao vời của ông ấy và đám người kia, ông ấy thả kẻ cấp dưới của mình vào — cậu thấy không? — và cứ thế ông ấy nắm trọn họ, cả hồn lẫn xác.”",
-    "para": 43
+    "para": 43,
+    "viStart": 449.06,
+    "viEnd": 456.3
   },
   {
     "start": 750.9,
     "end": 756.14,
     "text": "I was very much impressed, and not for the first time, by my guardian’s subtlety.",
     "translation": "Tôi vô cùng ấn tượng, và đây cũng chẳng phải lần đầu tiên, trước sự thâm sâu của người giám hộ mình.",
-    "para": 44
+    "para": 44,
+    "viStart": 456.44,
+    "viEnd": 460.08
   },
   {
     "start": 756.58,
     "end": 764.28,
     "text": "To confess the truth, I very heartily wished, and not for the first time, that I had had some other guardian of minor abilities.",
     "translation": "Nói thật lòng, tôi hết sức ao ước — và cũng chẳng phải lần đầu — giá như mình có một người giám hộ khác kém tài hơn một chút.",
-    "para": 44
+    "para": 44,
+    "viStart": 460.22,
+    "viEnd": 465.02
   },
   {
     "start": 766.06,
     "end": 779.3,
     "text": "Mr. Wemmick and I parted at the office in Little Britain, where suppliants for Mr. Jaggers’s notice were lingering about as usual, and I returned to my watch in the street of the coach-office, with some three hours on hand.",
     "translation": "Ông Wemmick và tôi chia tay nhau tại văn phòng ở khu Little Britain, nơi những kẻ cầu cạnh sự chú ý của ông Jaggers vẫn đang lảng vảng chờ chực như thường lệ, còn tôi quay trở lại vị trí canh gác trên con phố có trạm xe ngựa, trong tay vẫn còn dư chừng ba tiếng đồng hồ.",
-    "para": 45
+    "para": 45,
+    "viStart": 465.16,
+    "viEnd": 475.5
   },
   {
     "start": 779.98,
     "end": 805.66,
     "text": "I consumed the whole time in thinking how strange it was that I should be encompassed by all this taint of prison and crime; that, in my childhood out on our lonely marshes on a winter evening, I should have first encountered it; that, it should have reappeared on two occasions, starting out like a stain that was faded but not gone; that, it should in this new way pervade my fortune and advancement.",
     "translation": "Tôi tiêu tốn toàn bộ quãng thời gian ấy để suy nghĩ xem thật kỳ lạ làm sao khi đời mình cứ bị bủa vây bởi thứ ô uế của tù tội và tội ác đến vậy; rằng từ thuở thơ ấu ngoài vùng đầm lầy hoang vắng vào một buổi chiều mùa đông, tôi đã chạm trán nó lần đầu tiên; rằng nó đã tái hiện hai lần nữa, nổi rõ lên như một vết bẩn tuy đã phai mờ nhưng chẳng bao giờ mất hẳn; và giờ đây, theo một cách thức mới, nó lại thấm đẫm vào cả vận may lẫn bước đường thăng tiến của tôi.",
-    "para": 45
+    "para": 45,
+    "viStart": 475.64,
+    "viEnd": 493.88
   },
   {
     "start": 806.86,
     "end": 819.28,
     "text": "While my mind was thus engaged, I thought of the beautiful young Estella, proud and refined, coming towards me, and I thought with absolute abhorrence of the contrast between the jail and her.",
     "translation": "Trong lúc tâm trí đang đắm chìm trong những ý nghĩ ấy, tôi nhớ tới nàng Estella trẻ trung xinh đẹp, kiêu kỳ và thanh tao đang trên đường tới gặp tôi, và tôi thấy kinh tởm tột độ trước sự tương phản giữa nhà tù với nàng.",
-    "para": 45
+    "para": 45,
+    "viStart": 494.02,
+    "viEnd": 502.22
   },
   {
     "start": 819.86,
     "end": 832.64,
     "text": "I wished that Wemmick had not met me, or that I had not yielded to him and gone with him, so that, of all days in the year on this day, I might not have had Newgate in my breath and on my clothes.",
     "translation": "Tôi ước gì Wemmick đã không gặp tôi, hoặc tôi đã không mềm lòng đi theo ông, để trong tất cả mọi ngày trong năm, ít nhất vào ngày hôm nay, tôi đã không vương mùi Newgate trong hơi thở và trên áo quần mình.",
-    "para": 45
+    "para": 45,
+    "viStart": 502.36,
+    "viEnd": 510.04
   },
   {
     "start": 833.42,
     "end": 841.92,
     "text": "I beat the prison dust off my feet as I sauntered to and fro, and I shook it out of my dress, and I exhaled its air from my lungs.",
     "translation": "Tôi giậm chân rũ sạch bụi nhà tù khỏi giày khi đi đi lại lại, tôi phủi nó ra khỏi vạt áo, và tôi thở hắt thứ không khí tù ngục ấy ra khỏi lồng ngực.",
-    "para": 45
+    "para": 45,
+    "viStart": 510.18,
+    "viEnd": 515.94
   },
   {
     "start": 841.92,
     "end": 858.62,
     "text": "So contaminated did I feel, remembering who was coming, that the coach came quickly after all, and I was not yet free from the soiling consciousness of Mr. Wemmick’s conservatory, when I saw her face at the coach window and her hand waving to me.",
     "translation": "Cảm giác mình bị vấy bẩn nặng nề đến thế khi nghĩ tới người sắp đến, đến nỗi rốt cuộc cỗ xe ngựa cũng tới nhanh hơn tôi tưởng, và tôi vẫn chưa kịp rũ bỏ nỗi ám ảnh nhơ nhuốc từ khu nhà kính của ông Wemmick thì đã trông thấy gương mặt nàng sau khung cửa kính xe ngựa cùng bàn tay nàng vẫy chào tôi.",
-    "para": 45
+    "para": 45,
+    "viStart": 516.08,
+    "viEnd": 527.1
   },
   {
     "start": 859.42,
     "end": 863.42,
     "text": "What was the nameless shadow which again in that one instant had passed?",
     "translation": "Cái bóng không tên vừa lại lướt qua trong khoảnh khắc ấy là gì vậy nhỉ?",
-    "para": 46
+    "para": 46,
+    "viStart": 527.24,
+    "viEnd": 530.08
   }
 ]
