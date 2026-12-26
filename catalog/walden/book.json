@@ -30,7 +30,9 @@
       "sentenceCount": 175,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c01_p02_64kb.mp3",
       "durationMs": 2315000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/walden/01_Economy_pt2.vi.mp3",
+      "durationMsVi": 1226136
     },
     {
       "index": 3,
