@@ -69,7 +69,9 @@
       "sentenceCount": 338,
       "audioUrl": "https://www.archive.org/download/hpot_librivox/hpot_05_remarkable_rocket_64kb.mp3",
       "durationMs": 1753269,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_happy_prince/05_The_Remarkable_Rocket.vi.mp3",
+      "durationMsVi": 1048704
     }
   ]
 }
