@@ -147,7 +147,9 @@
       "sentenceCount": 44,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_11_wattles_64kb.mp3",
       "durationMs": 365218,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/11_Realization.vi.mp3",
+      "durationMsVi": 247728
     },
     {
       "index": 12,
@@ -262,7 +264,9 @@
       "sentenceCount": 50,
       "audioUrl": "https://www.archive.org/download/science_of_being_great_1203_librivox/scienceofbeinggreat_20_wattles_64kb.mp3",
       "durationMs": 424490,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_science_of_being_great/20_Serving_God.vi.mp3",
+      "durationMsVi": 278400
     },
     {
       "index": 21,
