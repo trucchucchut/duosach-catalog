@@ -1,0 +1,2324 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.774,
+    "text": "WAS IT A DAY, a week, a month?",
+    "translation": "ĐÃ MỘT NGÀY, một tuần, hay một tháng trôi qua rồi?",
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 2.28
+  },
+  {
+    "start": 2.274,
+    "end": 7.518,
+    "text": "What I know is this: I wake one morning and think, Jesus fucking Christ, it’s cold.",
+    "translation": "Điều duy nhất tôi biết là thế này: một buổi sáng nọ tôi tỉnh dậy và nghĩ, Lạy Chúa, lạnh chết tiệt thật.",
+    "para": 1,
+    "viStart": 2.78,
+    "viEnd": 6.86
+  },
+  {
+    "start": 8.018,
+    "end": 9.496,
+    "text": "Then: Sorry, Lord.",
+    "translation": "Rồi ngay sau đó: Con xin lỗi, lạy Chúa.",
+    "para": 2,
+    "viStart": 7.36,
+    "viEnd": 9.2
+  },
+  {
+    "start": 9.996,
+    "end": 13.894,
+    "text": "Cussing like some scummy teenager is not the ideal way to start a day.",
+    "translation": "Chửi thề như mấy đứa thiếu niên hư hỏng chẳng phải là cách lý tưởng để bắt đầu một ngày mới.",
+    "para": 3,
+    "viStart": 9.7,
+    "viEnd": 13.26
+  },
+  {
+    "start": 14.194,
+    "end": 17.536,
+    "text": "Still: it is cold. Colder than usual.",
+    "translation": "Dù vậy: trời lạnh thật. Lạnh hơn mọi khi.",
+    "para": 3,
+    "viStart": 13.56,
+    "viEnd": 15.28
+  },
+  {
+    "start": 18.036,
+    "end": 19.656,
+    "text": "And darker than usual?",
+    "translation": "Và tối hơn mọi khi nữa phải không?",
+    "para": 4,
+    "viStart": 15.78,
+    "viEnd": 17.1
+  },
+  {
+    "start": 20.156,
+    "end": 23.342,
+    "text": "Calm yourself, Natalie. A little cold never hurt anybody.",
+    "translation": "Bình tĩnh nào, Natalie. Chút lạnh lẽo có làm hại ai bao giờ đâu.",
+    "para": 5,
+    "viStart": 17.6,
+    "viEnd": 20.24
+  },
+  {
+    "start": 23.842,
+    "end": 36.759,
+    "text": "When my sister and I were little, it was a Christmas Eve tradition for my mother to tell us stories about our ancestors, how they came to America through Ellis Island, then crossed the West on horse and buggy, laying stake to the most fertile land they could find.",
+    "translation": "Hồi tôi và em gái còn nhỏ, cứ vào đêm Giáng sinh, mẹ tôi lại giữ truyền thống kể cho chúng tôi nghe chuyện về tổ tiên, cách họ đặt chân đến nước Mỹ qua đảo Ellis, rồi băng qua miền Tây trên xe ngựa, cắm cọc giữ lấy những mảnh đất màu mỡ nhất mà họ tìm thấy.",
+    "para": 6,
+    "viStart": 20.74,
+    "viEnd": 30.66
+  },
+  {
+    "start": 37.059,
+    "end": 44.182,
+    "text": "“The days of yesteryear were not for the faint of heart,” my mother would drone on, a distant, romantic look in her eye.",
+    "translation": "“Những năm tháng xưa cũ ấy không dành cho kẻ yếu tim đâu,” mẹ tôi thường đều đều kể, ánh mắt xa xăm đầy lãng mạn.",
+    "para": 6,
+    "viStart": 30.96,
+    "viEnd": 35.28
+  },
+  {
+    "start": 44.482,
+    "end": 47.883,
+    "text": "“Think how brave your great-great-great-grandparents had to be.",
+    "translation": "“Hãy nghĩ xem các cụ cố, cụ sơ của các con đã phải dũng cảm đến nhường nào.",
+    "para": 6,
+    "viStart": 35.58,
+    "viEnd": 38.62
+  },
+  {
+    "start": 48.183,
+    "end": 50.433,
+    "text": "Imagine facing down Indians with arrows.",
+    "translation": "Thử tưởng tượng cảnh đối mặt với người da đỏ cùng cung tên xem.",
+    "para": 6,
+    "viStart": 38.92,
+    "viEnd": 41.24
+  },
+  {
+    "start": 50.733,
+    "end": 52.711,
+    "text": "Defending your cattle from wolves.",
+    "translation": "Bảo vệ đàn gia súc khỏi bầy sói.",
+    "para": 6,
+    "viStart": 41.54,
+    "viEnd": 42.98
+  },
+  {
+    "start": 53.011,
+    "end": 54.688,
+    "text": "Catching fish straight from the stream.",
+    "translation": "Bắt cá trực tiếp dưới suối.",
+    "para": 6,
+    "viStart": 43.28,
+    "viEnd": 44.36
+  },
+  {
+    "start": 54.988,
+    "end": 56.298,
+    "text": "Drinking milk straight from the udder.",
+    "translation": "Uống sữa vắt thẳng từ bầu vú bò.",
+    "para": 6,
+    "viStart": 44.66,
+    "viEnd": 45.98
+  },
+  {
+    "start": 56.598,
+    "end": 65.131,
+    "text": "Imagine, girls, trying to stay alive through the coldest, longest, darkest winters you can imagine, without even the dream of electricity to keep you warm.”",
+    "translation": "Hãy tưởng tượng đi, các con gái, cố gắng sống sót qua những mùa đông lạnh giá nhất, dài đằng đẵng nhất, tối tăm nhất mà các con có thể hình dung, khi ngay cả giấc mơ về điện để sưởi ấm cũng chẳng hề tồn tại.”",
+    "para": 6,
+    "viStart": 46.28,
+    "viEnd": 54.32
+  },
+  {
+    "start": 65.631,
+    "end": 67.458,
+    "text": "I’d started doing that with my own children, too.",
+    "translation": "Tôi cũng đã bắt đầu kể những chuyện như thế cho các con mình nghe.",
+    "para": 7,
+    "viStart": 54.82,
+    "viEnd": 57.14
+  },
+  {
+    "start": 67.758,
+    "end": 74.474,
+    "text": "Talking about the olden days as if they were something I could speak to, when the truth was I’d never been truly cold a day in my life.",
+    "translation": "Nói về thời xưa cũ cứ như thể đó là điều tôi thực sự am hiểu, trong khi sự thật là cả đời mình tôi chưa từng trải qua một ngày thực sự lạnh giá nào.",
+    "para": 7,
+    "viStart": 57.44,
+    "viEnd": 63.36
+  },
+  {
+    "start": 74.974,
+    "end": 75.69,
+    "text": "Until now.",
+    "translation": "Cho đến tận bây giờ.",
+    "para": 8,
+    "viStart": 63.86,
+    "viEnd": 64.74
+  },
+  {
+    "start": 76.19,
+    "end": 77.542,
+    "text": "The power is definitely out.",
+    "translation": "Chắc chắn là mất điện rồi.",
+    "para": 9,
+    "viStart": 65.24,
+    "viEnd": 66.36
+  },
+  {
+    "start": 77.842,
+    "end": 79.225,
+    "text": "Why isn’t the generator kicking on?",
+    "translation": "Sao máy phát điện không tự khởi động nhỉ?",
+    "para": 9,
+    "viStart": 66.66,
+    "viEnd": 68.22
+  },
+  {
+    "start": 79.725,
+    "end": 80.423,
+    "text": "Relax.",
+    "translation": "Thả lỏng nào.",
+    "para": 10,
+    "viStart": 68.72,
+    "viEnd": 69.36
+  },
+  {
+    "start": 80.923,
+    "end": 83.073,
+    "text": "But I can’t. My thoughts are flowing quickly.",
+    "translation": "Nhưng tôi không thể. Những suy nghĩ cứ tuôn chảy dồn dập trong đầu.",
+    "para": 11,
+    "viStart": 69.86,
+    "viEnd": 72.34
+  },
+  {
+    "start": 83.373,
+    "end": 102.976,
+    "text": "I’m wide awake from the cold, making a quick mental list of the handymen we could call to fix the power, of whom I could possibly blame for this mishap—I should investigate the warranty on the generator, it’s only five years old—and then finally I remind myself again to stop, Natalie, breathe.",
+    "translation": "Tôi tỉnh táo hẳn vì cái lạnh, nhanh chóng lập trong đầu danh sách những người thợ có thể gọi đến sửa điện, xem có thể đổ lỗi cho ai về sự cố này — mình nên kiểm tra lại giấy bảo hành của máy phát điện, nó mới dùng có năm năm thôi mà — rồi cuối cùng tôi lại tự nhắc mình dừng lại, Natalie, hít thở đi.",
+    "para": 11,
+    "viStart": 72.64,
+    "viEnd": 84.08
+  },
+  {
+    "start": 103.276,
+    "end": 105.421,
+    "text": "This is not the right time in the day to be thinking about chores.",
+    "translation": "Đây không phải lúc trong ngày để nghĩ về chuyện nhà cửa.",
+    "para": 11,
+    "viStart": 84.38,
+    "viEnd": 86.34
+  },
+  {
+    "start": 105.721,
+    "end": 111.135,
+    "text": "It’s the time of day to ground my thoughts in spiritual gratitude; to center myself before the blessed chaos of another day.",
+    "translation": "Đây là lúc để neo giữ tâm trí trong lòng biết ơn thiêng liêng; để định tâm trước khi bước vào mớ hỗn độn đầy phước lành của một ngày mới.",
+    "para": 11,
+    "viStart": 86.64,
+    "viEnd": 91.4
+  },
+  {
+    "start": 111.635,
+    "end": 115.378,
+    "text": "I give a little shiver-shake of my head, try to start again.",
+    "translation": "Tôi khẽ rùng mình lắc đầu, cố gắng bắt đầu lại.",
+    "para": 12,
+    "viStart": 91.9,
+    "viEnd": 93.82
+  },
+  {
+    "start": 115.878,
+    "end": 117.058,
+    "text": "Thank you, Father, for Caleb.",
+    "translation": "Cảm ơn Cha vì Caleb.",
+    "para": 13,
+    "viStart": 94.32,
+    "viEnd": 95.36
+  },
+  {
+    "start": 117.358,
+    "end": 118.67,
+    "text": "Thank you for the Inheritance.",
+    "translation": "Cảm ơn Cha vì khối tài sản thừa kế.",
+    "para": 13,
+    "viStart": 95.66,
+    "viEnd": 97.18
+  },
+  {
+    "start": 118.97,
+    "end": 121.364,
+    "text": "Thank you for Clementine, Samuel, Stetson—",
+    "translation": "Cảm ơn Cha vì Clementine, Samuel, Stetson—",
+    "para": 13,
+    "viStart": 97.48,
+    "viEnd": 99.6
+  },
+  {
+    "start": 121.864,
+    "end": 125.308,
+    "text": "I reach for our comforter to pull it tighter around me. Then I freeze.",
+    "translation": "Tôi với tay kéo chiếc chăn bông lên đắp kín hơn quanh người. Rồi tôi chết lặng.",
+    "para": 14,
+    "viStart": 100.1,
+    "viEnd": 102.98
+  },
+  {
+    "start": 125.808,
+    "end": 127.229,
+    "text": "This is not my comforter.",
+    "translation": "Đây không phải chiếc chăn bông của tôi.",
+    "para": 15,
+    "viStart": 103.48,
+    "viEnd": 104.92
+  },
+  {
+    "start": 127.529,
+    "end": 131.251,
+    "text": "My fingers are not clutching the flannel-linen hybrid duvet I bought the previous summer.",
+    "translation": "Những ngón tay tôi không hề chạm vào chiếc chăn pha vải nỉ và vải lanh mà tôi đã mua hồi mùa hè năm ngoái.",
+    "para": 15,
+    "viStart": 105.22,
+    "viEnd": 109.18
+  },
+  {
+    "start": 131.551,
+    "end": 134.714,
+    "text": "Instead, I’m shivering beneath a stiff, thin quilt.",
+    "translation": "Thay vào đó, tôi đang run rẩy dưới một tấm chăn chần mỏng và cứng đơ.",
+    "para": 15,
+    "viStart": 109.48,
+    "viEnd": 112.12
+  },
+  {
+    "start": 135.014,
+    "end": 143.653,
+    "text": "Cautiously, I pull a hand out from under the covers and run my fingers across the surface, feeling what appear to be the thick tracings of hand-knitted designs.",
+    "translation": "Thận trọng, tôi rút một tay ra khỏi chăn và lướt các ngón tay dọc theo bề mặt, cảm nhận thứ có vẻ như những đường họa tiết đan tay dày cộm.",
+    "para": 15,
+    "viStart": 112.42,
+    "viEnd": 117.82
+  },
+  {
+    "start": 143.953,
+    "end": 147.632,
+    "text": "The first snake of fear slithers through me. “Caleb,” I whisper.",
+    "translation": "Con rắn sợ hãi đầu tiên trườn qua người tôi. “Caleb,” tôi thì thầm.",
+    "para": 15,
+    "viStart": 118.12,
+    "viEnd": 120.8
+  },
+  {
+    "start": 148.132,
+    "end": 149.044,
+    "text": "No response.",
+    "translation": "Không có tiếng đáp lại.",
+    "para": 16,
+    "viStart": 121.3,
+    "viEnd": 122.22
+  },
+  {
+    "start": 149.544,
+    "end": 159.675,
+    "text": "If my body’s clock is correct—and it always has been, every single day of my life—then it’s near-exactly six in the morning.",
+    "translation": "Nếu đồng hồ sinh học của tôi chạy đúng — mà nó luôn đúng, từng ngày một trong suốt cuộc đời tôi — thì bây giờ là gần đúng sáu giờ sáng.",
+    "para": 17,
+    "viStart": 122.72,
+    "viEnd": 127.6
+  },
+  {
+    "start": 159.975,
+    "end": 163.643,
+    "text": "Surely Caleb is already up and out at the barn, performing the daily milking.",
+    "translation": "Chắc hẳn Caleb đã dậy và ra ngoài chuồng gia súc để vắt sữa như thường lệ rồi.",
+    "para": 17,
+    "viStart": 127.9,
+    "viEnd": 130.98
+  },
+  {
+    "start": 163.943,
+    "end": 171.112,
+    "text": "Surely this unrecognizable quilt is just some rag from the linen closet that the cleaner chose to use until our normal duvet was clean.",
+    "translation": "Chắc hẳn tấm chăn xa lạ này chỉ là thứ giẻ cũ nào đó trong tủ đồ vải mà người dọn dẹp lấy tạm ra dùng trong lúc chiếc chăn bình thường của chúng tôi đang được giặt.",
+    "para": 17,
+    "viStart": 131.28,
+    "viEnd": 137.24
+  },
+  {
+    "start": 171.612,
+    "end": 173.887,
+    "text": "So why hasn’t my alarm gone off yet?",
+    "translation": "Thế nhưng sao chuông báo thức của tôi vẫn chưa reo?",
+    "para": 18,
+    "viStart": 137.74,
+    "viEnd": 139.46
+  },
+  {
+    "start": 174.387,
+    "end": 178.946,
+    "text": "Panic seizes me. I lurch for the bedside table, where I leave my phone to charge each night.",
+    "translation": "Nỗi hoảng loạn siết chặt lấy tôi. Tôi nhoài người về phía tủ đầu giường, nơi tôi vẫn để điện thoại sạc mỗi đêm.",
+    "para": 19,
+    "viStart": 139.96,
+    "viEnd": 144.28
+  },
+  {
+    "start": 179.246,
+    "end": 181.46,
+    "text": "My hands slap air instead of smooth walnut.",
+    "translation": "Bàn tay tôi vỗ vào khoảng không thay vì mặt gỗ óc chó nhẵn mịn.",
+    "para": 19,
+    "viStart": 144.58,
+    "viEnd": 147.06
+  },
+  {
+    "start": 181.76,
+    "end": 185.54,
+    "text": "I fall out of the bed and onto the floor, knees cracking painfully against the hardwood.",
+    "translation": "Tôi ngã nhào khỏi giường xuống sàn, hai đầu gối đập đau điếng xuống mặt gỗ cứng.",
+    "para": 19,
+    "viStart": 147.36,
+    "viEnd": 150.4
+  },
+  {
+    "start": 185.84,
+    "end": 192.169,
+    "text": "I cry out in the darkness, then clap a hand over my mouth, suddenly terrified of making a noise.",
+    "translation": "Tôi bật ra một tiếng kêu trong bóng tối, rồi lập tức bịt chặt miệng lại, bỗng dưng kinh hãi trước việc phát ra tiếng động.",
+    "para": 19,
+    "viStart": 150.7,
+    "viEnd": 155.1
+  },
+  {
+    "start": 192.669,
+    "end": 194.682,
+    "text": "Fuck. Fuck. Fuck.",
+    "translation": "Chết tiệt. Chết tiệt. Chết tiệt.",
+    "para": 20,
+    "viStart": 155.6,
+    "viEnd": 156.72
+  },
+  {
+    "start": 195.182,
+    "end": 197.802,
+    "text": "This time, I don’t pause to apologize to the Lord.",
+    "translation": "Lần này, tôi chẳng dừng lại để xin lỗi Chúa nữa.",
+    "para": 21,
+    "viStart": 157.22,
+    "viEnd": 159.26
+  },
+  {
+    "start": 198.102,
+    "end": 199.536,
+    "text": "There’s no time to apologize.",
+    "translation": "Không còn thời gian để xin lỗi.",
+    "para": 21,
+    "viStart": 159.56,
+    "viEnd": 160.88
+  },
+  {
+    "start": 199.836,
+    "end": 205.84,
+    "text": "Slick-knived thoughts are running through my brain, each one making me gasp a little in the refrigerated quiet.",
+    "translation": "Những ý nghĩ sắc lẻm như lưỡi dao lao vun vút qua đầu tôi, mỗi ý nghĩ lại khiến tôi hít mạnh một hơi trong sự tĩnh lặng lạnh buốt như tủ đông.",
+    "para": 21,
+    "viStart": 161.18,
+    "viEnd": 166.78
+  },
+  {
+    "start": 206.34,
+    "end": 207.35,
+    "text": "I’ve been abducted.",
+    "translation": "Tôi đã bị bắt đi.",
+    "para": 22,
+    "viStart": 167.28,
+    "viEnd": 168.08
+  },
+  {
+    "start": 207.85,
+    "end": 208.209,
+    "text": "Kidnapped.",
+    "translation": "Bị bắt cóc.",
+    "para": 23,
+    "viStart": 168.58,
+    "viEnd": 169.06
+  },
+  {
+    "start": 208.709,
+    "end": 210.388,
+    "text": "Someone must be here with me.",
+    "translation": "Chắc chắn có ai đó đang ở đây cùng tôi.",
+    "para": 24,
+    "viStart": 169.56,
+    "viEnd": 171.2
+  },
+  {
+    "start": 210.888,
+    "end": 211.971,
+    "text": "Someone is going to kill me.",
+    "translation": "Có kẻ sắp giết tôi.",
+    "para": 25,
+    "viStart": 171.7,
+    "viEnd": 172.62
+  },
+  {
+    "start": 212.471,
+    "end": 213.428,
+    "text": "I’m too young to die.",
+    "translation": "Tôi còn quá trẻ để chết.",
+    "para": 26,
+    "viStart": 173.12,
+    "viEnd": 174.16
+  },
+  {
+    "start": 213.928,
+    "end": 215.223,
+    "text": "Too beautiful to die.",
+    "translation": "Quá xinh đẹp để chết.",
+    "para": 27,
+    "viStart": 174.66,
+    "viEnd": 175.54
+  },
+  {
+    "start": 215.723,
+    "end": 217.702,
+    "text": "It’s always the young, beautiful ones who die.",
+    "translation": "Lúc nào cũng là những người trẻ trung, xinh đẹp phải chết.",
+    "para": 28,
+    "viStart": 176.04,
+    "viEnd": 178.16
+  },
+  {
+    "start": 218.202,
+    "end": 224.979,
+    "text": "Right as I’m about to pass out from fright, I hear something familiar: a ripple of children’s laughter.",
+    "translation": "Ngay khoảnh khắc tôi sắp ngất đi vì khiếp sợ, tôi nghe thấy một âm thanh quen thuộc: một tràng cười giòn tan của trẻ con.",
+    "para": 29,
+    "viStart": 178.66,
+    "viEnd": 183.22
+  },
+  {
+    "start": 225.479,
+    "end": 227.389,
+    "text": "I pause. Cock my head at the sound.",
+    "translation": "Tôi khựng lại. Nghiêng đầu lắng nghe.",
+    "para": 30,
+    "viStart": 183.72,
+    "viEnd": 185.2
+  },
+  {
+    "start": 227.889,
+    "end": 230.422,
+    "text": "More laughter. Multiple children.",
+    "translation": "Lại có tiếng cười nữa. Nhiều đứa trẻ.",
+    "para": 31,
+    "viStart": 185.7,
+    "viEnd": 187.3
+  },
+  {
+    "start": 230.722,
+    "end": 232.513,
+    "text": "Little girls, it sounds like. My girls?",
+    "translation": "Nghe như mấy bé gái. Các con gái của tôi chăng?",
+    "para": 31,
+    "viStart": 187.6,
+    "viEnd": 189.56
+  },
+  {
+    "start": 232.813,
+    "end": 237.244,
+    "text": "Then there’s another whisper, an older voice, shushing them sternly.",
+    "translation": "Rồi có một tiếng thì thầm khác, một giọng lớn tuổi hơn, nghiêm khắc suỵt chúng im lặng.",
+    "para": 31,
+    "viStart": 189.86,
+    "viEnd": 192.98
+  },
+  {
+    "start": 237.744,
+    "end": 239.781,
+    "text": "Clementine? Is that you?",
+    "translation": "Clementine? Con đấy à?",
+    "para": 32,
+    "viStart": 193.48,
+    "viEnd": 194.6
+  },
+  {
+    "start": 240.281,
+    "end": 242.48,
+    "text": "Then: another bright peal of laughter.",
+    "translation": "Rồi: lại thêm một tràng cười trong trẻo nữa vang lên.",
+    "para": 33,
+    "viStart": 195.1,
+    "viEnd": 197.14
+  },
+  {
+    "start": 242.78,
+    "end": 246.17,
+    "text": "A decade’s worth of motherhood places that voice at four years old, maybe five.",
+    "translation": "Một thập kỷ làm mẹ giúp tôi ước lượng ngay giọng nói đó khoảng bốn tuổi, có lẽ là năm.",
+    "para": 33,
+    "viStart": 197.44,
+    "viEnd": 200.88
+  },
+  {
+    "start": 246.67,
+    "end": 247.743,
+    "text": "Jessa? Junebug?",
+    "translation": "Jessa? Junebug?",
+    "para": 34,
+    "viStart": 201.38,
+    "viEnd": 202.42
+  },
+  {
+    "start": 248.243,
+    "end": 253.303,
+    "text": "I move into a sitting position on the floor, stare in the direction of the sound.",
+    "translation": "Tôi ngồi dậy trên sàn, nhìn chằm chằm về phía phát ra âm thanh.",
+    "para": 35,
+    "viStart": 202.92,
+    "viEnd": 205.28
+  },
+  {
+    "start": 253.603,
+    "end": 256.276,
+    "text": "Slowly my eyes adjust to the darkness.",
+    "translation": "Từ từ, mắt tôi cũng thích nghi với bóng tối.",
+    "para": 35,
+    "viStart": 205.58,
+    "viEnd": 207.22
+  },
+  {
+    "start": 256.576,
+    "end": 259.533,
+    "text": "Soon I can see the faint outline of a door.",
+    "translation": "Chẳng mấy chốc tôi nhìn thấy đường viền mờ nhạt của một cánh cửa.",
+    "para": 35,
+    "viStart": 207.52,
+    "viEnd": 209.72
+  },
+  {
+    "start": 260.033,
+    "end": 265.657,
+    "text": "Speak, I tell myself. Say something. “Hello? Is anyone there?”",
+    "translation": "Lên tiếng đi, tôi tự nhủ. Nói gì đó đi. “Alô? Có ai ở đó không?”",
+    "para": 36,
+    "viStart": 210.22,
+    "viEnd": 213.34
+  },
+  {
+    "start": 266.157,
+    "end": 267.999,
+    "text": "There’s an immediate reply from the other room.",
+    "translation": "Có tiếng đáp lại ngay lập tức từ phòng bên.",
+    "para": 37,
+    "viStart": 213.84,
+    "viEnd": 215.44
+  },
+  {
+    "start": 268.299,
+    "end": 269.855,
+    "text": "“Mama, we’re having breakfast!”",
+    "translation": "“Mẹ ơi, chúng con đang ăn sáng!”",
+    "para": 37,
+    "viStart": 215.74,
+    "viEnd": 217.14
+  },
+  {
+    "start": 270.355,
+    "end": 272.307,
+    "text": "A current of queasy relief flows through me.",
+    "translation": "Một luồng nhẹ nhõm pha chút bất an tràn qua người tôi.",
+    "para": 38,
+    "viStart": 217.64,
+    "viEnd": 219.52
+  },
+  {
+    "start": 272.607,
+    "end": 290.266,
+    "text": "I stand up, ignoring all the sensory information my feet are screaming upward to my brain—this frigid, knotted, lumpy floor is not your Brazilian-imported hardwood—and walk toward the sound, trailing my fingers along the wall until I reach the door and find the doorknob, my doorknob, in the black.",
+    "translation": "Tôi đứng dậy, phớt lờ mọi tín hiệu cảm giác mà đôi bàn chân đang gào thét gửi lên não — cái sàn nhà lạnh cóng, sần sùi, lồi lõm này không phải sàn gỗ cứng nhập khẩu từ Brazil của mày đâu — và bước về phía âm thanh, lần ngón tay dọc theo bức tường cho đến khi chạm tới cánh cửa và tìm thấy nắm đấm cửa, nắm đấm cửa của tôi, trong bóng đêm.",
+    "para": 38,
+    "viStart": 219.82,
+    "viEnd": 232.66
+  },
+  {
+    "start": 290.766,
+    "end": 293.338,
+    "text": "I open the door, exposing the dark hallway.",
+    "translation": "Tôi mở cửa, để lộ hành lang tối om.",
+    "para": 39,
+    "viStart": 233.16,
+    "viEnd": 234.76
+  },
+  {
+    "start": 293.838,
+    "end": 297.15,
+    "text": "This is my doorknob and that was my quilt and this is my house.",
+    "translation": "Đây là nắm đấm cửa của mình, kia là tấm chăn của mình, và đây là nhà của mình.",
+    "para": 40,
+    "viStart": 235.26,
+    "viEnd": 238.26
+  },
+  {
+    "start": 297.45,
+    "end": 300.548,
+    "text": "It’s cold because there was a storm and the power went out.",
+    "translation": "Trời lạnh vì có bão và bị mất điện.",
+    "para": 40,
+    "viStart": 238.56,
+    "viEnd": 240.04
+  },
+  {
+    "start": 300.848,
+    "end": 307.977,
+    "text": "Things feel different because it’s dark and you’re afraid, and everything feels different in the dark when you’re afraid.",
+    "translation": "Mọi thứ có cảm giác khác lạ vì trời tối và mày đang sợ, mà trong bóng tối khi sợ hãi thì thứ gì chẳng mang cảm giác khác lạ.",
+    "para": 40,
+    "viStart": 240.34,
+    "viEnd": 245.54
+  },
+  {
+    "start": 308.477,
+    "end": 312.372,
+    "text": "I march forward through the hallway, which is dark but not as dark as the bedroom.",
+    "translation": "Tôi sải bước dọc theo hành lang, nơi tuy tối nhưng không tối bằng phòng ngủ.",
+    "para": 41,
+    "viStart": 246.04,
+    "viEnd": 248.76
+  },
+  {
+    "start": 312.672,
+    "end": 315.896,
+    "text": "I move quickly, trusting my instinctual knowledge of this house.",
+    "translation": "Tôi đi rất nhanh, tin tưởng vào sự am hiểu theo bản năng của mình về ngôi nhà này.",
+    "para": 41,
+    "viStart": 249.06,
+    "viEnd": 252.26
+  },
+  {
+    "start": 316.196,
+    "end": 323.978,
+    "text": "I’ve spent so many evenings awake in the middle of the night in this home, so brain-dead and exhausted from round-the-clock breastfeeding that I might as well have been the actual walking dead.",
+    "translation": "Tôi đã trải qua biết bao đêm thức trắng giữa khuya trong ngôi nhà này, đầu óc mụ mị và kiệt sức vì cho con bú suốt ngày đêm đến mức chẳng khác nào xác sống thực thụ.",
+    "para": 41,
+    "viStart": 252.56,
+    "viEnd": 258.52
+  },
+  {
+    "start": 324.278,
+    "end": 326.19,
+    "text": "I know this house like I know myself.",
+    "translation": "Tôi thuộc ngôi nhà này như thuộc chính bản thân mình.",
+    "para": 41,
+    "viStart": 258.82,
+    "viEnd": 260.86
+  },
+  {
+    "start": 326.49,
+    "end": 333.605,
+    "text": "And with each correctly placed step, I become more relieved, and I walk a little faster.",
+    "translation": "Và sau mỗi bước chân đặt đúng chỗ, tôi lại thấy nhẹ nhõm hơn một chút, bước nhanh hơn một chút.",
+    "para": 41,
+    "viStart": 261.16,
+    "viEnd": 264.84
+  },
+  {
+    "start": 333.905,
+    "end": 338.017,
+    "text": "What a strange way to wake up, I think with a rising happiness.",
+    "translation": "Thật là một cách thức dậy kỳ quặc, tôi nghĩ với niềm vui đang dâng lên.",
+    "para": 41,
+    "viStart": 265.14,
+    "viEnd": 267.82
+  },
+  {
+    "start": 338.317,
+    "end": 339.394,
+    "text": "What a terrible dream.",
+    "translation": "Thật là một cơn ác mộng khủng khiếp.",
+    "para": 41,
+    "viStart": 268.12,
+    "viEnd": 269.36
+  },
+  {
+    "start": 339.694,
+    "end": 346.315,
+    "text": "As I make the final steps before the turn into the kitchen, I think about how this would make for a good video later on in the day. Afternoon, y’all.",
+    "translation": "Khi tôi bước những bước cuối cùng trước khúc rẽ vào bếp, tôi nghĩ chuyện này mà quay thành video đăng vào cuối ngày thì hay phải biết. Chào buổi chiều cả nhà nhé.",
+    "para": 41,
+    "viStart": 269.66,
+    "viEnd": 275.66
+  },
+  {
+    "start": 346.615,
+    "end": 351.547,
+    "text": "Had the weirdest experience this morning, I’m sure all you hardworking mamas will understand …",
+    "translation": "Sáng nay tôi vừa có một trải nghiệm kỳ lạ nhất quả đất, tôi chắc chắn tất cả các bà mẹ bỉm sữa chăm chỉ ở đây sẽ hiểu…",
+    "para": 41,
+    "viStart": 275.96,
+    "viEnd": 280.6
+  },
+  {
+    "start": 352.047,
+    "end": 355.142,
+    "text": "I turn the corner and step into the warm light of the kitchen and stop short.",
+    "translation": "Tôi rẽ qua góc tường, bước vào ánh sáng ấm áp của căn bếp rồi sững lại.",
+    "para": 42,
+    "viStart": 281.1,
+    "viEnd": 283.78
+  },
+  {
+    "start": 355.642,
+    "end": 356.5,
+    "text": "This is my home.",
+    "translation": "Đây là nhà của tôi.",
+    "para": 43,
+    "viStart": 284.28,
+    "viEnd": 285.2
+  },
+  {
+    "start": 357.0,
+    "end": 357.932,
+    "text": "This is not my home.",
+    "translation": "Đây không phải nhà của tôi.",
+    "para": 44,
+    "viStart": 285.7,
+    "viEnd": 286.74
+  },
+  {
+    "start": 358.432,
+    "end": 361.165,
+    "text": "I’m looking at my kitchen, which is also somehow not my kitchen.",
+    "translation": "Tôi đang nhìn căn bếp của mình, nhưng bằng cách nào đó nó lại không phải căn bếp của mình.",
+    "para": 45,
+    "viStart": 287.24,
+    "viEnd": 290.48
+  },
+  {
+    "start": 361.465,
+    "end": 371.681,
+    "text": "The size and layout and decorations are near-exactly the same—the same dining table, the same chairs, the same wooden countertops—but the floorboards are wider and uneven, and there are no overhead lights.",
+    "translation": "Kích thước, bố cục và cách bài trí gần như giống hệt — vẫn chiếc bàn ăn đó, những chiếc ghế đó, mặt bàn gỗ đó — nhưng các tấm ván sàn rộng hơn và không bằng phẳng, và chẳng có ngọn đèn trần nào cả.",
+    "para": 45,
+    "viStart": 290.78,
+    "viEnd": 298.26
+  },
+  {
+    "start": 371.981,
+    "end": 375.873,
+    "text": "No light whatsoever, I realize slowly, except for the fireplace.",
+    "translation": "Chẳng có bất kỳ nguồn sáng nào hết, tôi dần nhận ra, ngoại trừ lò sưởi.",
+    "para": 45,
+    "viStart": 298.56,
+    "viEnd": 301.2
+  },
+  {
+    "start": 376.173,
+    "end": 378.77,
+    "text": "In my house, the kitchen fireplace is nonfunctional.",
+    "translation": "Ở nhà tôi, lò sưởi trong bếp chỉ để trang trí chứ không dùng được.",
+    "para": 45,
+    "viStart": 301.5,
+    "viEnd": 304.26
+  },
+  {
+    "start": 379.07,
+    "end": 385.25,
+    "text": "In this house, the flames pop and crackle in the cold, providing the only light in the room. Illuminating the others.",
+    "translation": "Còn trong ngôi nhà này, ngọn lửa đang tí tách nổ lách tách giữa cái lạnh, tỏa ra thứ ánh sáng duy nhất trong phòng. Soi rõ những người khác.",
+    "para": 45,
+    "viStart": 304.56,
+    "viEnd": 309.52
+  },
+  {
+    "start": 385.75,
+    "end": 389.913,
+    "text": "Sitting by the fire are my children, who are also not my children.",
+    "translation": "Ngồi bên bếp lửa là các con của tôi, nhưng cũng không phải các con của tôi.",
+    "para": 46,
+    "viStart": 310.02,
+    "viEnd": 312.78
+  },
+  {
+    "start": 390.413,
+    "end": 397.429,
+    "text": "Four of them. Two girls, two boys, all wearing raggedy-looking clothes that remind me of a pioneer reenactment.",
+    "translation": "Bốn đứa trẻ. Hai gái, hai trai, tất cả đều mặc những bộ quần áo trông rách rưới làm tôi liên tưởng đến một buổi diễn tái hiện thời kỳ khai hoang.",
+    "para": 47,
+    "viStart": 313.28,
+    "viEnd": 318.8
+  },
+  {
+    "start": 397.729,
+    "end": 401.413,
+    "text": "The oldest, a dark-eyed girl, who looks to be a teenager.",
+    "translation": "Đứa lớn nhất, một cô bé mắt đen, trông trạc tuổi thiếu niên.",
+    "para": 47,
+    "viStart": 319.1,
+    "viEnd": 321.54
+  },
+  {
+    "start": 401.713,
+    "end": 402.874,
+    "text": "Hair pinned and plaited.",
+    "translation": "Tóc cặp gọn và tết bím.",
+    "para": 47,
+    "viStart": 321.84,
+    "viEnd": 322.84
+  },
+  {
+    "start": 403.174,
+    "end": 405.544,
+    "text": "She’s like Clementine, but not Clementine.",
+    "translation": "Con bé giống Clementine, nhưng không phải Clementine.",
+    "para": 47,
+    "viStart": 323.14,
+    "viEnd": 325.5
+  },
+  {
+    "start": 405.844,
+    "end": 408.475,
+    "text": "She’s also the only one who isn’t looking directly at me.",
+    "translation": "Con bé cũng là đứa duy nhất không nhìn thẳng vào tôi.",
+    "para": 47,
+    "viStart": 325.8,
+    "viEnd": 327.68
+  },
+  {
+    "start": 408.775,
+    "end": 412.291,
+    "text": "She’s braiding the little girl’s head with perfect, unyielding focus.",
+    "translation": "Nó đang tết tóc cho cô bé nhỏ hơn với sự tập trung hoàn hảo, không gì lay chuyển nổi.",
+    "para": 47,
+    "viStart": 327.98,
+    "viEnd": 331.42
+  },
+  {
+    "start": 412.791,
+    "end": 415.18,
+    "text": "All these children look like they could be my children.",
+    "translation": "Tất cả những đứa trẻ này trông đều có thể là con tôi.",
+    "para": 48,
+    "viStart": 331.92,
+    "viEnd": 334.0
+  },
+  {
+    "start": 415.48,
+    "end": 417.197,
+    "text": "None of them are my actual children.",
+    "translation": "Nhưng chẳng đứa nào trong số chúng thực sự là con tôi cả.",
+    "para": 48,
+    "viStart": 334.3,
+    "viEnd": 336.5
+  },
+  {
+    "start": 417.697,
+    "end": 420.477,
+    "text": "I take one step back, then another.",
+    "translation": "Tôi lùi lại một bước, rồi thêm một bước nữa.",
+    "para": 49,
+    "viStart": 337.0,
+    "viEnd": 338.84
+  },
+  {
+    "start": 420.777,
+    "end": 422.326,
+    "text": "A floorboard creaks beneath my feet.",
+    "translation": "Một tấm ván sàn kêu cót két dưới chân tôi.",
+    "para": 49,
+    "viStart": 339.14,
+    "viEnd": 340.94
+  },
+  {
+    "start": 422.826,
+    "end": 425.314,
+    "text": "The older girl’s eyes snap up and meet mine.",
+    "translation": "Ánh mắt cô bé lớn nhất ngước phắt lên, chạm thẳng vào mắt tôi.",
+    "para": 50,
+    "viStart": 341.44,
+    "viEnd": 343.68
+  },
+  {
+    "start": 425.814,
+    "end": 433.588,
+    "text": "I know fear. I have, on more than one occasion in my life, felt it so powerfully as to be crippled by it.",
+    "translation": "Tôi biết thế nào là nỗi sợ. Trong đời mình, tôi đã hơn một lần cảm nhận nó mãnh liệt đến mức gần như tê liệt.",
+    "para": 51,
+    "viStart": 344.18,
+    "viEnd": 348.22
+  },
+  {
+    "start": 434.088,
+    "end": 438.187,
+    "text": "A week before I was set to leave home for the first time to go to college, I was born again in my church.",
+    "translation": "Một tuần trước khi rời nhà lần đầu tiên để đi học đại học, tôi được làm lễ tái sinh tại nhà thờ.",
+    "para": 52,
+    "viStart": 348.72,
+    "viEnd": 352.4
+  },
+  {
+    "start": 438.487,
+    "end": 442.085,
+    "text": "Right before the pastor dunked my head into the warm pool water, my knees buckled in fright.",
+    "translation": "Ngay trước khi mục sư nhấn đầu tôi xuống làn nước ấm trong bể, hai đầu gối tôi khuỵu xuống vì khiếp sợ.",
+    "para": 52,
+    "viStart": 352.7,
+    "viEnd": 356.58
+  },
+  {
+    "start": 442.385,
+    "end": 449.514,
+    "text": "There it was, flooding through my body as the priest held me limply up by the armpits: a drowning sense of human inadequacy.",
+    "translation": "Nó ở ngay đó, tràn ngập cơ thể tôi khi vị mục sư đỡ lấy đôi nách mềm nhũn của tôi: một cảm giác choáng ngợp đến nghẹt thở về sự bất lực của con người.",
+    "para": 52,
+    "viStart": 356.88,
+    "viEnd": 362.48
+  },
+  {
+    "start": 449.814,
+    "end": 454.873,
+    "text": "A blank terror at what this world would become, if not for the saving grace He offered us.",
+    "translation": "Một nỗi kinh hoàng trống rỗng về việc thế giới này sẽ ra sao nếu không có ân sủng cứu rỗi mà Ngài ban cho chúng ta.",
+    "para": 52,
+    "viStart": 362.78,
+    "viEnd": 367.42
+  },
+  {
+    "start": 455.173,
+    "end": 460.572,
+    "text": "For those three seconds before I went underwater, I felt a complete and total clarity of how broken everything was.",
+    "translation": "Trong ba giây ngắn ngủi trước khi chìm xuống mặt nước, tôi cảm nhận một sự minh bạch tuyệt đối, trọn vẹn về việc mọi thứ đã vỡ vụn đến mức nào.",
+    "para": 52,
+    "viStart": 367.72,
+    "viEnd": 373.04
+  },
+  {
+    "start": 460.872,
+    "end": 463.964,
+    "text": "My life, my family, my country, my planet.",
+    "translation": "Cuộc đời tôi, gia đình tôi, đất nước tôi, hành tinh của tôi.",
+    "para": 52,
+    "viStart": 373.34,
+    "viEnd": 375.74
+  },
+  {
+    "start": 464.264,
+    "end": 466.968,
+    "text": "We, all of humanity, were alone, weren’t we?",
+    "translation": "Chúng ta, toàn thể nhân loại này, đều cô độc, phải không?",
+    "para": 52,
+    "viStart": 376.04,
+    "viEnd": 378.2
+  },
+  {
+    "start": 467.268,
+    "end": 468.532,
+    "text": "Was He even coming to save us?",
+    "translation": "Liệu Ngài có thực sự đến cứu chúng ta không?",
+    "para": 52,
+    "viStart": 378.5,
+    "viEnd": 380.18
+  },
+  {
+    "start": 468.832,
+    "end": 473.867,
+    "text": "Or were we abandoned, stuck on this forsaken rock, spinning dizzily through the black toward nothing?",
+    "translation": "Hay chúng ta đã bị bỏ rơi, mắc kẹt trên tảng đá bị ruồng bỏ này, xoay mòng mòng trong khoảng không đen kịt hướng về hư vô?",
+    "para": 52,
+    "viStart": 380.48,
+    "viEnd": 384.96
+  },
+  {
+    "start": 474.367,
+    "end": 479.93,
+    "text": "Then I dropped beneath the water, and the fear fell away, and the warmth—the love—came tunneling through.",
+    "translation": "Rồi tôi chìm xuống dưới làn nước, nỗi sợ tan biến, và hơi ấm — tình yêu thương — ùa tới xuyên qua tôi.",
+    "para": 53,
+    "viStart": 385.46,
+    "viEnd": 389.38
+  },
+  {
+    "start": 480.43,
+    "end": 483.195,
+    "text": "I felt fear again when I was giving birth for the first time.",
+    "translation": "Tôi lại cảm thấy nỗi sợ ấy một lần nữa khi sinh đứa con đầu lòng.",
+    "para": 54,
+    "viStart": 389.88,
+    "viEnd": 392.52
+  },
+  {
+    "start": 483.495,
+    "end": 497.595,
+    "text": "I was twenty years old, in the hospital, and the nurses were offering banal little platitudes I could just barely hear over the sound of my own panicked gasps: You’re so strong, just a few more pushes now, you can do this, Mama—",
+    "translation": "Năm đó tôi hai mươi tuổi, nằm trong bệnh viện, và các y tá cứ lặp đi lặp lại những câu an ủi sáo rỗng mà tôi chỉ nghe loáng thoáng qua tiếng thở hổn hển hoảng loạn của chính mình: Mẹ mạnh mẽ lắm, rặn thêm vài cái nữa thôi, mẹ làm được mà, mẹ ơi—",
+    "para": 54,
+    "viStart": 392.82,
+    "viEnd": 402.58
+  },
+  {
+    "start": 498.095,
+    "end": 505.935,
+    "text": "In the instant before my daughter came screaming into the world, I felt, for the second time in my life, a debilitating certainty of the wrongness of the situation.",
+    "translation": "Trong khoảnh khắc ngay trước khi con gái tôi gào khóc chào đời, lần thứ hai trong đời, tôi cảm thấy một sự chắc chắn đến rã rời về tính sai trái của hoàn cảnh này.",
+    "para": 55,
+    "viStart": 403.08,
+    "viEnd": 408.92
+  },
+  {
+    "start": 506.235,
+    "end": 509.043,
+    "text": "Mama, I thought, who is Mama? I’m Natalie.",
+    "translation": "Mẹ ư, tôi nghĩ, Mẹ là ai chứ? Tôi là Natalie.",
+    "para": 55,
+    "viStart": 409.22,
+    "viEnd": 411.38
+  },
+  {
+    "start": 509.343,
+    "end": 510.884,
+    "text": "My name is Natalie.",
+    "translation": "Tên tôi là Natalie.",
+    "para": 55,
+    "viStart": 411.68,
+    "viEnd": 412.64
+  },
+  {
+    "start": 511.184,
+    "end": 513.992,
+    "text": "I was not ready to be a mother.",
+    "translation": "Tôi chưa sẵn sàng để làm mẹ.",
+    "para": 55,
+    "viStart": 412.94,
+    "viEnd": 414.22
+  },
+  {
+    "start": 514.292,
+    "end": 520.4,
+    "text": "I felt this certainty in the deepest parts of my body, and so it seemed inevitable that He would intervene before this mistake of parenthood developed further.",
+    "translation": "Tôi cảm nhận sự chắc chắn ấy từ những ngóc ngách sâu thẳm nhất trong cơ thể mình, đến mức dường như chắc chắn Ngài sẽ can thiệp trước khi sai lầm làm cha mẹ này đi xa hơn nữa.",
+    "para": 55,
+    "viStart": 414.52,
+    "viEnd": 420.84
+  },
+  {
+    "start": 520.7,
+    "end": 522.012,
+    "text": "She’s going to come out blue.",
+    "translation": "Con bé sẽ chào đời với cơ thể tím tái mất.",
+    "para": 55,
+    "viStart": 421.14,
+    "viEnd": 422.94
+  },
+  {
+    "start": 522.312,
+    "end": 532.017,
+    "text": "Or maybe He was going to punish me in some other way: Caleb was going to slip and fall and hit his head on the corner of the bed, my mother was going to suffer a fatal car accident on the way to the hospital.",
+    "translation": "Hoặc có lẽ Ngài sẽ trừng phạt tôi theo một cách khác: Caleb sẽ trượt chân ngã đập đầu vào góc giường, mẹ tôi sẽ gặp tai nạn xe hơi thảm khốc trên đường tới bệnh viện.",
+    "para": 55,
+    "viStart": 423.24,
+    "viEnd": 429.2
+  },
+  {
+    "start": 532.317,
+    "end": 534.462,
+    "text": "A trade must take place for this life to enter the world.",
+    "translation": "Phải có một sự đánh đổi nào đó để sinh linh này bước vào thế giới.",
+    "para": 55,
+    "viStart": 429.5,
+    "viEnd": 432.1
+  },
+  {
+    "start": 534.762,
+    "end": 544.079,
+    "text": "As my body slowly halved open like a peach, I realized it was me who was losing my life; me who would vanish from the world to make room for this new child.",
+    "translation": "Khi cơ thể tôi dần tách làm đôi như một quả đào, tôi nhận ra chính tôi mới là người đang mất đi cuộc đời mình; chính tôi mới là người sẽ tan biến khỏi thế gian để nhường chỗ cho đứa trẻ mới này.",
+    "para": 55,
+    "viStart": 432.4,
+    "viEnd": 439.4
+  },
+  {
+    "start": 544.579,
+    "end": 545.827,
+    "text": "I will never be Natalie again.",
+    "translation": "Tôi sẽ không bao giờ còn là Natalie nữa.",
+    "para": 56,
+    "viStart": 439.9,
+    "viEnd": 441.58
+  },
+  {
+    "start": 546.127,
+    "end": 548.274,
+    "text": "I will only ever be Mama.",
+    "translation": "Tôi sẽ mãi mãi chỉ là Mẹ.",
+    "para": 56,
+    "viStart": 441.88,
+    "viEnd": 443.12
+  },
+  {
+    "start": 548.774,
+    "end": 551.733,
+    "text": "For one single moment, I wished the child gone.",
+    "translation": "Trong một khoảnh khắc duy nhất, tôi đã ước đứa trẻ biến mất.",
+    "para": 57,
+    "viStart": 443.62,
+    "viEnd": 445.7
+  },
+  {
+    "start": 552.033,
+    "end": 555.961,
+    "text": "Not just out of me, but out of this world. Erased.",
+    "translation": "Không chỉ ra khỏi người tôi, mà ra khỏi thế giới này. Bị xóa sổ.",
+    "para": 57,
+    "viStart": 446.0,
+    "viEnd": 448.8
+  },
+  {
+    "start": 556.261,
+    "end": 561.912,
+    "text": "Then the room was filled with her bellowing, and the fear fell away, and the love—or something like it—came tunneling back through.",
+    "translation": "Rồi căn phòng ngập tràn tiếng khóc vang dội của con bé, nỗi sợ tan biến, và tình yêu thương — hay một thứ gì đó na ná vậy — lại ùa về xuyên qua tôi.",
+    "para": 57,
+    "viStart": 449.1,
+    "viEnd": 454.98
+  },
+  {
+    "start": 562.412,
+    "end": 563.711,
+    "text": "I thought I knew true fear.",
+    "translation": "Tôi từng nghĩ mình biết thế nào là nỗi sợ thực sự.",
+    "para": 58,
+    "viStart": 455.48,
+    "viEnd": 457.4
+  },
+  {
+    "start": 564.011,
+    "end": 566.303,
+    "text": "But this, what I’m feeling now, is not a fear I’ve ever known.",
+    "translation": "Nhưng thứ này, thứ tôi đang cảm thấy lúc này, không phải là nỗi sợ tôi từng biết.",
+    "para": 58,
+    "viStart": 457.7,
+    "viEnd": 460.7
+  },
+  {
+    "start": 566.603,
+    "end": 569.387,
+    "text": "The feeling inside me is big and black and bottomless.",
+    "translation": "Cảm giác bên trong tôi to lớn, đen đặc và không đáy.",
+    "para": 58,
+    "viStart": 461.0,
+    "viEnd": 463.28
+  },
+  {
+    "start": 569.687,
+    "end": 572.051,
+    "text": "It feels like plummeting into Hell.",
+    "translation": "Cảm giác như đang rơi thẳng xuống Địa Ngục.",
+    "para": 58,
+    "viStart": 463.58,
+    "viEnd": 465.1
+  },
+  {
+    "start": 572.551,
+    "end": 574.111,
+    "text": "“Mama,” the younger girl says.",
+    "translation": "“Mẹ ơi,” cô bé nhỏ hơn cất tiếng.",
+    "para": 59,
+    "viStart": 465.6,
+    "viEnd": 467.0
+  },
+  {
+    "start": 574.411,
+    "end": 581.156,
+    "text": "She’s small and freckle-cheeked, one half of her head braided neatly, the other half long and bed-headed, swinging by her waist.",
+    "translation": "Con bé nhỏ nhắn, má lấm tấm tàn nhang, một bên đầu đã được tết gọn gàng, bên còn lại dài và rối bù sau giấc ngủ, đung đưa ngang eo.",
+    "para": 59,
+    "viStart": 467.3,
+    "viEnd": 472.58
+  },
+  {
+    "start": 581.456,
+    "end": 586.576,
+    "text": "I’ve never seen her before in my life, and yet she says it again, that sacred call. “Mama?”",
+    "translation": "Cả đời tôi chưa từng gặp con bé bao giờ, thế mà nó lại cất lên lần nữa, tiếng gọi thiêng liêng ấy. “Mẹ ơi?”",
+    "para": 59,
+    "viStart": 472.88,
+    "viEnd": 477.2
+  },
+  {
+    "start": 587.076,
+    "end": 589.588,
+    "text": "She’s the one who laughed, and then who called for me.",
+    "translation": "Chính con bé là đứa đã cười, rồi gọi tôi.",
+    "para": 60,
+    "viStart": 477.7,
+    "viEnd": 479.58
+  },
+  {
+    "start": 589.888,
+    "end": 593.289,
+    "text": "I stare at her, nausea roiling my insides.",
+    "translation": "Tôi nhìn nó chằm chằm, cơn buồn nôn cuộn lên trong ruột gan.",
+    "para": 60,
+    "viStart": 479.88,
+    "viEnd": 482.32
+  },
+  {
+    "start": 593.589,
+    "end": 596.395,
+    "text": "She is of me, and not of me.",
+    "translation": "Con bé mang hình hài của tôi, mà cũng không phải của tôi.",
+    "para": 60,
+    "viStart": 482.62,
+    "viEnd": 484.98
+  },
+  {
+    "start": 596.695,
+    "end": 598.793,
+    "text": "So close, so similar, and yet.",
+    "translation": "Gần gũi đến thế, giống nhau đến thế, vậy mà.",
+    "para": 60,
+    "viStart": 485.28,
+    "viEnd": 487.32
+  },
+  {
+    "start": 599.093,
+    "end": 601.665,
+    "text": "The dissonance sends my mind skittering out of control.",
+    "translation": "Sự lệch pha ấy khiến tâm trí tôi hoảng loạn trượt khỏi tầm kiểm soát.",
+    "para": 60,
+    "viStart": 487.62,
+    "viEnd": 490.3
+  },
+  {
+    "start": 601.965,
+    "end": 603.529,
+    "text": "I think of plastic dolls.",
+    "translation": "Tôi nghĩ đến những con búp bê nhựa.",
+    "para": 60,
+    "viStart": 490.6,
+    "viEnd": 491.96
+  },
+  {
+    "start": 603.829,
+    "end": 605.837,
+    "text": "I think of aliens, and skin suits.",
+    "translation": "Tôi nghĩ đến người ngoài hành tinh, và những bộ lớp da người.",
+    "para": 60,
+    "viStart": 492.26,
+    "viEnd": 494.62
+  },
+  {
+    "start": 606.137,
+    "end": 614.915,
+    "text": "I think—oh, God—of my own children, taking off their own faces and handing them to strangers to wear like rubber masks.",
+    "translation": "Tôi nghĩ — ôi, lạy Chúa — đến chính các con mình, tự lột khuôn mặt của chúng ra rồi trao cho những kẻ xa lạ đeo lên như mặt nạ cao su.",
+    "para": 60,
+    "viStart": 494.92,
+    "viEnd": 500.36
+  },
+  {
+    "start": 615.215,
+    "end": 616.649,
+    "text": "I let out a noise.",
+    "translation": "Tôi bật ra một âm thanh.",
+    "para": 60,
+    "viStart": 500.66,
+    "viEnd": 501.82
+  },
+  {
+    "start": 616.949,
+    "end": 622.893,
+    "text": "It sounds like a moan, it feels like a gasp, and I finally think to say: “Who are you?”",
+    "translation": "Nghe như tiếng rên, cảm giác như tiếng thở dốc, và cuối cùng tôi cũng nặn ra được câu hỏi: “Các cháu là ai?”",
+    "para": 60,
+    "viStart": 502.12,
+    "viEnd": 506.28
+  },
+  {
+    "start": 623.393,
+    "end": 624.721,
+    "text": "The children look at one another.",
+    "translation": "Lũ trẻ đưa mắt nhìn nhau.",
+    "para": 61,
+    "viStart": 506.78,
+    "viEnd": 507.82
+  },
+  {
+    "start": 625.221,
+    "end": 626.813,
+    "text": "“Mama,” the young one says again.",
+    "translation": "“Mẹ ơi,” đứa nhỏ lại gọi lần nữa.",
+    "para": 62,
+    "viStart": 508.32,
+    "viEnd": 509.8
+  },
+  {
+    "start": 627.313,
+    "end": 629.562,
+    "text": "My voice rises in pitch. “Where am I?”",
+    "translation": "Giọng tôi cao vút lên. “Tôi đang ở đâu đây?”",
+    "para": 63,
+    "viStart": 510.3,
+    "viEnd": 512.02
+  },
+  {
+    "start": 630.062,
+    "end": 631.682,
+    "text": "“Uh-oh,” a little boy says.",
+    "translation": "“Ôi chà,” một cậu bé lên tiếng.",
+    "para": 64,
+    "viStart": 512.52,
+    "viEnd": 513.92
+  },
+  {
+    "start": 631.982,
+    "end": 633.398,
+    "text": "Eight years old, maybe nine.",
+    "translation": "Khoảng tám tuổi, có lẽ là chín.",
+    "para": 64,
+    "viStart": 514.22,
+    "viEnd": 515.54
+  },
+  {
+    "start": 633.698,
+    "end": 636.779,
+    "text": "He looks like my Samuel, my Stetson, but he’s neither.",
+    "translation": "Thằng bé trông giống Samuel, giống Stetson của tôi, nhưng chẳng phải đứa nào trong hai đứa.",
+    "para": 64,
+    "viStart": 515.84,
+    "viEnd": 519.36
+  },
+  {
+    "start": 637.279,
+    "end": 640.145,
+    "text": "“It’s us, of course,” the older boy says.",
+    "translation": "“Là bọn con chứ ai nữa,” cậu bé lớn hơn nói.",
+    "para": 65,
+    "viStart": 519.86,
+    "viEnd": 521.7
+  },
+  {
+    "start": 640.445,
+    "end": 641.498,
+    "text": "He looks to be about thirteen.",
+    "translation": "Thằng bé trông chừng mười ba tuổi.",
+    "para": 65,
+    "viStart": 522.0,
+    "viEnd": 523.24
+  },
+  {
+    "start": 641.998,
+    "end": 643.965,
+    "text": "“Barn,” the oldest girl says.",
+    "translation": "“Ra chuồng gia súc đi,” cô bé lớn nhất nói.",
+    "para": 66,
+    "viStart": 523.74,
+    "viEnd": 525.5
+  },
+  {
+    "start": 644.265,
+    "end": 651.393,
+    "text": "She’s looking at me, but her hands are working of their own volition, braiding the younger girl’s head with a force that makes my own scalp hurt.",
+    "translation": "Con bé đang nhìn tôi, nhưng đôi tay nó vẫn tự động làm việc theo ý riêng, tết tóc cho cô em gái với một lực mạnh đến nỗi chính da đầu tôi cũng thấy nhói đau.",
+    "para": 66,
+    "viStart": 525.8,
+    "viEnd": 531.76
+  },
+  {
+    "start": 651.693,
+    "end": 659.332,
+    "text": "The little girl says nothing, just looks at me with big baby eyes while her head is yanked left, then right.",
+    "translation": "Cô bé nhỏ chẳng nói gì, chỉ mở to đôi mắt ngây thơ nhìn tôi trong khi cái đầu bị giật sang trái, rồi sang phải.",
+    "para": 66,
+    "viStart": 532.06,
+    "viEnd": 536.66
+  },
+  {
+    "start": 659.832,
+    "end": 662.041,
+    "text": "“Go to the barn,” the oldest girl says impatiently.",
+    "translation": "“Ra chuồng gia súc đi,” cô bé lớn nhất nói, giọng mất kiên nhẫn.",
+    "para": 67,
+    "viStart": 537.16,
+    "viEnd": 539.6
+  },
+  {
+    "start": 662.541,
+    "end": 664.215,
+    "text": "I stumble across the room to the front door.",
+    "translation": "Tôi loạng choạng băng qua phòng tiến về phía cửa trước.",
+    "para": 68,
+    "viStart": 540.1,
+    "viEnd": 541.86
+  },
+  {
+    "start": 664.515,
+    "end": 667.914,
+    "text": "My hand is wrapped around the doorknob when I see something and freeze.",
+    "translation": "Tay tôi đã nắm lấy nắm đấm cửa thì chợt nhìn thấy một thứ và khựng lại.",
+    "para": 68,
+    "viStart": 542.16,
+    "viEnd": 544.92
+  },
+  {
+    "start": 668.414,
+    "end": 672.991,
+    "text": "There, carved into the threshold of the front door, are notches and scribbles. Dozens of them.",
+    "translation": "Ở đó, khắc sâu vào khung cửa trước, là những vết khứa và dòng chữ nguệch ngoạc. Hàng chục vết như thế.",
+    "para": 69,
+    "viStart": 545.42,
+    "viEnd": 549.42
+  },
+  {
+    "start": 673.291,
+    "end": 677.748,
+    "text": "Names and numbers, positioned in a vertical line. A list. No—a record.",
+    "translation": "Tên và những con số, xếp thành một hàng dọc. Một danh sách. Không — một bảng ghi chép.",
+    "para": 69,
+    "viStart": 549.72,
+    "viEnd": 553.36
+  },
+  {
+    "start": 678.248,
+    "end": 691.89,
+    "text": "At the doorknob’s height, a series of particularly clear markings: MAEVE, 1852; MAEVE 1853; MAEVE, 1854. Height measurements.",
+    "translation": "Ở ngang tầm nắm đấm cửa, một loạt dấu khắc đặc biệt rõ nét: MAEVE, 1852; MAEVE 1853; MAEVE, 1854. Những vạch đo chiều cao.",
+    "para": 70,
+    "viStart": 553.86,
+    "viEnd": 563.1
+  },
+  {
+    "start": 692.19,
+    "end": 694.551,
+    "text": "Which means—which can’t possibly mean—",
+    "translation": "Điều đó có nghĩa là — không thể nào có nghĩa là—",
+    "para": 70,
+    "viStart": 563.4,
+    "viEnd": 565.24
+  },
+  {
+    "start": 695.051,
+    "end": 698.384,
+    "text": "I follow the line of measurements, gaze traveling uneasily upward.",
+    "translation": "Tôi lần theo hàng vạch đo, ánh mắt bất an di chuyển dần lên cao.",
+    "para": 71,
+    "viStart": 565.74,
+    "viEnd": 568.22
+  },
+  {
+    "start": 698.684,
+    "end": 706.639,
+    "text": "By the first pane of window: NOAH, 1853, then by the second pane: ABEL, 1854.",
+    "translation": "Ngang ô kính cửa sổ thứ nhất: NOAH, 1853, rồi ngang ô kính thứ hai: ABEL, 1854.",
+    "para": 71,
+    "viStart": 568.52,
+    "viEnd": 574.44
+  },
+  {
+    "start": 706.939,
+    "end": 711.803,
+    "text": "And then, at exactly the level of my eyesight: a freshly notched entry.",
+    "translation": "Và rồi, ở đúng ngang tầm mắt tôi: một dòng khắc còn mới tinh.",
+    "para": 71,
+    "viStart": 574.74,
+    "viEnd": 577.3
+  },
+  {
+    "start": 712.303,
+    "end": 715.423,
+    "text": "MAMA, the carving reads. 1855.",
+    "translation": "MAMA, dòng chữ khắc ghi. 1855.",
+    "para": 72,
+    "viStart": 577.8,
+    "viEnd": 580.52
+  },
+  {
+    "start": 715.923,
+    "end": 716.992,
+    "text": "No. No no no no no no—",
+    "translation": "Không. Không không không không không không—",
+    "para": 73,
+    "viStart": 581.02,
+    "viEnd": 582.78
+  },
+  {
+    "start": 717.492,
+    "end": 724.211,
+    "text": "I rip open the door and step out onto the porch, stumbling down the stairs and taking a few steps into the darkness before I stop short.",
+    "translation": "Tôi giật tung cánh cửa và lao ra hiên, loạng choạng chạy xuống mấy bậc thang, bước vài bước vào bóng tối rồi sững người lại.",
+    "para": 74,
+    "viStart": 583.28,
+    "viEnd": 587.8
+  },
+  {
+    "start": 724.511,
+    "end": 729.738,
+    "text": "There it is again: a scene I recognize intimately, which slowly disintegrates into the uncanny.",
+    "translation": "Lại là nó: một khung cảnh tôi nhận ra đến từng chân tơ kẽ tóc, rồi dần rã ra thành thứ gì đó quái đản.",
+    "para": 74,
+    "viStart": 588.1,
+    "viEnd": 592.3
+  },
+  {
+    "start": 730.038,
+    "end": 731.462,
+    "text": "Like an evil sister of nostalgia.",
+    "translation": "Giống như người chị em độc ác của nỗi hoài niệm.",
+    "para": 74,
+    "viStart": 592.6,
+    "viEnd": 594.32
+  },
+  {
+    "start": 731.762,
+    "end": 738.589,
+    "text": "There’s the big red barn, and the chicken coop, and the sloping road that disappears over the backside of a hill.",
+    "translation": "Kia là nhà kho lớn sơn đỏ, kia là chuồng gà, kia là con đường dốc biến mất sau lưng một ngọn đồi.",
+    "para": 74,
+    "viStart": 594.62,
+    "viEnd": 598.5
+  },
+  {
+    "start": 738.889,
+    "end": 747.081,
+    "text": "There’s the world I built for myself—poring over every blueprint, taking years to get it totally right—except, except, except: there are no driveway lights here.",
+    "translation": "Kia là thế giới tôi đã tự tay gây dựng cho mình — nghiền ngẫm từng bản vẽ thiết kế, mất nhiều năm trời để mọi thứ hoàn hảo tuyệt đối — ngoại trừ, ngoại trừ, ngoại trừ: ở đây chẳng có đèn dọc lối xe chạy.",
+    "para": 74,
+    "viStart": 598.8,
+    "viEnd": 607.88
+  },
+  {
+    "start": 747.381,
+    "end": 750.425,
+    "text": "No lights above the entrance of the barn, either.",
+    "translation": "Cũng chẳng có đèn phía trên cửa vào nhà kho.",
+    "para": 74,
+    "viStart": 608.18,
+    "viEnd": 609.74
+  },
+  {
+    "start": 750.725,
+    "end": 753.402,
+    "text": "Everything is bathed in shadows beneath the still-black sky.",
+    "translation": "Mọi thứ đều chìm trong bóng tối dưới vòm trời vẫn đen kịt.",
+    "para": 74,
+    "viStart": 610.04,
+    "viEnd": 612.28
+  },
+  {
+    "start": 753.702,
+    "end": 759.278,
+    "text": "As my eyes adjust to the darkness, I see how the barn looks old and worn and unloved.",
+    "translation": "Khi mắt tôi dần quen với bóng tối, tôi nhận ra nhà kho trông cũ kỹ, tả tơi và chẳng được chăm chút.",
+    "para": 74,
+    "viStart": 612.58,
+    "viEnd": 616.66
+  },
+  {
+    "start": 759.578,
+    "end": 761.436,
+    "text": "The roof has a deep bow.",
+    "translation": "Mái nhà võng xuống một đường sâu hoắm.",
+    "para": 74,
+    "viStart": 616.96,
+    "viEnd": 618.36
+  },
+  {
+    "start": 761.736,
+    "end": 772.915,
+    "text": "The chicken coop is not the thirty-thousand-dollar technological marvel we bought years earlier, with an automatic door that opens and closes at sunrise and sunset to protect the chickens from foxes and mountain lions and bears.",
+    "translation": "Chuồng gà không phải kiệt tác công nghệ trị giá ba mươi nghìn đô la mà chúng tôi mua mấy năm trước, với cánh cửa tự động đóng mở lúc bình minh và hoàng hôn để bảo vệ đàn gà khỏi cáo, báo sư tử và gấu.",
+    "para": 74,
+    "viStart": 618.66,
+    "viEnd": 625.98
+  },
+  {
+    "start": 773.215,
+    "end": 775.426,
+    "text": "Instead, it’s a small shed with a thatched overhang.",
+    "translation": "Thay vào đó, nó chỉ là một cái lán nhỏ với mái hiên lợp tranh.",
+    "para": 74,
+    "viStart": 626.28,
+    "viEnd": 628.68
+  },
+  {
+    "start": 775.726,
+    "end": 779.509,
+    "text": "Even the chickens look different in the dim moonlight. Thinner. Less friendly.",
+    "translation": "Ngay cả lũ gà dưới ánh trăng mờ cũng trông khác hẳn. Gầy gò hơn. Kém thân thiện hơn.",
+    "para": 74,
+    "viStart": 628.98,
+    "viEnd": 632.14
+  },
+  {
+    "start": 780.009,
+    "end": 780.943,
+    "text": "Hello, ladies.",
+    "translation": "Chào các quý cô.",
+    "para": 75,
+    "viStart": 632.64,
+    "viEnd": 633.48
+  },
+  {
+    "start": 781.443,
+    "end": 785.784,
+    "text": "My body is so flooded with cortisol, I feel paralyzed.",
+    "translation": "Cơ thể tôi ngập tràn cortisol đến mức tôi cảm thấy mình tê liệt.",
+    "para": 76,
+    "viStart": 633.98,
+    "viEnd": 636.46
+  },
+  {
+    "start": 786.284,
+    "end": 788.181,
+    "text": "Oh, God. Help me.",
+    "translation": "Ôi, lạy Chúa. Cứu con với.",
+    "para": 77,
+    "viStart": 636.96,
+    "viEnd": 638.36
+  },
+  {
+    "start": 788.681,
+    "end": 789.219,
+    "text": "“Natalie.”",
+    "translation": "“Natalie.”",
+    "para": 78,
+    "viStart": 638.86,
+    "viEnd": 639.42
+  },
+  {
+    "start": 789.719,
+    "end": 795.241,
+    "text": "I spin around. A figure is standing by the barn, the barn that is both mine and not mine.",
+    "translation": "Tôi quay phắt lại. Một bóng người đang đứng bên nhà kho, cái nhà kho vừa là của tôi vừa không phải của tôi.",
+    "para": 79,
+    "viStart": 639.92,
+    "viEnd": 644.08
+  },
+  {
+    "start": 795.541,
+    "end": 799.638,
+    "text": "He begins to walk toward me, and suddenly the moonlight illuminates his face.",
+    "translation": "Gã bắt đầu bước về phía tôi, và đột nhiên ánh trăng soi tỏ khuôn mặt gã.",
+    "para": 79,
+    "viStart": 644.38,
+    "viEnd": 647.22
+  },
+  {
+    "start": 800.138,
+    "end": 808.577,
+    "text": "It’s Caleb. Unlike the children, who look like waxy versions of my own, this is my husband, with the soft face and the plaid shirt and the puppy dog—",
+    "translation": "Là Caleb. Không giống lũ trẻ trông như phiên bản tượng sáp của con tôi, đây chính là chồng tôi, với gương mặt hiền lành, chiếc áo sơ mi kẻ sọc và đôi mắt cún con—",
+    "para": 80,
+    "viStart": 647.72,
+    "viEnd": 654.2
+  },
+  {
+    "start": 809.077,
+    "end": 809.492,
+    "text": "Eyes.",
+    "translation": "Đôi mắt.",
+    "para": 81,
+    "viStart": 654.7,
+    "viEnd": 655.14
+  },
+  {
+    "start": 809.992,
+    "end": 811.752,
+    "text": "I step back. He stops walking.",
+    "translation": "Tôi lùi lại. Gã dừng bước.",
+    "para": 82,
+    "viStart": 655.64,
+    "viEnd": 656.84
+  },
+  {
+    "start": 812.052,
+    "end": 815.79,
+    "text": "The two of us stand there, silent, about ten feet between us.",
+    "translation": "Hai chúng tôi đứng đó, im lặng, cách nhau chừng mười bước chân.",
+    "para": 82,
+    "viStart": 657.14,
+    "viEnd": 659.46
+  },
+  {
+    "start": 816.29,
+    "end": 818.003,
+    "text": "This man’s eyes are not my husband’s eyes.",
+    "translation": "Đôi mắt của người đàn ông này không phải đôi mắt chồng tôi.",
+    "para": 83,
+    "viStart": 659.96,
+    "viEnd": 662.2
+  },
+  {
+    "start": 818.303,
+    "end": 821.142,
+    "text": "This man’s eyes are black and cold and dead.",
+    "translation": "Đôi mắt của người đàn ông này đen ngòm, lạnh lẽo và vô hồn.",
+    "para": 83,
+    "viStart": 662.5,
+    "viEnd": 664.86
+  },
+  {
+    "start": 821.442,
+    "end": 823.985,
+    "text": "The more I look at him, the more unfamiliar he becomes.",
+    "translation": "Càng nhìn gã, gã càng trở nên xa lạ.",
+    "para": 83,
+    "viStart": 665.16,
+    "viEnd": 666.84
+  },
+  {
+    "start": 824.285,
+    "end": 833.719,
+    "text": "He’s Caleb, and then he’s a distant relative of Caleb’s, and then he’s a stranger, an older man, staring at me in the dead of night.",
+    "translation": "Gã là Caleb, rồi gã thành một người họ hàng xa của Caleb, rồi gã thành một kẻ xa lạ, một người đàn ông lớn tuổi hơn, đang nhìn chằm chằm vào tôi giữa đêm khuya thanh vắng.",
+    "para": 83,
+    "viStart": 667.14,
+    "viEnd": 673.74
+  },
+  {
+    "start": 834.019,
+    "end": 836.345,
+    "text": "Distantly, I register how cold I am.",
+    "translation": "Từ xa xăm, tôi chợt nhận ra mình đang lạnh cóng.",
+    "para": 83,
+    "viStart": 674.04,
+    "viEnd": 676.0
+  },
+  {
+    "start": 836.645,
+    "end": 840.34,
+    "text": "I look down at myself, take in the strange nightgown I’m wearing.",
+    "translation": "Tôi cúi xuống nhìn bản thân, nhận ra chiếc váy ngủ kỳ lạ mình đang mặc.",
+    "para": 83,
+    "viStart": 676.3,
+    "viEnd": 678.86
+  },
+  {
+    "start": 840.64,
+    "end": 844.136,
+    "text": "A floral, cotton thing I’ve never seen before in my life.",
+    "translation": "Một thứ váy cotton in hoa mà cả đời tôi chưa từng thấy bao giờ.",
+    "para": 83,
+    "viStart": 679.16,
+    "viEnd": 681.92
+  },
+  {
+    "start": 844.636,
+    "end": 846.005,
+    "text": "“Natalie,” he says again.",
+    "translation": "“Natalie,” gã gọi lại lần nữa.",
+    "para": 84,
+    "viStart": 682.42,
+    "viEnd": 683.78
+  },
+  {
+    "start": 846.505,
+    "end": 847.408,
+    "text": "I think about running.",
+    "translation": "Tôi nghĩ đến việc bỏ chạy.",
+    "para": 85,
+    "viStart": 684.28,
+    "viEnd": 685.36
+  },
+  {
+    "start": 847.708,
+    "end": 848.558,
+    "text": "My legs don’t move.",
+    "translation": "Đôi chân tôi không nhúc nhích.",
+    "para": 85,
+    "viStart": 685.66,
+    "viEnd": 686.7
+  },
+  {
+    "start": 849.058,
+    "end": 850.885,
+    "text": "Wake up, Natalie. It’s time to wake up.",
+    "translation": "Tỉnh dậy đi, Natalie. Đến lúc phải tỉnh dậy rồi.",
+    "para": 86,
+    "viStart": 687.2,
+    "viEnd": 689.4
+  },
+  {
+    "start": 851.385,
+    "end": 854.063,
+    "text": "“What’s happening? I say. “Where am I?”",
+    "translation": "“Chuyện gì đang xảy ra thế?” tôi nói. “Tôi đang ở đâu đây?”",
+    "para": 87,
+    "viStart": 689.9,
+    "viEnd": 692.3
+  },
+  {
+    "start": 854.563,
+    "end": 856.118,
+    "text": "“Christ,” the man mutters.",
+    "translation": "“Chúa ơi,” người đàn ông lầm bầm.",
+    "para": 88,
+    "viStart": 692.8,
+    "viEnd": 694.16
+  },
+  {
+    "start": 856.418,
+    "end": 863.581,
+    "text": "He rolls his eyes, then throws his hat to the ground, making me jump and sending a small puff of dust into the cold air.",
+    "translation": "Gã đảo mắt, rồi ném phịch chiếc mũ xuống đất, làm tôi giật bắn mình và khiến một đám bụi nhỏ bay lên trong không khí lạnh lẽo.",
+    "para": 88,
+    "viStart": 694.46,
+    "viEnd": 698.98
+  },
+  {
+    "start": 863.881,
+    "end": 865.427,
+    "text": "“You’re home, Natalie,” he says.",
+    "translation": "“Cô đang ở nhà rồi, Natalie,” gã nói.",
+    "para": 88,
+    "viStart": 699.28,
+    "viEnd": 701.0
+  },
+  {
+    "start": 865.727,
+    "end": 869.761,
+    "text": "“Now, for the love of God: get inside before you catch a chill.”",
+    "translation": "“Giờ thì, vì tình yêu của Chúa: vào trong đi trước khi bị cảm lạnh.”",
+    "para": 88,
+    "viStart": 701.3,
+    "viEnd": 703.86
+  },
+  {
+    "start": 870.261,
+    "end": 871.079,
+    "text": "“Wh-who are you?”",
+    "translation": "“Ông… ông là ai?”",
+    "para": 89,
+    "viStart": 704.36,
+    "viEnd": 705.2
+  },
+  {
+    "start": 871.579,
+    "end": 875.274,
+    "text": "“I’m your goddamn husband,” he snaps. “I’m Caleb.”",
+    "translation": "“Tôi là chồng của cô đây, chết tiệt,” gã quát. “Tôi là Caleb.”",
+    "para": 90,
+    "viStart": 705.7,
+    "viEnd": 708.14
+  },
+  {
+    "start": 875.774,
+    "end": 876.708,
+    "text": "Maybe this is a dream.",
+    "translation": "Có lẽ đây là một giấc mơ.",
+    "para": 91,
+    "viStart": 708.64,
+    "viEnd": 709.8
+  },
+  {
+    "start": 877.008,
+    "end": 887.956,
+    "text": "It’s illogical like a dream, it’s terrifying like a nightmare—but then if it’s happening in my head, why are my knees aching so horribly from the fall out of bed?",
+    "translation": "Nó phi lý như một giấc mơ, kinh hoàng như một cơn ác mộng — nhưng nếu nó chỉ đang diễn ra trong đầu tôi, tại sao hai đầu gối tôi lại đau buốt thế này vì cú ngã khỏi giường?",
+    "para": 91,
+    "viStart": 710.1,
+    "viEnd": 716.86
+  },
+  {
+    "start": 888.256,
+    "end": 893.365,
+    "text": "Why can I feel my lungs heaving in my chest, my terror vibrating through my body like something trapped and desperate to escape?",
+    "translation": "Tại sao tôi có thể cảm nhận lá phổi mình đang phập phồng trong lồng ngực, nỗi kinh hoàng rung lên khắp cơ thể như một sinh vật bị mắc kẹt đang tuyệt vọng tìm cách thoát ra?",
+    "para": 91,
+    "viStart": 717.16,
+    "viEnd": 723.36
+  },
+  {
+    "start": 893.865,
+    "end": 897.49,
+    "text": "“Take me home. Whatever you want, I’ll give it to you. I have money. Lots of it.",
+    "translation": "“Đưa tôi về nhà đi. Ông muốn gì tôi cũng sẽ cho ông. Tôi có tiền. Rất nhiều tiền.",
+    "para": 92,
+    "viStart": 723.86,
+    "viEnd": 727.22
+  },
+  {
+    "start": 897.79,
+    "end": 899.221,
+    "text": "You probably know that, don’t you?",
+    "translation": "Chắc ông cũng biết điều đó, phải không?",
+    "para": 92,
+    "viStart": 727.52,
+    "viEnd": 728.8
+  },
+  {
+    "start": 899.521,
+    "end": 900.623,
+    "text": "Is that why you took me here?",
+    "translation": "Đó là lý do ông bắt tôi tới đây à?",
+    "para": 92,
+    "viStart": 729.1,
+    "viEnd": 730.7
+  },
+  {
+    "start": 900.923,
+    "end": 901.648,
+    "text": "Do you want money?”",
+    "translation": "Ông muốn tiền phải không?”",
+    "para": 92,
+    "viStart": 731.0,
+    "viEnd": 731.96
+  },
+  {
+    "start": 902.148,
+    "end": 902.576,
+    "text": "“Natalie—”",
+    "translation": "“Natalie—”",
+    "para": 93,
+    "viStart": 732.46,
+    "viEnd": 733.02
+  },
+  {
+    "start": 903.076,
+    "end": 903.969,
+    "text": "Something snaps in me.",
+    "translation": "Có thứ gì đó trong tôi đứt phựt.",
+    "para": 94,
+    "viStart": 733.52,
+    "viEnd": 734.8
+  },
+  {
+    "start": 904.269,
+    "end": 906.396,
+    "text": "“Stop saying my name!”",
+    "translation": "“Đừng gọi tên tôi nữa!”",
+    "para": 94,
+    "viStart": 735.1,
+    "viEnd": 736.06
+  },
+  {
+    "start": 906.896,
+    "end": 909.553,
+    "text": "He lets out an aggravated noise and begins to walk toward me again.",
+    "translation": "Gã phát ra một tiếng gầm gừ bực dọc rồi lại bước về phía tôi.",
+    "para": 95,
+    "viStart": 736.56,
+    "viEnd": 738.96
+  },
+  {
+    "start": 909.853,
+    "end": 911.163,
+    "text": "“If you’re going to start shouting like that—”",
+    "translation": "“Nếu cô còn định gào thét kiểu đó—”",
+    "para": 95,
+    "viStart": 739.26,
+    "viEnd": 740.62
+  },
+  {
+    "start": 911.663,
+    "end": 914.204,
+    "text": "Finally, my nervous system shifts into drive.",
+    "translation": "Cuối cùng, hệ thần kinh của tôi cũng vào số tiến.",
+    "para": 96,
+    "viStart": 741.12,
+    "viEnd": 743.04
+  },
+  {
+    "start": 914.504,
+    "end": 915.823,
+    "text": "I break into a run.",
+    "translation": "Tôi cắm đầu bỏ chạy.",
+    "para": 96,
+    "viStart": 743.34,
+    "viEnd": 744.26
+  },
+  {
+    "start": 916.323,
+    "end": 920.46,
+    "text": "As I fly down the road, I feel the whining strain of muscles gone soft, but I don’t care.",
+    "translation": "Khi lao đi trên con đường, tôi cảm nhận cơ bắp đã nhũn đi của mình căng lên rên rỉ, nhưng tôi chẳng quan tâm.",
+    "para": 97,
+    "viStart": 744.76,
+    "viEnd": 749.0
+  },
+  {
+    "start": 920.76,
+    "end": 923.522,
+    "text": "Now is not the time to worry about pulled muscles.",
+    "translation": "Bây giờ không phải lúc để lo lắng chuyện căng cơ.",
+    "para": 97,
+    "viStart": 749.3,
+    "viEnd": 751.1
+  },
+  {
+    "start": 923.822,
+    "end": 926.031,
+    "text": "Now is not the time to think about anything but flight.",
+    "translation": "Bây giờ không phải lúc để nghĩ về bất cứ điều gì khác ngoài việc chạy trốn.",
+    "para": 97,
+    "viStart": 751.4,
+    "viEnd": 754.12
+  },
+  {
+    "start": 926.331,
+    "end": 932.746,
+    "text": "I sprint through the darkness, very distantly registering the pain in the soles of my feet as my skin is ripped apart by the gravel.",
+    "translation": "Tôi chạy thục mạng xuyên qua bóng tối, chỉ mơ hồ cảm nhận cơn đau ở lòng bàn chân khi lớp da bị đá sỏi cứa rách tươm.",
+    "para": 97,
+    "viStart": 754.42,
+    "viEnd": 758.94
+  },
+  {
+    "start": 933.046,
+    "end": 945.508,
+    "text": "Right as I begin to think ahead—whether the closest neighboring house is five miles away or eight, whether it would be smarter to run along the road, looking for a passing car, or to disappear into the woods—I trip and pitch forward and oof—",
+    "translation": "Ngay khi tôi bắt đầu tính toán trước — xem ngôi nhà hàng xóm gần nhất cách đây năm dặm hay tám dặm, liệu chạy dọc theo con đường để tìm một chiếc xe đi ngang qua hay biến mất vào trong rừng sẽ khôn ngoan hơn — thì tôi vấp chân, lao sấp về phía trước và hự—",
+    "para": 97,
+    "viStart": 759.24,
+    "viEnd": 769.16
+  },
+  {
+    "start": 946.008,
+    "end": 947.438,
+    "text": "My body skids and rolls.",
+    "translation": "Cơ thể tôi trượt dài rồi lăn lông lốc.",
+    "para": 98,
+    "viStart": 769.66,
+    "viEnd": 771.06
+  },
+  {
+    "start": 947.938,
+    "end": 949.257,
+    "text": "Just scrapes. Get up, Natalie.",
+    "translation": "Chỉ trầy xước thôi. Dậy đi, Natalie.",
+    "para": 99,
+    "viStart": 771.56,
+    "viEnd": 773.32
+  },
+  {
+    "start": 949.557,
+    "end": 950.393,
+    "text": "You can do this.",
+    "translation": "Mày làm được mà.",
+    "para": 99,
+    "viStart": 773.62,
+    "viEnd": 774.38
+  },
+  {
+    "start": 950.693,
+    "end": 951.715,
+    "text": "Get up and run.",
+    "translation": "Đứng dậy và chạy đi.",
+    "para": 99,
+    "viStart": 774.68,
+    "viEnd": 775.64
+  },
+  {
+    "start": 952.215,
+    "end": 955.486,
+    "text": "On the other side of my fear: shoes on gravel, coming closer.",
+    "translation": "Phía bên kia nỗi sợ hãi của tôi: tiếng giày giẫm trên sỏi, mỗi lúc một gần.",
+    "para": 100,
+    "viStart": 776.14,
+    "viEnd": 779.14
+  },
+  {
+    "start": 955.986,
+    "end": 980.675,
+    "text": "I’m gasping and rolling on the ground, trying to find my center of gravity, trying to place my palms flat on the earth so I can push myself back up and keep running, but the night sky is so black it looks like dirt, and the dirt is so black it looks like outer space, and I keep grabbing at air, and the air is filled with dust, and my vision is rolling, and I think to myself, Get up, and I’m trying—Lord, I am trying—but I can’t, I can’t, I can’t.",
+    "translation": "Tôi thở hổn hển lăn lộn trên mặt đất, cố tìm lại trọng tâm, cố áp phẳng lòng bàn tay xuống đất để đẩy mình đứng dậy chạy tiếp, nhưng bầu trời đêm đen đặc đến mức trông như đất, còn mặt đất lại đen đặc đến mức trông như ngoài vũ trụ, và tôi cứ vồ hụt vào không khí, mà không khí thì đặc quánh bụi bặm, tầm nhìn tôi chao đảo, và tôi tự nhủ, Dậy đi, tôi đang cố — lạy Chúa, con đang cố đây — nhưng tôi không thể, không thể, không thể.",
+    "para": 101,
+    "viStart": 779.64,
+    "viEnd": 796.0
+  },
+  {
+    "start": 981.175,
+    "end": 982.107,
+    "text": "The footsteps disappear.",
+    "translation": "Tiếng bước chân biến mất.",
+    "para": 102,
+    "viStart": 796.5,
+    "viEnd": 797.3
+  },
+  {
+    "start": 982.607,
+    "end": 983.265,
+    "text": "Silence.",
+    "translation": "Im lặng.",
+    "para": 103,
+    "viStart": 797.8,
+    "viEnd": 798.28
+  },
+  {
+    "start": 983.765,
+    "end": 986.456,
+    "text": "I roll over onto my side, gasping, grabbing.",
+    "translation": "Tôi lăn người nằm nghiêng, thở hổn hển, tay quờ quạng.",
+    "para": 104,
+    "viStart": 798.78,
+    "viEnd": 800.98
+  },
+  {
+    "start": 986.756,
+    "end": 993.967,
+    "text": "Then I see the man standing a few feet away, watching me with a passive, unimpressed expression. Arms folded.",
+    "translation": "Rồi tôi thấy người đàn ông ấy đang đứng cách đó vài bước chân, nhìn tôi với vẻ mặt dửng dưng, chẳng mảy may ấn tượng. Khoanh tay trước ngực.",
+    "para": 104,
+    "viStart": 801.28,
+    "viEnd": 806.16
+  },
+  {
+    "start": 994.267,
+    "end": 995.949,
+    "text": "“Get up,” he says, echoing my thoughts.",
+    "translation": "“Đứng dậy,” gã nói, lặp lại đúng suy nghĩ của tôi.",
+    "para": 104,
+    "viStart": 806.46,
+    "viEnd": 808.5
+  },
+  {
+    "start": 996.449,
+    "end": 997.746,
+    "text": "Run, Natalie. Fight.",
+    "translation": "Chạy đi, Natalie. Chống trả đi.",
+    "para": 105,
+    "viStart": 809.0,
+    "viEnd": 810.6
+  },
+  {
+    "start": 998.246,
+    "end": 1000.225,
+    "text": "I turn onto my side and scream.",
+    "translation": "Tôi xoay người nằm nghiêng rồi hét lên.",
+    "para": 106,
+    "viStart": 811.1,
+    "viEnd": 812.66
+  },
+  {
+    "start": 1000.525,
+    "end": 1002.681,
+    "text": "I tell myself to say help, but I’m not sure if I do.",
+    "translation": "Tôi tự bảo mình phải kêu cứu, nhưng chẳng chắc mình có nói thành lời hay không.",
+    "para": 106,
+    "viStart": 812.96,
+    "viEnd": 815.72
+  },
+  {
+    "start": 1002.981,
+    "end": 1010.181,
+    "text": "The noise of my own voice is too loud in my ears to discern any words.",
+    "translation": "Tiếng hét của chính tôi vang quá lớn bên tai đến mức không thể phân biệt nổi từ nào với từ nào.",
+    "para": 106,
+    "viStart": 816.02,
+    "viEnd": 819.46
+  },
+  {
+    "start": 1010.681,
+    "end": 1013.048,
+    "text": "I see in my periphery the man drop to one knee.",
+    "translation": "Qua khóe mắt, tôi thấy người đàn ông khuỵu một gối xuống.",
+    "para": 107,
+    "viStart": 819.96,
+    "viEnd": 822.0
+  },
+  {
+    "start": 1013.348,
+    "end": 1015.98,
+    "text": "A fresh current of panic surges through me.",
+    "translation": "Một đợt hoảng loạn mới lại trào dâng trong tôi.",
+    "para": 107,
+    "viStart": 822.3,
+    "viEnd": 824.02
+  },
+  {
+    "start": 1016.28,
+    "end": 1018.081,
+    "text": "He tries to gather me into his arms.",
+    "translation": "Gã định bế xốc tôi lên.",
+    "para": 107,
+    "viStart": 824.32,
+    "viEnd": 825.28
+  },
+  {
+    "start": 1018.381,
+    "end": 1019.648,
+    "text": "I thrash my arms and legs.",
+    "translation": "Tôi vùng vẫy tay chân điên cuồng.",
+    "para": 107,
+    "viStart": 825.58,
+    "viEnd": 826.78
+  },
+  {
+    "start": 1019.948,
+    "end": 1026.964,
+    "text": "He leans forward and easily pins my arms down, then maneuvers my wrists so he’s holding both in one grip, his other hand free.",
+    "translation": "Gã nhoài người tới trước, dễ dàng ghim chặt hai cánh tay tôi xuống, rồi xoay cổ tay tôi để giữ gọn cả hai trong một bàn tay, tay kia vẫn rảnh rang.",
+    "para": 107,
+    "viStart": 827.08,
+    "viEnd": 832.48
+  },
+  {
+    "start": 1027.264,
+    "end": 1032.771,
+    "text": "In an instant, without any conscious thought, I spit into his face. This shocks him.",
+    "translation": "Trong tích tắc, chẳng kịp suy nghĩ gì, tôi nhổ thẳng vào mặt gã. Điều này làm gã sững sờ.",
+    "para": 107,
+    "viStart": 832.78,
+    "viEnd": 836.46
+  },
+  {
+    "start": 1033.071,
+    "end": 1037.716,
+    "text": "He stares at me, cheek glistening in the moonlight as I wriggle desperately beneath him.",
+    "translation": "Gã nhìn tôi chằm chằm, gò má lấp lánh dưới ánh trăng trong khi tôi tuyệt vọng giãy giụa bên dưới gã.",
+    "para": 107,
+    "viStart": 836.76,
+    "viEnd": 840.52
+  },
+  {
+    "start": 1038.216,
+    "end": 1039.096,
+    "text": "“Fuck you,” I snarl.",
+    "translation": "“Cút mẹ ông đi,” tôi gầm lên.",
+    "para": 108,
+    "viStart": 841.02,
+    "viEnd": 842.26
+  },
+  {
+    "start": 1039.396,
+    "end": 1042.197,
+    "text": "The first time I’ve ever said that phrase aloud in my life.",
+    "translation": "Lần đầu tiên trong đời tôi nói ra câu đó thành tiếng.",
+    "para": 108,
+    "viStart": 842.56,
+    "viEnd": 844.36
+  },
+  {
+    "start": 1042.697,
+    "end": 1044.944,
+    "text": "The man wipes his face with the back of his sleeve.",
+    "translation": "Người đàn ông dùng mu ống tay áo quệt mặt.",
+    "para": 109,
+    "viStart": 844.86,
+    "viEnd": 846.34
+  },
+  {
+    "start": 1045.244,
+    "end": 1047.729,
+    "text": "Then he says, “A good wife doesn’t speak to her husband that way.”",
+    "translation": "Rồi gã nói: “Một người vợ ngoan không ăn nói với chồng mình theo kiểu đó đâu.”",
+    "para": 109,
+    "viStart": 846.64,
+    "viEnd": 849.44
+  },
+  {
+    "start": 1048.229,
+    "end": 1051.652,
+    "text": "He rears back and slaps me so hard the whole world turns black.",
+    "translation": "Gã vung tay ra sau rồi tát tôi một cái mạnh đến nỗi cả thế giới tối sầm lại.",
+    "para": 110,
+    "viStart": 849.94,
+    "viEnd": 853.06
+  }
+]
