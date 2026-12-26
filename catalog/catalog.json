@@ -144,6 +144,19 @@
       "sentenceCount": 3524,
       "totalDurationMs": 19879349,
       "coverFile": "cover.jpg"
+    },
+    {
+      "id": "the_happy_prince",
+      "titleEn": "The Happy Prince and Other Tales",
+      "titleVi": "Hoàng Tử Hạnh Phúc và Những Truyện Khác",
+      "author": "Oscar Wilde",
+      "year": 1888,
+      "category": "Short Stories",
+      "level": "B1",
+      "chapterCount": 5,
+      "sentenceCount": 1057,
+      "totalDurationMs": 6100996,
+      "coverFile": "cover.jpg"
     }
   ]
 }

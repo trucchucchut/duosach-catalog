@@ -1,0 +1,67 @@
+{
+  "id": "the_happy_prince",
+  "titleEn": "The Happy Prince and Other Tales",
+  "titleVi": "Hoàng Tử Hạnh Phúc và Những Truyện Khác",
+  "author": "Oscar Wilde",
+  "year": 1888,
+  "category": "Short Stories",
+  "level": "B1",
+  "source": "Project Gutenberg #902 (Public Domain) · LibriVox #421",
+  "chapters": [
+    {
+      "index": 1,
+      "slug": "01_The_Happy_Prince",
+      "titleEn": "The Happy Prince",
+      "titleVi": "Hoàng tử Hạnh phúc",
+      "syncFile": "01_The_Happy_Prince.sync.json",
+      "sentenceCount": 234,
+      "audioUrl": "https://www.archive.org/download/hpot_librivox/hpot_01_happy_prince_64kb.mp3",
+      "durationMs": 1318894,
+      "whisperAligned": true
+    },
+    {
+      "index": 2,
+      "slug": "02_The_Nightingale_and_the_Rose",
+      "titleEn": "The Nightingale and the Rose",
+      "titleVi": "Chim họa mi và bông hồng",
+      "syncFile": "02_The_Nightingale_and_the_Rose.sync.json",
+      "sentenceCount": 135,
+      "audioUrl": "https://www.archive.org/download/hpot_librivox/hpot_02_nightingale_rose_64kb.mp3",
+      "durationMs": 861239,
+      "whisperAligned": true
+    },
+    {
+      "index": 3,
+      "slug": "03_The_Selfish_Giant",
+      "titleEn": "The Selfish Giant",
+      "titleVi": "Gã khổng lồ ích kỷ",
+      "syncFile": "03_The_Selfish_Giant.sync.json",
+      "sentenceCount": 107,
+      "audioUrl": "https://www.archive.org/download/hpot_librivox/hpot_03_selfish_giant_64kb.mp3",
+      "durationMs": 599899,
+      "whisperAligned": true
+    },
+    {
+      "index": 4,
+      "slug": "04_The_Devoted_Friend",
+      "titleEn": "The Devoted Friend",
+      "titleVi": "Người bạn tận tụy",
+      "syncFile": "04_The_Devoted_Friend.sync.json",
+      "sentenceCount": 243,
+      "audioUrl": "https://www.archive.org/download/hpot_librivox/hpot_04_devoted_friend_64kb.mp3",
+      "durationMs": 1567695,
+      "whisperAligned": true
+    },
+    {
+      "index": 5,
+      "slug": "05_The_Remarkable_Rocket",
+      "titleEn": "The Remarkable Rocket",
+      "titleVi": "Quả pháo hoa xuất chúng",
+      "syncFile": "05_The_Remarkable_Rocket.sync.json",
+      "sentenceCount": 338,
+      "audioUrl": "https://www.archive.org/download/hpot_librivox/hpot_05_remarkable_rocket_64kb.mp3",
+      "durationMs": 1753269,
+      "whisperAligned": true
+    }
+  ]
+}
