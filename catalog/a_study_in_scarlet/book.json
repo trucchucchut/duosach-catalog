@@ -173,7 +173,9 @@
       "sentenceCount": 238,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_13_doyle_64kb.mp3",
       "durationMs": 1091000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_study_in_scarlet/13_Part2_Ch6_Reminiscences_of_John_Watson.vi.mp3",
+      "durationMsVi": 985416
     },
     {
       "index": 14,
