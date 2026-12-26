@@ -186,7 +186,9 @@
       "sentenceCount": 118,
       "audioUrl": "https://archive.org/download/study_in_scarlet_1105_librivox/studyinscarlet_14_doyle_64kb.mp3",
       "durationMs": 572000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_study_in_scarlet/14_Part2_Ch7_The_Conclusion.vi.mp3",
+      "durationMsVi": 489096
     }
   ],
   "librivoxId": 1172,
