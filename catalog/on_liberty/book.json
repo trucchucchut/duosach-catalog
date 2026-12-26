@@ -30,7 +30,9 @@
       "sentenceCount": 203,
       "audioUrl": "https://archive.org/download/on_liberty_librivox/on_liberty_2a_mill_64kb.mp3",
       "durationMs": 3152000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/on_liberty/02a_Liberty_of_Thought_pt1.vi.mp3",
+      "durationMsVi": 1773576
     },
     {
       "index": 3,
