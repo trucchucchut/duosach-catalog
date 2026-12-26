@@ -151,7 +151,9 @@
       "sentenceCount": 197,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_13_ohenry_64kb.mp3",
       "durationMs": 844024,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/13_Mammon_and_the_Archer.vi.mp3",
+      "durationMsVi": 584304
     },
     {
       "index": 14,
