@@ -329,7 +329,9 @@
       "sentenceCount": 140,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_25_ohenry_64kb.mp3",
       "durationMs": 837378,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/25_The_Brief_Debut_of_Tildy.vi.mp3",
+      "durationMsVi": 538296
     }
   ]
 }
