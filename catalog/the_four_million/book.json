@@ -160,7 +160,9 @@
       "sentenceCount": 115,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_12_ohenry_64kb.mp3",
       "durationMs": 684234,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/12_The_Love_Philtre_of_Ikey_Schoenstein.vi.mp3",
+      "durationMsVi": 428616
     },
     {
       "index": 13,
@@ -314,7 +316,9 @@
       "sentenceCount": 162,
       "audioUrl": "https://www.archive.org/download/four_million_librivox/fourmillion_24_ohenry_64kb.mp3",
       "durationMs": 963524,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_four_million/24_The_Furnished_Room.vi.mp3",
+      "durationMsVi": 613368
     },
     {
       "index": 25,

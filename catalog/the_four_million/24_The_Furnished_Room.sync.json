@@ -4,1133 +4,1457 @@
     "end": 22.58,
     "text": "The Furnished Room",
     "translation": "Căn phòng đủ tiện nghi",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 0.96
   },
   {
     "start": 24.06,
     "end": 34.02,
     "text": "Restless, shifting, fugacious as time itself is a certain vast bulk of the population of the red brick district of the lower West Side.",
     "translation": "Bồn chồn, dịch chuyển, thoắt ẩn thoắt hiện như chính thời gian là một bộ phận cư dân đông đảo ở khu nhà gạch đỏ phía tây nam thành phố.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.1,
+    "viEnd": 6.26
   },
   {
     "start": 34.76,
     "end": 36.54,
     "text": "Homeless, they have a hundred homes.",
     "translation": "Không nhà không cửa, nhưng họ lại có cả trăm ngôi nhà.",
-    "para": 1
+    "para": 1,
+    "viStart": 6.4,
+    "viEnd": 8.6
   },
   {
     "start": 37.06,
     "end": 45.26,
     "text": "They flit from furnished room to furnished room, transients forever—transients in abode, transients in heart and mind.",
     "translation": "Họ bay lượn hết căn phòng trọ đủ tiện nghi này sang căn phòng trọ đủ tiện nghi khác, mãi mãi là những khách qua đường—tạm bợ nơi chốn ở, tạm bợ cả trong trái tim lẫn tâm trí.",
-    "para": 1
+    "para": 1,
+    "viStart": 8.74,
+    "viEnd": 15.46
   },
   {
     "start": 45.8,
     "end": 57.04,
     "text": "They sing “Home, Sweet Home” in ragtime; they carry their lares et penates in a bandbox; their vine is entwined about a picture hat; a rubber plant is their fig tree.",
     "translation": "Họ hát bài “Mái ấm thân thương” theo điệu ragtime; họ gói ghém hết thảy thần hộ mệnh gia đình trong một chiếc hộp đựng mũ; giàn nho của họ quấn quanh vành mũ rộng kiểu cách; còn cây đa búp đỏ trong chậu chính là cây vả chốn vườn nhà của họ.",
-    "para": 1
+    "para": 1,
+    "viStart": 15.6,
+    "viEnd": 24.14
   },
   {
     "start": 57.72,
     "end": 71.42,
     "text": "Hence the houses of this district, having had a thousand dwellers, should have a thousand tales to tell, mostly dull ones, no doubt; but it would be strange if there could not be found a ghost or two in the wake of all these vagrant guests.",
     "translation": "Bởi vậy, những ngôi nhà trong khu phố này, sau khi đã đón hàng nghìn lượt khách trọ, hẳn phải có hàng nghìn câu chuyện để kể, phần lớn chắc hẳn tẻ nhạt thôi; nhưng sẽ thật kỳ lạ nếu chẳng thể tìm thấy một hai bóng ma vương vấn sau bước chân của bao vị khách lang bạt ấy.",
-    "para": 2
+    "para": 2,
+    "viStart": 24.28,
+    "viEnd": 34.02
   },
   {
     "start": 72.1,
     "end": 78.54,
     "text": "One evening after dark a young man prowled among these crumbling red mansions, ringing their bells.",
     "translation": "Một buổi tối sau khi trời đã sụp tối, một chàng thanh niên lang thang giữa những tòa nhà gạch đỏ đang đổ nát ấy, bấm chuông hết cửa này đến cửa khác.",
-    "para": 3
+    "para": 3,
+    "viStart": 34.16,
+    "viEnd": 39.6
   },
   {
     "start": 78.98,
     "end": 85.16,
     "text": "At the twelfth he rested his lean hand-baggage upon the step and wiped the dust from his hatband and forehead.",
     "translation": "Đến căn nhà thứ mười hai, anh đặt chiếc túi xách gầy guộc lên bậc thềm rồi phủi bụi trên dải băng mũ và lau trán.",
-    "para": 3
+    "para": 3,
+    "viStart": 39.74,
+    "viEnd": 44.38
   },
   {
     "start": 85.74,
     "end": 89.14,
     "text": "The bell sounded faint and far away in some remote, hollow depths.",
     "translation": "Tiếng chuông ngân lên yếu ớt và xa xăm tận một khoảng sâu trống rỗng nào đó bên trong.",
-    "para": 3
+    "para": 3,
+    "viStart": 44.52,
+    "viEnd": 47.68
   },
   {
     "start": 89.9,
     "end": 104.08,
     "text": "To the door of this, the twelfth house whose bell he had rung, came a housekeeper who made him think of an unwholesome, surfeited worm that had eaten its nut to a hollow shell and now sought to fill the vacancy with edible lodgers.",
     "translation": "Ra mở cửa cho căn nhà thứ mười hai mà anh vừa bấm chuông là một bà quản gia khiến anh liên tưởng tới một con sâu béo múp bệnh hoạn đã gặm rỗng ruột hạt quả thành cái vỏ không, và giờ đang tìm cách lấp đầy khoảng trống bằng những người khách trọ ngon lành.",
-    "para": 4
+    "para": 4,
+    "viStart": 47.82,
+    "viEnd": 56.8
   },
   {
     "start": 104.76,
     "end": 106.78,
     "text": "He asked if there was a room to let.",
     "translation": "Anh hỏi xem có phòng cho thuê không.",
-    "para": 5
+    "para": 5,
+    "viStart": 56.94,
+    "viEnd": 58.3
   },
   {
     "start": 108.22,
     "end": 108.9,
     "text": "“Come in,” said the housekeeper.",
     "translation": "“Vào đi,” bà quản gia nói.",
-    "para": 6
+    "para": 6,
+    "viStart": 58.44,
+    "viEnd": 59.64
   },
   {
     "start": 109.58,
     "end": 113.8,
     "text": "Her voice came from her throat; her throat seemed lined with fur.",
     "translation": "Giọng bà phát ra từ sâu trong cổ họng; cổ họng bà nghe như thể có lót một lớp lông tơ.",
-    "para": 6
+    "para": 6,
+    "viStart": 59.78,
+    "viEnd": 63.18
   },
   {
     "start": 114.2,
     "end": 117.42,
     "text": "“I have the third floor back, vacant since a week back.",
     "translation": "“Tôi còn căn phòng phía sau trên tầng ba, bỏ trống từ tuần trước.",
-    "para": 6
+    "para": 6,
+    "viStart": 63.32,
+    "viEnd": 65.68
   },
   {
     "start": 117.86,
     "end": 119.44,
     "text": "Should you wish to look at it?”",
     "translation": "Cậu có muốn lên xem không?”",
-    "para": 6
+    "para": 6,
+    "viStart": 65.82,
+    "viEnd": 66.86
   },
   {
     "start": 120.16,
     "end": 122.14,
     "text": "The young man followed her up the stairs.",
     "translation": "Chàng thanh niên đi theo bà lên cầu thang.",
-    "para": 7
+    "para": 7,
+    "viStart": 67.0,
+    "viEnd": 68.44
   },
   {
     "start": 122.56,
     "end": 126.62,
     "text": "A faint light from no particular source mitigated the shadows of the halls.",
     "translation": "Một thứ ánh sáng mờ nhạt chẳng rõ từ đâu hắt ra làm dịu bớt bóng tối nơi các hành lang.",
-    "para": 7
+    "para": 7,
+    "viStart": 68.58,
+    "viEnd": 71.78
   },
   {
     "start": 127.3,
     "end": 131.74,
     "text": "They trod noiselessly upon a stair carpet that its own loom would have forsworn.",
     "translation": "Họ bước đi không một tiếng động trên tấm thảm cầu thang cũ rích đến mức chính khung cửi dệt ra nó hẳn cũng muốn chối bỏ.",
-    "para": 7
+    "para": 7,
+    "viStart": 71.92,
+    "viEnd": 76.08
   },
   {
     "start": 132.82,
     "end": 146.2,
     "text": "It seemed to have become vegetable; to have degenerated in that rank, sunless air to lush lichen or spreading moss that grew in patches to the staircase and was viscid under the foot like organic matter.",
     "translation": "Nó dường như đã hóa thành thực vật; đã thoái hóa trong bầu không khí ẩm mốc không ánh mặt trời ấy thành lớp địa y dày đặc hay mảng rêu lan rộng bám từng vệt trên bậc thang, nhớp nháp dưới bàn chân như chất hữu cơ đang phân hủy.",
-    "para": 7
+    "para": 7,
+    "viStart": 76.22,
+    "viEnd": 84.66
   },
   {
     "start": 146.82,
     "end": 150.0,
     "text": "At each turn of the stairs were vacant niches in the wall.",
     "translation": "Ở mỗi khúc ngoặt cầu thang đều có những hốc tường bỏ trống.",
-    "para": 7
+    "para": 7,
+    "viStart": 84.8,
+    "viEnd": 87.08
   },
   {
     "start": 150.52,
     "end": 153.9,
     "text": "Perhaps plants had once been set within them.",
     "translation": "Có lẽ xưa kia người ta từng đặt chậu cây trong đó.",
-    "para": 7
+    "para": 7,
+    "viStart": 87.22,
+    "viEnd": 89.02
   },
   {
     "start": 154.18,
     "end": 157.28,
     "text": "If so they had died in that foul and tainted air.",
     "translation": "Nếu vậy thì chúng cũng đã chết rũ trong bầu không khí ô uế nồng nặc này rồi.",
-    "para": 7
+    "para": 7,
+    "viStart": 89.16,
+    "viEnd": 92.0
   },
   {
     "start": 157.68,
     "end": 170.44,
     "text": "It may be that statues of the saints had stood there, but it was not difficult to conceive that imps and devils had dragged them forth in the darkness and down to the unholy depths of some furnished pit below.",
     "translation": "Cũng có thể từng có những bức tượng thánh đứng nơi đó, nhưng chẳng khó để hình dung lũ tiểu quỷ và ma dữ đã lôi tuột chúng đi trong bóng tối, kéo xuống đáy sâu bất khiết của một hầm ngục đủ tiện nghi nào đó bên dưới.",
-    "para": 7
+    "para": 7,
+    "viStart": 92.14,
+    "viEnd": 99.9
   },
   {
     "start": 171.32,
     "end": 174.68,
     "text": "“This is the room,” said the housekeeper, from her furry throat.",
     "translation": "“Phòng đây,” bà quản gia nói, giọng khàn đục như có lông trong cổ.",
-    "para": 8
+    "para": 8,
+    "viStart": 100.04,
+    "viEnd": 102.6
   },
   {
     "start": 174.86,
     "end": 175.88,
     "text": "“It’s a nice room.",
     "translation": "“Phòng đẹp lắm.",
-    "para": 8
+    "para": 8,
+    "viStart": 102.74,
+    "viEnd": 103.38
   },
   {
     "start": 176.18,
     "end": 177.28,
     "text": "It ain’t often vacant.",
     "translation": "Ít khi bỏ trống lắm đấy.",
-    "para": 8
+    "para": 8,
+    "viStart": 103.52,
+    "viEnd": 104.56
   },
   {
     "start": 177.92,
     "end": 184.02,
     "text": "I had some most elegant people in it last summer—no trouble at all, and paid in advance to the minute.",
     "translation": "Mùa hè năm ngoái tôi có mấy vị khách hết sức lịch sự ở đây—chẳng gây phiền phức gì cả, lại trả tiền trước đúng từng phút một.",
-    "para": 8
+    "para": 8,
+    "viStart": 104.7,
+    "viEnd": 109.38
   },
   {
     "start": 184.9,
     "end": 186.62,
     "text": "The water’s at the end of the hall.",
     "translation": "Nước thì ở cuối hành lang.",
-    "para": 8
+    "para": 8,
+    "viStart": 109.52,
+    "viEnd": 110.56
   },
   {
     "start": 187.5,
     "end": 189.16,
     "text": "Sprowls and Mooney kept it three months.",
     "translation": "Vợ chồng Sprowls và Mooney thuê suốt ba tháng liền.",
-    "para": 8
+    "para": 8,
+    "viStart": 110.7,
+    "viEnd": 112.86
   },
   {
     "start": 189.84,
     "end": 191.22,
     "text": "They done a vaudeville sketch.",
     "translation": "Họ diễn kịch tạp kỹ đấy.",
-    "para": 8
+    "para": 8,
+    "viStart": 113.0,
+    "viEnd": 114.04
   },
   {
     "start": 191.22,
     "end": 200.54,
     "text": "Miss B’retta Sprowls—you may have heard of her—Oh, that was just the stage names—right there over the dresser is where the marriage certificate hung, framed.",
     "translation": "Cô B’retta Sprowls—có thể cậu từng nghe tên—Ồ, đó chỉ là nghệ danh thôi—ngay chỗ kia phía trên tủ gương là nơi họ treo giấy chứng nhận kết hôn lồng khung đàng hoàng.",
-    "para": 8
+    "para": 8,
+    "viStart": 114.18,
+    "viEnd": 120.82
   },
   {
     "start": 201.16,
     "end": 204.42,
     "text": "The gas is here, and you see there is plenty of closet room.",
     "translation": "Đèn ga ở đây, còn cậu thấy đấy, tủ quần áo rộng rãi thoải mái.",
-    "para": 8
+    "para": 8,
+    "viStart": 120.96,
+    "viEnd": 123.56
   },
   {
     "start": 204.98,
     "end": 206.36,
     "text": "It’s a room everybody likes.",
     "translation": "Đây là căn phòng ai cũng thích.",
-    "para": 8
+    "para": 8,
+    "viStart": 123.7,
+    "viEnd": 124.82
   },
   {
     "start": 206.9,
     "end": 208.5,
     "text": "It never stays idle long.”",
     "translation": "Nó chẳng bao giờ bỏ không lâu đâu.”",
-    "para": 8
+    "para": 8,
+    "viStart": 124.96,
+    "viEnd": 126.32
   },
   {
     "start": 209.56,
     "end": 212.24,
     "text": "“Do you have many theatrical people rooming here?”",
     "translation": "“Ở đây bà có nhiều người làm nghề sân khấu thuê trọ không?”",
-    "para": 9
+    "para": 9,
+    "viStart": 126.46,
+    "viEnd": 128.58
   },
   {
     "start": 212.7,
     "end": 213.4,
     "text": "asked the young man.",
     "translation": "chàng thanh niên hỏi.",
-    "para": 9
+    "para": 9,
+    "viStart": 128.72,
+    "viEnd": 129.6
   },
   {
     "start": 214.04,
     "end": 214.72,
     "text": "“They comes and goes.",
     "translation": "“Họ cứ đến rồi lại đi ấy mà.",
-    "para": 10
+    "para": 10,
+    "viStart": 129.74,
+    "viEnd": 130.94
   },
   {
     "start": 215.44,
     "end": 218.12,
     "text": "A good proportion of my lodgers is connected with the theatres.",
     "translation": "Một phần khá đông khách trọ của tôi có dính dáng tới các nhà hát.",
-    "para": 10
+    "para": 10,
+    "viStart": 131.08,
+    "viEnd": 133.48
   },
   {
     "start": 218.44,
     "end": 221.2,
     "text": "Yes, sir, this is the theatrical district.",
     "translation": "Đúng vậy, cậu ạ, đây là khu nhà hát mà.",
-    "para": 10
+    "para": 10,
+    "viStart": 133.62,
+    "viEnd": 135.46
   },
   {
     "start": 221.9,
     "end": 223.76,
     "text": "Actor people never stays long anywhere.",
     "translation": "Giới diễn viên chẳng bao giờ ở đâu lâu cả.",
-    "para": 10
+    "para": 10,
+    "viStart": 135.6,
+    "viEnd": 137.2
   },
   {
     "start": 224.32,
     "end": 225.18,
     "text": "I get my share.",
     "translation": "Tôi cũng đón không ít người.",
-    "para": 10
+    "para": 10,
+    "viStart": 137.34,
+    "viEnd": 138.42
   },
   {
     "start": 225.62,
     "end": 226.76,
     "text": "Yes, they comes and they goes.”",
     "translation": "Phải, họ cứ đến rồi lại đi.”",
-    "para": 10
+    "para": 10,
+    "viStart": 138.56,
+    "viEnd": 139.88
   },
   {
     "start": 228.48,
     "end": 231.3,
     "text": "He engaged the room, paying for a week in advance.",
     "translation": "Anh nhận thuê căn phòng, trả trước tiền một tuần.",
-    "para": 11
+    "para": 11,
+    "viStart": 140.02,
+    "viEnd": 141.74
   },
   {
     "start": 232.06,
     "end": 235.24,
     "text": "He was tired, he said, and would take possession at once.",
     "translation": "Anh bảo mình đã mệt và muốn dọn vào ở ngay.",
-    "para": 11
+    "para": 11,
+    "viStart": 141.88,
+    "viEnd": 143.8
   },
   {
     "start": 235.8,
     "end": 236.84,
     "text": "He counted out the money.",
     "translation": "Anh đếm tiền trao cho bà.",
-    "para": 11
+    "para": 11,
+    "viStart": 143.94,
+    "viEnd": 145.02
   },
   {
     "start": 237.46,
     "end": 241.7,
     "text": "The room had been made ready, she said, even to towels and water.",
     "translation": "Bà nói căn phòng đã được sửa soạn sẵn sàng, đủ cả khăn mặt lẫn nước.",
-    "para": 11
+    "para": 11,
+    "viStart": 145.16,
+    "viEnd": 147.84
   },
   {
     "start": 242.3,
     "end": 249.0,
     "text": "As the housekeeper moved away he put, for the thousandth time, the question that he carried at the end of his tongue.",
     "translation": "Khi bà quản gia quay bước đi, anh lại thốt lên, đến lần thứ một nghìn, câu hỏi luôn thường trực nơi đầu lưỡi mình.",
-    "para": 11
+    "para": 11,
+    "viStart": 147.98,
+    "viEnd": 152.22
   },
   {
     "start": 250.0,
     "end": 256.24,
     "text": "“A young girl—Miss Vashner—Miss Eloise Vashner—do you remember such a one among your lodgers?",
     "translation": "“Một cô gái trẻ—cô Vashner—cô Eloise Vashner—bà có nhớ ai tên như thế trong số khách trọ của bà không?",
-    "para": 12
+    "para": 12,
+    "viStart": 152.36,
+    "viEnd": 156.4
   },
   {
     "start": 257.02,
     "end": 259.34,
     "text": "She would be singing on the stage, most likely.",
     "translation": "Rất có thể cô ấy đi hát trên sân khấu.",
-    "para": 12
+    "para": 12,
+    "viStart": 156.54,
+    "viEnd": 158.14
   },
   {
     "start": 259.86,
     "end": 266.48,
     "text": "A fair girl, of medium height and slender, with reddish, gold hair and a dark mole near her left eyebrow.”",
     "translation": "Một cô gái da trắng, dáng người tầm thước và mảnh mai, tóc vàng ánh hung và có một nốt ruồi sẫm màu gần chân mày trái.”",
-    "para": 12
+    "para": 12,
+    "viStart": 158.28,
+    "viEnd": 162.92
   },
   {
     "start": 266.48,
     "end": 269.2,
     "text": "“No, I don’t remember the name.",
     "translation": "“Không, tôi không nhớ cái tên đó.",
-    "para": 13
+    "para": 13,
+    "viStart": 163.06,
+    "viEnd": 164.46
   },
   {
     "start": 269.7,
     "end": 273.32,
     "text": "Them stage people has names they change as often as their rooms.",
     "translation": "Đám người sân khấu ấy đổi tên xoành xoạch chẳng khác gì đổi phòng trọ.",
-    "para": 13
+    "para": 13,
+    "viStart": 164.6,
+    "viEnd": 167.44
   },
   {
     "start": 274.04,
     "end": 274.68,
     "text": "They comes and they goes.",
     "translation": "Họ cứ đến rồi lại đi.",
-    "para": 13
+    "para": 13,
+    "viStart": 167.58,
+    "viEnd": 168.54
   },
   {
     "start": 275.46,
     "end": 277.46,
     "text": "No, I don’t call that one to mind.”",
     "translation": "Không, tôi không nhớ ra cô nào như thế cả.”",
-    "para": 13
+    "para": 13,
+    "viStart": 168.68,
+    "viEnd": 170.48
   },
   {
     "start": 278.66,
     "end": 284.86,
     "text": "No. Always no. Five months of ceaseless interrogation and the inevitable negative.",
     "translation": "Không. Lúc nào cũng là không. Năm tháng trời dò hỏi không ngừng nghỉ và câu trả lời phủ định không sao tránh khỏi.",
-    "para": 14
+    "para": 14,
+    "viStart": 170.62,
+    "viEnd": 174.94
   },
   {
     "start": 285.64,
     "end": 299.58,
     "text": "So much time spent by day in questioning managers, agents, schools and choruses; by night among the audiences of theatres from all-star casts down to music halls so low that he dreaded to find what he most hoped for.",
     "translation": "Biết bao thời gian ban ngày bỏ ra để hỏi thăm các ông bầu, người đại diện, các trường dạy hát và đoàn hợp xướng; ban đêm thì len lỏi giữa đám khán giả các rạp hát, từ những nhà hát quy tụ toàn sao lớn cho tới những tụ điểm ca nhạc tầm thường đến mức anh kinh hãi khi nghĩ sẽ tìm thấy điều mình hằng mong mỏi nhất ở nơi ấy.",
-    "para": 14
+    "para": 14,
+    "viStart": 175.08,
+    "viEnd": 187.1
   },
   {
     "start": 299.84,
     "end": 303.08,
     "text": "He who had loved her best had tried to find her.",
     "translation": "Kẻ yêu nàng hơn hết thảy đã ra sức đi tìm nàng.",
-    "para": 14
+    "para": 14,
+    "viStart": 187.24,
+    "viEnd": 189.04
   },
   {
     "start": 303.46,
     "end": 319.68,
     "text": "He was sure that since her disappearance from home this great, water-girt city held her somewhere, but it was like a monstrous quicksand, shifting its particles constantly, with no foundation, its upper granules of to-day buried to-morrow in ooze and slime.",
     "translation": "Anh tin chắc rằng kể từ khi nàng biến mất khỏi nhà, thành phố rộng lớn vây quanh bởi sông nước này vẫn đang giấu nàng ở đâu đó, nhưng nó tựa một bãi cát lún khổng lồ, các hạt cát không ngừng xê dịch, chẳng có nền móng nào, những hạt ở tầng trên hôm nay sang ngày mai đã bị chôn vùi trong bùn lầy nhớp nháp.",
-    "para": 14
+    "para": 14,
+    "viStart": 189.18,
+    "viEnd": 200.24
   },
   {
     "start": 319.68,
     "end": 331.5,
     "text": "The furnished room received its latest guest with a first glow of pseudo-hospitality, a hectic, haggard, perfunctory welcome like the specious smile of a demirep.",
     "translation": "Căn phòng đủ tiện nghi đón vị khách mới nhất bằng một ánh ấm giả tạo ban đầu, một sự chào đón vội vã, hốc hác và chiếu lệ hệt như nụ cười màu mè của một ả giang hồ.",
-    "para": 15
+    "para": 15,
+    "viStart": 200.38,
+    "viEnd": 206.5
   },
   {
     "start": 332.88,
     "end": 350.14,
     "text": "The sophistical comfort came in reflected gleams from the decayed furniture, the ragged brocade upholstery of a couch and two chairs, a foot-wide cheap pier glass between the two windows, from one or two gilt picture frames and a brass bedstead in a corner.",
     "translation": "Vẻ tiện nghi ngụy biện ấy tỏa ra từ những tia sáng phản chiếu trên đám đồ đạc mục ruỗng, lớp vải gấm rách tướp bọc chiếc đi-văng và hai cái ghế, tấm gương đứng rẻ tiền rộng chừng một gang giữa hai khung cửa sổ, từ một hai khung tranh mạ vàng và chiếc giường đồng thau đặt trong góc.",
-    "para": 15
+    "para": 15,
+    "viStart": 206.64,
+    "viEnd": 216.86
   },
   {
     "start": 351.66,
     "end": 361.38,
     "text": "The guest reclined, inert, upon a chair, while the room, confused in speech as though it were an apartment in Babel, tried to discourse to him of its divers tenantry.",
     "translation": "Vị khách ngả người bất động trên ghế, trong khi căn phòng, nói năng hỗn tạp như một căn hộ ở tháp Babel, cố gắng kể cho anh nghe về đủ hạng khách thuê từng qua lại nơi đây.",
-    "para": 16
+    "para": 16,
+    "viStart": 217.0,
+    "viEnd": 223.4
   },
   {
     "start": 363.82,
     "end": 371.82,
     "text": "A polychromatic rug like some brilliant-flowered rectangular, tropical islet lay surrounded by a billowy sea of soiled matting.",
     "translation": "Một tấm thảm sặc sỡ tựa hòn đảo nhiệt đới hình chữ nhật rực rỡ hoa lá nằm lọt thỏm giữa biển chiếu cói bẩn thỉu gợn sóng.",
-    "para": 17
+    "para": 17,
+    "viStart": 223.54,
+    "viEnd": 228.38
   },
   {
     "start": 372.54,
     "end": 384.54,
     "text": "Upon the gay-papered wall were those pictures that pursue the homeless one from house to house—The Huguenot Lovers, The First Quarrel, The Wedding Breakfast, Psyche at the Fountain.",
     "translation": "Trên bức tường dán giấy hoa lòe loẹt treo những bức tranh vẫn bám riết lấy kẻ không nhà từ phòng trọ này sang phòng trọ khác—Đôi tình nhân Huguenot, Cuộc cãi vã đầu tiên, Bữa sáng ngày cưới, Nàng Psyche bên đài phun nước.",
-    "para": 17
+    "para": 17,
+    "viStart": 228.52,
+    "viEnd": 236.36
   },
   {
     "start": 385.22,
     "end": 395.3,
     "text": "The mantel’s chastely severe outline was ingloriously veiled behind some pert drapery drawn rakishly askew like the sashes of the Amazonian ballet.",
     "translation": "Đường nét nghiêm cẩn thanh tao của bệ lò sưởi bị che khuất một cách thảm hại sau tấm rèm diêm dúa giăng xiên xẹo đầy vẻ ngổ ngáo như dải băng của các vũ nữ ba-lê Amazon.",
-    "para": 17
+    "para": 17,
+    "viStart": 236.5,
+    "viEnd": 243.26
   },
   {
     "start": 396.82,
     "end": 411.38,
     "text": "Upon it was some desolate flotsam cast aside by the room’s marooned when a lucky sail had borne them to a fresh port—a trifling vase or two, pictures of actresses, a medicine bottle, some stray cards out of a deck.",
     "translation": "Trên đó bày la liệt ít đồ trôi dạt tiêu điều bị những kẻ mắc cạn nơi căn phòng này bỏ lại khi một cánh buồm may mắn đưa họ tới bến bờ mới—một hai cái bình xoàng xĩnh, ảnh mấy cô đào hát, một lọ thuốc, vài lá bài lẻ rơi ra từ bộ bài.",
-    "para": 17
+    "para": 17,
+    "viStart": 243.4,
+    "viEnd": 252.54
   },
   {
     "start": 412.14,
     "end": 420.94,
     "text": "One by one, as the characters of a cryptograph become explicit, the little signs left by the furnished room’s procession of guests developed a significance.",
     "translation": "Từng chút một, tựa những ký tự của một mật thư dần hiện rõ ý nghĩa, những dấu tích nhỏ bé do đoàn người trọ nối tiếp nhau để lại trong căn phòng đủ tiện nghi bắt đầu lên tiếng.",
-    "para": 18
+    "para": 18,
+    "viStart": 252.68,
+    "viEnd": 259.28
   },
   {
     "start": 421.48,
     "end": 427.72,
     "text": "The threadbare space in the rug in front of the dresser told that lovely woman had marched in the throng.",
     "translation": "Khoảng thảm mòn vẹt trước tủ gương kể rằng những người phụ nữ xinh đẹp đã từng bước qua trong dòng người ấy.",
-    "para": 18
+    "para": 18,
+    "viStart": 259.42,
+    "viEnd": 263.14
   },
   {
     "start": 428.66,
     "end": 433.42,
     "text": "Tiny finger prints on the wall spoke of little prisoners trying to feel their way to sun and air.",
     "translation": "Những dấu ngón tay bé xíu in trên tường nói về những tù nhân nhỏ tuổi cố lần mò tìm đường tới ánh nắng và khí trời.",
-    "para": 18
+    "para": 18,
+    "viStart": 263.28,
+    "viEnd": 267.76
   },
   {
     "start": 434.1,
     "end": 442.4,
     "text": "A splattered stain, raying like the shadow of a bursting bomb, witnessed where a hurled glass or bottle had splintered with its contents against the wall.",
     "translation": "Một vết bẩn bắn tung tóe, tỏa tia như bóng của một quả bom nổ, làm chứng cho nơi một chiếc ly hay cái chai bị ném vỡ tan cùng thứ nước bên trong lên mặt tường.",
-    "para": 18
+    "para": 18,
+    "viStart": 267.9,
+    "viEnd": 273.66
   },
   {
     "start": 443.1,
     "end": 448.16,
     "text": "Across the pier glass had been scrawled with a diamond in staggering letters the name “Marie.”",
     "translation": "Chạy ngang mặt tấm gương đứng là cái tên “Marie” được vạch bằng mũi kim cương bằng những nét chữ xiêu vẹo.",
-    "para": 18
+    "para": 18,
+    "viStart": 273.8,
+    "viEnd": 277.72
   },
   {
     "start": 448.16,
     "end": 458.82,
     "text": "It seemed that the succession of dwellers in the furnished room had turned in fury—perhaps tempted beyond forbearance by its garish coldness—and wreaked upon it their passions.",
     "translation": "Dường như chuỗi cư dân nối tiếp nhau trong căn phòng đủ tiện nghi này đã nổi cơn thịnh nộ—có lẽ bị sự lạnh lẽo lòe loẹt của nó chọc tức đến quá sức chịu đựng—mà trút hết mọi hờn giận lên nó.",
-    "para": 18
+    "para": 18,
+    "viStart": 277.86,
+    "viEnd": 284.98
   },
   {
     "start": 459.64,
     "end": 469.72,
     "text": "The furniture was chipped and bruised; the couch, distorted by bursting springs, seemed a horrible monster that had been slain during the stress of some grotesque convulsion.",
     "translation": "Đồ đạc sứt mẻ và bầm dập; chiếc đi-văng, méo mó vì những lò xo bật tung, trông như một con quái vật ghê rợn bị giết chết giữa cơn co giật quái đản.",
-    "para": 18
+    "para": 18,
+    "viStart": 285.12,
+    "viEnd": 291.04
   },
   {
     "start": 470.76,
     "end": 474.4,
     "text": "Some more potent upheaval had cloven a great slice from the marble mantel.",
     "translation": "Một cơn biến động dữ dội hơn đã chẻ phăng một mảng lớn khỏi bệ lò sưởi bằng đá cẩm thạch.",
-    "para": 18
+    "para": 18,
+    "viStart": 291.18,
+    "viEnd": 294.82
   },
   {
     "start": 474.82,
     "end": 481.5,
     "text": "Each plank in the floor owned its particular cant and shriek as from a separate and individual agony.",
     "translation": "Mỗi tấm ván sàn đều mang một độ nghiêng và tiếng cót két riêng biệt như phát ra từ một nỗi đớn đau cá thể riêng rẽ.",
-    "para": 18
+    "para": 18,
+    "viStart": 294.96,
+    "viEnd": 299.36
   },
   {
     "start": 482.46,
     "end": 499.48,
     "text": "It seemed incredible that all this malice and injury had been wrought upon the room by those who had called it for a time their home; and yet it may have been the cheated home instinct surviving blindly, the resentful rage at false household gods that had kindled their wrath.",
     "translation": "Thật khó tin rằng tất cả sự ác ý và thương tích này lại do chính những người từng tạm gọi nơi đây là nhà gây ra; thế nhưng rất có thể chính bản năng khao khát mái ấm bị lừa dối vẫn còn sống sót một cách mù quáng, cùng cơn uất hận trước những vị thần gia đình giả hiệu đã châm ngòi cho cơn giận của họ.",
-    "para": 18
+    "para": 18,
+    "viStart": 299.5,
+    "viEnd": 310.8
   },
   {
     "start": 499.96,
     "end": 503.22,
     "text": "A hut that is our own we can sweep and adorn and cherish.",
     "translation": "Một túp lều thực sự của riêng mình, ta có thể quét dọn, trang hoàng và nâng niu.",
-    "para": 18
+    "para": 18,
+    "viStart": 310.94,
+    "viEnd": 314.1
   },
   {
     "start": 503.22,
     "end": 512.82,
     "text": "The young tenant in the chair allowed these thoughts to file, soft-shod, through his mind, while there drifted into the room furnished sounds and furnished scents.",
     "translation": "Chàng khách trọ trẻ tuổi ngồi trên ghế mặc cho những ý nghĩ ấy lặng lẽ nối đuôi nhau bước qua tâm trí, trong khi những âm thanh trọ và mùi hương trọ trôi dạt vào căn phòng.",
-    "para": 19
+    "para": 19,
+    "viStart": 314.24,
+    "viEnd": 320.64
   },
   {
     "start": 514.44,
     "end": 528.12,
     "text": "He heard in one room a tittering and incontinent, slack laughter; in others the monologue of a scold, the rattling of dice, a lullaby, and one crying dully; above him a banjo tinkled with spirit.",
     "translation": "Anh nghe thấy từ một căn phòng tiếng cười khúc khích buông thả không kìm nổi; từ những phòng khác là tràng độc thoại của một người đàn bà đanh đá, tiếng xúc xắc lắc lách cách, một điệu hát ru, và tiếng ai đó khóc rấm rứt nặng nề; ngay phía trên đầu anh, tiếng đàn banjo gảy lên đầy hào hứng.",
-    "para": 19
+    "para": 19,
+    "viStart": 320.78,
+    "viEnd": 331.68
   },
   {
     "start": 528.12,
     "end": 536.8,
     "text": "Doors banged somewhere; the elevated trains roared intermittently; a cat yowled miserably upon a back fence.",
     "translation": "Đâu đó vang tiếng đóng cửa sầm sập; những chuyến tàu điện trên cao thỉnh thoảng lại gầm rú chạy qua; một con mèo gào lên thảm thiết trên hàng rào sau nhà.",
-    "para": 19
+    "para": 19,
+    "viStart": 331.82,
+    "viEnd": 337.58
   },
   {
     "start": 537.18,
     "end": 552.08,
     "text": "And he breathed the breath of the house—a dank savour rather than a smell—a cold, musty effluvium as from underground vaults mingled with the reeking exhalations of linoleum and mildewed and rotten woodwork.",
     "translation": "Và anh hít thở hơi thở của ngôi nhà—một thứ vị ẩm thấp hơn là một mùi hương—một luồng khí lạnh lẽo mốc meo như từ hầm mộ dưới lòng đất quyện lẫn hơi bốc nồng nặc từ tấm trải sàn và gỗ mục ẩm mốc.",
-    "para": 19
+    "para": 19,
+    "viStart": 337.72,
+    "viEnd": 345.24
   },
   {
     "start": 553.04,
     "end": 559.48,
     "text": "Then, suddenly, as he rested there, the room was filled with the strong, sweet odour of mignonette.",
     "translation": "Thế rồi, bất chợt, khi anh đang ngồi nghỉ ở đó, căn phòng bỗng ngập tràn hương thơm nồng nàn ngọt ngào của hoa mộc tê.",
-    "para": 20
+    "para": 20,
+    "viStart": 345.38,
+    "viEnd": 349.9
   },
   {
     "start": 559.74,
     "end": 568.16,
     "text": "It came as upon a single buffet of wind with such sureness and fragrance and emphasis that it almost seemed a living visitant.",
     "translation": "Hương thơm ùa tới như theo một làn gió thoảng duy nhất, chắc chắn, ngào ngạt và rõ rệt đến mức gần như một vị khách sống động bằng xương bằng thịt.",
-    "para": 20
+    "para": 20,
+    "viStart": 350.04,
+    "viEnd": 355.32
   },
   {
     "start": 568.18,
     "end": 570.46,
     "text": "And the man cried aloud: “What, dear?”",
     "translation": "Và chàng trai thốt lên thành tiếng: “Gì thế em yêu?”",
-    "para": 20
+    "para": 20,
+    "viStart": 355.46,
+    "viEnd": 357.38
   },
   {
     "start": 570.88,
     "end": 573.94,
     "text": "as if he had been called, and sprang up and faced about.",
     "translation": "như thể vừa có người gọi tên mình, rồi bật dậy quay phắt lại.",
-    "para": 20
+    "para": 20,
+    "viStart": 357.52,
+    "viEnd": 359.88
   },
   {
     "start": 574.58,
     "end": 577.3,
     "text": "The rich odour clung to him and wrapped him around.",
     "translation": "Mùi hương đậm đặc bám riết lấy anh và bao bọc quanh anh.",
-    "para": 20
+    "para": 20,
+    "viStart": 360.02,
+    "viEnd": 362.1
   },
   {
     "start": 577.92,
     "end": 583.44,
     "text": "He reached out his arms for it, all his senses for the time confused and commingled.",
     "translation": "Anh dang rộng hai cánh tay ôm lấy nó, mọi giác quan lúc ấy đều rối bời và hòa lẫn vào nhau.",
-    "para": 20
+    "para": 20,
+    "viStart": 362.24,
+    "viEnd": 366.12
   },
   {
     "start": 584.38,
     "end": 587.2,
     "text": "How could one be peremptorily called by an odour?",
     "translation": "Làm sao một người có thể bị gọi giật lại đầy khẩn thiết bởi một mùi hương?",
-    "para": 20
+    "para": 20,
+    "viStart": 366.26,
+    "viEnd": 369.1
   },
   {
     "start": 588.04,
     "end": 589.7,
     "text": "Surely it must have been a sound.",
     "translation": "Chắc chắn đó phải là một âm thanh.",
-    "para": 20
+    "para": 20,
+    "viStart": 369.24,
+    "viEnd": 370.64
   },
   {
     "start": 590.9,
     "end": 595.36,
     "text": "But, was it not the sound that had touched, that had caressed him?",
     "translation": "Nhưng chẳng phải chính âm thanh ấy đã chạm vào anh, đã vuốt ve anh hay sao?",
-    "para": 20
+    "para": 20,
+    "viStart": 370.78,
+    "viEnd": 373.54
   },
   {
     "start": 595.96,
     "end": 606.44,
     "text": "“She has been in this room,” he cried, and he sprang to wrest from it a token, for he knew he would recognize the smallest thing that had belonged to her or that she had touched.",
     "translation": "“Nàng đã từng ở trong căn phòng này,” anh kêu lên, và lập tức lao đi tìm kiếm một kỷ vật, bởi anh biết mình sẽ nhận ra ngay cả vật nhỏ bé nhất từng thuộc về nàng hoặc từng qua tay nàng chạm tới.",
-    "para": 21
+    "para": 21,
+    "viStart": 373.68,
+    "viEnd": 381.28
   },
   {
     "start": 607.16,
     "end": 613.14,
     "text": "This enveloping scent of mignonette, the odour that she had loved and made her own—whence came it?",
     "translation": "Hương hoa mộc tê bao phủ lấy anh này, thứ mùi hương nàng hằng yêu thích và biến thành của riêng mình—nó từ đâu mà đến?",
-    "para": 21
+    "para": 21,
+    "viStart": 381.42,
+    "viEnd": 385.7
   },
   {
     "start": 613.5,
     "end": 616.26,
     "text": "The room had been but carelessly set in order.",
     "translation": "Căn phòng chỉ được dọn dẹp qua loa cẩu thả.",
-    "para": 22
+    "para": 22,
+    "viStart": 385.84,
+    "viEnd": 387.56
   },
   {
     "start": 616.84,
     "end": 629.95,
     "text": "Scattered upon the flimsy dresser scarf were half a dozen hairpins—those discreet, indistinguishable friends of womankind, feminine of gender, infinite of mood and uncommunicative of tense.",
     "translation": "Rải rác trên tấm khăn trải tủ gương mỏng manh là nửa tá chiếc kẹp tóc—những người bạn kín đáo, chẳng thể phân biệt của phái đẹp, mang giống cái, muôn vàn sắc thái và tuyệt nhiên không bao giờ hé lộ thời gian.",
-    "para": 22
+    "para": 22,
+    "viStart": 387.7,
+    "viEnd": 394.98
   },
   {
     "start": 630.95,
     "end": 634.55,
     "text": "These he ignored, conscious of their triumphant lack of identity.",
     "translation": "Anh phớt lờ chúng, ý thức rõ sự vô danh đầy thách thức của chúng.",
-    "para": 22
+    "para": 22,
+    "viStart": 395.12,
+    "viEnd": 397.6
   },
   {
     "start": 635.29,
     "end": 640.19,
     "text": "Ransacking the drawers of the dresser he came upon a discarded, tiny, ragged handkerchief.",
     "translation": "Lục tung các ngăn kéo tủ gương, anh bắt gặp một chiếc khăn tay nhỏ xíu rách nát bị vứt bỏ.",
-    "para": 22
+    "para": 22,
+    "viStart": 397.74,
+    "viEnd": 401.06
   },
   {
     "start": 640.99,
     "end": 642.51,
     "text": "He pressed it to his face.",
     "translation": "Anh áp nó lên mặt.",
-    "para": 22
+    "para": 22,
+    "viStart": 401.2,
+    "viEnd": 402.04
   },
   {
     "start": 643.03,
     "end": 647.23,
     "text": "It was racy and insolent with heliotrope; he hurled it to the floor.",
     "translation": "Nó sực nức mùi hoa vòi voi nồng gắt trơ tráo; anh ném phăng nó xuống sàn.",
-    "para": 22
+    "para": 22,
+    "viStart": 402.18,
+    "viEnd": 405.14
   },
   {
     "start": 648.01,
     "end": 658.77,
     "text": "In another drawer he found odd buttons, a theatre programme, a pawnbroker’s card, two lost marshmallows, a book on the divination of dreams.",
     "translation": "Trong một ngăn kéo khác, anh tìm thấy vài chiếc cúc lẻ, một tờ chương trình kịch, một tấm phiếu cầm đồ, hai viên kẹo dẻo bỏ quên, một cuốn sách giải mộng.",
-    "para": 22
+    "para": 22,
+    "viStart": 405.28,
+    "viEnd": 410.92
   },
   {
     "start": 659.45,
     "end": 666.07,
     "text": "In the last was a woman’s black satin hair bow, which halted him, poised between ice and fire.",
     "translation": "Ở ngăn cuối cùng là một chiếc nơ buộc tóc bằng sa-tanh đen của phụ nữ, khiến anh khựng lại, chênh vênh giữa băng giá và lửa bỏng.",
-    "para": 22
+    "para": 22,
+    "viStart": 411.06,
+    "viEnd": 415.78
   },
   {
     "start": 666.75,
     "end": 674.17,
     "text": "But the black satin hair-bow also is femininity’s demure, impersonal, common ornament, and tells no tales.",
     "translation": "Nhưng chiếc nơ sa-tanh đen cũng chỉ là món đồ trang sức e ấp, vô danh và phổ biến của phái nữ, chẳng kể được câu chuyện nào.",
-    "para": 22
+    "para": 22,
+    "viStart": 415.92,
+    "viEnd": 420.84
   },
   {
     "start": 675.61,
     "end": 705.55,
     "text": "And then he traversed the room like a hound on the scent, skimming the walls, considering the corners of the bulging matting on his hands and knees, rummaging mantel and tables, the curtains and hangings, the drunken cabinet in the corner, for a visible sign, unable to perceive that she was there beside, around, against, within, above him, clinging to him, wooing him, calling him so poignantly through the finer senses that even his grosser ones became cognisant of the call.",
     "translation": "Thế rồi anh sục sạo khắp căn phòng như con chó săn đánh hơi theo dấu, lướt tay dọc các bức tường, quỳ bò trên tay và gối để soi xét từng góc tấm chiếu cói phồng rộp, lục lọi bệ lò sưởi và bàn ghế, rèm cửa và màn treo, chiếc tủ xiêu vẹo trong góc, để tìm một dấu tích hữu hình, mà chẳng thể nhận ra rằng nàng đang ở ngay bên cạnh, vây quanh, áp sát, bên trong và phía trên anh, níu lấy anh, quyến luyến anh, gọi anh tha thiết qua những giác quan tinh tế hơn đến nỗi ngay cả những giác quan thô thiển của anh cũng cảm nhận được tiếng gọi ấy.",
-    "para": 23
+    "para": 23,
+    "viStart": 420.98,
+    "viEnd": 441.82
   },
   {
     "start": 705.55,
     "end": 709.37,
     "text": "Once again he answered loudly: “Yes, dear!”",
     "translation": "Một lần nữa anh đáp lớn: “Anh đây, em yêu!”",
-    "para": 23
+    "para": 23,
+    "viStart": 441.96,
+    "viEnd": 443.68
   },
   {
     "start": 709.81,
     "end": 718.11,
     "text": "and turned, wild-eyed, to gaze on vacancy, for he could not yet discern form and colour and love and outstretched arms in the odour of mignonette.",
     "translation": "rồi quay ngoắt lại, mắt mở trừng trừng nhìn vào khoảng không trống rỗng, bởi anh vẫn chưa thể nhìn thấy hình hài, sắc màu, tình yêu và vòng tay dang rộng ẩn trong hương hoa mộc tê.",
-    "para": 23
+    "para": 23,
+    "viStart": 443.82,
+    "viEnd": 450.34
   },
   {
     "start": 719.53,
     "end": 720.17,
     "text": "Oh, God!",
     "translation": "Ôi Chúa ơi!",
-    "para": 23
+    "para": 23,
+    "viStart": 450.48,
+    "viEnd": 451.16
   },
   {
     "start": 720.19,
     "end": 724.63,
     "text": "whence that odour, and since when have odours had a voice to call?",
     "translation": "hương thơm ấy từ đâu ra, và từ bao giờ hương thơm lại có giọng nói để cất tiếng gọi?",
-    "para": 23
+    "para": 23,
+    "viStart": 451.3,
+    "viEnd": 454.86
   },
   {
     "start": 725.09,
     "end": 726.03,
     "text": "Thus he groped.",
     "translation": "Anh cứ thế mò mẫm kiếm tìm.",
-    "para": 23
+    "para": 23,
+    "viStart": 455.0,
+    "viEnd": 456.12
   },
   {
     "start": 726.27,
     "end": 730.29,
     "text": "He burrowed in crevices and corners, and found corks and cigarettes.",
     "translation": "Anh sục vào từng khe hở và ngóc ngách, chỉ thấy toàn nút chai với đầu mẩu thuốc lá.",
-    "para": 24
+    "para": 24,
+    "viStart": 456.26,
+    "viEnd": 459.42
   },
   {
     "start": 731.03,
     "end": 733.51,
     "text": "These he passed in passive contempt.",
     "translation": "Anh lướt qua chúng với vẻ khinh bỉ thờ ơ.",
-    "para": 24
+    "para": 24,
+    "viStart": 459.56,
+    "viEnd": 461.24
   },
   {
     "start": 733.81,
     "end": 741.17,
     "text": "But once he found in a fold of the matting a half-smoked cigar, and this he ground beneath his heel with a green and trenchant oath.",
     "translation": "Nhưng có lần anh thấy trong một nếp gấp của tấm chiếu cói một điếu xì gà hút dở, và anh nghiến nát nó dưới gót giày kèm một câu chửi thề cay độc ghen tuông.",
-    "para": 24
+    "para": 24,
+    "viStart": 461.38,
+    "viEnd": 467.02
   },
   {
     "start": 741.75,
     "end": 743.91,
     "text": "He sifted the room from end to end.",
     "translation": "Anh lục soát căn phòng từ đầu này đến đầu kia.",
-    "para": 24
+    "para": 24,
+    "viStart": 467.16,
+    "viEnd": 468.96
   },
   {
     "start": 744.51,
     "end": 756.61,
     "text": "He found dreary and ignoble small records of many a peripatetic tenant; but of her whom he sought, and who may have lodged there, and whose spirit seemed to hover there, he found no trace.",
     "translation": "Anh tìm thấy bao dấu vết nhỏ nhoi ảm đạm và tầm thường của biết bao kẻ thuê trọ nay đây mai đó; nhưng về nàng—người anh tìm kiếm, người có lẽ đã từng trú ngụ nơi đây và linh hồn dường như vẫn đang lảng vảng quanh đây—anh chẳng tìm thấy dấu vết nào.",
-    "para": 24
+    "para": 24,
+    "viStart": 469.1,
+    "viEnd": 478.76
   },
   {
     "start": 756.61,
     "end": 758.81,
     "text": "And then he thought of the housekeeper.",
     "translation": "Rồi anh chợt nghĩ tới bà quản gia.",
-    "para": 25
+    "para": 25,
+    "viStart": 478.9,
+    "viEnd": 480.42
   },
   {
     "start": 760.23,
     "end": 764.67,
     "text": "He ran from the haunted room downstairs and to a door that showed a crack of light.",
     "translation": "Anh chạy khỏi căn phòng bị ám ấy xuống cầu thang, tìm đến một cánh cửa hé ra khe sáng.",
-    "para": 26
+    "para": 26,
+    "viStart": 480.56,
+    "viEnd": 483.76
   },
   {
     "start": 765.11,
     "end": 766.51,
     "text": "She came out to his knock.",
     "translation": "Nghe tiếng gõ cửa, bà bước ra.",
-    "para": 26
+    "para": 26,
+    "viStart": 483.9,
+    "viEnd": 485.3
   },
   {
     "start": 767.15,
     "end": 769.37,
     "text": "He smothered his excitement as best he could.",
     "translation": "Anh cố nén sự kích động xuống hết mức có thể.",
-    "para": 26
+    "para": 26,
+    "viStart": 485.44,
+    "viEnd": 487.24
   },
   {
     "start": 770.17,
     "end": 775.33,
     "text": "“Will you tell me, madam,” he besought her, “who occupied the room I have before I came?”",
     "translation": "“Xin bà cho tôi biết, thưa bà,” anh khẩn khoản hỏi, “ai đã ở căn phòng của tôi ngay trước khi tôi đến?”",
-    "para": 27
+    "para": 27,
+    "viStart": 487.38,
+    "viEnd": 491.38
   },
   {
     "start": 775.67,
     "end": 776.31,
     "text": "“Yes, sir.",
     "translation": "“Vâng, thưa cậu.",
-    "para": 28
+    "para": 28,
+    "viStart": 491.52,
+    "viEnd": 492.24
   },
   {
     "start": 776.43,
     "end": 777.71,
     "text": "I can tell you again.",
     "translation": "Tôi có thể kể lại cho cậu nghe.",
-    "para": 28
+    "para": 28,
+    "viStart": 492.38,
+    "viEnd": 493.74
   },
   {
     "start": 778.69,
     "end": 779.95,
     "text": "’Twas Sprowls and Mooney, as I said.",
     "translation": "Là vợ chồng Sprowls và Mooney, như tôi đã nói đấy.",
-    "para": 28
+    "para": 28,
+    "viStart": 493.88,
+    "viEnd": 496.36
   },
   {
     "start": 780.41,
     "end": 784.63,
     "text": "Miss B’retta Sprowls it was in the theatres, but Missis Mooney she was.",
     "translation": "Ở rạp hát thì là cô B’retta Sprowls, chứ thực ra là bà Mooney.",
-    "para": 28
+    "para": 28,
+    "viStart": 496.5,
+    "viEnd": 499.54
   },
   {
     "start": 784.63,
     "end": 787.19,
     "text": "My house is well known for respectability.",
     "translation": "Nhà tôi nổi tiếng là đàng hoàng đứng đắn.",
-    "para": 28
+    "para": 28,
+    "viStart": 499.68,
+    "viEnd": 501.44
   },
   {
     "start": 787.99,
     "end": 791.41,
     "text": "The marriage certificate hung, framed, on a nail over—”",
     "translation": "Giấy chứng nhận kết hôn của họ lồng khung treo trên cái đinh phía trên—”",
-    "para": 28
+    "para": 28,
+    "viStart": 501.58,
+    "viEnd": 504.18
   },
   {
     "start": 792.03,
     "end": 795.11,
     "text": "“What kind of a lady was Miss Sprowls—in looks, I mean?”",
     "translation": "“Cô Sprowls trông như thế nào—ý tôi là diện mạo ấy?”",
-    "para": 29
+    "para": 29,
+    "viStart": 504.32,
+    "viEnd": 506.36
   },
   {
     "start": 795.79,
     "end": 799.75,
     "text": "“Why, black-haired, sir, short, and stout, with a comical face.",
     "translation": "“Ồ, tóc đen, thưa cậu, người thấp và đậm, khuôn mặt khá ngộ nghĩnh.",
-    "para": 30
+    "para": 30,
+    "viStart": 506.5,
+    "viEnd": 508.9
   },
   {
     "start": 800.39,
     "end": 801.87,
     "text": "They left a week ago Tuesday.”",
     "translation": "Họ dọn đi từ thứ Ba tuần trước.”",
-    "para": 30
+    "para": 30,
+    "viStart": 509.04,
+    "viEnd": 510.36
   },
   {
     "start": 802.99,
     "end": 805.05,
     "text": "“And before they occupied it?”",
     "translation": "“Còn trước khi họ ở thì sao?”",
-    "para": 31
+    "para": 31,
+    "viStart": 510.5,
+    "viEnd": 511.74
   },
   {
     "start": 805.95,
     "end": 809.11,
     "text": "“Why, there was a single gentleman connected with the draying business.",
     "translation": "“À, trước đó là một quý ông độc thân làm bên nghề xe kéo hàng.",
-    "para": 32
+    "para": 32,
+    "viStart": 511.88,
+    "viEnd": 514.28
   },
   {
     "start": 809.61,
     "end": 810.95,
     "text": "He left owing me a week.",
     "translation": "Ông ta bỏ đi mà còn nợ tôi một tuần tiền nhà.",
-    "para": 32
+    "para": 32,
+    "viStart": 514.42,
+    "viEnd": 516.5
   },
   {
     "start": 810.95,
     "end": 819.93,
     "text": "Before him was Missis Crowder and her two children, that stayed four months; and back of them was old Mr. Doyle, whose sons paid for him.",
     "translation": "Trước ông ta là bà Crowder cùng hai đứa con, ở suốt bốn tháng; và trước nữa là cụ ông Doyle, có mấy cậu con trai trả tiền cho cụ.",
-    "para": 32
+    "para": 32,
+    "viStart": 516.64,
+    "viEnd": 521.8
   },
   {
     "start": 820.21,
     "end": 821.71,
     "text": "He kept the room six months.",
     "translation": "Cụ giữ căn phòng đó sáu tháng.",
-    "para": 32
+    "para": 32,
+    "viStart": 521.94,
+    "viEnd": 523.22
   },
   {
     "start": 822.27,
     "end": 825.63,
     "text": "That goes back a year, sir, and further I do not remember.”",
     "translation": "Thế là ngược về cả một năm rồi đấy, cậu ạ, còn xa hơn nữa thì tôi chẳng nhớ nổi.”",
-    "para": 32
+    "para": 32,
+    "viStart": 523.36,
+    "viEnd": 526.84
   },
   {
     "start": 826.49,
     "end": 828.67,
     "text": "He thanked her and crept back to his room.",
     "translation": "Anh cảm ơn bà rồi lầm lũi lê bước trở về phòng.",
-    "para": 33
+    "para": 33,
+    "viStart": 526.98,
+    "viEnd": 528.78
   },
   {
     "start": 829.05,
     "end": 830.17,
     "text": "The room was dead.",
     "translation": "Căn phòng đã chết.",
-    "para": 33
+    "para": 33,
+    "viStart": 528.92,
+    "viEnd": 529.76
   },
   {
     "start": 830.81,
     "end": 833.43,
     "text": "The essence that had vivified it was gone.",
     "translation": "Tinh khí từng thổi sức sống cho nó đã biến mất.",
-    "para": 33
+    "para": 33,
+    "viStart": 529.9,
+    "viEnd": 531.7
   },
   {
     "start": 834.11,
     "end": 836.37,
     "text": "The perfume of mignonette had departed.",
     "translation": "Hương hoa mộc tê đã bay đi mất rồi.",
-    "para": 33
+    "para": 33,
+    "viStart": 531.84,
+    "viEnd": 533.28
   },
   {
     "start": 836.37,
     "end": 843.49,
     "text": "In its place was the old, stale odour of mouldy house furniture, of atmosphere in storage.",
     "translation": "Thay vào đó chỉ còn mùi cũ kỹ ẩm mốc của đồ đạc nhà trọ lâu ngày, của bầu không khí tù đọng như trong nhà kho.",
-    "para": 33
+    "para": 33,
+    "viStart": 533.42,
+    "viEnd": 537.42
   },
   {
     "start": 844.51,
     "end": 846.73,
     "text": "The ebbing of his hope drained his faith.",
     "translation": "Niềm hy vọng cạn dần đã rút kiệt luôn cả đức tin của anh.",
-    "para": 34
+    "para": 34,
+    "viStart": 537.56,
+    "viEnd": 539.72
   },
   {
     "start": 847.19,
     "end": 849.79,
     "text": "He sat staring at the yellow, singing gaslight.",
     "translation": "Anh ngồi nhìn chằm chằm vào ngọn đèn ga vàng vọt đang rít nhẹ.",
-    "para": 34
+    "para": 34,
+    "viStart": 539.86,
+    "viEnd": 542.18
   },
   {
     "start": 850.31,
     "end": 853.43,
     "text": "Soon he walked to the bed and began to tear the sheets into strips.",
     "translation": "Chẳng mấy chốc anh bước tới giường và bắt đầu xé tấm ga trải giường thành từng dải dài.",
-    "para": 34
+    "para": 34,
+    "viStart": 542.32,
+    "viEnd": 545.44
   },
   {
     "start": 854.01,
     "end": 858.79,
     "text": "With the blade of his knife he drove them tightly into every crevice around windows and door.",
     "translation": "Dùng lưỡi dao của mình, anh nhét chặt chúng vào từng khe hở quanh cửa sổ và cửa ra vào.",
-    "para": 34
+    "para": 34,
+    "viStart": 545.58,
+    "viEnd": 548.7
   },
   {
     "start": 859.63,
     "end": 867.35,
     "text": "When all was snug and taut he turned out the light, turned the gas full on again and laid himself gratefully upon the bed.",
     "translation": "Khi mọi thứ đã kín mít và chặt chẽ, anh tắt ngọn lửa đi, vặn van khí ga mở hết cỡ trở lại rồi nằm xuống giường với vẻ nhẹ nhõm biết ơn.",
-    "para": 34
+    "para": 34,
+    "viStart": 548.84,
+    "viEnd": 554.12
   },
   {
     "start": 868.29,
     "end": 871.53,
     "text": "It was Mrs. McCool’s night to go with the can for beer.",
     "translation": "Đêm ấy đến phiên bà McCool xách ca đi mua bia.",
-    "para": 35
+    "para": 35,
+    "viStart": 554.26,
+    "viEnd": 556.38
   },
   {
     "start": 871.89,
     "end": 879.83,
     "text": "So she fetched it and sat with Mrs. Purdy in one of those subterranean retreats where house-keepers foregather and the worm dieth seldom.",
     "translation": "Thế là bà mua bia về rồi ngồi cùng bà Purdy trong một trong những chốn ẩn náu dưới tầng hầm nơi các bà quản gia thường tụ họp và con sâu lòng tham hiếm khi chịu chết.",
-    "para": 35
+    "para": 35,
+    "viStart": 556.52,
+    "viEnd": 562.44
   },
   {
     "start": 880.79,
     "end": 886.49,
     "text": "“I rented out my third floor, back, this evening,” said Mrs. Purdy, across a fine circle of foam.",
     "translation": "“Tối nay tôi cho thuê được căn phòng sau tầng ba rồi đấy,” bà Purdy nói qua vành bọt bia mịn màng.",
-    "para": 36
+    "para": 36,
+    "viStart": 562.58,
+    "viEnd": 566.02
   },
   {
     "start": 886.87,
     "end": 888.11,
     "text": "“A young man took it.",
     "translation": "“Một cậu thanh niên thuê.",
-    "para": 36
+    "para": 36,
+    "viStart": 566.16,
+    "viEnd": 567.12
   },
   {
     "start": 888.47,
     "end": 890.23,
     "text": "He went up to bed two hours ago.”",
     "translation": "Cậu ta lên giường đi ngủ cách đây hai tiếng rồi.”",
-    "para": 36
+    "para": 36,
+    "viStart": 567.26,
+    "viEnd": 569.02
   },
   {
     "start": 890.23,
     "end": 892.91,
     "text": "“Now, did ye, Mrs. Purdy, ma’am?”",
     "translation": "“Thật thế hả, bà Purdy?”",
-    "para": 37
+    "para": 37,
+    "viStart": 569.16,
+    "viEnd": 570.24
   },
   {
     "start": 892.91,
     "end": 895.41,
     "text": "said Mrs. McCool, with intense admiration.",
     "translation": "bà McCool thốt lên đầy thán phục.",
-    "para": 37
+    "para": 37,
+    "viStart": 570.38,
+    "viEnd": 571.9
   },
   {
     "start": 896.43,
     "end": 899.09,
     "text": "“You do be a wonder for rentin’ rooms of that kind.",
     "translation": "“Bà đúng là cao thủ cho thuê mấy cái phòng kiểu đó đấy.",
-    "para": 37
+    "para": 37,
+    "viStart": 572.04,
+    "viEnd": 574.0
   },
   {
     "start": 899.17,
     "end": 900.73,
     "text": "And did ye tell him, then?”",
     "translation": "Thế bà có kể cho cậu ta nghe không?”",
-    "para": 37
+    "para": 37,
+    "viStart": 574.14,
+    "viEnd": 575.54
   },
   {
     "start": 900.73,
     "end": 904.03,
     "text": "she concluded in a husky whisper, laden with mystery.",
     "translation": "bà kết câu bằng một tiếng thì thầm khàn khàn đầy vẻ bí hiểm.",
-    "para": 37
+    "para": 37,
+    "viStart": 575.68,
+    "viEnd": 577.76
   },
   {
     "start": 906.03,
     "end": 909.67,
     "text": "“Rooms,” said Mrs. Purdy, in her furriest tones, “are furnished for to rent.",
     "translation": "“Phòng ốc,” bà Purdy đáp bằng chất giọng khàn đục nhất của mình, “được sắm sửa đủ tiện nghi là để cho thuê.",
-    "para": 38
+    "para": 38,
+    "viStart": 577.9,
+    "viEnd": 582.06
   },
   {
     "start": 910.23,
     "end": 912.29,
     "text": "I did not tell him, Mrs. McCool.”",
     "translation": "Tôi không nói gì với cậu ta cả, bà McCool ạ.”",
-    "para": 38
+    "para": 38,
+    "viStart": 582.2,
+    "viEnd": 584.36
   },
   {
     "start": 913.13,
     "end": 916.93,
     "text": "“’Tis right ye are, ma’am; ’tis by renting rooms we kape alive.",
     "translation": "“Bà nói chí phải đấy; có cho thuê phòng thì chúng ta mới sống được chứ.",
-    "para": 39
+    "para": 39,
+    "viStart": 584.5,
+    "viEnd": 587.14
   },
   {
     "start": 917.71,
     "end": 919.27,
     "text": "Ye have the rale sense for business, ma’am.",
     "translation": "Bà đúng là có đầu óc làm ăn thứ thiệt.",
-    "para": 39
+    "para": 39,
+    "viStart": 587.28,
+    "viEnd": 588.76
   },
   {
     "start": 920.27,
     "end": 927.05,
     "text": "There be many people will rayjict the rentin’ of a room if they be tould a suicide has been after dyin’ in the bed of it.”",
     "translation": "Khối người sẽ từ chối thuê phòng nếu biết mới có người tự tử chết ngay trên chiếc giường ấy.”",
-    "para": 39
+    "para": 39,
+    "viStart": 588.9,
+    "viEnd": 592.34
   },
   {
     "start": 927.61,
     "end": 931.53,
     "text": "“As you say, we has our living to be making,” remarked Mrs. Purdy.",
     "translation": "“Như bà nói đấy, chúng ta còn phải kiếm cơm sống qua ngày mà,” bà Purdy nhận xét.",
-    "para": 40
+    "para": 40,
+    "viStart": 592.48,
+    "viEnd": 595.64
   },
   {
     "start": 932.67,
     "end": 933.61,
     "text": "“Yis, ma’am; ’tis true.",
     "translation": "“Đúng thế, bà ạ; chuẩn không sai.",
-    "para": 41
+    "para": 41,
+    "viStart": 595.78,
+    "viEnd": 597.22
   },
   {
     "start": 934.65,
     "end": 938.39,
     "text": "’Tis just one wake ago this day I helped ye lay out the third floor, back.",
     "translation": "Tính đến hôm nay là vừa tròn một tuần từ hôm tôi phụ bà thu dọn căn phòng sau tầng ba đó.",
-    "para": 41
+    "para": 41,
+    "viStart": 597.36,
+    "viEnd": 600.88
   },
   {
     "start": 939.05,
     "end": 944.63,
     "text": "A pretty slip of a colleen she was to be killin’ herself wid the gas—a swate little face she had, Mrs. Purdy, ma’am.”",
     "translation": "Một cô gái trẻ xinh xắn thế mà lại đi tự vẫn bằng khí ga—khuôn mặt nhỏ nhắn dễ thương ghê cơ, bà Purdy ạ.”",
-    "para": 41
+    "para": 41,
+    "viStart": 601.02,
+    "viEnd": 605.54
   },
   {
     "start": 946.21,
     "end": 954.27,
     "text": "“She’d a-been called handsome, as you say,” said Mrs. Purdy, assenting but critical, “but for that mole she had a-growin’ by her left eyebrow.",
     "translation": "“Nói như bà thì cô ta cũng có thể gọi là xinh đấy,” bà Purdy đáp, vừa tán thành vừa xét nét, “nếu không có cái nốt ruồi mọc ngay bên chân mày trái.",
-    "para": 42
+    "para": 42,
+    "viStart": 605.68,
+    "viEnd": 611.44
   },
   {
     "start": 962.81,
     "end": 963.49,
     "text": "Do fill up your glass again, Mrs. McCool.”",
     "translation": "Rót đầy ly đi nào, bà McCool.”",
-    "para": 42
+    "para": 42,
+    "viStart": 611.58,
+    "viEnd": 613.22
   }
 ]
