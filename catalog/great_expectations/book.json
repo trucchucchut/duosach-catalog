@@ -251,7 +251,9 @@
       "sentenceCount": 292,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_19_dickens_64kb.mp3",
       "durationMs": 2274455,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/19_Chapter_XIX.vi.mp3",
+      "durationMsVi": 1356024
     },
     {
       "index": 20,
