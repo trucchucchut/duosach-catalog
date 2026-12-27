@@ -758,7 +758,9 @@
       "sentenceCount": 157,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_58_dickens_64kb.mp3",
       "durationMs": 1294994,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/58_Chapter_LVIII.vi.mp3",
+      "durationMsVi": 772080
     },
     {
       "index": 59,
@@ -769,7 +771,9 @@
       "sentenceCount": 89,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_59_dickens_64kb.mp3",
       "durationMs": 670981,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/59_Chapter_LIX.vi.mp3",
+      "durationMsVi": 371904
     }
   ]
 }

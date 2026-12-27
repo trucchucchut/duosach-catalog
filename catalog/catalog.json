@@ -159,19 +159,6 @@
       "coverFile": "cover.jpg"
     },
     {
-      "id": "great_expectations",
-      "titleEn": "Great Expectations",
-      "titleVi": "Những Kỳ Vọng Lớn Lao",
-      "author": "Charles Dickens",
-      "year": 1861,
-      "category": "Classic Fiction",
-      "level": "C1",
-      "chapterCount": 59,
-      "sentenceCount": 9909,
-      "totalDurationMs": 73752483,
-      "coverFile": "cover.jpg"
-    },
-    {
       "id": "the_call_of_the_wild",
       "titleEn": "The Call of the Wild",
       "titleVi": "Tiếng Gọi Nơi Hoang Dã",
@@ -182,6 +169,19 @@
       "chapterCount": 7,
       "sentenceCount": 1707,
       "totalDurationMs": 12846135,
+      "coverFile": "cover.jpg"
+    },
+    {
+      "id": "great_expectations",
+      "titleEn": "Great Expectations",
+      "titleVi": "Những Kỳ Vọng Lớn Lao",
+      "author": "Charles Dickens",
+      "year": 1861,
+      "category": "Classic Fiction",
+      "level": "C1",
+      "chapterCount": 59,
+      "sentenceCount": 9909,
+      "totalDurationMs": 73752483,
       "coverFile": "cover.jpg"
     }
   ]
