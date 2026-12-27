@@ -43,7 +43,9 @@
       "sentenceCount": 280,
       "audioUrl": "https://www.archive.org/download/callofthewild_tc_1010_librivox/callofthewild_3_london_64kb.mp3",
       "durationMs": 2065966,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_call_of_the_wild/03_The_Dominant_Primordial_Beast.vi.mp3",
+      "durationMsVi": 1253064
     },
     {
       "index": 4,
