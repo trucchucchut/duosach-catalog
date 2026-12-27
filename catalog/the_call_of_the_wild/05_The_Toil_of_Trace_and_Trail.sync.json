@@ -4,2421 +4,3113 @@
     "end": 15.02,
     "text": "Chapter V: The Toil of Trace and Trail",
     "translation": "Chương V: Nỗi nhọc nhằn nơi đường kéo xe",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.68
   },
   {
     "start": 16.28,
     "end": 23.64,
     "text": "Thirty days from the time it left Dawson, the Salt Water Mail, with Buck and his mates at the fore, arrived at Skaguay.",
     "translation": "Ba mươi ngày kể từ lúc rời Dawson, đoàn xe thư Salt Water, với Buck cùng đồng bọn dẫn đầu, đã tới được Skaguay.",
-    "para": 1
+    "para": 1,
+    "viStart": 2.18,
+    "viEnd": 6.86
   },
   {
     "start": 24.28,
     "end": 28.96,
     "text": "They were in a wretched state, worn out and worn down.",
     "translation": "Cả bầy trông thật thảm hại, kiệt quệ và héo mòn.",
-    "para": 1
+    "para": 1,
+    "viStart": 7.16,
+    "viEnd": 9.12
   },
   {
     "start": 31.22,
     "end": 32.86,
     "text": "Buck’s one hundred and forty pounds had dwindled to one hundred and fifteen.",
     "translation": "Cân nặng một trăm bốn mươi pao của Buck nay chỉ còn vỏn vẹn một trăm mười lăm pao.",
-    "para": 1
+    "para": 1,
+    "viStart": 9.42,
+    "viEnd": 12.46
   },
   {
     "start": 34.58,
     "end": 40.42,
     "text": "The rest of his mates, though lighter dogs, had relatively lost more weight than he.",
     "translation": "Những con chó khác trong bầy, dù vốn nhẹ cân hơn, tính theo tỷ lệ lại sút cân còn nhiều hơn cả nó.",
-    "para": 1
+    "para": 1,
+    "viStart": 12.76,
+    "viEnd": 16.68
   },
   {
     "start": 41.1,
     "end": 50.6,
     "text": "Pike, the malingerer, who, in his lifetime of deceit, had often successfully feigned a hurt leg, was now limping in earnest.",
     "translation": "Pike, gã giả vờ lão luyện suốt đời chuyên giở trò giả đau chân trốn việc, giờ đây lại khập khiễng thật sự.",
-    "para": 1
+    "para": 1,
+    "viStart": 16.98,
+    "viEnd": 21.14
   },
   {
     "start": 51.92,
     "end": 56.44,
     "text": "Sol-leks was limping, and Dub was suffering from a wrenched shoulder-blade.",
     "translation": "Sol-leks cũng đi tập tễnh, còn Dub thì khổ sở vì trật xương bả vai.",
-    "para": 1
+    "para": 1,
+    "viStart": 21.44,
+    "viEnd": 24.08
   },
   {
     "start": 57.7,
     "end": 58.66,
     "text": "They were all terribly footsore.",
     "translation": "Tất cả chúng đều đau nhức bàn chân kinh khủng.",
-    "para": 2
+    "para": 2,
+    "viStart": 24.58,
+    "viEnd": 26.3
   },
   {
     "start": 60.06,
     "end": 62.96,
     "text": "No spring or rebound was left in them.",
     "translation": "Chẳng còn chút sức bật hay độ dẻo dai nào sót lại trong cơ thể chúng nữa.",
-    "para": 2
+    "para": 2,
+    "viStart": 26.6,
+    "viEnd": 29.36
   },
   {
     "start": 63.32,
     "end": 69.38,
     "text": "Their feet fell heavily on the trail, jarring their bodies and doubling the fatigue of a day’s travel.",
     "translation": "Mỗi bước chân giáng nặng nề xuống đường tuyết, làm rung chuyển cả thân xác và nhân đôi nỗi mệt nhọc của một ngày kéo xe.",
-    "para": 2
+    "para": 2,
+    "viStart": 29.66,
+    "viEnd": 33.78
   },
   {
     "start": 70.22,
     "end": 73.46,
     "text": "There was nothing the matter with them except that they were dead tired.",
     "translation": "Chúng chẳng mắc chứng bệnh gì cả, chỉ là mệt đến rã rời, mệt như chết đi sống lại.",
-    "para": 2
+    "para": 2,
+    "viStart": 34.08,
+    "viEnd": 37.48
   },
   {
     "start": 74.0,
     "end": 88.66,
     "text": "It was not the dead-tiredness that comes through brief and excessive effort, from which recovery is a matter of hours; but it was the dead-tiredness that comes through the slow and prolonged strength drainage of months of toil.",
     "translation": "Đó không phải là cơn mệt lả sau một nỗ lực ngắn ngủi quá sức, thứ chỉ cần vài tiếng đồng hồ là hồi phục; mà là sự kiệt quệ đến tận cùng sau nhiều tháng trời lao lực vắt kiệt sinh lực một cách chậm rãi và triền miên.",
-    "para": 2
+    "para": 2,
+    "viStart": 37.78,
+    "viEnd": 45.66
   },
   {
     "start": 89.58,
     "end": 94.58,
     "text": "There was no power of recuperation left, no reserve strength to call upon.",
     "translation": "Chẳng còn chút khả năng hồi phục nào, cũng chẳng còn chút sức lực dự trữ nào để huy động nữa.",
-    "para": 2
+    "para": 2,
+    "viStart": 45.96,
+    "viEnd": 49.44
   },
   {
     "start": 95.36,
     "end": 99.24,
     "text": "It had been all used, the last least bit of it.",
     "translation": "Tất cả đã bị vắt cạn, đến giọt cuối cùng.",
-    "para": 2
+    "para": 2,
+    "viStart": 49.74,
+    "viEnd": 51.38
   },
   {
     "start": 99.64,
     "end": 104.44,
     "text": "Every muscle, every fibre, every cell, was tired, dead tired.",
     "translation": "Từng thớ cơ, từng sợi gân, từng tế bào đều mệt mỏi, mệt rã rời.",
-    "para": 2
+    "para": 2,
+    "viStart": 51.68,
+    "viEnd": 54.68
   },
   {
     "start": 104.44,
     "end": 106.96,
     "text": "And there was reason for it.",
     "translation": "Và nỗi mệt mỏi ấy hoàn toàn có lý do của nó.",
-    "para": 2
+    "para": 2,
+    "viStart": 54.98,
+    "viEnd": 56.9
   },
   {
     "start": 107.44,
     "end": 116.96,
     "text": "In less than five months they had travelled twenty-five hundred miles, during the last eighteen hundred of which they had had but five days’ rest.",
     "translation": "Trong chưa đầy năm tháng, chúng đã vượt qua hai ngàn năm trăm dặm đường, mà suốt một ngàn tám trăm dặm cuối cùng chỉ được nghỉ vỏn vẹn có năm ngày.",
-    "para": 2
+    "para": 2,
+    "viStart": 57.2,
+    "viEnd": 62.8
   },
   {
     "start": 118.08,
     "end": 122.2,
     "text": "When they arrived at Skaguay they were apparently on their last legs.",
     "translation": "Khi đặt chân tới Skaguay, cả bầy rõ ràng đã đến bước đường cùng.",
-    "para": 2
+    "para": 2,
+    "viStart": 63.1,
+    "viEnd": 65.62
   },
   {
     "start": 122.94,
     "end": 129.9,
     "text": "They could barely keep the traces taut, and on the down grades just managed to keep out of the way of the sled.",
     "translation": "Chúng hầu như không còn giữ căng nổi dây kéo, và trên những đoạn xuống dốc cũng chỉ vừa đủ sức tránh khỏi bị chiếc xe trượt lao vào người.",
-    "para": 2
+    "para": 2,
+    "viStart": 65.92,
+    "viEnd": 70.92
   },
   {
     "start": 132.06,
     "end": 136.78,
     "text": "“Mush on, poor sore feets,” the driver encouraged them as they tottered down the main street of Skaguay.",
     "translation": "“Cố lên nào, mấy bàn chân đau tội nghiệp,” người đánh xe động viên khi cả bầy lảo đảo lê bước dọc con phố chính của Skaguay.",
-    "para": 3
+    "para": 3,
+    "viStart": 71.42,
+    "viEnd": 76.18
   },
   {
     "start": 138.42,
     "end": 138.66,
     "text": "“Dis is de las’.",
     "translation": "“Chặng cuối rồi đấy.",
-    "para": 3
+    "para": 3,
+    "viStart": 76.48,
+    "viEnd": 77.28
   },
   {
     "start": 140.1,
     "end": 140.84,
     "text": "Den we get one long res’.",
     "translation": "Rồi chúng ta sẽ được nghỉ một giấc thật dài.",
-    "para": 3
+    "para": 3,
+    "viStart": 77.58,
+    "viEnd": 79.26
   },
   {
     "start": 140.84,
     "end": 142.44,
     "text": "Eh?",
     "translation": "Phải không nào?",
-    "para": 3
+    "para": 3,
+    "viStart": 79.56,
+    "viEnd": 80.28
   },
   {
     "start": 142.44,
     "end": 143.22,
     "text": "For sure.",
     "translation": "Chắc chắn rồi.",
-    "para": 3
+    "para": 3,
+    "viStart": 80.58,
+    "viEnd": 81.26
   },
   {
     "start": 143.82,
     "end": 144.72,
     "text": "One bully long res’.”",
     "translation": "Một kỳ nghỉ dài thật đã đời.”",
-    "para": 3
+    "para": 3,
+    "viStart": 81.56,
+    "viEnd": 82.84
   },
   {
     "start": 146.52,
     "end": 149.84,
     "text": "The drivers confidently expected a long stopover.",
     "translation": "Những người đánh xe đinh ninh rằng họ sẽ có một đợt nghỉ chân dài.",
-    "para": 4
+    "para": 4,
+    "viStart": 83.34,
+    "viEnd": 85.78
   },
   {
     "start": 150.58,
     "end": 160.62,
     "text": "Themselves, they had covered twelve hundred miles with two days’ rest, and in the nature of reason and common justice they deserved an interval of loafing.",
     "translation": "Chính bản thân họ cũng đã vượt qua một ngàn hai trăm dặm đường mà chỉ nghỉ có hai ngày, nên xét theo lẽ thường lẫn sự công bằng tối thiểu, họ xứng đáng được xả hơi một thời gian.",
-    "para": 4
+    "para": 4,
+    "viStart": 86.08,
+    "viEnd": 92.96
   },
   {
     "start": 161.08,
     "end": 176.96,
     "text": "But so many were the men who had rushed into the Klondike, and so many were the sweethearts, wives, and kin that had not rushed in, that the congested mail was taking on Alpine proportions; also, there were official orders.",
     "translation": "Thế nhưng số người đổ xô vào vùng Klondike quá đông, và số người yêu, vợ con cùng thân nhân ở lại hậu phương cũng đông không kém, khiến lượng thư từ ùn ứ chất cao như núi; hơn nữa, lệnh từ cấp trên đã ban xuống.",
-    "para": 4
+    "para": 4,
+    "viStart": 93.26,
+    "viEnd": 101.54
   },
   {
     "start": 178.0,
     "end": 183.1,
     "text": "Fresh batches of Hudson Bay dogs were to take the places of those worthless for the trail.",
     "translation": "Những bầy chó Hudson Bay sung sức mới sẽ thay thế những con đã không còn đủ sức đi đường dài.",
-    "para": 4
+    "para": 4,
+    "viStart": 101.84,
+    "viEnd": 105.4
   },
   {
     "start": 183.9,
     "end": 191.84,
     "text": "The worthless ones were to be got rid of, and, since dogs count for little against dollars, they were to be sold.",
     "translation": "Những con vô dụng ấy phải bị thải loại, và vì mạng chó chẳng đáng là bao so với đồng tiền, chúng sẽ bị đem bán.",
-    "para": 4
+    "para": 4,
+    "viStart": 105.7,
+    "viEnd": 109.94
   },
   {
     "start": 193.64,
     "end": 200.3,
     "text": "Three days passed, by which time Buck and his mates found how really tired and weak they were.",
     "translation": "Ba ngày trôi qua, khoảng thời gian đủ để Buck và đồng bọn thấm thía mình thực sự mệt mỏi và yếu ớt đến nhường nào.",
-    "para": 5
+    "para": 5,
+    "viStart": 110.44,
+    "viEnd": 114.64
   },
   {
     "start": 200.74,
     "end": 208.76,
     "text": "Then, on the morning of the fourth day, two men from the States came along and bought them, harness and all, for a song.",
     "translation": "Rồi đến sáng ngày thứ tư, hai gã đàn ông từ nước Mỹ tìm đến và mua đứt cả bầy, gồm cả bộ dây cương, với giá rẻ như cho.",
-    "para": 5
+    "para": 5,
+    "viStart": 114.94,
+    "viEnd": 120.06
   },
   {
     "start": 209.9,
     "end": 213.08,
     "text": "The men addressed each other as “Hal” and “Charles.”",
     "translation": "Hai gã gọi nhau là “Hal” và “Charles.”",
-    "para": 5
+    "para": 5,
+    "viStart": 120.36,
+    "viEnd": 121.88
   },
   {
     "start": 213.8,
     "end": 227.54,
     "text": "Charles was a middle-aged, lightish-colored man, with weak and watery eyes and a mustache that twisted fiercely and vigorously up, giving the lie to the limply drooping lip it concealed.",
     "translation": "Charles là một người đàn ông trung niên, da hơi nhợt nhạt, đôi mắt yếu ớt lúc nào cũng ươn ướt, cùng bộ ria mép vểnh ngược lên đầy vẻ dữ tợn và mạnh mẽ, hoàn toàn trái ngược với đôi môi trễ nải yếu mềm ẩn bên dưới.",
-    "para": 5
+    "para": 5,
+    "viStart": 122.18,
+    "viEnd": 130.58
   },
   {
     "start": 228.5,
     "end": 238.08,
     "text": "Hal was a youngster of nineteen or twenty, with a big Colt’s revolver and a hunting-knife strapped about him on a belt that fairly bristled with cartridges.",
     "translation": "Hal là một gã thanh niên chừng mười chín, đôi mươi, ngang hông đeo một khẩu súng lục Colt cỡ lớn cùng con dao đi săn gài trên chiếc thắt lưng găm tua tủa đạn.",
-    "para": 5
+    "para": 5,
+    "viStart": 130.88,
+    "viEnd": 136.48
   },
   {
     "start": 239.42,
     "end": 242.4,
     "text": "This belt was the most salient thing about him.",
     "translation": "Chiếc thắt lưng ấy là thứ đập vào mắt nhất trên người hắn.",
-    "para": 5
+    "para": 5,
+    "viStart": 136.78,
+    "viEnd": 138.74
   },
   {
     "start": 242.4,
     "end": 247.96,
     "text": "It advertised his callowness—a callowness sheer and unutterable.",
     "translation": "Nó phơi bày sự non nớt của hắn — một sự non nớt trần trụi và không sao diễn tả nổi.",
-    "para": 5
+    "para": 5,
+    "viStart": 139.04,
+    "viEnd": 142.48
   },
   {
     "start": 248.62,
     "end": 257.74,
     "text": "Both men were manifestly out of place, and why such as they should adventure the North is part of the mystery of things that passes understanding.",
     "translation": "Cả hai gã đều lộ rõ vẻ lạc lõng, và tại sao những kẻ như họ lại dấn thân vào phương Bắc vẫn là một phần trong bí ẩn khôn lường của cuộc đời.",
-    "para": 5
+    "para": 5,
+    "viStart": 142.78,
+    "viEnd": 148.06
   },
   {
     "start": 259.2,
     "end": 276.0,
     "text": "Buck heard the chaffering, saw the money pass between the man and the Government agent, and knew that the Scotch half-breed and the mail-train drivers were passing out of his life on the heels of Perrault and François and the others who had gone before.",
     "translation": "Buck nghe tiếng mặc cả, thấy tiền trao tay giữa gã đàn ông và viên đại diện Chính phủ, và hiểu rằng người lai Scotland cùng những người đánh xe thư đang bước ra khỏi đời nó, nối gót Perrault, François và bao người khác trước đây.",
-    "para": 6
+    "para": 6,
+    "viStart": 148.56,
+    "viEnd": 157.32
   },
   {
     "start": 277.2,
     "end": 291.36,
     "text": "When driven with his mates to the new owners’ camp, Buck saw a slipshod and slovenly affair, tent half stretched, dishes unwashed, everything in disorder; also, he saw a woman.",
     "translation": "Khi bị lùa cùng đồng bọn về trại của những ông chủ mới, Buck trông thấy một cảnh tượng cẩu thả và bừa bộn: lều dựng nửa vời, bát đĩa chưa rửa, mọi thứ ngổn ngang; ngoài ra, nó còn thấy một người đàn bà.",
-    "para": 6
+    "para": 6,
+    "viStart": 157.62,
+    "viEnd": 165.1
   },
   {
     "start": 292.04,
     "end": 293.92,
     "text": "“Mercedes” the men called her.",
     "translation": "Hai gã đàn ông gọi bà ta là “Mercedes.”",
-    "para": 6
+    "para": 6,
+    "viStart": 165.4,
+    "viEnd": 167.36
   },
   {
     "start": 294.32,
     "end": 299.1,
     "text": "She was Charles’s wife and Hal’s sister—a nice family party.",
     "translation": "Bà ta là vợ của Charles và là chị gái của Hal — thật đúng là một chuyến dã ngoại gia đình êm ấm.",
-    "para": 6
+    "para": 6,
+    "viStart": 167.66,
+    "viEnd": 171.54
   },
   {
     "start": 299.92,
     "end": 305.56,
     "text": "Buck watched them apprehensively as they proceeded to take down the tent and load the sled.",
     "translation": "Buck thấp thỏm nhìn họ hạ lều và chất đồ lên xe trượt.",
-    "para": 7
+    "para": 7,
+    "viStart": 172.04,
+    "viEnd": 174.28
   },
   {
     "start": 306.26,
     "end": 310.68,
     "text": "There was a great deal of effort about their manner, but no businesslike method.",
     "translation": "Họ tỏ ra rất hăng hái, nhưng tuyệt nhiên chẳng có chút phương pháp bài bản nào.",
-    "para": 7
+    "para": 7,
+    "viStart": 174.58,
+    "viEnd": 177.42
   },
   {
     "start": 311.42,
     "end": 316.1,
     "text": "The tent was rolled into an awkward bundle three times as large as it should have been.",
     "translation": "Tấm lều được cuộn thành một bọc lùng nhùng to gấp ba lần mức cần thiết.",
-    "para": 7
+    "para": 7,
+    "viStart": 177.72,
+    "viEnd": 180.12
   },
   {
     "start": 316.64,
     "end": 319.16,
     "text": "The tin dishes were packed away unwashed.",
     "translation": "Đống bát đĩa bằng thiếc cứ thế bẩn nguyên mà tống vào hành lý.",
-    "para": 7
+    "para": 7,
+    "viStart": 180.42,
+    "viEnd": 182.78
   },
   {
     "start": 320.22,
     "end": 327.44,
     "text": "Mercedes continually fluttered in the way of her men and kept up an unbroken chattering of remonstrance and advice.",
     "translation": "Mercedes cứ lăng xăng cản đường hai người đàn ông, miệng liến thoắng không ngớt những lời cằn nhằn và chỉ bảo.",
-    "para": 7
+    "para": 7,
+    "viStart": 183.08,
+    "viEnd": 187.16
   },
   {
     "start": 327.44,
     "end": 346.98,
     "text": "When they put a clothes-sack on the front of the sled, she suggested it should go on the back; and when they had put it on the back, and covered it over with a couple of other bundles, she discovered overlooked articles which could abide nowhere else but in that very sack, and they unloaded again.",
     "translation": "Khi họ đặt chiếc túi quần áo ở đầu xe, bà ta bảo nên để ra phía sau; đến lúc họ chuyển nó ra phía sau rồi chất thêm vài bọc đồ khác lên trên, bà ta lại nhớ ra mấy món đồ bị bỏ sót nhất định chỉ có thể cất vào đúng chiếc túi đó, thế là họ lại phải dỡ hết ra.",
-    "para": 7
+    "para": 7,
+    "viStart": 187.46,
+    "viEnd": 197.6
   },
   {
     "start": 347.9,
     "end": 353.86,
     "text": "Three men from a neighboring tent came out and looked on, grinning and winking at one another.",
     "translation": "Ba người đàn ông từ chiếc lều bên cạnh bước ra đứng xem, vừa cười khẩy vừa nháy mắt với nhau.",
-    "para": 8
+    "para": 8,
+    "viStart": 198.1,
+    "viEnd": 201.38
   },
   {
     "start": 354.84,
     "end": 364.92,
     "text": "“You’ve got a right smart load as it is,” said one of them; “and it’s not me should tell you your business, but I wouldn’t tote that tent along if I was you.”",
     "translation": "“Các anh chất thế này là nặng lắm rồi đấy,” một người trong số họ lên tiếng; “tôi không dám xía vào chuyện của các anh, nhưng nếu là tôi, tôi sẽ chẳng tha theo tấm lều kia làm gì.”",
-    "para": 9
+    "para": 9,
+    "viStart": 201.88,
+    "viEnd": 208.64
   },
   {
     "start": 365.86,
     "end": 366.42,
     "text": "“Undreamed of!”",
     "translation": "“Không thể tưởng tượng nổi!”",
-    "para": 10
+    "para": 10,
+    "viStart": 209.14,
+    "viEnd": 210.02
   },
   {
     "start": 368.2,
     "end": 370.32,
     "text": "cried Mercedes, throwing up her hands in dainty dismay.",
     "translation": "Mercedes kêu lên, giơ hai tay lên trời với vẻ thất kinh đài các.",
-    "para": 10
+    "para": 10,
+    "viStart": 210.32,
+    "viEnd": 212.96
   },
   {
     "start": 371.12,
     "end": 374.06,
     "text": "“However in the world could I manage without a tent?”",
     "translation": "“Trên đời này làm sao tôi xoay xở nổi nếu không có lều chứ?”",
-    "para": 10
+    "para": 10,
+    "viStart": 213.26,
+    "viEnd": 215.62
   },
   {
     "start": 374.82,
     "end": 378.98,
     "text": "“It’s springtime, and you won’t get any more cold weather,” the man replied.",
     "translation": "“Mùa xuân đến rồi, trời chẳng còn rét buốt nữa đâu,” người đàn ông đáp.",
-    "para": 11
+    "para": 11,
+    "viStart": 216.12,
+    "viEnd": 218.84
   },
   {
     "start": 379.72,
     "end": 387.0,
     "text": "She shook her head decidedly, and Charles and Hal put the last odds and ends on top the mountainous load.",
     "translation": "Bà ta lắc đầu quả quyết, còn Charles và Hal thì chất nốt những món lặt vặt cuối cùng lên đỉnh đống hành lý cao ngất ngưởng.",
-    "para": 12
+    "para": 12,
+    "viStart": 219.34,
+    "viEnd": 223.74
   },
   {
     "start": 388.04,
     "end": 388.94,
     "text": "“Think it’ll ride?”",
     "translation": "“Anh nghĩ nó chạy nổi không?”",
-    "para": 13
+    "para": 13,
+    "viStart": 224.24,
+    "viEnd": 225.32
   },
   {
     "start": 389.16,
     "end": 390.38,
     "text": "one of the men asked.",
     "translation": "một người trong nhóm hỏi.",
-    "para": 13
+    "para": 13,
+    "viStart": 225.62,
+    "viEnd": 226.62
   },
   {
     "start": 390.72,
     "end": 392.04,
     "text": "“Why shouldn’t it?”",
     "translation": "“Sao lại không chứ?”",
-    "para": 14
+    "para": 14,
+    "viStart": 227.12,
+    "viEnd": 227.92
   },
   {
     "start": 392.04,
     "end": 393.72,
     "text": "Charles demanded rather shortly.",
     "translation": "Charles gắt gỏng vặn lại.",
-    "para": 14
+    "para": 14,
+    "viStart": 228.22,
+    "viEnd": 229.22
   },
   {
     "start": 394.64,
     "end": 398.52,
     "text": "“Oh, that’s all right, that’s all right,” the man hastened meekly to say.",
     "translation": "“Ồ, được thôi, được thôi,” người đàn ông vội vàng nói giọng nhún nhường.",
-    "para": 15
+    "para": 15,
+    "viStart": 229.72,
+    "viEnd": 232.36
   },
   {
     "start": 398.94,
     "end": 401.38,
     "text": "“I was just a-wonderin’, that is all.",
     "translation": "“Tôi chỉ hơi thắc mắc chút vậy thôi.",
-    "para": 15
+    "para": 15,
+    "viStart": 232.66,
+    "viEnd": 233.98
   },
   {
     "start": 401.76,
     "end": 403.22,
     "text": "It seemed a mite top-heavy.”",
     "translation": "Trông nó có vẻ hơi nặng phần trên.”",
-    "para": 15
+    "para": 15,
+    "viStart": 234.28,
+    "viEnd": 235.6
   },
   {
     "start": 403.94,
     "end": 410.56,
     "text": "Charles turned his back and drew the lashings down as well as he could, which was not in the least well.",
     "translation": "Charles quay lưng lại và cố siết dây chằng hết sức có thể, nhưng chẳng ra làm sao cả.",
-    "para": 16
+    "para": 16,
+    "viStart": 236.1,
+    "viEnd": 239.7
   },
   {
     "start": 411.5,
     "end": 417.82,
     "text": "“An’ of course the dogs can hike along all day with that contraption behind them,” affirmed a second of the men.",
     "translation": "“Và dĩ nhiên bầy chó có thể kéo băng băng cả ngày với cái đống lù lù đó sau lưng,” người đàn ông thứ hai chêm vào đầy mỉa mai.",
-    "para": 17
+    "para": 17,
+    "viStart": 240.2,
+    "viEnd": 245.24
   },
   {
     "start": 418.6,
     "end": 426.64,
     "text": "“Certainly,” said Hal, with freezing politeness, taking hold of the gee-pole with one hand and swinging his whip from the other.",
     "translation": "“Chắc chắn rồi,” Hal đáp bằng giọng lịch sự lạnh băng, một tay nắm lấy cần lái, tay kia vung chiếc roi da lên.",
-    "para": 18
+    "para": 18,
+    "viStart": 245.74,
+    "viEnd": 249.82
   },
   {
     "start": 426.96,
     "end": 427.24,
     "text": "“Mush!”",
     "translation": "“Đi!”",
-    "para": 18
+    "para": 18,
+    "viStart": 250.12,
+    "viEnd": 250.48
   },
   {
     "start": 427.24,
     "end": 427.9,
     "text": "he shouted.",
     "translation": "hắn quát lên.",
-    "para": 18
+    "para": 18,
+    "viStart": 250.78,
+    "viEnd": 251.5
   },
   {
     "start": 428.26,
     "end": 429.22,
     "text": "“Mush on there!”",
     "translation": "“Tiến lên nào!”",
-    "para": 18
+    "para": 18,
+    "viStart": 251.8,
+    "viEnd": 252.48
   },
   {
     "start": 429.22,
     "end": 435.68,
     "text": "The dogs sprang against the breast-bands, strained hard for a few moments, then relaxed.",
     "translation": "Bầy chó lao người tì mạnh vào dây đai ngực, gồng hết sức trong vài giây, rồi chùng xuống.",
-    "para": 19
+    "para": 19,
+    "viStart": 252.98,
+    "viEnd": 256.34
   },
   {
     "start": 436.28,
     "end": 438.12,
     "text": "They were unable to move the sled.",
     "translation": "Chúng không sao nhúc nhích nổi chiếc xe trượt.",
-    "para": 19
+    "para": 19,
+    "viStart": 256.64,
+    "viEnd": 258.16
   },
   {
     "start": 438.94,
     "end": 444.04,
     "text": "“The lazy brutes, I’ll show them,” he cried, preparing to lash out at them with the whip.",
     "translation": "“Lũ súc sinh lười biếng, để tao cho chúng mày biết tay,” hắn hét lên, chuẩn bị quất roi xuống.",
-    "para": 20
+    "para": 20,
+    "viStart": 258.66,
+    "viEnd": 262.34
   },
   {
     "start": 444.5,
     "end": 451.64,
     "text": "But Mercedes interfered, crying, “Oh, Hal, you mustn’t,” as she caught hold of the whip and wrenched it from him.",
     "translation": "Nhưng Mercedes cản lại, kêu lên: “Ôi, Hal, em không được làm thế,” vừa nói bà ta vừa chộp lấy chiếc roi giằng khỏi tay hắn.",
-    "para": 21
+    "para": 21,
+    "viStart": 262.84,
+    "viEnd": 267.96
   },
   {
     "start": 451.88,
     "end": 452.14,
     "text": "“The poor dears!",
     "translation": "“Tội nghiệp mấy đứa đáng thương!",
-    "para": 21
+    "para": 21,
+    "viStart": 268.26,
+    "viEnd": 269.3
   },
   {
     "start": 453.16,
     "end": 459.2,
     "text": "Now you must promise you won’t be harsh with them for the rest of the trip, or I won’t go a step.”",
     "translation": "Bây giờ em phải hứa sẽ không đối xử thô bạo với chúng trong suốt chuyến đi, nếu không chị chẳng đi thêm một bước nào nữa đâu.”",
-    "para": 21
+    "para": 21,
+    "viStart": 269.6,
+    "viEnd": 274.28
   },
   {
     "start": 459.2,
     "end": 464.24,
     "text": "“Precious lot you know about dogs,” her brother sneered; “and I wish you’d leave me alone.",
     "translation": "“Chị thì biết quái gì về chó,” cậu em trai cười khẩy; “em chỉ mong chị để yên cho em làm việc.",
-    "para": 22
+    "para": 22,
+    "viStart": 274.78,
+    "viEnd": 278.38
   },
   {
     "start": 465.16,
     "end": 469.8,
     "text": "They’re lazy, I tell you, and you’ve got to whip them to get anything out of them.",
     "translation": "Em nói rồi, chúng lười lắm, cứ phải quất roi thì chúng mới chịu kéo.",
-    "para": 22
+    "para": 22,
+    "viStart": 278.68,
+    "viEnd": 281.32
   },
   {
     "start": 469.88,
     "end": 470.98,
     "text": "That’s their way.",
     "translation": "Bản tính chúng là thế.",
-    "para": 22
+    "para": 22,
+    "viStart": 281.62,
+    "viEnd": 282.54
   },
   {
     "start": 471.6,
     "end": 472.08,
     "text": "You ask any one.",
     "translation": "Chị cứ hỏi ai mà xem.",
-    "para": 22
+    "para": 22,
+    "viStart": 282.84,
+    "viEnd": 283.92
   },
   {
     "start": 473.12,
     "end": 474.62,
     "text": "Ask one of those men.”",
     "translation": "Hỏi một trong mấy ông kia kìa.”",
-    "para": 22
+    "para": 22,
+    "viStart": 284.22,
+    "viEnd": 285.34
   },
   {
     "start": 475.52,
     "end": 482.26,
     "text": "Mercedes looked at them imploringly, untold repugnance at sight of pain written in her pretty face.",
     "translation": "Mercedes đưa mắt nhìn họ van nài, trên gương mặt xinh đẹp hiện rõ nỗi ghê sợ khôn tả trước cảnh đau đớn.",
-    "para": 23
+    "para": 23,
+    "viStart": 285.84,
+    "viEnd": 289.84
   },
   {
     "start": 483.7,
     "end": 487.06,
     "text": "“They’re weak as water, if you want to know,” came the reply from one of the men.",
     "translation": "“Chúng yếu như bún rồi, nếu cô muốn biết,” một người đàn ông đáp lời.",
-    "para": 24
+    "para": 24,
+    "viStart": 290.34,
+    "viEnd": 292.98
   },
   {
     "start": 488.78,
     "end": 490.28,
     "text": "“Plum tuckered out, that’s what’s the matter.",
     "translation": "“Kiệt sức hoàn toàn rồi, vấn đề là ở chỗ đó.",
-    "para": 24
+    "para": 24,
+    "viStart": 293.28,
+    "viEnd": 295.08
   },
   {
     "start": 490.82,
     "end": 491.88,
     "text": "They need a rest.”",
     "translation": "Chúng cần được nghỉ ngơi.”",
-    "para": 24
+    "para": 24,
+    "viStart": 295.38,
+    "viEnd": 296.34
   },
   {
     "start": 492.68,
     "end": 498.8,
     "text": "“Rest be blanked,” said Hal, with his beardless lips; and Mercedes said, “Oh!”",
     "translation": "“Nghỉ ngơi cái quái gì,” Hal buông lời bằng đôi môi nhẵn nhụi chưa có râu; còn Mercedes thì thốt lên: “Ôi trời!”",
-    "para": 25
+    "para": 25,
+    "viStart": 296.84,
+    "viEnd": 301.12
   },
   {
     "start": 499.06,
     "end": 500.72,
     "text": "in pain and sorrow at the oath.",
     "translation": "vẻ đau lòng và buồn bã trước câu chửi thề ấy.",
-    "para": 25
+    "para": 25,
+    "viStart": 301.42,
+    "viEnd": 303.38
   },
   {
     "start": 501.76,
     "end": 506.36,
     "text": "But she was a clannish creature, and rushed at once to the defence of her brother.",
     "translation": "Nhưng bà ta vốn có tính bênh người nhà, nên lập tức quay sang bảo vệ em trai.",
-    "para": 26
+    "para": 26,
+    "viStart": 303.88,
+    "viEnd": 306.64
   },
   {
     "start": 507.1,
     "end": 509.28,
     "text": "“Never mind that man,” she said pointedly.",
     "translation": "“Đừng thèm để ý đến gã đó,” bà ta nói giọng bóng gió.",
-    "para": 26
+    "para": 26,
+    "viStart": 306.94,
+    "viEnd": 309.1
   },
   {
     "start": 510.3,
     "end": 514.14,
     "text": "“You’re driving our dogs, and you do what you think best with them.”",
     "translation": "“Em là người đánh xe chó của chúng ta, em thấy cách nào tốt nhất thì cứ làm.”",
-    "para": 26
+    "para": 26,
+    "viStart": 309.4,
+    "viEnd": 312.32
   },
   {
     "start": 514.14,
     "end": 517.36,
     "text": "Again Hal’s whip fell upon the dogs.",
     "translation": "Một lần nữa, ngọn roi của Hal lại giáng xuống lưng bầy chó.",
-    "para": 27
+    "para": 27,
+    "viStart": 312.82,
+    "viEnd": 315.1
   },
   {
     "start": 518.02,
     "end": 526.58,
     "text": "They threw themselves against the breast-bands, dug their feet into the packed snow, got down low to it, and put forth all their strength.",
     "translation": "Chúng lao mình vào dây đai ngực, bấu chặt móng xuống nền tuyết nện cứng, rạp sát người xuống đất và dốc cạn toàn bộ sức lực.",
-    "para": 27
+    "para": 27,
+    "viStart": 315.4,
+    "viEnd": 320.2
   },
   {
     "start": 528.14,
     "end": 529.72,
     "text": "The sled held as though it were an anchor.",
     "translation": "Chiếc xe trượt vẫn đứng trơ như mỏ neo cắm chặt xuống đất.",
-    "para": 27
+    "para": 27,
+    "viStart": 320.5,
+    "viEnd": 322.46
   },
   {
     "start": 530.44,
     "end": 533.3,
     "text": "After two efforts, they stood still, panting.",
     "translation": "Sau hai lần gắng sức, cả bầy đứng khựng lại, thở hổn hển.",
-    "para": 27
+    "para": 27,
+    "viStart": 322.76,
+    "viEnd": 325.16
   },
   {
     "start": 533.92,
     "end": 538.92,
     "text": "The whip was whistling savagely, when once more Mercedes interfered.",
     "translation": "Ngọn roi lại vung lên vun vút đầy hung bạo thì Mercedes một lần nữa xông vào can ngăn.",
-    "para": 27
+    "para": 27,
+    "viStart": 325.46,
+    "viEnd": 329.18
   },
   {
     "start": 539.48,
     "end": 545.84,
     "text": "She dropped on her knees before Buck, with tears in her eyes, and put her arms around his neck.",
     "translation": "Bà ta quỳ sụp xuống trước mặt Buck, nước mắt lưng tròng, rồi vòng tay ôm lấy cổ nó.",
-    "para": 27
+    "para": 27,
+    "viStart": 329.48,
+    "viEnd": 332.8
   },
   {
     "start": 546.8,
     "end": 553.38,
     "text": "“You poor, poor dears,” she cried sympathetically, “why don’t you pull hard?—then you wouldn’t be whipped.”",
     "translation": "“Ôi mấy đứa đáng thương quá,” bà ta kêu lên đầy cảm thông, “sao các con không kéo thật mạnh đi? — như thế thì đâu có bị đánh.”",
-    "para": 28
+    "para": 28,
+    "viStart": 333.3,
+    "viEnd": 338.02
   },
   {
     "start": 554.36,
     "end": 561.58,
     "text": "Buck did not like her, but he was feeling too miserable to resist her, taking it as part of the day’s miserable work.",
     "translation": "Buck chẳng ưa gì bà ta, nhưng nó đang thấy quá đỗi khốn khổ nên chẳng buồn chống cự, cứ mặc kệ coi như một phần trong nỗi nhọc nhằn thê thảm của ngày hôm ấy.",
-    "para": 28
+    "para": 28,
+    "viStart": 338.32,
+    "viEnd": 344.2
   },
   {
     "start": 562.78,
     "end": 568.54,
     "text": "One of the onlookers, who had been clenching his teeth to suppress hot speech, now spoke up:—",
     "translation": "Một người đứng xem, nãy giờ vẫn phải nghiến răng kìm nén những lời gay gắt, lúc này đành lên tiếng:",
-    "para": 29
+    "para": 29,
+    "viStart": 344.7,
+    "viEnd": 348.5
   },
   {
     "start": 568.86,
     "end": 577.58,
     "text": "“It’s not that I care a whoop what becomes of you, but for the dogs’ sakes I just want to tell you, you can help them a mighty lot by breaking out that sled.",
     "translation": "“Tôi chẳng hơi đâu quan tâm xem chuyện gì sẽ xảy ra với các người, nhưng vì thương bầy chó nên tôi chỉ muốn bảo thế này: các người có thể giúp chúng rất nhiều bằng cách lay bật chiếc xe trượt ra trước.",
-    "para": 30
+    "para": 30,
+    "viStart": 349.0,
+    "viEnd": 356.2
   },
   {
     "start": 578.7,
     "end": 580.54,
     "text": "The runners are froze fast.",
     "translation": "Thanh trượt bị đóng băng dính chặt xuống tuyết rồi.",
-    "para": 30
+    "para": 30,
+    "viStart": 356.5,
+    "viEnd": 358.18
   },
   {
     "start": 581.1,
     "end": 586.06,
     "text": "Throw your weight against the gee-pole, right and left, and break it out.”",
     "translation": "Dồn sức tì vào cần lái, lắc mạnh sang phải sang trái cho nó bật ra đi.”",
-    "para": 30
+    "para": 30,
+    "viStart": 358.48,
+    "viEnd": 361.44
   },
   {
     "start": 586.76,
     "end": 595.54,
     "text": "A third time the attempt was made, but this time, following the advice, Hal broke out the runners which had been frozen to the snow.",
     "translation": "Lần thử thứ ba bắt đầu, nhưng lần này, nghe theo lời khuyên, Hal lay bật hai thanh trượt vốn đã đóng băng dính chặt xuống mặt tuyết.",
-    "para": 31
+    "para": 31,
+    "viStart": 361.94,
+    "viEnd": 366.62
   },
   {
     "start": 596.26,
     "end": 603.84,
     "text": "The overloaded and unwieldy sled forged ahead, Buck and his mates struggling frantically under the rain of blows.",
     "translation": "Chiếc xe trượt chất quá tải và cồng kềnh chồm lên phía trước, Buck cùng đồng bọn điên cuồng vùng vẫy dưới cơn mưa roi.",
-    "para": 31
+    "para": 31,
+    "viStart": 366.92,
+    "viEnd": 371.0
   },
   {
     "start": 604.84,
     "end": 609.54,
     "text": "A hundred yards ahead the path turned and sloped steeply into the main street.",
     "translation": "Cách đó một trăm thước, con đường ngoặt sang một bên và đổ dốc đứng xuống phố chính.",
-    "para": 31
+    "para": 31,
+    "viStart": 371.3,
+    "viEnd": 374.38
   },
   {
     "start": 610.22,
     "end": 617.0,
     "text": "It would have required an experienced man to keep the top-heavy sled upright, and Hal was not such a man.",
     "translation": "Phải là một tay đánh xe lão luyện mới giữ nổi chiếc xe nặng phần trên ấy khỏi lật, mà Hal thì tuyệt nhiên không phải hạng người đó.",
-    "para": 31
+    "para": 31,
+    "viStart": 374.68,
+    "viEnd": 379.6
   },
   {
     "start": 617.0,
     "end": 623.1,
     "text": "As they swung on the turn the sled went over, spilling half its load through the loose lashings.",
     "translation": "Khi họ đánh vòng qua khúc cua, chiếc xe lật nhào, đổ tung một nửa hành lý ra ngoài qua những sợi dây chằng lỏng lẻo.",
-    "para": 31
+    "para": 31,
+    "viStart": 379.9,
+    "viEnd": 384.18
   },
   {
     "start": 624.64,
     "end": 625.98,
     "text": "The dogs never stopped.",
     "translation": "Bầy chó không hề dừng lại.",
-    "para": 31
+    "para": 31,
+    "viStart": 384.48,
+    "viEnd": 385.6
   },
   {
     "start": 626.38,
     "end": 629.76,
     "text": "The lightened sled bounded on its side behind them.",
     "translation": "Chiếc xe nhẹ bỗng đi, nằm nghiêng lăn lóc nảy tưng tưng phía sau chúng.",
-    "para": 31
+    "para": 31,
+    "viStart": 385.9,
+    "viEnd": 388.46
   },
   {
     "start": 630.06,
     "end": 634.88,
     "text": "They were angry because of the ill treatment they had received and the unjust load.",
     "translation": "Chúng đang nổi giận vì bị đối xử tàn tệ và phải kéo một tải trọng quá phi lý.",
-    "para": 31
+    "para": 31,
+    "viStart": 388.76,
+    "viEnd": 391.64
   },
   {
     "start": 635.38,
     "end": 636.3,
     "text": "Buck was raging.",
     "translation": "Buck sôi máu.",
-    "para": 31
+    "para": 31,
+    "viStart": 391.94,
+    "viEnd": 392.66
   },
   {
     "start": 636.96,
     "end": 640.12,
     "text": "He broke into a run, the team following his lead.",
     "translation": "Nó phóng nước đại, cả bầy nhất loạt lao theo con đầu đàn.",
-    "para": 31
+    "para": 31,
+    "viStart": 392.96,
+    "viEnd": 395.2
   },
   {
     "start": 641.08,
     "end": 642.2,
     "text": "Hal cried “Whoa!",
     "translation": "Hal gào lên: “Dừng lại!",
-    "para": 31
+    "para": 31,
+    "viStart": 395.5,
+    "viEnd": 396.66
   },
   {
     "start": 642.2,
     "end": 642.64,
     "text": "whoa!”",
     "translation": "Dừng lại!”",
-    "para": 31
+    "para": 31,
+    "viStart": 396.96,
+    "viEnd": 397.48
   },
   {
     "start": 642.78,
     "end": 644.02,
     "text": "but they gave no heed.",
     "translation": "nhưng chúng chẳng thèm đếm xỉa.",
-    "para": 31
+    "para": 31,
+    "viStart": 397.78,
+    "viEnd": 399.02
   },
   {
     "start": 644.02,
     "end": 647.36,
     "text": "He tripped and was pulled off his feet.",
     "translation": "Hắn vấp chân và bị giật ngã nhào.",
-    "para": 31
+    "para": 31,
+    "viStart": 399.32,
+    "viEnd": 400.68
   },
   {
     "start": 647.98,
     "end": 659.64,
     "text": "The capsized sled ground over him, and the dogs dashed on up the street, adding to the gayety of Skaguay as they scattered the remainder of the outfit along its chief thoroughfare.",
     "translation": "Chiếc xe trượt lật nghiêng nghiến qua người hắn, còn bầy chó cứ thế phóng thẳng lên phố, góp thêm một màn náo nhiệt cho thị trấn Skaguay khi rải tung toàn bộ số hành lý còn lại dọc theo đại lộ chính.",
-    "para": 31
+    "para": 31,
+    "viStart": 400.98,
+    "viEnd": 408.1
   },
   {
     "start": 661.28,
     "end": 664.92,
     "text": "Kind-hearted citizens caught the dogs and gathered up the scattered belongings.",
     "translation": "Những người dân tốt bụng đã chặn bầy chó lại và thu gom đống đồ đạc vương vãi.",
-    "para": 32
+    "para": 32,
+    "viStart": 408.6,
+    "viEnd": 411.64
   },
   {
     "start": 665.74,
     "end": 667.6,
     "text": "Also, they gave advice.",
     "translation": "Họ cũng góp cho mấy lời khuyên.",
-    "para": 32
+    "para": 32,
+    "viStart": 411.94,
+    "viEnd": 413.14
   },
   {
     "start": 668.42,
     "end": 673.58,
     "text": "Half the load and twice the dogs, if they ever expected to reach Dawson, was what was said.",
     "translation": "Giảm một nửa hành lý và tăng gấp đôi số chó, nếu họ còn muốn đặt chân tới Dawson — đó là điều ai nấy đều nói.",
-    "para": 32
+    "para": 32,
+    "viStart": 413.44,
+    "viEnd": 417.8
   },
   {
     "start": 675.06,
     "end": 681.24,
     "text": "Hal and his sister and brother-in-law listened unwillingly, pitched tent, and overhauled the outfit.",
     "translation": "Hal cùng chị gái và anh rể miễn cưỡng lắng nghe, dựng lều lên rồi kiểm kê lại toàn bộ hành trang.",
-    "para": 32
+    "para": 32,
+    "viStart": 418.1,
+    "viEnd": 421.94
   },
   {
     "start": 682.66,
     "end": 689.06,
     "text": "Canned goods were turned out that made men laugh, for canned goods on the Long Trail is a thing to dream about.",
     "translation": "Những hộp đồ hộp được lôi ra khiến đám đàn ông bật cười, bởi trên Con Đường Dài, đồ hộp chỉ là thứ viển vông trong mơ.",
-    "para": 32
+    "para": 32,
+    "viStart": 422.24,
+    "viEnd": 426.56
   },
   {
     "start": 689.86,
     "end": 693.72,
     "text": "“Blankets for a hotel” quoth one of the men who laughed and helped.",
     "translation": "“Chăn mền đủ mở cả khách sạn,” một người đàn ông vừa cười vừa phụ giúp buông lời.",
-    "para": 32
+    "para": 32,
+    "viStart": 426.86,
+    "viEnd": 429.74
   },
   {
     "start": 694.18,
     "end": 697.36,
     "text": "“Half as many is too much; get rid of them.",
     "translation": "“Chỉ cần một nửa số này cũng đã là quá nhiều rồi; vứt bớt đi.",
-    "para": 32
+    "para": 32,
+    "viStart": 430.04,
+    "viEnd": 432.52
   },
   {
     "start": 697.7,
     "end": 701.68,
     "text": "Throw away that tent, and all those dishes,—who’s going to wash them, anyway?",
     "translation": "Bỏ cả cái lều kia với đống bát đĩa này nữa — đằng nào thì ai sẽ rửa chúng cơ chứ?",
-    "para": 32
+    "para": 32,
+    "viStart": 432.82,
+    "viEnd": 435.9
   },
   {
     "start": 701.68,
     "end": 705.04,
     "text": "Good Lord, do you think you’re travelling on a Pullman?”",
     "translation": "Lạy Chúa, các người tưởng mình đang đi du lịch trên toa tàu hạng sang Pullman chắc?”",
-    "para": 32
+    "para": 32,
+    "viStart": 436.2,
+    "viEnd": 439.08
   },
   {
     "start": 705.74,
     "end": 710.62,
     "text": "And so it went, the inexorable elimination of the superfluous.",
     "translation": "Và cứ thế diễn ra cuộc thanh lọc không thương tiếc đối với những thứ thừa thãi.",
-    "para": 33
+    "para": 33,
+    "viStart": 439.58,
+    "viEnd": 442.22
   },
   {
     "start": 710.84,
     "end": 717.72,
     "text": "Mercedes cried when her clothes-bags were dumped on the ground and article after article was thrown out.",
     "translation": "Mercedes òa khóc khi mấy túi quần áo của bà ta bị đổ tung ra đất và hết món này đến món khác bị quăng đi.",
-    "para": 33
+    "para": 33,
+    "viStart": 442.52,
+    "viEnd": 446.92
   },
   {
     "start": 718.32,
     "end": 723.78,
     "text": "She cried in general, and she cried in particular over each discarded thing.",
     "translation": "Bà ta khóc lóc đủ kiểu, rồi lại khóc riêng cho từng món đồ bị bỏ lại.",
-    "para": 33
+    "para": 33,
+    "viStart": 447.22,
+    "viEnd": 449.94
   },
   {
     "start": 724.64,
     "end": 729.76,
     "text": "She clasped hands about knees, rocking back and forth broken-heartedly.",
     "translation": "Bà ta ôm chặt lấy đầu gối, đung đưa người qua lại đầy tan nát cõi lòng.",
-    "para": 33
+    "para": 33,
+    "viStart": 450.24,
+    "viEnd": 453.0
   },
   {
     "start": 729.76,
     "end": 733.66,
     "text": "She averred she would not go an inch, not for a dozen Charleses.",
     "translation": "Bà ta thề thốt sẽ không bước thêm một tấc nào nữa, dù có cả tá ông Charles đi chăng nữa.",
-    "para": 33
+    "para": 33,
+    "viStart": 453.3,
+    "viEnd": 457.06
   },
   {
     "start": 735.3,
     "end": 745.22,
     "text": "She appealed to everybody and to everything, finally wiping her eyes and proceeding to cast out even articles of apparel that were imperative necessaries.",
     "translation": "Bà ta kêu ca với hết thảy mọi người và mọi vật, để rồi cuối cùng lau nước mắt và thẳng tay ném bỏ cả những món quần áo thực sự thiết yếu.",
-    "para": 33
+    "para": 33,
+    "viStart": 457.36,
+    "viEnd": 462.68
   },
   {
     "start": 746.04,
     "end": 753.6,
     "text": "And in her zeal, when she had finished with her own, she attacked the belongings of her men and went through them like a tornado.",
     "translation": "Và trong cơn hăng hái, sau khi xử lý xong đồ của mình, bà ta quay sang tấn công hành lý của hai người đàn ông và càn quét qua chúng như một cơn lốc.",
-    "para": 33
+    "para": 33,
+    "viStart": 462.98,
+    "viEnd": 468.78
   },
   {
     "start": 754.28,
     "end": 759.82,
     "text": "This accomplished, the outfit, though cut in half, was still a formidable bulk.",
     "translation": "Xong xuôi việc ấy, đống hành lý tuy đã giảm đi một nửa nhưng vẫn còn là một khối nặng nề đáng gờm.",
-    "para": 34
+    "para": 34,
+    "viStart": 469.28,
+    "viEnd": 473.44
   },
   {
     "start": 760.3,
     "end": 764.22,
     "text": "Charles and Hal went out in the evening and bought six Outside dogs.",
     "translation": "Chiều tối hôm đó, Charles và Hal ra ngoài mua thêm sáu con chó xứ ngoài.",
-    "para": 34
+    "para": 34,
+    "viStart": 473.74,
+    "viEnd": 476.62
   },
   {
     "start": 765.06,
     "end": 775.78,
     "text": "These, added to the six of the original team, and Teek and Koona, the huskies obtained at the Rink Rapids on the record trip, brought the team up to fourteen.",
     "translation": "Số này cộng với sáu con trong bầy cũ, cùng Teek và Koona — hai con chó husky mới nhập đội ở ghềnh Rink Rapids trong chuyến đi phá kỷ lục — đã nâng tổng số bầy chó lên mười bốn con.",
-    "para": 34
+    "para": 34,
+    "viStart": 476.92,
+    "viEnd": 484.32
   },
   {
     "start": 777.06,
     "end": 782.8,
     "text": "But the Outside dogs, though practically broken in since their landing, did not amount to much.",
     "translation": "Thế nhưng đám chó xứ ngoài ấy, dù gần như đã được tập dượt qua loa kể từ khi cập bến, vẫn chẳng nên cơm cháo gì.",
-    "para": 34
+    "para": 34,
+    "viStart": 484.62,
+    "viEnd": 489.26
   },
   {
     "start": 783.42,
     "end": 790.26,
     "text": "Three were short-haired pointers, one was a Newfoundland, and the other two were mongrels of indeterminate breed.",
     "translation": "Ba con là giống chó săn lông ngắn, một con là chó Newfoundland, còn hai con kia là chó lai không rõ nguồn gốc.",
-    "para": 34
+    "para": 34,
+    "viStart": 489.56,
+    "viEnd": 494.08
   },
   {
     "start": 791.0,
     "end": 793.8,
     "text": "They did not seem to know anything, these newcomers.",
     "translation": "Đám tân binh này dường như chẳng biết một thứ gì cả.",
-    "para": 34
+    "para": 34,
+    "viStart": 494.38,
+    "viEnd": 496.34
   },
   {
     "start": 795.12,
     "end": 804.08,
     "text": "Buck and his comrades looked upon them with disgust, and though he speedily taught them their places and what not to do, he could not teach them what to do.",
     "translation": "Buck và các đồng đội nhìn chúng với vẻ khinh bỉ, và dù nó nhanh chóng dạy cho chúng biết vị trí của mình cùng những điều không được phép làm, nó vẫn không sao dạy nổi chúng phải làm gì.",
-    "para": 34
+    "para": 34,
+    "viStart": 496.64,
+    "viEnd": 503.52
   },
   {
     "start": 804.94,
     "end": 807.8,
     "text": "They did not take kindly to trace and trail.",
     "translation": "Chúng không thích nghi được với dây kéo và đường tuyết.",
-    "para": 34
+    "para": 34,
+    "viStart": 503.82,
+    "viEnd": 505.62
   },
   {
     "start": 808.42,
     "end": 819.16,
     "text": "With the exception of the two mongrels, they were bewildered and spirit-broken by the strange savage environment in which they found themselves and by the ill treatment they had received.",
     "translation": "Ngoại trừ hai con chó lai, tất cả đều hoang mang và suy sụp tinh thần trước môi trường xa lạ hoang dã nơi chúng bị ném vào, cũng như trước sự ngược đãi mà chúng phải hứng chịu.",
-    "para": 34
+    "para": 34,
+    "viStart": 505.92,
+    "viEnd": 512.76
   },
   {
     "start": 819.9,
     "end": 825.6,
     "text": "The two mongrels were without spirit at all; bones were the only things breakable about them.",
     "translation": "Riêng hai con chó lai thì vốn dĩ chẳng có chút tinh thần nào; thứ duy nhất có thể đánh gãy ở chúng chỉ là xương cốt mà thôi.",
-    "para": 34
+    "para": 34,
+    "viStart": 513.06,
+    "viEnd": 517.78
   },
   {
     "start": 826.14,
     "end": 835.7,
     "text": "With the newcomers hopeless and forlorn, and the old team worn out by twenty-five hundred miles of continuous trail, the outlook was anything but bright.",
     "translation": "Với đám tân binh vô vọng, thảm hại và bầy chó cũ đã rã rời sau hai ngàn năm trăm dặm đường liên miên, viễn cảnh phía trước chẳng có lấy một tia sáng nào.",
-    "para": 35
+    "para": 35,
+    "viStart": 518.28,
+    "viEnd": 524.04
   },
   {
     "start": 835.7,
     "end": 838.98,
     "text": "The two men, however, were quite cheerful.",
     "translation": "Tuy nhiên, hai gã đàn ông lại hết sức phấn khởi.",
-    "para": 35
+    "para": 35,
+    "viStart": 524.34,
+    "viEnd": 526.22
   },
   {
     "start": 839.28,
     "end": 841.18,
     "text": "And they were proud, too.",
     "translation": "Và họ còn lấy làm hãnh diện nữa.",
-    "para": 35
+    "para": 35,
+    "viStart": 526.52,
+    "viEnd": 527.92
   },
   {
     "start": 841.48,
     "end": 844.76,
     "text": "They were doing the thing in style, with fourteen dogs.",
     "translation": "Họ đang khởi hành thật oai phong với tận mười bốn con chó.",
-    "para": 35
+    "para": 35,
+    "viStart": 528.22,
+    "viEnd": 530.38
   },
   {
     "start": 845.58,
     "end": 855.38,
     "text": "They had seen other sleds depart over the Pass for Dawson, or come in from Dawson, but never had they seen a sled with so many as fourteen dogs.",
     "translation": "Họ từng thấy nhiều xe trượt khác vượt đèo đi Dawson hoặc từ Dawson trở về, nhưng chưa bao giờ thấy chiếc xe nào có tới mười bốn con chó kéo.",
-    "para": 35
+    "para": 35,
+    "viStart": 530.68,
+    "viEnd": 535.92
   },
   {
     "start": 856.4,
     "end": 866.32,
     "text": "In the nature of Arctic travel there was a reason why fourteen dogs should not drag one sled, and that was that one sled could not carry the food for fourteen dogs.",
     "translation": "Trong quy luật của những chuyến hành trình Bắc Cực, có một lý do khiến người ta không bao giờ dùng mười bốn con chó để kéo một chiếc xe trượt: ấy là một chiếc xe trượt không thể nào chở nổi đủ lương thực cho mười bốn cái miệng ăn.",
-    "para": 35
+    "para": 35,
+    "viStart": 536.22,
+    "viEnd": 544.06
   },
   {
     "start": 867.24,
     "end": 869.76,
     "text": "But Charles and Hal did not know this.",
     "translation": "Nhưng Charles và Hal không hề biết điều đó.",
-    "para": 35
+    "para": 35,
+    "viStart": 544.36,
+    "viEnd": 546.12
   },
   {
     "start": 870.38,
     "end": 877.12,
     "text": "They had worked the trip out with a pencil, so much to a dog, so many dogs, so many days, Q.E.D.",
     "translation": "Họ đã tính toán chuyến đi bằng bút chì: ngần ấy thức ăn cho một con chó, ngần ấy con chó, ngần ấy ngày đường — mọi thứ khớp nhau như định lý toán học.",
-    "para": 35
+    "para": 35,
+    "viStart": 546.42,
+    "viEnd": 552.26
   },
   {
     "start": 879.34,
     "end": 885.42,
     "text": "Mercedes looked over their shoulders and nodded comprehensively, it was all so very simple.",
     "translation": "Mercedes ghé qua vai họ nhìn vào và gật gù ra vẻ thấu hiểu, mọi chuyện trông mới đơn giản làm sao.",
-    "para": 35
+    "para": 35,
+    "viStart": 552.56,
+    "viEnd": 556.92
   },
   {
     "start": 885.42,
     "end": 889.7,
     "text": "Late next morning Buck led the long team up the street.",
     "translation": "Trưa trật sáng hôm sau, Buck dẫn đầu đoàn chó dài dằng dặc đi ngược lên phố.",
-    "para": 36
+    "para": 36,
+    "viStart": 557.42,
+    "viEnd": 560.38
   },
   {
     "start": 890.2,
     "end": 894.38,
     "text": "There was nothing lively about it, no snap or go in him and his fellows.",
     "translation": "Chẳng có chút sinh khí nào trong bước chân chúng, chẳng còn chút nhanh nhẹn hay hăng hái nào ở nó và đồng bọn.",
-    "para": 36
+    "para": 36,
+    "viStart": 560.68,
+    "viEnd": 564.84
   },
   {
     "start": 895.42,
     "end": 896.9,
     "text": "They were starting dead weary.",
     "translation": "Chúng bắt đầu cuộc hành trình trong trạng thái mệt rũ rượi.",
-    "para": 36
+    "para": 36,
+    "viStart": 565.14,
+    "viEnd": 567.14
   },
   {
     "start": 897.76,
     "end": 909.28,
     "text": "Four times he had covered the distance between Salt Water and Dawson, and the knowledge that, jaded and tired, he was facing the same trail once more, made him bitter.",
     "translation": "Bốn lần nó đã vượt qua quãng đường giữa Salt Water và Dawson, và ý nghĩ rằng giờ đây, khi đã rã rời kiệt sức, nó lại phải đối mặt với chính con đường ấy thêm một lần nữa, khiến lòng nó tràn ngập cay đắng.",
-    "para": 36
+    "para": 36,
+    "viStart": 567.44,
+    "viEnd": 575.28
   },
   {
     "start": 909.74,
     "end": 913.52,
     "text": "His heart was not in the work, nor was the heart of any dog.",
     "translation": "Nó chẳng còn chút tâm huyết nào với công việc, và cả bầy chó cũng vậy.",
-    "para": 36
+    "para": 36,
+    "viStart": 575.58,
+    "viEnd": 578.38
   },
   {
     "start": 913.52,
     "end": 920.0,
     "text": "The Outsides were timid and frightened, the Insides without confidence in their masters.",
     "translation": "Đám chó xứ ngoài thì rụt rè hoảng sợ, còn đám chó xứ Bắc thì hoàn toàn mất niềm tin vào chủ nhân.",
-    "para": 36
+    "para": 36,
+    "viStart": 578.68,
+    "viEnd": 582.44
   },
   {
     "start": 920.88,
     "end": 925.42,
     "text": "Buck felt vaguely that there was no depending upon these two men and the woman.",
     "translation": "Buck mơ hồ cảm thấy chẳng thể nào trông cậy được vào hai gã đàn ông và người đàn bà này.",
-    "para": 37
+    "para": 37,
+    "viStart": 582.94,
+    "viEnd": 586.34
   },
   {
     "start": 926.16,
     "end": 932.28,
     "text": "They did not know how to do anything, and as the days went by it became apparent that they could not learn.",
     "translation": "Họ chẳng biết làm bất cứ việc gì, và càng ngày càng lộ rõ rằng họ cũng chẳng thể nào học được.",
-    "para": 37
+    "para": 37,
+    "viStart": 586.64,
+    "viEnd": 590.36
   },
   {
     "start": 932.84,
     "end": 936.14,
     "text": "They were slack in all things, without order or discipline.",
     "translation": "Họ cẩu thả trong mọi thứ, không có lấy một chút trật tự hay kỷ luật.",
-    "para": 37
+    "para": 37,
+    "viStart": 590.66,
+    "viEnd": 593.14
   },
   {
     "start": 937.04,
     "end": 951.2,
     "text": "It took them half the night to pitch a slovenly camp, and half the morning to break that camp and get the sled loaded in fashion so slovenly that for the rest of the day they were occupied in stopping and rearranging the load.",
     "translation": "Họ mất nửa đêm để dựng lên một khu trại nhếch nhác, rồi mất nửa buổi sáng để nhổ trại và chất đồ lên xe một cách cẩu thả đến nỗi suốt phần còn lại của ngày, họ chỉ lo dừng lại sắp xếp lại hành lý.",
-    "para": 37
+    "para": 37,
+    "viStart": 593.44,
+    "viEnd": 601.08
   },
   {
     "start": 951.92,
     "end": 954.24,
     "text": "Some days they did not make ten miles.",
     "translation": "Có những ngày họ đi chưa nổi mười dặm.",
-    "para": 37
+    "para": 37,
+    "viStart": 601.38,
+    "viEnd": 602.9
   },
   {
     "start": 954.98,
     "end": 958.26,
     "text": "On other days they were unable to get started at all.",
     "translation": "Có những ngày họ thậm chí chẳng thể nào khởi hành nổi.",
-    "para": 37
+    "para": 37,
+    "viStart": 603.2,
+    "viEnd": 605.32
   },
   {
     "start": 958.86,
     "end": 966.52,
     "text": "And on no day did they succeed in making more than half the distance used by the men as a basis in their dog-food computation.",
     "translation": "Và chẳng có lấy một ngày nào họ đi được quá nửa quãng đường mà hai gã đàn ông đã lấy làm chuẩn trong phép tính khẩu phần cho chó.",
-    "para": 37
+    "para": 37,
+    "viStart": 605.62,
+    "viEnd": 610.58
   },
   {
     "start": 966.52,
     "end": 971.04,
     "text": "It was inevitable that they should go short on dog-food.",
     "translation": "Chuyện cạn kiệt thức ăn cho chó là điều tất yếu không sao tránh khỏi.",
-    "para": 38
+    "para": 38,
+    "viStart": 611.08,
+    "viEnd": 613.52
   },
   {
     "start": 971.36,
     "end": 977.32,
     "text": "But they hastened it by overfeeding, bringing the day nearer when underfeeding would commence.",
     "translation": "Nhưng họ còn đẩy nhanh viễn cảnh ấy bằng cách cho ăn quá mức, kéo ngày phải cắt xén khẩu phần đến gần hơn nữa.",
-    "para": 38
+    "para": 38,
+    "viStart": 613.82,
+    "viEnd": 617.78
   },
   {
     "start": 978.1,
     "end": 986.26,
     "text": "The Outside dogs, whose digestions had not been trained by chronic famine to make the most of little, had voracious appetites.",
     "translation": "Đám chó xứ ngoài, vốn có cái dạ dày chưa từng được tôi luyện qua những cơn đói triền miên để tận dụng từng mẩu nhỏ, ăn ngấu nghiến như hổ đói.",
-    "para": 38
+    "para": 38,
+    "viStart": 618.08,
+    "viEnd": 623.44
   },
   {
     "start": 987.02,
     "end": 995.18,
     "text": "And when, in addition to this, the worn-out huskies pulled weakly, Hal decided that the orthodox ration was too small.",
     "translation": "Và khi cộng thêm việc bầy chó husky kiệt sức kéo xe uể oải, Hal quyết định rằng khẩu phần tiêu chuẩn là quá ít.",
-    "para": 38
+    "para": 38,
+    "viStart": 623.74,
+    "viEnd": 628.18
   },
   {
     "start": 995.18,
     "end": 997.02,
     "text": "He doubled it.",
     "translation": "Hắn tăng gấp đôi lên.",
-    "para": 38
+    "para": 38,
+    "viStart": 628.48,
+    "viEnd": 629.48
   },
   {
     "start": 997.24,
     "end": 1009.88,
     "text": "And to cap it all, when Mercedes, with tears in her pretty eyes and a quaver in her throat, could not cajole him into giving the dogs still more, she stole from the fish-sacks and fed them slyly.",
     "translation": "Đã thế, khi Mercedes với đôi mắt xinh đẹp đẫm lệ và giọng nói run rẩy không sao nài nỉ được hắn cho bầy chó ăn thêm nữa, bà ta liền lén lút lấy trộm cá từ trong bao để cho chúng ăn vụng.",
-    "para": 38
+    "para": 38,
+    "viStart": 629.78,
+    "viEnd": 637.42
   },
   {
     "start": 1011.14,
     "end": 1015.06,
     "text": "But it was not food that Buck and the huskies needed, but rest.",
     "translation": "Thế nhưng thứ mà Buck và bầy chó husky cần không phải là thức ăn, mà là nghỉ ngơi.",
-    "para": 38
+    "para": 38,
+    "viStart": 637.72,
+    "viEnd": 640.96
   },
   {
     "start": 1015.86,
     "end": 1021.26,
     "text": "And though they were making poor time, the heavy load they dragged sapped their strength severely.",
     "translation": "Và dù tốc độ di chuyển vô cùng chậm chạp, khối hành lý nặng trĩu mà chúng phải kéo vẫn bào mòn sức lực của chúng một cách khủng khiếp.",
-    "para": 38
+    "para": 38,
+    "viStart": 641.26,
+    "viEnd": 646.38
   },
   {
     "start": 1022.52,
     "end": 1023.98,
     "text": "Then came the underfeeding.",
     "translation": "Rồi đến giai đoạn bị bỏ đói.",
-    "para": 39
+    "para": 39,
+    "viStart": 646.88,
+    "viEnd": 648.12
   },
   {
     "start": 1023.98,
     "end": 1036.44,
     "text": "Hal awoke one day to the fact that his dog-food was half gone and the distance only quarter covered; further, that for love or money no additional dog-food was to be obtained.",
     "translation": "Một ngày nọ, Hal sực tỉnh nhận ra thức ăn cho chó đã vơi đi một nửa trong khi quãng đường mới đi được có một phần tư; hơn nữa, dù có cầu xin hay trả bao nhiêu tiền cũng chẳng thể mua thêm được chút thức ăn nào nữa.",
-    "para": 39
+    "para": 39,
+    "viStart": 648.42,
+    "viEnd": 656.3
   },
   {
     "start": 1037.2,
     "end": 1042.04,
     "text": "So he cut down even the orthodox ration and tried to increase the day’s travel.",
     "translation": "Thế là hắn cắt giảm xuống dưới cả khẩu phần tiêu chuẩn và cố ép tăng quãng đường đi mỗi ngày.",
-    "para": 39
+    "para": 39,
+    "viStart": 656.6,
+    "viEnd": 660.04
   },
   {
     "start": 1042.8,
     "end": 1049.74,
     "text": "His sister and brother-in-law seconded him; but they were frustrated by their heavy outfit and their own incompetence.",
     "translation": "Chị gái và anh rể hắn đều tán thành; nhưng họ đành bó tay trước đống hành lý nặng nề và chính sự bất tài của bản thân.",
-    "para": 39
+    "para": 39,
+    "viStart": 660.34,
+    "viEnd": 664.86
   },
   {
     "start": 1049.74,
     "end": 1065.06,
     "text": "It was a simple matter to give the dogs less food; but it was impossible to make the dogs travel faster, while their own inability to get under way earlier in the morning prevented them from travelling longer hours.",
     "translation": "Cho bầy chó ăn ít đi thì quá dễ; nhưng bắt chúng chạy nhanh hơn lại là điều bất khả thi, trong khi sự lề mề không sao khởi hành sớm vào buổi sáng của chính họ lại ngăn cản họ kéo dài thời gian di chuyển.",
-    "para": 39
+    "para": 39,
+    "viStart": 665.16,
+    "viEnd": 673.16
   },
   {
     "start": 1065.82,
     "end": 1070.92,
     "text": "Not only did they not know how to work dogs, but they did not know how to work themselves.",
     "translation": "Họ không những không biết cách điều khiển chó, mà ngay cả bản thân mình họ cũng chẳng biết cách làm việc.",
-    "para": 39
+    "para": 39,
+    "viStart": 673.46,
+    "viEnd": 676.94
   },
   {
     "start": 1072.22,
     "end": 1073.84,
     "text": "The first to go was Dub.",
     "translation": "Con đầu tiên gục ngã là Dub.",
-    "para": 40
+    "para": 40,
+    "viStart": 677.44,
+    "viEnd": 678.68
   },
   {
     "start": 1074.4,
     "end": 1081.18,
     "text": "Poor blundering thief that he was, always getting caught and punished, he had none the less been a faithful worker.",
     "translation": "Dù vốn là tên trộm vụng về tội nghiệp, lúc nào cũng bị bắt quả tang và trừng phạt, nó vẫn luôn là một con chó kéo xe tận tụy.",
-    "para": 40
+    "para": 40,
+    "viStart": 678.98,
+    "viEnd": 683.58
   },
   {
     "start": 1082.0,
     "end": 1090.5,
     "text": "His wrenched shoulder-blade, untreated and unrested, went from bad to worse, till finally Hal shot him with the big Colt’s revolver.",
     "translation": "Xương bả vai bị trật không được chữa trị cũng chẳng được nghỉ ngơi ngày càng tệ hại hơn, cho đến khi cuối cùng Hal dùng khẩu súng lục Colt cỡ lớn bắn chết nó.",
-    "para": 40
+    "para": 40,
+    "viStart": 683.88,
+    "viEnd": 689.24
   },
   {
     "start": 1091.58,
     "end": 1103.28,
     "text": "It is a saying of the country that an Outside dog starves to death on the ration of the husky, so the six Outside dogs under Buck could do no less than die on half the ration of the husky.",
     "translation": "Vùng này có câu rằng một con chó xứ ngoài sẽ chết đói nếu chỉ ăn khẩu phần của chó husky, vậy nên sáu con chó xứ ngoài dưới quyền Buck làm sao tránh khỏi cái chết khi chỉ được ăn nửa khẩu phần của chó husky.",
-    "para": 40
+    "para": 40,
+    "viStart": 689.54,
+    "viEnd": 697.58
   },
   {
     "start": 1103.62,
     "end": 1114.26,
     "text": "The Newfoundland went first, followed by the three short-haired pointers, the two mongrels hanging more grittily on to life, but going in the end.",
     "translation": "Con chó Newfoundland ra đi đầu tiên, tiếp theo là ba con chó săn lông ngắn, còn hai con chó lai bám víu lấy sự sống dai dẳng hơn một chút, nhưng rồi cuối cùng cũng bỏ mạng.",
-    "para": 40
+    "para": 40,
+    "viStart": 697.88,
+    "viEnd": 704.4
   },
   {
     "start": 1115.2,
     "end": 1121.06,
     "text": "By this time all the amenities and gentlenesses of the Southland had fallen away from the three people.",
     "translation": "Đến lúc này, mọi nét lịch thiệp và dịu dàng của phương Nam đã rơi rụng sạch khỏi ba con người ấy.",
-    "para": 41
+    "para": 41,
+    "viStart": 704.9,
+    "viEnd": 708.54
   },
   {
     "start": 1121.56,
     "end": 1129.62,
     "text": "Shorn of its glamour and romance, Arctic travel became to them a reality too harsh for their manhood and womanhood.",
     "translation": "Khi lớp vỏ hào nhoáng và lãng mạn bị lột trần, hành trình Bắc Cực hiện ra trước mắt họ như một thực tại quá đỗi nghiệt ngã vượt quá sức chịu đựng của cả đàn ông lẫn đàn bà.",
-    "para": 41
+    "para": 41,
+    "viStart": 708.84,
+    "viEnd": 714.96
   },
   {
     "start": 1130.9,
     "end": 1139.0,
     "text": "Mercedes ceased weeping over the dogs, being too occupied with weeping over herself and with quarrelling with her husband and brother.",
     "translation": "Mercedes thôi không còn khóc thương cho bầy chó nữa, vì bà ta quá bận khóc thương cho chính mình và cãi vã với chồng cùng em trai.",
-    "para": 41
+    "para": 41,
+    "viStart": 715.26,
+    "viEnd": 720.22
   },
   {
     "start": 1139.78,
     "end": 1143.46,
     "text": "To quarrel was the one thing they were never too weary to do.",
     "translation": "Cãi nhau là việc duy nhất mà họ chẳng bao giờ thấy mệt mỏi.",
-    "para": 41
+    "para": 41,
+    "viStart": 720.52,
+    "viEnd": 722.92
   },
   {
     "start": 1143.86,
     "end": 1150.78,
     "text": "Their irritability arose out of their misery, increased with it, doubled upon it, outdistanced it.",
     "translation": "Sự cáu kỉnh của họ nảy sinh từ nỗi khốn khổ, lớn dần theo nó, nhân đôi lên và vượt xa cả nỗi khốn khổ ấy.",
-    "para": 41
+    "para": 41,
+    "viStart": 723.22,
+    "viEnd": 727.78
   },
   {
     "start": 1151.78,
     "end": 1163.04,
     "text": "The wonderful patience of the trail which comes to men who toil hard and suffer sore, and remain sweet of speech and kindly, did not come to these two men and the woman.",
     "translation": "Lòng kiên nhẫn kỳ diệu của con đường tuyết — thứ chỉ đến với những người lao động cực nhọc, chịu đựng gian truân mà vẫn giữ được lời ăn tiếng nói ngọt ngào và tấm lòng nhân hậu — đã chẳng hề đến với hai người đàn ông và người đàn bà này.",
-    "para": 41
+    "para": 41,
+    "viStart": 728.08,
+    "viEnd": 736.78
   },
   {
     "start": 1163.88,
     "end": 1166.02,
     "text": "They had no inkling of such a patience.",
     "translation": "Họ thậm chí không có lấy một ý niệm mơ hồ nào về thứ kiên nhẫn ấy.",
-    "para": 41
+    "para": 41,
+    "viStart": 737.08,
+    "viEnd": 739.56
   },
   {
     "start": 1166.72,
     "end": 1181.92,
     "text": "They were stiff and in pain; their muscles ached, their bones ached, their very hearts ached; and because of this they became sharp of speech, and hard words were first on their lips in the morning and last at night.",
     "translation": "Người họ cứng đờ và đau nhức; cơ bắp họ đau nhức, xương cốt họ đau nhức, đến tận trái tim họ cũng đau nhức; và chính vì thế họ trở nên cay nghiệt trong lời nói, những câu nặng nề luôn là điều đầu tiên buông ra vào buổi sáng và là điều cuối cùng trước khi đêm xuống.",
-    "para": 41
+    "para": 41,
+    "viStart": 739.86,
+    "viEnd": 749.88
   },
   {
     "start": 1182.82,
     "end": 1186.74,
     "text": "Charles and Hal wrangled whenever Mercedes gave them a chance.",
     "translation": "Charles và Hal hễ có cơ hội không bị Mercedes xen vào là lại cãi cọ nhau.",
-    "para": 42
+    "para": 42,
+    "viStart": 750.38,
+    "viEnd": 753.82
   },
   {
     "start": 1186.74,
     "end": 1195.66,
     "text": "It was the cherished belief of each that he did more than his share of the work, and neither forbore to speak this belief at every opportunity.",
     "translation": "Mỗi người đều ôm giữ niềm tin sắt đá rằng mình phải gánh vác nhiều hơn phần việc của mình, và chẳng ai chịu nhịn nói ra điều đó mỗi khi có dịp.",
-    "para": 42
+    "para": 42,
+    "viStart": 754.12,
+    "viEnd": 759.68
   },
   {
     "start": 1196.64,
     "end": 1200.9,
     "text": "Sometimes Mercedes sided with her husband, sometimes with her brother.",
     "translation": "Lúc thì Mercedes bênh chồng, lúc lại bênh em trai.",
-    "para": 42
+    "para": 42,
+    "viStart": 759.98,
+    "viEnd": 762.02
   },
   {
     "start": 1201.54,
     "end": 1205.36,
     "text": "The result was a beautiful and unending family quarrel.",
     "translation": "Kết quả là một cuộc cãi vã gia đình rôm rả và bất tận.",
-    "para": 42
+    "para": 42,
+    "viStart": 762.32,
+    "viEnd": 764.32
   },
   {
     "start": 1206.12,
     "end": 1224.78,
     "text": "Starting from a dispute as to which should chop a few sticks for the fire (a dispute which concerned only Charles and Hal), presently would be lugged in the rest of the family, fathers, mothers, uncles, cousins, people thousands of miles away, and some of them dead.",
     "translation": "Khởi nguồn chỉ từ chuyện tranh cãi xem ai phải đi chặt vài thanh củi nhóm lửa — chuyện vốn chỉ liên quan đến Charles và Hal — chẳng mấy chốc cả họ hàng hang hốc đã bị lôi tuột vào cuộc: cha mẹ, chú bác, anh em họ hàng, những người ở cách xa hàng ngàn dặm, thậm chí có người đã khuất núi.",
-    "para": 42
+    "para": 42,
+    "viStart": 764.62,
+    "viEnd": 775.72
   },
   {
     "start": 1225.58,
     "end": 1245.02,
     "text": "That Hal’s views on art, or the sort of society plays his mother’s brother wrote, should have anything to do with the chopping of a few sticks of firewood, passes comprehension; nevertheless the quarrel was as likely to tend in that direction as in the direction of Charles’s political prejudices.",
     "translation": "Chuyện quan điểm nghệ thuật của Hal hay thể loại kịch xã hội mà cậu của hắn viết có dính dáng gì tới việc chặt vài thanh củi đốt quả là vượt quá sức hiểu của người đời; ấy thế mà cuộc cãi vã rất dễ rẽ sang hướng đó chẳng kém gì hướng chỉ trích những định kiến chính trị của Charles.",
-    "para": 42
+    "para": 42,
+    "viStart": 776.02,
+    "viEnd": 786.72
   },
   {
     "start": 1246.74,
     "end": 1265.9,
     "text": "And that Charles’s sister’s tale-bearing tongue should be relevant to the building of a Yukon fire, was apparent only to Mercedes, who disburdened herself of copious opinions upon that topic, and incidentally upon a few other traits unpleasantly peculiar to her husband’s family.",
     "translation": "Còn chuyện cái lưỡi hay mách lẻo của em gái Charles có liên quan gì tới việc nhóm một đống lửa bên sông Yukon thì chỉ mỗi Mercedes mới nhìn ra được, và bà ta xả ra hàng tràng nhận xét dồi dào về đề tài đó, tiện thể điểm qua luôn vài thói xấu khó ưa đặc trưng của nhà chồng.",
-    "para": 42
+    "para": 42,
+    "viStart": 787.02,
+    "viEnd": 797.52
   },
   {
     "start": 1266.56,
     "end": 1271.86,
     "text": "In the meantime the fire remained unbuilt, the camp half pitched, and the dogs unfed.",
     "translation": "Trong khi ấy, lửa vẫn chưa được nhóm, trại dựng nửa vời, còn bầy chó thì cứ thế chịu đói.",
-    "para": 42
+    "para": 42,
+    "viStart": 797.82,
+    "viEnd": 801.26
   },
   {
     "start": 1273.7,
     "end": 1277.38,
     "text": "Mercedes nursed a special grievance—the grievance of sex.",
     "translation": "Mercedes ôm trong lòng một nỗi ấm ức đặc biệt — nỗi ấm ức của phái yếu.",
-    "para": 43
+    "para": 43,
+    "viStart": 801.76,
+    "viEnd": 804.64
   },
   {
     "start": 1277.9,
     "end": 1282.62,
     "text": "She was pretty and soft, and had been chivalrously treated all her days.",
     "translation": "Bà ta xinh đẹp và mềm yếu, suốt đời quen được đàn ông nâng niu chiều chuộng.",
-    "para": 43
+    "para": 43,
+    "viStart": 804.94,
+    "viEnd": 807.9
   },
   {
     "start": 1283.18,
     "end": 1288.42,
     "text": "But the present treatment by her husband and brother was everything save chivalrous.",
     "translation": "Thế nhưng cách đối xử hiện tại của chồng và em trai bà ta thì chẳng có lấy một mảy may phong độ hiệp sĩ nào.",
-    "para": 43
+    "para": 43,
+    "viStart": 808.2,
+    "viEnd": 812.4
   },
   {
     "start": 1289.02,
     "end": 1291.1,
     "text": "It was her custom to be helpless.",
     "translation": "Bà ta vốn quen thói tỏ ra yếu đuối bất lực.",
-    "para": 43
+    "para": 43,
+    "viStart": 812.7,
+    "viEnd": 814.46
   },
   {
     "start": 1291.48,
     "end": 1292.32,
     "text": "They complained.",
     "translation": "Còn họ thì cằn nhằn.",
-    "para": 43
+    "para": 43,
+    "viStart": 814.76,
+    "viEnd": 815.68
   },
   {
     "start": 1293.12,
     "end": 1298.48,
     "text": "Upon which impeachment of what to her was her most essential sex-prerogative, she made their lives unendurable.",
     "translation": "Trước sự xúc phạm vào thứ mà bà ta coi là đặc quyền thiêng liêng nhất của phụ nữ ấy, bà ta biến cuộc đời họ thành địa ngục trần gian.",
-    "para": 43
+    "para": 43,
+    "viStart": 815.98,
+    "viEnd": 820.62
   },
   {
     "start": 1300.98,
     "end": 1307.68,
     "text": "She no longer considered the dogs, and because she was sore and tired, she persisted in riding on the sled.",
     "translation": "Bà ta chẳng thèm đoái hoài đến bầy chó nữa, và vì đau nhức mệt mỏi, bà ta cứ khăng khăng ngồi lì trên xe trượt.",
-    "para": 43
+    "para": 43,
+    "viStart": 820.92,
+    "viEnd": 825.16
   },
   {
     "start": 1308.96,
     "end": 1318.76,
     "text": "She was pretty and soft, but she weighed one hundred and twenty pounds—a lusty last straw to the load dragged by the weak and starving animals.",
     "translation": "Bà ta xinh đẹp và mềm yếu thật, nhưng cũng nặng tới một trăm hai mươi pao — một cọng rơm nặng trĩu cuối cùng đè lên gánh nặng mà những con vật yếu ớt đói lả đang phải kéo.",
-    "para": 43
+    "para": 43,
+    "viStart": 825.46,
+    "viEnd": 832.06
   },
   {
     "start": 1319.38,
     "end": 1324.48,
     "text": "She rode for days, till they fell in the traces and the sled stood still.",
     "translation": "Bà ta cứ ngồi chễm chệ như thế suốt nhiều ngày, cho tới khi bầy chó gục xuống ngay trong dây kéo và chiếc xe trượt đứng khựng lại.",
-    "para": 43
+    "para": 43,
+    "viStart": 832.36,
+    "viEnd": 837.2
   },
   {
     "start": 1325.5,
     "end": 1335.9,
     "text": "Charles and Hal begged her to get off and walk, pleaded with her, entreated, the while she wept and importuned Heaven with a recital of their brutality.",
     "translation": "Charles và Hal van xin bà ta bước xuống đi bộ, nài nỉ, khẩn cầu, trong khi bà ta cứ khóc lóc và kêu trời kể lể về sự tàn nhẫn của họ.",
-    "para": 43
+    "para": 43,
+    "viStart": 837.5,
+    "viEnd": 843.1
   },
   {
     "start": 1336.88,
     "end": 1340.34,
     "text": "On one occasion they took her off the sled by main strength.",
     "translation": "Có một lần, họ phải dùng sức cưỡng ép bế bà ta xuống khỏi xe trượt.",
-    "para": 44
+    "para": 44,
+    "viStart": 843.6,
+    "viEnd": 846.28
   },
   {
     "start": 1340.72,
     "end": 1342.24,
     "text": "They never did it again.",
     "translation": "Nhưng họ không bao giờ dám làm thế lần thứ hai.",
-    "para": 44
+    "para": 44,
+    "viStart": 846.58,
+    "viEnd": 848.38
   },
   {
     "start": 1343.02,
     "end": 1347.56,
     "text": "She let her legs go limp like a spoiled child, and sat down on the trail.",
     "translation": "Bà ta buông thõng hai chân mềm oặt như một đứa trẻ hư được nuông chiều, rồi ngồi bệt luôn xuống đường tuyết.",
-    "para": 44
+    "para": 44,
+    "viStart": 848.68,
+    "viEnd": 852.36
   },
   {
     "start": 1348.3,
     "end": 1351.08,
     "text": "They went on their way, but she did not move.",
     "translation": "Họ bỏ đi tiếp, nhưng bà ta nhất quyết không nhúc nhích.",
-    "para": 44
+    "para": 44,
+    "viStart": 852.66,
+    "viEnd": 854.7
   },
   {
     "start": 1351.08,
     "end": 1360.54,
     "text": "After they had travelled three miles they unloaded the sled, came back for her, and by main strength put her on the sled again.",
     "translation": "Sau khi đi được ba dặm, họ đành phải dỡ đồ khỏi xe trượt, quay ngược lại đón bà ta, rồi lại dùng sức bế bà ta đặt lên xe như cũ.",
-    "para": 44
+    "para": 44,
+    "viStart": 855.0,
+    "viEnd": 860.12
   },
   {
     "start": 1361.28,
     "end": 1366.04,
     "text": "In the excess of their own misery they were callous to the suffering of their animals.",
     "translation": "Chìm đắm trong nỗi khốn khổ cùng cực của bản thân, họ trở nên chai sạn trước nỗi đau đớn của bầy vật nuôi.",
-    "para": 45
+    "para": 45,
+    "viStart": 860.62,
+    "viEnd": 864.54
   },
   {
     "start": 1367.42,
     "end": 1372.08,
     "text": "Hal’s theory, which he practised on others, was that one must get hardened.",
     "translation": "Lý thuyết của Hal — thứ hắn đem ra thực hành trên kẻ khác — là con người ta phải biết tôi luyện cho cứng rắn lên.",
-    "para": 45
+    "para": 45,
+    "viStart": 864.84,
+    "viEnd": 868.92
   },
   {
     "start": 1372.9,
     "end": 1376.56,
     "text": "He had started out preaching it to his sister and brother-in-law.",
     "translation": "Ban đầu hắn rao giảng điều đó với chị gái và anh rể.",
-    "para": 45
+    "para": 45,
+    "viStart": 869.22,
+    "viEnd": 871.34
   },
   {
     "start": 1376.56,
     "end": 1380.94,
     "text": "Failing there, he hammered it into the dogs with a club.",
     "translation": "Thất bại ở đó, hắn quay sang dùng gậy nện lý thuyết ấy vào thân xác bầy chó.",
-    "para": 45
+    "para": 45,
+    "viStart": 871.64,
+    "viEnd": 874.6
   },
   {
     "start": 1381.48,
     "end": 1394.7,
     "text": "At the Five Fingers the dog-food gave out, and a toothless old squaw offered to trade them a few pounds of frozen horse-hide for the Colt’s revolver that kept the big hunting-knife company at Hal’s hip.",
     "translation": "Khi đến Five Fingers, thức ăn cho chó cạn sạch, và một bà lão da đỏ móm mém đề nghị đổi cho họ vài pao da ngựa đông cứng để lấy khẩu súng lục Colt vốn vẫn nằm cạnh con dao đi săn bên hông Hal.",
-    "para": 45
+    "para": 45,
+    "viStart": 874.9,
+    "viEnd": 882.7
   },
   {
     "start": 1395.62,
     "end": 1404.16,
     "text": "A poor substitute for food was this hide, just as it had been stripped from the starved horses of the cattlemen six months back.",
     "translation": "Thứ da ấy chỉ là món thay thế thảm hại cho thức ăn, lột nguyên xi từ xác những con ngựa chết đói của đám lái buôn gia súc sáu tháng trước.",
-    "para": 45
+    "para": 45,
+    "viStart": 883.0,
+    "viEnd": 887.92
   },
   {
     "start": 1404.16,
     "end": 1420.12,
     "text": "In its frozen state it was more like strips of galvanized iron, and when a dog wrestled it into his stomach it thawed into thin and innutritious leathery strings and into a mass of short hair, irritating and indigestible.",
     "translation": "Khi còn đóng băng, nó cứng chẳng khác gì những dải tôn mạ kẽm, còn khi một con chó chật vật nuốt được vào bụng, nó rã đông thành những sợi da dai nhách chẳng chút dinh dưỡng cùng một mớ lông ngắn đâm rát ruột và không tài nào tiêu hóa nổi.",
-    "para": 45
+    "para": 45,
+    "viStart": 888.22,
+    "viEnd": 896.96
   },
   {
     "start": 1421.1,
     "end": 1425.3,
     "text": "And through it all Buck staggered along at the head of the team as in a nightmare.",
     "translation": "Và xuyên suốt tất cả những điều đó, Buck vẫn lảo đảo lê bước ở vị trí đầu đàn như đang chìm trong một cơn ác mộng.",
-    "para": 46
+    "para": 46,
+    "viStart": 897.46,
+    "viEnd": 901.98
   },
   {
     "start": 1426.0,
     "end": 1434.98,
     "text": "He pulled when he could; when he could no longer pull, he fell down and remained down till blows from whip or club drove him to his feet again.",
     "translation": "Nó kéo chừng nào còn có thể; khi không còn kéo nổi nữa, nó gục xuống và nằm im cho đến khi những cú quất roi hay những nhát gậy lại xua nó gượng dậy.",
-    "para": 46
+    "para": 46,
+    "viStart": 902.28,
+    "viEnd": 908.24
   },
   {
     "start": 1435.56,
     "end": 1439.72,
     "text": "All the stiffness and gloss had gone out of his beautiful furry coat.",
     "translation": "Toàn bộ vẻ dày dặn và bóng mượt đã biến mất khỏi bộ lông tuyệt đẹp của nó.",
-    "para": 46
+    "para": 46,
+    "viStart": 908.54,
+    "viEnd": 911.14
   },
   {
     "start": 1440.3,
     "end": 1447.14,
     "text": "The hair hung down, limp and draggled, or matted with dried blood where Hal’s club had bruised him.",
     "translation": "Lông nó rũ xuống, xơ xác và bê bết, hoặc đóng cục vì máu khô ở những chỗ chiếc gậy của Hal đánh bầm dập.",
-    "para": 46
+    "para": 46,
+    "viStart": 911.44,
+    "viEnd": 915.52
   },
   {
     "start": 1447.42,
     "end": 1461.16,
     "text": "His muscles had wasted away to knotty strings, and the flesh pads had disappeared, so that each rib and every bone in his frame were outlined cleanly through the loose hide that was wrinkled in folds of emptiness.",
     "translation": "Cơ bắp nó teo tóp thành những thớ gân cứng quèo, lớp thịt đệm biến mất sạch, khiến từng chiếc xương sườn và mọi đốt xương trên khung người hiện rõ mồn một dưới lớp da lỏng lẻo nhăn nheo xếp nếp vì trống rỗng.",
-    "para": 46
+    "para": 46,
+    "viStart": 915.82,
+    "viEnd": 923.38
   },
   {
     "start": 1462.34,
     "end": 1465.86,
     "text": "It was heartbreaking, only Buck’s heart was unbreakable.",
     "translation": "Cảnh tượng ấy thật xé lòng, chỉ có trái tim của Buck là không gì bẻ gãy nổi.",
-    "para": 46
+    "para": 46,
+    "viStart": 923.68,
+    "viEnd": 926.8
   },
   {
     "start": 1466.5,
     "end": 1469.3,
     "text": "The man in the red sweater had proved that.",
     "translation": "Gã mặc áo len đỏ năm xưa đã chứng minh điều đó rồi.",
-    "para": 46
+    "para": 46,
+    "viStart": 927.1,
+    "viEnd": 929.18
   },
   {
     "start": 1470.22,
     "end": 1473.1,
     "text": "As it was with Buck, so was it with his mates.",
     "translation": "Buck ra sao thì đồng bọn của nó cũng y như vậy.",
-    "para": 47
+    "para": 47,
+    "viStart": 929.68,
+    "viEnd": 931.64
   },
   {
     "start": 1473.74,
     "end": 1475.88,
     "text": "They were perambulating skeletons.",
     "translation": "Chúng chẳng khác nào những bộ xương biết đi.",
-    "para": 47
+    "para": 47,
+    "viStart": 931.94,
+    "viEnd": 933.54
   },
   {
     "start": 1477.16,
     "end": 1480.22,
     "text": "There were seven all together, including him.",
     "translation": "Tính cả nó thì tất cả chỉ còn lại bảy con.",
-    "para": 47
+    "para": 47,
+    "viStart": 933.84,
+    "viEnd": 935.64
   },
   {
     "start": 1481.2,
     "end": 1487.2,
     "text": "In their very great misery they had become insensible to the bite of the lash or the bruise of the club.",
     "translation": "Trong nỗi thống khổ tột cùng, chúng đã trở nên tê liệt trước vết cắt của ngọn roi hay vết bầm của chiếc gậy.",
-    "para": 47
+    "para": 47,
+    "viStart": 935.94,
+    "viEnd": 939.94
   },
   {
     "start": 1487.2,
     "end": 1496.28,
     "text": "The pain of the beating was dull and distant, just as the things their eyes saw and their ears heard seemed dull and distant.",
     "translation": "Cơn đau từ những trận đòn trở nên âm ỉ và xa xăm, cũng giống như mọi thứ mắt chúng thấy và tai chúng nghe đều trở nên mờ nhạt và xa vời.",
-    "para": 47
+    "para": 47,
+    "viStart": 940.24,
+    "viEnd": 945.64
   },
   {
     "start": 1497.0,
     "end": 1499.8,
     "text": "They were not half living, or quarter living.",
     "translation": "Chúng chẳng còn sống nổi một nửa, hay thậm chí một phần tư.",
-    "para": 47
+    "para": 47,
+    "viStart": 945.94,
+    "viEnd": 948.26
   },
   {
     "start": 1500.3,
     "end": 1505.34,
     "text": "They were simply so many bags of bones in which sparks of life fluttered faintly.",
     "translation": "Chúng chỉ đơn thuần là những cái bọc xương, bên trong có những tia lửa sự sống đang le lói chập chờn.",
-    "para": 47
+    "para": 47,
+    "viStart": 948.56,
+    "viEnd": 952.2
   },
   {
     "start": 1506.04,
     "end": 1514.1,
     "text": "When a halt was made, they dropped down in the traces like dead dogs, and the spark dimmed and paled and seemed to go out.",
     "translation": "Mỗi khi dừng nghỉ, chúng đổ gục ngay trong dây kéo như những con chó chết, và tia lửa ấy mờ dần, nhạt đi, tưởng chừng sắp tắt hẳn.",
-    "para": 47
+    "para": 47,
+    "viStart": 952.5,
+    "viEnd": 957.74
   },
   {
     "start": 1514.1,
     "end": 1523.0,
     "text": "And when the club or whip fell upon them, the spark fluttered feebly up, and they tottered to their feet and staggered on.",
     "translation": "Rồi khi chiếc gậy hay ngọn roi giáng xuống, tia lửa lại yếu ớt bùng lên, và chúng loạng choạng gượng dậy, lảo đảo bước tiếp.",
-    "para": 47
+    "para": 47,
+    "viStart": 958.04,
+    "viEnd": 962.6
   },
   {
     "start": 1523.76,
     "end": 1528.52,
     "text": "There came a day when Billee, the good-natured, fell and could not rise.",
     "translation": "Rồi một ngày kia, Billee hiền lành gục xuống và không tài nào đứng dậy nổi nữa.",
-    "para": 48
+    "para": 48,
+    "viStart": 963.1,
+    "viEnd": 966.22
   },
   {
     "start": 1529.44,
     "end": 1540.36,
     "text": "Hal had traded off his revolver, so he took the axe and knocked Billee on the head as he lay in the traces, then cut the carcass out of the harness and dragged it to one side.",
     "translation": "Vì đã đem đổi mất khẩu súng lục, Hal liền vác chiếc rìu giáng xuống đầu Billee ngay khi nó còn nằm trong dây kéo, rồi cắt dây lôi cái xác ra khỏi bộ cương và quẳng sang một bên.",
-    "para": 48
+    "para": 48,
+    "viStart": 966.52,
+    "viEnd": 973.32
   },
   {
     "start": 1540.36,
     "end": 1547.22,
     "text": "Buck saw, and his mates saw, and they knew that this thing was very close to them.",
     "translation": "Buck chứng kiến cảnh đó, đồng bọn nó cũng chứng kiến, và chúng hiểu rằng cái chết đã ở ngay sát bên mình.",
-    "para": 48
+    "para": 48,
+    "viStart": 973.62,
+    "viEnd": 977.58
   },
   {
     "start": 1547.78,
     "end": 1594.42,
     "text": "On the next day Koona went, and but five of them remained: Joe, too far gone to be malignant; Pike, crippled and limping, only half conscious and not conscious enough longer to malinger; Sol-leks, the one-eyed, still faithful to the toil of trace and trail, and mournful in that he had so little strength with which to pull; Teek, who had not travelled so far that winter and who was now beaten more than the others because he was fresher; and Buck, still at the head of the team, but no longer enforcing discipline or striving to enforce it, blind with weakness half the time and keeping the trail by the loom of it and by the dim feel of his feet.",
     "translation": "Ngày hôm sau đến lượt Koona ra đi, và cả bầy chỉ còn lại đúng năm con: Joe đã kiệt sức đến mức không còn hung dữ nổi nữa; Pike tàn tật khập khiễng, nửa tỉnh nửa mê và chẳng còn đủ tỉnh táo để giả bệnh; Sol-leks chột mắt vẫn trung thành với nỗi nhọc nhằn của dây kéo và đường tuyết, lòng rầu rĩ vì mình còn quá ít sức lực để kéo; Teek, con chó mùa đông ấy đi chưa xa bằng những con khác, giờ lại bị đánh nhiều hơn cả vì còn khỏe hơn đôi chút; và Buck, vẫn đứng ở vị trí đầu đàn, nhưng chẳng còn duy trì kỷ luật hay cố gắng duy trì kỷ luật nữa, nửa thời gian mắt mờ đi vì kiệt sức, chỉ còn giữ hướng đi theo bóng mờ của con đường và cảm giác mơ hồ dưới bàn chân.",
-    "para": 48
+    "para": 48,
+    "viStart": 977.88,
+    "viEnd": 1003.3
   },
   {
     "start": 1594.76,
     "end": 1600.08,
     "text": "It was beautiful spring weather, but neither dogs nor humans were aware of it.",
     "translation": "Tiết trời mùa xuân đẹp tuyệt vời, nhưng cả chó lẫn người đều chẳng hề hay biết.",
-    "para": 49
+    "para": 49,
+    "viStart": 1003.8,
+    "viEnd": 1006.8
   },
   {
     "start": 1600.48,
     "end": 1603.56,
     "text": "Each day the sun rose earlier and set later.",
     "translation": "Mỗi ngày mặt trời lại mọc sớm hơn và lặn muộn hơn.",
-    "para": 49
+    "para": 49,
+    "viStart": 1007.1,
+    "viEnd": 1009.18
   },
   {
     "start": 1604.24,
     "end": 1609.02,
     "text": "It was dawn by three in the morning, and twilight lingered till nine at night.",
     "translation": "Ba giờ sáng trời đã hửng bình minh, còn ánh hoàng hôn thì nấn ná mãi đến chín giờ tối.",
-    "para": 49
+    "para": 49,
+    "viStart": 1009.48,
+    "viEnd": 1012.8
   },
   {
     "start": 1609.78,
     "end": 1612.42,
     "text": "The whole long day was a blaze of sunshine.",
     "translation": "Suốt cả ngày dài rực rỡ ánh nắng chói chang.",
-    "para": 49
+    "para": 49,
+    "viStart": 1013.1,
+    "viEnd": 1014.9
   },
   {
     "start": 1613.34,
     "end": 1618.98,
     "text": "The ghostly winter silence had given way to the great spring murmur of awakening life.",
     "translation": "Sự tĩnh lặng ma quái của mùa đông đã nhường chỗ cho bản hợp xướng rì rầm vĩ đại của mùa xuân khi vạn vật bừng tỉnh.",
-    "para": 49
+    "para": 49,
+    "viStart": 1015.2,
+    "viEnd": 1019.68
   },
   {
     "start": 1619.72,
     "end": 1624.42,
     "text": "This murmur arose from all the land, fraught with the joy of living.",
     "translation": "Âm thanh rì rầm ấy dâng lên từ khắp mặt đất, tràn đầy niềm vui sống.",
-    "para": 49
+    "para": 49,
+    "viStart": 1019.98,
+    "viEnd": 1022.74
   },
   {
     "start": 1625.02,
     "end": 1633.16,
     "text": "It came from the things that lived and moved again, things which had been as dead and which had not moved during the long months of frost.",
     "translation": "Nó vọng ra từ muôn loài đang sống lại và cựa quậy, những sinh vật từng như đã chết và bất động suốt những tháng dài băng giá.",
-    "para": 49
+    "para": 49,
+    "viStart": 1023.04,
+    "viEnd": 1027.8
   },
   {
     "start": 1633.92,
     "end": 1635.94,
     "text": "The sap was rising in the pines.",
     "translation": "Nhựa sống đang dâng tràn trong những thân thông.",
-    "para": 49
+    "para": 49,
+    "viStart": 1028.1,
+    "viEnd": 1029.74
   },
   {
     "start": 1636.52,
     "end": 1639.94,
     "text": "The willows and aspens were bursting out in young buds.",
     "translation": "Cây liễu và cây dương đồng loạt bật ra những chồi non mơn mởn.",
-    "para": 49
+    "para": 49,
+    "viStart": 1030.04,
+    "viEnd": 1032.24
   },
   {
     "start": 1640.98,
     "end": 1644.26,
     "text": "Shrubs and vines were putting on fresh garbs of green.",
     "translation": "Bụi rậm và dây leo khoác lên mình tấm áo xanh tươi mới.",
-    "para": 49
+    "para": 49,
+    "viStart": 1032.54,
+    "viEnd": 1034.54
   },
   {
     "start": 1645.02,
     "end": 1651.7,
     "text": "Crickets sang in the nights, and in the days all manner of creeping, crawling things rustled forth into the sun.",
     "translation": "Dế rả rích hát ca suốt đêm, còn ban ngày đủ mọi loài côn trùng bò lổm ngổm sột soạt tìm ra phơi nắng.",
-    "para": 49
+    "para": 49,
+    "viStart": 1034.84,
+    "viEnd": 1038.64
   },
   {
     "start": 1653.04,
     "end": 1656.28,
     "text": "Partridges and woodpeckers were booming and knocking in the forest.",
     "translation": "Gà gô và chim gõ kiến rộn ràng đập cánh, gõ nhịp vang khắp khu rừng.",
-    "para": 49
+    "para": 49,
+    "viStart": 1038.94,
+    "viEnd": 1041.7
   },
   {
     "start": 1657.06,
     "end": 1666.4,
     "text": "Squirrels were chattering, birds singing, and overhead honked the wild-fowl driving up from the south in cunning wedges that split the air.",
     "translation": "Sóc ríu rít chuyện trò, chim chóc líu lo ca hát, còn trên cao những đàn chim trời kêu vang từ phương Nam bay lên theo đội hình chữ V sắc sảo xé ngang bầu trời.",
-    "para": 49
+    "para": 49,
+    "viStart": 1042.0,
+    "viEnd": 1048.04
   },
   {
     "start": 1667.16,
     "end": 1672.64,
     "text": "From every hill slope came the trickle of running water, the music of unseen fountains.",
     "translation": "Từ mọi sườn đồi vọng xuống tiếng nước chảy róc rách, bản nhạc của những dòng suối ẩn mình.",
-    "para": 50
+    "para": 50,
+    "viStart": 1048.54,
+    "viEnd": 1051.58
   },
   {
     "start": 1673.4,
     "end": 1676.3,
     "text": "All things were thawing, bending, snapping.",
     "translation": "Mọi thứ đều đang tan chảy, oằn mình và nứt vỡ.",
-    "para": 50
+    "para": 50,
+    "viStart": 1051.88,
+    "viEnd": 1053.84
   },
   {
     "start": 1676.3,
     "end": 1681.36,
     "text": "The Yukon was straining to break loose the ice that bound it down.",
     "translation": "Dòng sông Yukon đang gồng mình phá tung lớp băng dày kìm hãm nó bấy lâu.",
-    "para": 50
+    "para": 50,
+    "viStart": 1054.14,
+    "viEnd": 1056.78
   },
   {
     "start": 1681.8,
     "end": 1685.34,
     "text": "It ate away from beneath; the sun ate from above.",
     "translation": "Nước sông gặm mòn từ bên dưới; mặt trời nung chảy từ bên trên.",
-    "para": 50
+    "para": 50,
+    "viStart": 1057.08,
+    "viEnd": 1059.64
   },
   {
     "start": 1686.02,
     "end": 1693.72,
     "text": "Air-holes formed, fissures sprang and spread apart, while thin sections of ice fell through bodily into the river.",
     "translation": "Những hố khí xuất hiện, các vết nứt bật toác và lan rộng ra, trong khi từng mảng băng mỏng rơi tõm cả khối xuống lòng sông.",
-    "para": 50
+    "para": 50,
+    "viStart": 1059.94,
+    "viEnd": 1064.22
   },
   {
     "start": 1694.22,
     "end": 1708.94,
     "text": "And amid all this bursting, rending, throbbing of awakening life, under the blazing sun and through the soft-sighing breezes, like wayfarers to death, staggered the two men, the woman, and the huskies.",
     "translation": "Và giữa tất cả những tiếng nứt vỡ, xé toạc, rộn ràng của sự sống đang thức giấc, dưới ánh mặt trời rực rỡ và trong làn gió xuân khe khẽ thở dài, hai người đàn ông, người đàn bà và bầy chó husky vẫn lảo đảo lê bước như những kẻ lữ hành tiến về cõi chết.",
-    "para": 50
+    "para": 50,
+    "viStart": 1064.52,
+    "viEnd": 1074.5
   },
   {
     "start": 1710.74,
     "end": 1723.98,
     "text": "With the dogs falling, Mercedes weeping and riding, Hal swearing innocuously, and Charles’s eyes wistfully watering, they staggered into John Thornton’s camp at the mouth of White River.",
     "translation": "Với bầy chó liên tục gục ngã, Mercedes vừa khóc vừa ngồi trên xe, Hal chửi rủa vô thưởng vô phạt, còn đôi mắt Charles cứ ươn ướt đầy vẻ buồn rầu, họ loạng choạng tiến vào khu trại của John Thornton ngay tại cửa sông White River.",
-    "para": 51
+    "para": 51,
+    "viStart": 1075.0,
+    "viEnd": 1083.92
   },
   {
     "start": 1724.88,
     "end": 1729.18,
     "text": "When they halted, the dogs dropped down as though they had all been struck dead.",
     "translation": "Khi xe dừng lại, bầy chó đổ rạp xuống như thể tất cả vừa bị sét đánh chết tươi.",
-    "para": 51
+    "para": 51,
+    "viStart": 1084.22,
+    "viEnd": 1087.38
   },
   {
     "start": 1729.18,
     "end": 1733.0,
     "text": "Mercedes dried her eyes and looked at John Thornton.",
     "translation": "Mercedes lau nước mắt và đưa mắt nhìn John Thornton.",
-    "para": 51
+    "para": 51,
+    "viStart": 1087.68,
+    "viEnd": 1089.92
   },
   {
     "start": 1734.38,
     "end": 1736.32,
     "text": "Charles sat down on a log to rest.",
     "translation": "Charles ngồi xuống một khúc gỗ nghỉ chân.",
-    "para": 51
+    "para": 51,
+    "viStart": 1090.22,
+    "viEnd": 1091.74
   },
   {
     "start": 1736.68,
     "end": 1741.6,
     "text": "He sat down very slowly and painstakingly what of his great stiffness.",
     "translation": "Ông ta ngồi xuống vô cùng chậm chạp và khó nhọc vì cả người cứng đờ.",
-    "para": 51
+    "para": 51,
+    "viStart": 1092.04,
+    "viEnd": 1094.76
   },
   {
     "start": 1742.82,
     "end": 1743.72,
     "text": "Hal did the talking.",
     "translation": "Hal là kẻ lên tiếng nói chuyện.",
-    "para": 51
+    "para": 51,
+    "viStart": 1095.06,
+    "viEnd": 1096.3
   },
   {
     "start": 1744.64,
     "end": 1750.2,
     "text": "John Thornton was whittling the last touches on an axe-handle he had made from a stick of birch.",
     "translation": "John Thornton đang gọt giũa những nét cuối cùng cho chiếc cán rìu làm từ một thanh gỗ bạch dương.",
-    "para": 51
+    "para": 51,
+    "viStart": 1096.6,
+    "viEnd": 1100.16
   },
   {
     "start": 1750.68,
     "end": 1757.78,
     "text": "He whittled and listened, gave monosyllabic replies, and, when it was asked, terse advice.",
     "translation": "Ông vừa gọt vừa nghe, đáp lại cộc lốc vài tiếng, và khi được hỏi thì đưa ra lời khuyên ngắn gọn.",
-    "para": 51
+    "para": 51,
+    "viStart": 1100.46,
+    "viEnd": 1104.06
   },
   {
     "start": 1758.7,
     "end": 1763.68,
     "text": "He knew the breed, and he gave his advice in the certainty that it would not be followed.",
     "translation": "Ông quá hiểu hạng người này, và ông khuyên với niềm tin chắc chắn rằng họ sẽ chẳng thèm nghe theo.",
-    "para": 51
+    "para": 51,
+    "viStart": 1104.36,
+    "viEnd": 1107.88
   },
   {
     "start": 1765.02,
     "end": 1777.98,
     "text": "“They told us up above that the bottom was dropping out of the trail and that the best thing for us to do was to lay over,” Hal said in response to Thornton’s warning to take no more chances on the rotten ice.",
     "translation": "“Ở trên kia họ bảo chúng tôi rằng mặt đường sắp sụp rồi, tốt nhất là nên dừng lại nghỉ,” Hal nói để đáp lại lời cảnh báo của Thornton rằng đừng mạo hiểm thêm trên lớp băng mục nữa.",
-    "para": 52
+    "para": 52,
+    "viStart": 1108.38,
+    "viEnd": 1115.22
   },
   {
     "start": 1778.46,
     "end": 1781.9,
     "text": "“They told us we couldn’t make White River, and here we are.”",
     "translation": "“Họ bảo chúng tôi chẳng thể nào tới được White River, thế mà chúng tôi vẫn tới đây thôi.”",
-    "para": 52
+    "para": 52,
+    "viStart": 1115.52,
+    "viEnd": 1118.8
   },
   {
     "start": 1782.38,
     "end": 1785.56,
     "text": "This last with a sneering ring of triumph in it.",
     "translation": "Câu cuối vang lên với giọng điệu khinh khỉnh đầy đắc thắng.",
-    "para": 52
+    "para": 52,
+    "viStart": 1119.1,
+    "viEnd": 1121.06
   },
   {
     "start": 1786.24,
     "end": 1789.14,
     "text": "“And they told you true,” John Thornton answered.",
     "translation": "“Và họ nói đúng đấy,” John Thornton đáp.",
-    "para": 53
+    "para": 53,
+    "viStart": 1121.56,
+    "viEnd": 1123.36
   },
   {
     "start": 1789.64,
     "end": 1792.44,
     "text": "“The bottom’s likely to drop out at any moment.",
     "translation": "“Mặt băng có thể sụp xuống bất cứ lúc nào.",
-    "para": 53
+    "para": 53,
+    "viStart": 1123.66,
+    "viEnd": 1125.22
   },
   {
     "start": 1793.14,
     "end": 1797.46,
     "text": "Only fools, with the blind luck of fools, could have made it.",
     "translation": "Chỉ có lũ ngốc, nhờ cái vận may mù quáng của lũ ngốc, mới đi tới được đây.",
-    "para": 53
+    "para": 53,
+    "viStart": 1125.52,
+    "viEnd": 1128.52
   },
   {
     "start": 1797.74,
     "end": 1802.66,
     "text": "I tell you straight, I wouldn’t risk my carcass on that ice for all the gold in Alaska.”",
     "translation": "Tôi nói thẳng cho anh biết, có cho tôi toàn bộ số vàng ở Alaska này tôi cũng chẳng dám đem thân mình ra liều trên mặt băng ấy đâu.”",
-    "para": 53
+    "para": 53,
+    "viStart": 1128.82,
+    "viEnd": 1133.86
   },
   {
     "start": 1803.98,
     "end": 1806.94,
     "text": "“That’s because you’re not a fool, I suppose,” said Hal.",
     "translation": "“Chắc tại ông không phải kẻ ngốc rồi,” Hal mỉa mai.",
-    "para": 54
+    "para": 54,
+    "viStart": 1134.36,
+    "viEnd": 1136.2
   },
   {
     "start": 1807.94,
     "end": 1810.12,
     "text": "“All the same, we’ll go on to Dawson.”",
     "translation": "“Dù sao đi nữa, chúng tôi vẫn cứ đi tiếp tới Dawson.”",
-    "para": 54
+    "para": 54,
+    "viStart": 1136.5,
+    "viEnd": 1138.62
   },
   {
     "start": 1810.84,
     "end": 1812.32,
     "text": "He uncoiled his whip.",
     "translation": "Hắn tháo cuộn roi ra.",
-    "para": 54
+    "para": 54,
+    "viStart": 1138.92,
+    "viEnd": 1139.88
   },
   {
     "start": 1812.76,
     "end": 1814.04,
     "text": "“Get up there, Buck!",
     "translation": "“Đứng dậy nào, Buck!",
-    "para": 54
+    "para": 54,
+    "viStart": 1140.18,
+    "viEnd": 1141.06
   },
   {
     "start": 1814.04,
     "end": 1814.78,
     "text": "Hi!",
     "translation": "Nào!",
-    "para": 54
+    "para": 54,
+    "viStart": 1141.36,
+    "viEnd": 1141.76
   },
   {
     "start": 1814.78,
     "end": 1815.86,
     "text": "Get up there!",
     "translation": "Đứng dậy mau!",
-    "para": 54
+    "para": 54,
+    "viStart": 1142.06,
+    "viEnd": 1142.78
   },
   {
     "start": 1815.86,
     "end": 1818.04,
     "text": "Mush on!”",
     "translation": "Tiến lên!”",
-    "para": 54
+    "para": 54,
+    "viStart": 1143.08,
+    "viEnd": 1143.6
   },
   {
     "start": 1818.04,
     "end": 1819.08,
     "text": "Thornton went on whittling.",
     "translation": "Thornton vẫn tiếp tục gọt gỗ.",
-    "para": 55
+    "para": 55,
+    "viStart": 1144.1,
+    "viEnd": 1145.22
   },
   {
     "start": 1819.6,
     "end": 1828.04,
     "text": "It was idle, he knew, to get between a fool and his folly; while two or three fools more or less would not alter the scheme of things.",
     "translation": "Ông biết rằng thật vô ích khi chen vào giữa một kẻ ngốc và sự ngu xuẩn của hắn; vả lại thêm hay bớt hai ba kẻ ngốc cũng chẳng làm thay đổi trật tự của thế gian này.",
-    "para": 55
+    "para": 55,
+    "viStart": 1145.52,
+    "viEnd": 1151.56
   },
   {
     "start": 1829.26,
     "end": 1831.46,
     "text": "But the team did not get up at the command.",
     "translation": "Nhưng bầy chó không chịu đứng dậy theo lệnh.",
-    "para": 56
+    "para": 56,
+    "viStart": 1152.06,
+    "viEnd": 1153.62
   },
   {
     "start": 1831.68,
     "end": 1837.6,
     "text": "It had long since passed into the stage where blows were required to rouse it.",
     "translation": "Từ lâu chúng đã rơi vào trạng thái phải ăn đòn mới có thể gượng dậy nổi.",
-    "para": 56
+    "para": 56,
+    "viStart": 1153.92,
+    "viEnd": 1156.8
   },
   {
     "start": 1837.98,
     "end": 1842.34,
     "text": "The whip flashed out, here and there, on its merciless errands.",
     "translation": "Ngọn roi vung lên, quất bên này, vụt bên kia, thi hành sứ mệnh tàn nhẫn của nó.",
-    "para": 56
+    "para": 56,
+    "viStart": 1157.1,
+    "viEnd": 1160.26
   },
   {
     "start": 1843.04,
     "end": 1844.92,
     "text": "John Thornton compressed his lips.",
     "translation": "John Thornton mím chặt môi.",
-    "para": 56
+    "para": 56,
+    "viStart": 1160.56,
+    "viEnd": 1161.64
   },
   {
     "start": 1846.1,
     "end": 1848.16,
     "text": "Sol-leks was the first to crawl to his feet.",
     "translation": "Sol-leks là con đầu tiên lết dậy được.",
-    "para": 56
+    "para": 56,
+    "viStart": 1161.94,
+    "viEnd": 1163.5
   },
   {
     "start": 1849.16,
     "end": 1849.31,
     "text": "Teek followed.",
     "translation": "Teek đứng dậy theo sau.",
-    "para": 56
+    "para": 56,
+    "viStart": 1163.8,
+    "viEnd": 1164.72
   },
   {
     "start": 1849.9,
     "end": 1852.26,
     "text": "Joe came next, yelping with pain.",
     "translation": "Tiếp đến là Joe, tru lên đau đớn.",
-    "para": 56
+    "para": 56,
+    "viStart": 1165.02,
+    "viEnd": 1166.54
   },
   {
     "start": 1853.0,
     "end": 1854.54,
     "text": "Pike made painful efforts.",
     "translation": "Pike chật vật gắng gượng.",
-    "para": 56
+    "para": 56,
+    "viStart": 1166.84,
+    "viEnd": 1167.84
   },
   {
     "start": 1854.88,
     "end": 1859.8,
     "text": "Twice he fell over, when half up, and on the third attempt managed to rise.",
     "translation": "Hai lần nó ngã nhào khi mới đứng lên được nửa chừng, đến lần thứ ba mới gượng dậy nổi.",
-    "para": 56
+    "para": 56,
+    "viStart": 1168.14,
+    "viEnd": 1171.42
   },
   {
     "start": 1859.8,
     "end": 1861.96,
     "text": "Buck made no effort.",
     "translation": "Riêng Buck chẳng hề nhúc nhích.",
-    "para": 56
+    "para": 56,
+    "viStart": 1171.72,
+    "viEnd": 1172.68
   },
   {
     "start": 1862.48,
     "end": 1864.58,
     "text": "He lay quietly where he had fallen.",
     "translation": "Nó nằm im lìm ngay chỗ vừa ngã xuống.",
-    "para": 56
+    "para": 56,
+    "viStart": 1172.98,
+    "viEnd": 1174.5
   },
   {
     "start": 1865.82,
     "end": 1870.2,
     "text": "The lash bit into him again and again, but he neither whined nor struggled.",
     "translation": "Ngọn roi cắn vào da thịt nó hết lần này đến lần khác, nhưng nó không hề rên rỉ cũng chẳng buồn vùng vẫy.",
-    "para": 56
+    "para": 56,
+    "viStart": 1174.8,
+    "viEnd": 1178.64
   },
   {
     "start": 1871.18,
     "end": 1875.7,
     "text": "Several times Thornton started, as though to speak, but changed his mind.",
     "translation": "Vài lần Thornton khẽ giật mình như định lên tiếng, nhưng rồi lại thôi.",
-    "para": 56
+    "para": 56,
+    "viStart": 1178.94,
+    "viEnd": 1181.62
   },
   {
     "start": 1876.68,
     "end": 1884.6,
     "text": "A moisture came into his eyes, and, as the whipping continued, he arose and walked irresolutely up and down.",
     "translation": "Đôi mắt ông hoe ướt, và khi trận đòn roi vẫn tiếp diễn, ông đứng bật dậy, bồn chồn đi đi lại lại.",
-    "para": 56
+    "para": 56,
+    "viStart": 1181.92,
+    "viEnd": 1185.68
   },
   {
     "start": 1885.24,
     "end": 1891.34,
     "text": "This was the first time Buck had failed, in itself a sufficient reason to drive Hal into a rage.",
     "translation": "Đây là lần đầu tiên Buck không tuân lệnh, và chỉ riêng điều đó thôi cũng đủ khiến Hal nổi điên.",
-    "para": 57
+    "para": 57,
+    "viStart": 1186.18,
+    "viEnd": 1189.46
   },
   {
     "start": 1892.1,
     "end": 1895.06,
     "text": "He exchanged the whip for the customary club.",
     "translation": "Hắn vứt roi, cầm lấy chiếc gậy quen thuộc.",
-    "para": 57
+    "para": 57,
+    "viStart": 1189.76,
+    "viEnd": 1191.52
   },
   {
     "start": 1895.56,
     "end": 1900.3,
     "text": "Buck refused to move under the rain of heavier blows which now fell upon him.",
     "translation": "Buck vẫn nhất quyết không động đậy dưới cơn mưa đòn nặng nề hơn đang giáng xuống thân xác mình.",
-    "para": 57
+    "para": 57,
+    "viStart": 1191.82,
+    "viEnd": 1195.02
   },
   {
     "start": 1900.5,
     "end": 1907.86,
     "text": "Like his mates, he was barely able to get up, but, unlike them, he had made up his mind not to get up.",
     "translation": "Cũng như đồng bọn, nó hầu như không còn sức đứng dậy, nhưng khác với chúng, nó đã quyết tâm không đứng dậy nữa.",
-    "para": 57
+    "para": 57,
+    "viStart": 1195.32,
+    "viEnd": 1199.64
   },
   {
     "start": 1908.32,
     "end": 1910.84,
     "text": "He had a vague feeling of impending doom.",
     "translation": "Nó có một linh cảm mơ hồ về tai họa sắp giáng xuống.",
-    "para": 57
+    "para": 57,
+    "viStart": 1199.94,
+    "viEnd": 1201.98
   },
   {
     "start": 1911.44,
     "end": 1917.3,
     "text": "This had been strong upon him when he pulled in to the bank, and it had not departed from him.",
     "translation": "Cảm giác ấy đã trỗi dậy mạnh mẽ khi nó kéo xe vào bờ, và vẫn chưa hề rời bỏ nó.",
-    "para": 57
+    "para": 57,
+    "viStart": 1202.28,
+    "viEnd": 1205.8
   },
   {
     "start": 1917.72,
     "end": 1929.1,
     "text": "What of the thin and rotten ice he had felt under his feet all day, it seemed that he sensed disaster close at hand, out there ahead on the ice where his master was trying to drive him.",
     "translation": "Từ lớp băng mỏng và mục rỗng mà nó cảm nhận dưới chân suốt cả ngày hôm nay, dường như nó đánh hơi thấy thảm họa đang chực chờ ngay trước mắt, ngoài kia trên mặt băng nơi ông chủ nó đang cố xua nó lao ra.",
-    "para": 57
+    "para": 57,
+    "viStart": 1206.1,
+    "viEnd": 1213.54
   },
   {
     "start": 1929.5,
     "end": 1930.88,
     "text": "He refused to stir.",
     "translation": "Nó từ chối nhúc nhích.",
-    "para": 57
+    "para": 57,
+    "viStart": 1213.84,
+    "viEnd": 1214.72
   },
   {
     "start": 1931.8,
     "end": 1937.5,
     "text": "So greatly had he suffered, and so far gone was he, that the blows did not hurt much.",
     "translation": "Nó đã chịu đựng quá nhiều đau đớn và đã kiệt sức đến tận cùng, nên những cú đánh giờ đây chẳng còn đau đớn là bao.",
-    "para": 57
+    "para": 57,
+    "viStart": 1215.02,
+    "viEnd": 1219.42
   },
   {
     "start": 1938.56,
     "end": 1944.2,
     "text": "And as they continued to fall upon him, the spark of life within flickered and went down.",
     "translation": "Và khi những nhát gậy vẫn tiếp tục giáng xuống người nó, tia lửa sự sống bên trong chập chờn rồi lịm dần.",
-    "para": 57
+    "para": 57,
+    "viStart": 1219.72,
+    "viEnd": 1223.64
   },
   {
     "start": 1944.64,
     "end": 1945.7,
     "text": "It was nearly out.",
     "translation": "Nó sắp tắt hẳn rồi.",
-    "para": 57
+    "para": 57,
+    "viStart": 1223.94,
+    "viEnd": 1224.94
   },
   {
     "start": 1946.32,
     "end": 1948.04,
     "text": "He felt strangely numb.",
     "translation": "Nó cảm thấy tê dại một cách kỳ lạ.",
-    "para": 57
+    "para": 57,
+    "viStart": 1225.24,
+    "viEnd": 1226.76
   },
   {
     "start": 1948.62,
     "end": 1953.0,
     "text": "As though from a great distance, he was aware that he was being beaten.",
     "translation": "Như thể từ một nơi rất xa xôi, nó mơ hồ nhận ra mình đang bị đánh đập.",
-    "para": 57
+    "para": 57,
+    "viStart": 1227.06,
+    "viEnd": 1229.9
   },
   {
     "start": 1953.76,
     "end": 1956.32,
     "text": "The last sensations of pain left him.",
     "translation": "Những cảm giác đau đớn cuối cùng cũng lìa khỏi nó.",
-    "para": 57
+    "para": 57,
+    "viStart": 1230.2,
+    "viEnd": 1232.0
   },
   {
     "start": 1956.74,
     "end": 1962.84,
     "text": "He no longer felt anything, though very faintly he could hear the impact of the club upon his body.",
     "translation": "Nó không còn cảm thấy gì nữa, dù rất mơ hồ nó vẫn nghe thấy tiếng chiếc gậy nện thình thịch lên thân thể mình.",
-    "para": 57
+    "para": 57,
+    "viStart": 1232.3,
+    "viEnd": 1236.34
   },
   {
     "start": 1963.54,
     "end": 1967.08,
     "text": "But it was no longer his body, it seemed so far away.",
     "translation": "Nhưng đó dường như không còn là thân thể của nó nữa, nó nghe sao quá đỗi xa vời.",
-    "para": 57
+    "para": 57,
+    "viStart": 1236.64,
+    "viEnd": 1239.8
   },
   {
     "start": 1967.92,
     "end": 1978.98,
     "text": "And then, suddenly, without warning, uttering a cry that was inarticulate and more like the cry of an animal, John Thornton sprang upon the man who wielded the club.",
     "translation": "Và rồi, bất thình lình, không một lời báo trước, bật ra một tiếng gầm rời rạc nghe giống tiếng thú dữ hơn là tiếng người, John Thornton lao bổ vào kẻ đang vung gậy.",
-    "para": 58
+    "para": 58,
+    "viStart": 1240.3,
+    "viEnd": 1246.66
   },
   {
     "start": 1980.06,
     "end": 1983.46,
     "text": "Hal was hurled backward, as though struck by a falling tree.",
     "translation": "Hal bị hất văng ngược ra sau, như thể bị một thân cây đổ ập trúng người.",
-    "para": 58
+    "para": 58,
+    "viStart": 1246.96,
+    "viEnd": 1249.64
   },
   {
     "start": 1983.98,
     "end": 1985.1,
     "text": "Mercedes screamed.",
     "translation": "Mercedes hét thất thanh.",
-    "para": 58
+    "para": 58,
+    "viStart": 1249.94,
+    "viEnd": 1251.14
   },
   {
     "start": 1985.82,
     "end": 1992.74,
     "text": "Charles looked on wistfully, wiped his watery eyes, but did not get up because of his stiffness.",
     "translation": "Charles đưa mắt nhìn đầy vẻ buồn bã, lau đôi mắt ươn ướt, nhưng không đứng dậy nổi vì cả người cứng đờ.",
-    "para": 58
+    "para": 58,
+    "viStart": 1251.44,
+    "viEnd": 1255.36
   },
   {
     "start": 1993.86,
     "end": 2000.12,
     "text": "John Thornton stood over Buck, struggling to control himself, too convulsed with rage to speak.",
     "translation": "John Thornton đứng che ngang trên người Buck, cố gắng kìm chế bản thân, toàn thân run lên vì phẫn nộ đến nghẹn lời.",
-    "para": 59
+    "para": 59,
+    "viStart": 1255.86,
+    "viEnd": 1260.1
   },
   {
     "start": 2000.88,
     "end": 2006.88,
     "text": "“If you strike that dog again, I’ll kill you,” he at last managed to say in a choking voice.",
     "translation": "“Mày mà đánh con chó đó thêm một lần nữa, tao giết mày đấy,” cuối cùng ông cũng thốt lên được bằng giọng nghẹn đặc.",
-    "para": 60
+    "para": 60,
+    "viStart": 1260.6,
+    "viEnd": 1264.96
   },
   {
     "start": 2007.72,
     "end": 2012.82,
     "text": "“It’s my dog,” Hal replied, wiping the blood from his mouth as he came back.",
     "translation": "“Nó là chó của tao,” Hal gằn giọng đáp, quệt máu trên miệng khi lồm cồm quay lại.",
-    "para": 61
+    "para": 61,
+    "viStart": 1265.46,
+    "viEnd": 1268.54
   },
   {
     "start": 2013.44,
     "end": 2015.54,
     "text": "“Get out of my way, or I’ll fix you.",
     "translation": "“Tránh ra khỏi đường tao, không tao xử đẹp mày luôn.",
-    "para": 61
+    "para": 61,
+    "viStart": 1268.84,
+    "viEnd": 1270.84
   },
   {
     "start": 2015.74,
     "end": 2016.8,
     "text": "I’m going to Dawson.”",
     "translation": "Tao phải đi Dawson.”",
-    "para": 61
+    "para": 61,
+    "viStart": 1271.14,
+    "viEnd": 1271.98
   },
   {
     "start": 2017.8,
     "end": 2022.84,
     "text": "Thornton stood between him and Buck, and evinced no intention of getting out of the way.",
     "translation": "Thornton đứng chắn giữa hắn và Buck, chẳng mảy may có ý định tránh đường.",
-    "para": 62
+    "para": 62,
+    "viStart": 1272.48,
+    "viEnd": 1275.2
   },
   {
     "start": 2024.12,
     "end": 2025.54,
     "text": "Hal drew his long hunting-knife.",
     "translation": "Hal rút phắt con dao đi săn dài ra.",
-    "para": 62
+    "para": 62,
+    "viStart": 1275.5,
+    "viEnd": 1276.98
   },
   {
     "start": 2025.86,
     "end": 2032.18,
     "text": "Mercedes screamed, cried, laughed, and manifested the chaotic abandonment of hysteria.",
     "translation": "Mercedes gào thét, khóc lóc, cười điên dại, rơi vào trạng thái kích động loạn trí không còn kiểm soát nổi.",
-    "para": 62
+    "para": 62,
+    "viStart": 1277.28,
+    "viEnd": 1281.52
   },
   {
     "start": 2033.2,
     "end": 2038.2,
     "text": "Thornton rapped Hal’s knuckles with the axe-handle, knocking the knife to the ground.",
     "translation": "Thornton vung chiếc cán rìu gõ mạnh vào khớp tay Hal, đánh văng con dao xuống đất.",
-    "para": 62
+    "para": 62,
+    "viStart": 1281.82,
+    "viEnd": 1284.82
   },
   {
     "start": 2039.0,
     "end": 2042.34,
     "text": "He rapped his knuckles again as he tried to pick it up.",
     "translation": "Khi hắn cúi xuống định nhặt lên, ông lại gõ thêm một phát nữa vào khớp tay hắn.",
-    "para": 62
+    "para": 62,
+    "viStart": 1285.12,
+    "viEnd": 1287.92
   },
   {
     "start": 2042.56,
     "end": 2048.24,
     "text": "Then he stooped, picked it up himself, and with two strokes cut Buck’s traces.",
     "translation": "Rồi ông cúi xuống, tự tay nhặt con dao lên, và chỉ bằng hai nhát cắt gọn lỏn, ông chặt đứt dây kéo cho Buck.",
-    "para": 62
+    "para": 62,
+    "viStart": 1288.22,
+    "viEnd": 1292.7
   },
   {
     "start": 2049.26,
     "end": 2051.2,
     "text": "Hal had no fight left in him.",
     "translation": "Hal chẳng còn chút khí thế nào để đánh nhau nữa.",
-    "para": 63
+    "para": 63,
+    "viStart": 1293.2,
+    "viEnd": 1294.96
   },
   {
     "start": 2051.62,
     "end": 2059.84,
     "text": "Besides, his hands were full with his sister, or his arms, rather; while Buck was too near dead to be of further use in hauling the sled.",
     "translation": "Hơn nữa, hai tay hắn — đúng hơn là cả hai cánh tay hắn — đang bận giữ lấy chị gái; còn Buck thì đã gần đất xa trời, chẳng còn dùng để kéo xe được nữa.",
-    "para": 63
+    "para": 63,
+    "viStart": 1295.26,
+    "viEnd": 1301.42
   },
   {
     "start": 2060.76,
     "end": 2064.2,
     "text": "A few minutes later they pulled out from the bank and down the river.",
     "translation": "Vài phút sau, họ rời bờ và tiến xuôi theo dòng sông.",
-    "para": 63
+    "para": 63,
+    "viStart": 1301.72,
+    "viEnd": 1303.88
   },
   {
     "start": 2065.28,
     "end": 2073.92,
     "text": "Buck heard them go and raised his head to see, Pike was leading, Sol-leks was at the wheel, and between were Joe and Teek.",
     "translation": "Buck nghe tiếng họ đi liền ngẩng đầu lên nhìn: Pike đang dẫn đầu, Sol-leks kéo sát càng xe, còn ở giữa là Joe và Teek.",
-    "para": 63
+    "para": 63,
+    "viStart": 1304.18,
+    "viEnd": 1308.86
   },
   {
     "start": 2074.2,
     "end": 2076.48,
     "text": "They were limping and staggering.",
     "translation": "Chúng đi khập khiễng và loạng choạng.",
-    "para": 63
+    "para": 63,
+    "viStart": 1309.16,
+    "viEnd": 1310.4
   },
   {
     "start": 2077.56,
     "end": 2080.0,
     "text": "Mercedes was riding the loaded sled.",
     "translation": "Mercedes vẫn ngồi trên chiếc xe chất đầy hành lý.",
-    "para": 63
+    "para": 63,
+    "viStart": 1310.7,
+    "viEnd": 1312.78
   },
   {
     "start": 2080.9,
     "end": 2085.02,
     "text": "Hal guided at the gee-pole, and Charles stumbled along in the rear.",
     "translation": "Hal cầm cần lái điều hướng, còn Charles thì lảo đảo lê bước phía sau cùng.",
-    "para": 63
+    "para": 63,
+    "viStart": 1313.08,
+    "viEnd": 1315.76
   },
   {
     "start": 2085.88,
     "end": 2093.36,
     "text": "As Buck watched them, Thornton knelt beside him and with rough, kindly hands searched for broken bones.",
     "translation": "Trong lúc Buck dõi theo họ, Thornton quỳ xuống bên cạnh nó và dùng đôi bàn tay thô ráp mà dịu dàng nắn tìm xem có chiếc xương nào bị gãy không.",
-    "para": 64
+    "para": 64,
+    "viStart": 1316.26,
+    "viEnd": 1321.7
   },
   {
     "start": 2094.12,
     "end": 2103.44,
     "text": "By the time his search had disclosed nothing more than many bruises and a state of terrible starvation, the sled was a quarter of a mile away.",
     "translation": "Đến lúc ông kiểm tra xong và thấy không có gì ngoài vô số vết bầm tím cùng tình trạng đói lả thê thảm, chiếc xe trượt đã đi xa được một phần tư dặm.",
-    "para": 64
+    "para": 64,
+    "viStart": 1322.0,
+    "viEnd": 1327.88
   },
   {
     "start": 2103.94,
     "end": 2107.56,
     "text": "Dog and man watched it crawling along over the ice.",
     "translation": "Cả chó lẫn người cùng dõi mắt nhìn nó bò chầm chậm trên mặt băng.",
-    "para": 64
+    "para": 64,
+    "viStart": 1328.18,
+    "viEnd": 1330.58
   },
   {
     "start": 2108.48,
     "end": 2116.84,
     "text": "Suddenly, they saw its back end drop down, as into a rut, and the gee-pole, with Hal clinging to it, jerk into the air.",
     "translation": "Đột nhiên, họ thấy phần đuôi xe tụt xuống như sụp vào một rãnh sâu, còn chiếc cần lái, với Hal đang bám chặt lấy, bật tung lên không trung.",
-    "para": 64
+    "para": 64,
+    "viStart": 1330.88,
+    "viEnd": 1336.16
   },
   {
     "start": 2117.66,
     "end": 2119.84,
     "text": "Mercedes’s scream came to their ears.",
     "translation": "Tiếng hét thất thanh của Mercedes vọng tới tai họ.",
-    "para": 64
+    "para": 64,
+    "viStart": 1336.46,
+    "viEnd": 1338.58
   },
   {
     "start": 2120.62,
     "end": 2129.4,
     "text": "They saw Charles turn and make one step to run back, and then a whole section of ice give way and dogs and humans disappear.",
     "translation": "Họ thấy Charles quay phắt lại và bước được một bước định chạy ngược về, rồi cả một mảng băng lớn sụp xuống, và cả chó lẫn người đồng loạt biến mất.",
-    "para": 64
+    "para": 64,
+    "viStart": 1338.88,
+    "viEnd": 1344.32
   },
   {
     "start": 2129.4,
     "end": 2133.24,
     "text": "A yawning hole was all that was to be seen.",
     "translation": "Tất cả những gì còn nhìn thấy chỉ là một cái hố đen há rộng.",
-    "para": 64
+    "para": 64,
+    "viStart": 1344.62,
+    "viEnd": 1347.02
   },
   {
     "start": 2133.88,
     "end": 2135.82,
     "text": "The bottom had dropped out of the trail.",
     "translation": "Mặt đường cuối cùng đã sụp xuống.",
-    "para": 64
+    "para": 64,
+    "viStart": 1347.32,
+    "viEnd": 1348.48
   },
   {
     "start": 2137.48,
     "end": 2140.04,
     "text": "John Thornton and Buck looked at each other.",
     "translation": "John Thornton và Buck quay sang nhìn nhau.",
-    "para": 65
+    "para": 65,
+    "viStart": 1348.98,
+    "viEnd": 1350.7
   },
   {
     "start": 2141.04,
     "end": 2146.06,
     "text": "“You poor devil,” said John Thornton, and Buck licked his hand.",
     "translation": "“Tội nghiệp mày quá, con vật khốn khổ,” John Thornton khẽ nói, và Buck liếm lấy bàn tay ông.",
-    "para": 66
+    "para": 66,
+    "viStart": 1351.2,
+    "viEnd": 1355.04
   }
 ]
