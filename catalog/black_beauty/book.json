@@ -43,7 +43,9 @@
       "sentenceCount": 45,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_03_sewell_64kb.mp3",
       "durationMs": 510030,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/03_My_Breaking_In.vi.mp3",
+      "durationMsVi": 316896
     },
     {
       "index": 4,
