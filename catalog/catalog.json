@@ -170,6 +170,19 @@
       "sentenceCount": 9909,
       "totalDurationMs": 73752483,
       "coverFile": "cover.jpg"
+    },
+    {
+      "id": "the_call_of_the_wild",
+      "titleEn": "The Call of the Wild",
+      "titleVi": "Tiếng Gọi Nơi Hoang Dã",
+      "author": "Jack London",
+      "year": 1903,
+      "category": "Adventure",
+      "level": "B1",
+      "chapterCount": 7,
+      "sentenceCount": 1707,
+      "totalDurationMs": 12846135,
+      "coverFile": "cover.jpg"
     }
   ]
 }

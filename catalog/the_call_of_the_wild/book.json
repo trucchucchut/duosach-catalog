@@ -1,0 +1,89 @@
+{
+  "id": "the_call_of_the_wild",
+  "titleEn": "The Call of the Wild",
+  "titleVi": "Tiếng Gọi Nơi Hoang Dã",
+  "author": "Jack London",
+  "year": 1903,
+  "category": "Adventure",
+  "level": "B1",
+  "source": "Project Gutenberg #215 (Public Domain) · LibriVox #4480",
+  "chapters": [
+    {
+      "index": 1,
+      "slug": "01_Into_the_Primitive",
+      "titleEn": "Chapter I: Into the Primitive",
+      "titleVi": "Chương I: Bước vào thế giới hoang sơ",
+      "syncFile": "01_Into_the_Primitive.sync.json",
+      "sentenceCount": 196,
+      "audioUrl": "https://www.archive.org/download/callofthewild_tc_1010_librivox/callofthewild_1_london_64kb.mp3",
+      "durationMs": 1506978,
+      "whisperAligned": true
+    },
+    {
+      "index": 2,
+      "slug": "02_The_Law_of_Club_and_Fang",
+      "titleEn": "Chapter II: The Law of Club and Fang",
+      "titleVi": "Chương II: Luật của dùi cui và răng nanh",
+      "syncFile": "02_The_Law_of_Club_and_Fang.sync.json",
+      "sentenceCount": 169,
+      "audioUrl": "https://www.archive.org/download/callofthewild_tc_1010_librivox/callofthewild_2_london_64kb.mp3",
+      "durationMs": 1361181,
+      "whisperAligned": true
+    },
+    {
+      "index": 3,
+      "slug": "03_The_Dominant_Primordial_Beast",
+      "titleEn": "Chapter III: The Dominant Primordial Beast",
+      "titleVi": "Chương III: Mãnh thú nguyên thủy thống trị",
+      "syncFile": "03_The_Dominant_Primordial_Beast.sync.json",
+      "sentenceCount": 280,
+      "audioUrl": "https://www.archive.org/download/callofthewild_tc_1010_librivox/callofthewild_3_london_64kb.mp3",
+      "durationMs": 2065966,
+      "whisperAligned": true
+    },
+    {
+      "index": 4,
+      "slug": "04_Who_Has_Won_to_Mastership",
+      "titleEn": "Chapter IV: Who Has Won to Mastership",
+      "titleVi": "Chương IV: Kẻ giành quyền làm chủ",
+      "syncFile": "04_Who_Has_Won_to_Mastership.sync.json",
+      "sentenceCount": 185,
+      "audioUrl": "https://www.archive.org/download/callofthewild_tc_1010_librivox/callofthewild_4_london_64kb.mp3",
+      "durationMs": 1331274,
+      "whisperAligned": true
+    },
+    {
+      "index": 5,
+      "slug": "05_The_Toil_of_Trace_and_Trail",
+      "titleEn": "Chapter V: The Toil of Trace and Trail",
+      "titleVi": "Chương V: Nỗi nhọc nhằn nơi đường kéo xe",
+      "syncFile": "05_The_Toil_of_Trace_and_Trail.sync.json",
+      "sentenceCount": 346,
+      "audioUrl": "https://www.archive.org/download/callofthewild_tc_1010_librivox/callofthewild_5_london_64kb.mp3",
+      "durationMs": 2159032,
+      "whisperAligned": true
+    },
+    {
+      "index": 6,
+      "slug": "06_For_the_Love_of_a_Man",
+      "titleEn": "Chapter VI: For the Love of a Man",
+      "titleVi": "Chương VI: Vì tình yêu dành cho một con người",
+      "syncFile": "06_For_the_Love_of_a_Man.sync.json",
+      "sentenceCount": 264,
+      "audioUrl": "https://www.archive.org/download/callofthewild_tc_1010_librivox/callofthewild_6_london_64kb.mp3",
+      "durationMs": 1923860,
+      "whisperAligned": true
+    },
+    {
+      "index": 7,
+      "slug": "07_The_Sounding_of_the_Call",
+      "titleEn": "Chapter VII: The Sounding of the Call",
+      "titleVi": "Chương VII: Tiếng gọi vang lên",
+      "syncFile": "07_The_Sounding_of_the_Call.sync.json",
+      "sentenceCount": 267,
+      "audioUrl": "https://www.archive.org/download/callofthewild_tc_1010_librivox/callofthewild_7_london_64kb.mp3",
+      "durationMs": 2497844,
+      "whisperAligned": true
+    }
+  ]
+}
