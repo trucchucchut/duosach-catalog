@@ -212,7 +212,9 @@
       "sentenceCount": 62,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_16_sewell_64kb.mp3",
       "durationMs": 481981,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/16_The_Fire.vi.mp3",
+      "durationMsVi": 306264
     },
     {
       "index": 17,
@@ -504,7 +506,9 @@
       "sentenceCount": 33,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_40_sewell_64kb.mp3",
       "durationMs": 271900,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/40_Poor_Ginger.vi.mp3",
+      "durationMsVi": 171744
     },
     {
       "index": 41,
@@ -515,7 +519,9 @@
       "sentenceCount": 36,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_41_sewell_64kb.mp3",
       "durationMs": 334488,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/41_The_Butcher.vi.mp3",
+      "durationMsVi": 232272
     },
     {
       "index": 42,
