@@ -290,7 +290,9 @@
       "sentenceCount": 52,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_22_sewell_64kb.mp3",
       "durationMs": 445771,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/22_Earlshall.vi.mp3",
+      "durationMsVi": 305856
     },
     {
       "index": 23,
@@ -594,7 +596,9 @@
       "sentenceCount": 53,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_46_sewell_64kb.mp3",
       "durationMs": 418451,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/46_Jakes_and_the_Lady.vi.mp3",
+      "durationMsVi": 282168
     },
     {
       "index": 47,
