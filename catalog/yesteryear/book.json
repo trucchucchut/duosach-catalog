@@ -125,9 +125,48 @@
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/09_Chapter_05.vi.mp3",
       "durationMsVi": 218472
+    },
+    {
+      "index": 10,
+      "slug": "10_Chapter_06",
+      "titleEn": "Chapter 6",
+      "titleVi": "Chương 6",
+      "syncFile": "10_Chapter_06.sync.json",
+      "sentenceCount": 211,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/10_Chapter_06.mp3",
+      "durationMs": 709920,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/10_Chapter_06.vi.mp3",
+      "durationMsVi": 822960
+    },
+    {
+      "index": 11,
+      "slug": "11_Chapter_07",
+      "titleEn": "Chapter 7",
+      "titleVi": "Chương 7",
+      "syncFile": "11_Chapter_07.sync.json",
+      "sentenceCount": 140,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/11_Chapter_07.mp3",
+      "durationMs": 392976,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/11_Chapter_07.vi.mp3",
+      "durationMsVi": 467472
+    },
+    {
+      "index": 12,
+      "slug": "12_Chapter_08",
+      "titleEn": "Chapter 8",
+      "titleVi": "Chương 8",
+      "syncFile": "12_Chapter_08.sync.json",
+      "sentenceCount": 145,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/12_Chapter_08.mp3",
+      "durationMs": 425712,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/12_Chapter_08.vi.mp3",
+      "durationMsVi": 501984
     }
   ],
-  "totalTime": "1:28:30",
+  "totalTime": "1:53:58",
   "whisperAligned": true,
   "coverFile": "cover.jpg"
 }
