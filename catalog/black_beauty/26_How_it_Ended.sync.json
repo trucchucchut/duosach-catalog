@@ -4,377 +4,485 @@
     "end": 13.38,
     "text": "Chapter 26: How it Ended",
     "translation": "Chương 26: Kết cục của câu chuyện",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.56
   },
   {
     "start": 14.94,
     "end": 20.28,
     "text": "It must have been nearly midnight when I heard at a great distance the sound of a horse's feet.",
     "translation": "Hẳn đã gần nửa đêm khi tôi nghe thấy từ rất xa vọng lại tiếng vó ngựa.",
-    "para": 1
+    "para": 1,
+    "viStart": 2.06,
+    "viEnd": 4.7
   },
   {
     "start": 21.14,
     "end": 25.16,
     "text": "Sometimes the sound died away, then it grew clearer again and nearer.",
     "translation": "Có lúc âm thanh ấy chìm dần đi, rồi lại rõ dần và gần hơn.",
-    "para": 1
+    "para": 1,
+    "viStart": 5.0,
+    "viEnd": 7.52
   },
   {
     "start": 25.96,
     "end": 34.46,
     "text": "The road to Earlshall led through woods that belonged to the earl; the sound came in that direction, and I hoped it might be some one coming in search of us.",
     "translation": "Con đường về Earlshall chạy xuyên qua những khu rừng thuộc quyền sở hữu của ngài Bá tước; tiếng vó ngựa vọng tới từ hướng đó, nên tôi hy vọng đó là ai đó đang đi tìm chúng tôi.",
-    "para": 1
+    "para": 1,
+    "viStart": 7.82,
+    "viEnd": 14.22
   },
   {
     "start": 35.72,
     "end": 44.28,
     "text": "As the sound came nearer and nearer I was almost sure I could distinguish Ginger's step; a little nearer still, and I could tell she was in the dog-cart.",
     "translation": "Khi âm thanh càng lúc càng gần, tôi gần như chắc chắn mình nhận ra tiếng bước chân của Ginger; lại gần thêm chút nữa, tôi biết ngay cô đang kéo chiếc xe ngựa nhỏ hai bánh.",
-    "para": 1
+    "para": 1,
+    "viStart": 14.52,
+    "viEnd": 20.44
   },
   {
     "start": 45.4,
     "end": 50.88,
     "text": "I neighed loudly, and was overjoyed to hear an answering neigh from Ginger, and men's voices.",
     "translation": "Tôi hí vang thật lớn, và mừng rỡ khôn xiết khi nghe tiếng hí đáp lại của Ginger cùng giọng nói của mấy người đàn ông.",
-    "para": 1
+    "para": 1,
+    "viStart": 20.74,
+    "viEnd": 24.98
   },
   {
     "start": 52.2,
     "end": 57.24,
     "text": "They came slowly over the stones, and stopped at the dark figure that lay upon the ground.",
     "translation": "Họ chầm chậm đi qua đoạn đường đá, rồi dừng lại bên bóng người đen sẫm đang nằm trên mặt đất.",
-    "para": 1
+    "para": 1,
+    "viStart": 25.28,
+    "viEnd": 28.76
   },
   {
     "start": 58.58,
     "end": 61.82,
     "text": "One of the men jumped out, and stooped down over it.",
     "translation": "Một người đàn ông nhảy xuống xe và cúi rạp xuống xem.",
-    "para": 2
+    "para": 2,
+    "viStart": 29.26,
+    "viEnd": 31.3
   },
   {
     "start": 62.1,
     "end": 66.22,
     "text": "“It is Reuben,” he said, “and he does not stir!”",
     "translation": "“Là Reuben,” anh ta nói, “và anh ấy không còn nhúc nhích nữa!”",
-    "para": 2
+    "para": 2,
+    "viStart": 31.6,
+    "viEnd": 34.08
   },
   {
     "start": 66.22,
     "end": 68.84,
     "text": "The other man followed, and bent over him.",
     "translation": "Người đàn ông kia bước theo xuống và cúi nhìn anh.",
-    "para": 3
+    "para": 3,
+    "viStart": 34.58,
+    "viEnd": 36.3
   },
   {
     "start": 69.14,
     "end": 73.36,
     "text": "“He's dead,” he said; “feel how cold his hands are.”",
     "translation": "“Anh ấy chết rồi,” người đó nói, “sờ xem tay anh ấy lạnh ngắt rồi đây này.”",
-    "para": 3
+    "para": 3,
+    "viStart": 36.6,
+    "viEnd": 39.64
   },
   {
     "start": 74.32,
     "end": 79.0,
     "text": "They raised him up, but there was no life, and his hair was soaked with blood.",
     "translation": "Họ nâng anh dậy, nhưng không còn chút sự sống nào nữa, và mái tóc anh ướt đẫm máu.",
-    "para": 4
+    "para": 4,
+    "viStart": 40.14,
+    "viEnd": 43.34
   },
   {
     "start": 79.96,
     "end": 82.6,
     "text": "They laid him down again, and came and looked at me.",
     "translation": "Họ đặt anh nằm xuống trở lại, rồi bước tới xem xét tôi.",
-    "para": 4
+    "para": 4,
+    "viStart": 43.64,
+    "viEnd": 45.96
   },
   {
     "start": 83.02,
     "end": 84.06,
     "text": "They soon saw my cut knees.",
     "translation": "Họ lập tức nhìn thấy hai đầu gối bị rách nát của tôi.",
-    "para": 4
+    "para": 4,
+    "viStart": 46.26,
+    "viEnd": 48.26
   },
   {
     "start": 85.6,
     "end": 88.32,
     "text": "“Why, the horse has been down and thrown him!",
     "translation": "“Trời ơi, con ngựa bị ngã và hất văng anh ấy xuống rồi!",
-    "para": 5
+    "para": 5,
+    "viStart": 48.76,
+    "viEnd": 51.04
   },
   {
     "start": 88.56,
     "end": 90.76,
     "text": "Who would have thought the black horse would have done that?",
     "translation": "Ai mà ngờ con ngựa ô lại ngã được cơ chứ?",
-    "para": 5
+    "para": 5,
+    "viStart": 51.34,
+    "viEnd": 53.06
   },
   {
     "start": 91.16,
     "end": 92.46,
     "text": "Nobody thought he could fall.",
     "translation": "Chẳng ai nghĩ nó có thể ngã cả.",
-    "para": 5
+    "para": 5,
+    "viStart": 53.36,
+    "viEnd": 54.76
   },
   {
     "start": 93.32,
     "end": 94.94,
     "text": "Reuben must have been lying here for hours!",
     "translation": "Reuben hẳn đã nằm đây hàng giờ liền rồi!",
-    "para": 5
+    "para": 5,
+    "viStart": 55.06,
+    "viEnd": 56.74
   },
   {
     "start": 95.74,
     "end": 98.38,
     "text": "Odd, too, that the horse has not moved from the place.”",
     "translation": "Cũng lạ thật, con ngựa chẳng hề bỏ đi khỏi chỗ này.”",
-    "para": 5
+    "para": 5,
+    "viStart": 57.04,
+    "viEnd": 59.08
   },
   {
     "start": 99.76,
     "end": 101.6,
     "text": "Robert then attempted to lead me forward.",
     "translation": "Sau đó Robert thử dắt tôi bước lên.",
-    "para": 6
+    "para": 6,
+    "viStart": 59.58,
+    "viEnd": 61.14
   },
   {
     "start": 102.24,
     "end": 104.4,
     "text": "I made a step, but almost fell again.",
     "translation": "Tôi nhích được một bước thì suýt ngã khuỵu lần nữa.",
-    "para": 6
+    "para": 6,
+    "viStart": 61.44,
+    "viEnd": 63.16
   },
   {
     "start": 104.4,
     "end": 106.04,
     "text": "“Halloo!",
     "translation": "“Trời đất ơi!",
-    "para": 7
+    "para": 7,
+    "viStart": 63.66,
+    "viEnd": 64.26
   },
   {
     "start": 106.04,
     "end": 108.06,
     "text": "he's bad in his foot as well as his knees.",
     "translation": "Chân nó cũng bị thương nặng chẳng kém gì đầu gối.",
-    "para": 7
+    "para": 7,
+    "viStart": 64.56,
+    "viEnd": 66.32
   },
   {
     "start": 108.74,
     "end": 113.0,
     "text": "Look here--his hoof is cut all to pieces; he might well come down, poor fellow!",
     "translation": "Nhìn đây này, móng nó bị cứa nát cả ra; thảo nào nó ngã, tội nghiệp con vật!",
-    "para": 7
+    "para": 7,
+    "viStart": 66.62,
+    "viEnd": 69.78
   },
   {
     "start": 113.74,
     "end": 116.32,
     "text": "I tell you what, Ned, I'm afraid it hasn't been all right with Reuben.",
     "translation": "Tôi nói cho anh biết nhé, Ned, tôi e rằng Reuben đã không tỉnh táo đâu.",
-    "para": 7
+    "para": 7,
+    "viStart": 70.08,
+    "viEnd": 72.96
   },
   {
     "start": 117.4,
     "end": 120.6,
     "text": "Just think of his riding a horse over these stones without a shoe!",
     "translation": "Thử nghĩ xem làm sao anh ấy lại cưỡi ngựa qua đống đá này khi nó đã mất một chiếc móng cơ chứ!",
-    "para": 7
+    "para": 7,
+    "viStart": 73.26,
+    "viEnd": 76.86
   },
   {
     "start": 121.22,
     "end": 125.52,
     "text": "Why, if he had been in his right senses he would just as soon have tried to ride him over the moon.",
     "translation": "Nếu tỉnh táo thì đời nào anh ấy làm thế, thà bảo anh ấy cưỡi ngựa bay lên mặt trăng còn hơn.",
-    "para": 7
+    "para": 7,
+    "viStart": 77.16,
+    "viEnd": 80.68
   },
   {
     "start": 126.46,
     "end": 128.92,
     "text": "I'm afraid it has been the old thing over again.",
     "translation": "Tôi sợ lại là cái tật cũ tái phát rồi.",
-    "para": 7
+    "para": 7,
+    "viStart": 80.98,
+    "viEnd": 82.66
   },
   {
     "start": 129.88,
     "end": 130.03,
     "text": "Poor Susan!",
     "translation": "Tội nghiệp Susan!",
-    "para": 7
+    "para": 7,
+    "viStart": 82.96,
+    "viEnd": 83.72
   },
   {
     "start": 131.14,
     "end": 134.56,
     "text": "she looked awfully pale when she came to my house to ask if he had not come home.",
     "translation": "Trông chị ấy tái mét cả mặt khi sang nhà tôi hỏi xem anh ấy đã về chưa.",
-    "para": 7
+    "para": 7,
+    "viStart": 84.02,
+    "viEnd": 87.02
   },
   {
     "start": 134.96,
     "end": 139.56,
     "text": "She made believe she was not a bit anxious, and talked of a lot of things that might have kept him.",
     "translation": "Chị ấy cố làm ra vẻ mình chẳng lo lắng chút nào, cứ kể đủ thứ chuyện có thể làm anh ấy về muộn.",
-    "para": 7
+    "para": 7,
+    "viStart": 87.32,
+    "viEnd": 91.16
   },
   {
     "start": 140.08,
     "end": 142.72,
     "text": "But for all that she begged me to go and meet him.",
     "translation": "Ấy thế mà chị ấy vẫn nài nỉ tôi đi đón anh ấy cho bằng được.",
-    "para": 7
+    "para": 7,
+    "viStart": 91.46,
+    "viEnd": 93.9
   },
   {
     "start": 142.96,
     "end": 144.2,
     "text": "But what must we do?",
     "translation": "Nhưng giờ chúng ta phải làm sao đây?",
-    "para": 7
+    "para": 7,
+    "viStart": 94.2,
+    "viEnd": 95.56
   },
   {
     "start": 144.58,
     "end": 148.16,
     "text": "There's the horse to get home as well as the body, and that will be no easy matter.”",
     "translation": "Vừa phải đưa con ngựa về, vừa phải đưa thi thể anh ấy về, thật chẳng dễ dàng chút nào.”",
-    "para": 7
+    "para": 7,
+    "viStart": 95.86,
+    "viEnd": 99.38
   },
   {
     "start": 150.3,
     "end": 157.44,
     "text": "Then followed a conversation between them, till it was agreed that Robert, as the groom, should lead me, and that Ned must take the body.",
     "translation": "Rồi hai người bàn bạc một hồi, cho đến khi thống nhất rằng Robert, vốn là người giữ ngựa, sẽ dắt tôi đi bộ về, còn Ned thì chở thi thể về trước.",
-    "para": 8
+    "para": 8,
+    "viStart": 99.88,
+    "viEnd": 105.52
   },
   {
     "start": 158.76,
     "end": 167.3,
     "text": "It was a hard job to get it into the dog-cart, for there was no one to hold Ginger; but she knew as well as I did what was going on, and stood as still as a stone.",
     "translation": "Đưa thi thể lên chiếc xe ngựa nhỏ hai bánh quả là một việc khó khăn vì chẳng có ai giữ Ginger; nhưng cô ấy hiểu rõ chuyện gì đang xảy ra chẳng kém gì tôi, nên cô đứng yên phăng phắc như một pho tượng đá.",
-    "para": 8
+    "para": 8,
+    "viStart": 105.82,
+    "viEnd": 114.1
   },
   {
     "start": 168.72,
     "end": 173.8,
     "text": "I noticed that, because, if she had a fault, it was that she was impatient in standing.",
     "translation": "Tôi để ý thấy điều đó, bởi nếu cô có một khuyết điểm thì chính là tính hay sốt ruột khi phải đứng yên một chỗ.",
-    "para": 8
+    "para": 8,
+    "viStart": 114.4,
+    "viEnd": 118.64
   },
   {
     "start": 176.06,
     "end": 186.18,
     "text": "Ned started off very slowly with his sad load, and Robert came and looked at my foot again; then he took his handkerchief and bound it closely round, and so he led me home.",
     "translation": "Ned chầm chậm đánh xe đi với gánh nặng đau thương ấy, còn Robert quay lại xem xét bàn chân tôi một lần nữa; rồi anh lấy chiếc khăn tay băng bó thật chặt quanh chân tôi và dắt tôi về nhà.",
-    "para": 9
+    "para": 9,
+    "viStart": 119.14,
+    "viEnd": 126.3
   },
   {
     "start": 187.06,
     "end": 190.78,
     "text": "I shall never forget that night walk; it was more than three miles.",
     "translation": "Tôi sẽ không bao giờ quên chặng đường đi bộ trong đêm ấy; quãng đường dài hơn ba dặm.",
-    "para": 9
+    "para": 9,
+    "viStart": 126.6,
+    "viEnd": 129.72
   },
   {
     "start": 191.96,
     "end": 197.38,
     "text": "Robert led me on very slowly, and I limped and hobbled on as well as I could with great pain.",
     "translation": "Robert dắt tôi đi rất chậm rãi, còn tôi thì tập tễnh khập khiễng bước theo hết sức mình trong cơn đau đớn tột cùng.",
-    "para": 9
+    "para": 9,
+    "viStart": 130.02,
+    "viEnd": 134.22
   },
   {
     "start": 198.52,
     "end": 204.58,
     "text": "I am sure he was sorry for me, for he often patted and encouraged me, talking to me in a pleasant voice.",
     "translation": "Tôi chắc chắn anh rất thương tôi, vì anh luôn vỗ về, khích lệ và trò chuyện với tôi bằng giọng nói thật dịu dàng.",
-    "para": 9
+    "para": 9,
+    "viStart": 134.52,
+    "viEnd": 138.72
   },
   {
     "start": 205.94,
     "end": 222.86,
     "text": "At last I reached my own box, and had some corn; and after Robert had wrapped up my knees in wet cloths, he tied up my foot in a bran poultice, to draw out the heat and cleanse it before the horse-doctor saw it in the morning, and I managed to get myself down on the straw, and slept in spite of the pain.",
     "translation": "Cuối cùng tôi cũng về được đến ô chuồng của mình và được ăn chút ngũ cốc; sau khi Robert quấn khăn ướt quanh hai đầu gối tôi, anh buộc một bọc thuốc đắp bằng cám vào bàn chân tôi để hút bớt hơi nóng và làm sạch vết thương trước khi bác sĩ thú y tới khám vào sáng hôm sau; tôi cố xoay xở nằm xuống lớp rơm và thiếp đi bất chấp cơn đau.",
-    "para": 10
+    "para": 10,
+    "viStart": 139.22,
+    "viEnd": 152.36
   },
   {
     "start": 224.24,
     "end": 234.14,
     "text": "The next day after the farrier had examined my wounds, he said he hoped the joint was not injured; and if so, I should not be spoiled for work, but I should never lose the blemish.",
     "translation": "Hôm sau, sau khi người thợ đóng móng thú y kiểm tra các vết thương của tôi, ông nói ông hy vọng phần khớp không bị tổn thương; nếu đúng vậy thì tôi sẽ không bị mất khả năng làm việc, nhưng sẽ không bao giờ xóa hết được vết sẹo.",
-    "para": 11
+    "para": 11,
+    "viStart": 152.86,
+    "viEnd": 161.26
   },
   {
     "start": 235.48,
     "end": 240.34,
     "text": "I believe they did the best to make a good cure, but it was a long and painful one.",
     "translation": "Tôi tin họ đã làm mọi cách tốt nhất để chữa lành cho tôi, nhưng đó là một quá trình điều trị lâu dài và đầy đau đớn.",
-    "para": 11
+    "para": 11,
+    "viStart": 161.56,
+    "viEnd": 166.12
   },
   {
     "start": 240.88,
     "end": 255.82,
     "text": "Proud flesh, as they called it, came up in my knees, and was burned out with caustic; and when at last it was healed, they put a blistering fluid over the front of both knees to bring all the hair off; they had some reason for this, and I suppose it was all right.",
     "translation": "Thứ mà họ gọi là thịt thừa lồi lên ở đầu gối tôi và đã bị đốt bằng thuốc ăn da; đến khi vết thương cuối cùng cũng lành, họ lại bôi một thứ thuốc làm phồng rộp lên mặt trước cả hai đầu gối để làm rụng hết lông đi; họ hẳn có lý do riêng cho việc ấy, và tôi cho rằng làm vậy là đúng.",
-    "para": 11
+    "para": 11,
+    "viStart": 166.42,
+    "viEnd": 177.12
   },
   {
     "start": 256.98,
     "end": 261.94,
     "text": "As Smith's death had been so sudden, and no one was there to see it, there was an inquest held.",
     "translation": "Vì cái chết của Smith quá đột ngột và không có ai chứng kiến, người ta đã mở một cuộc điều tra.",
-    "para": 12
+    "para": 12,
+    "viStart": 177.62,
+    "viEnd": 181.46
   },
   {
     "start": 262.84,
     "end": 269.72,
     "text": "The landlord and hostler at the White Lion, with several other people, gave evidence that he was intoxicated when he started from the inn.",
     "translation": "Ông chủ quán trọ và người giữ ngựa ở White Lion, cùng vài người khác, đã làm chứng rằng anh đã say rượu lúc rời khỏi quán.",
-    "para": 12
+    "para": 12,
+    "viStart": 181.76,
+    "viEnd": 186.44
   },
   {
     "start": 270.64,
     "end": 280.64,
     "text": "The keeper of the toll-gate said he rode at a hard gallop through the gate; and my shoe was picked up among the stones, so that the case was quite plain to them, and I was cleared of all blame.",
     "translation": "Người gác trạm thu phí thì khai rằng anh đã phi nước đại qua trạm; còn chiếc móng sắt của tôi được nhặt thấy giữa đống đá, nên mọi chuyện trở nên rõ ràng rành mạch trước mắt họ, và tôi được minh oan hoàn toàn.",
-    "para": 12
+    "para": 12,
+    "viStart": 186.74,
+    "viEnd": 194.34
   },
   {
     "start": 281.98,
     "end": 283.5,
     "text": "Everybody pitied Susan.",
     "translation": "Ai nấy đều thương cảm cho Susan.",
-    "para": 13
+    "para": 13,
+    "viStart": 194.84,
+    "viEnd": 196.28
   },
   {
     "start": 284.38,
     "end": 289.84,
     "text": "She was nearly out of her mind; she kept saying over and over again, “Oh!",
     "translation": "Chị gần như hóa dại; chị cứ lặp đi lặp lại mãi không thôi: “Ôi!",
-    "para": 13
+    "para": 13,
+    "viStart": 196.58,
+    "viEnd": 199.38
   },
   {
     "start": 289.92,
     "end": 292.08,
     "text": "he was so good--so good!",
     "translation": "Anh ấy tốt biết bao, tốt biết bao!",
-    "para": 13
+    "para": 13,
+    "viStart": 199.68,
+    "viEnd": 201.04
   },
   {
     "start": 292.4,
     "end": 296.74,
     "text": "It was all that cursed drink; why will they sell that cursed drink?",
     "translation": "Tất cả là tại thứ rượu đáng nguyền rủa ấy; tại sao người ta lại đi bán cái thứ rượu đáng nguyền rủa ấy cơ chứ?",
-    "para": 13
+    "para": 13,
+    "viStart": 201.34,
+    "viEnd": 205.26
   },
   {
     "start": 297.14,
     "end": 297.4,
     "text": "Oh Reuben, Reuben!”",
     "translation": "Ôi Reuben, Reuben ơi!”",
-    "para": 13
+    "para": 13,
+    "viStart": 205.56,
+    "viEnd": 206.68
   },
   {
     "start": 299.78,
     "end": 315.78,
     "text": "So she went on till after he was buried; and then, as she had no home or relations, she, with her six little children, was obliged once more to leave the pleasant home by the tall oak-trees, and go into that great gloomy Union House.",
     "translation": "Chị cứ khóc than như thế cho đến sau khi anh được chôn cất; rồi vì không có nhà cửa hay họ hàng nương tựa, chị cùng sáu đứa con nhỏ lại một lần nữa buộc phải rời bỏ ngôi nhà êm ấm bên những cây sồi cao lớn, để bước vào khu nhà tế bần Union House rộng lớn và ảm đạm kia.",
-    "para": 13
+    "para": 13,
+    "viStart": 206.98,
+    "viEnd": 217.2
   }
 ]

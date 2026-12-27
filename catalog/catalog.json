@@ -172,19 +172,6 @@
       "coverFile": "cover.jpg"
     },
     {
-      "id": "black_beauty",
-      "titleEn": "Black Beauty",
-      "titleVi": "Ngựa Ô Yêu Dấu",
-      "author": "Anna Sewell",
-      "year": 1877,
-      "category": "Classic Fiction",
-      "level": "A2",
-      "chapterCount": 49,
-      "sentenceCount": 2615,
-      "totalDurationMs": 20578429,
-      "coverFile": "cover.jpg"
-    },
-    {
       "id": "the_call_of_the_wild",
       "titleEn": "The Call of the Wild",
       "titleVi": "Tiếng Gọi Nơi Hoang Dã",
@@ -195,6 +182,19 @@
       "chapterCount": 7,
       "sentenceCount": 1707,
       "totalDurationMs": 12846135,
+      "coverFile": "cover.jpg"
+    },
+    {
+      "id": "black_beauty",
+      "titleEn": "Black Beauty",
+      "titleVi": "Ngựa Ô Yêu Dấu",
+      "author": "Anna Sewell",
+      "year": 1877,
+      "category": "Classic Fiction",
+      "level": "A2",
+      "chapterCount": 49,
+      "sentenceCount": 2615,
+      "totalDurationMs": 20578429,
       "coverFile": "cover.jpg"
     }
   ]

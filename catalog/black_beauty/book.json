@@ -292,7 +292,9 @@
       "sentenceCount": 54,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_26_sewell_64kb.mp3",
       "durationMs": 324098,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/26_How_it_Ended.vi.mp3",
+      "durationMsVi": 217512
     },
     {
       "index": 27,
@@ -303,7 +305,9 @@
       "sentenceCount": 38,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_27_sewell_64kb.mp3",
       "durationMs": 318711,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/27_Ruined_and_Going_Downhill.vi.mp3",
+      "durationMsVi": 205200
     },
     {
       "index": 28,
