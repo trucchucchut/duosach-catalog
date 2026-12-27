@@ -199,7 +199,9 @@
       "sentenceCount": 222,
       "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_15_dickens_64kb.mp3",
       "durationMs": 1664000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_tale_of_two_cities/15_B2_The_Gorgon_s_Head.vi.mp3",
+      "durationMsVi": 999096
     },
     {
       "index": 16,
