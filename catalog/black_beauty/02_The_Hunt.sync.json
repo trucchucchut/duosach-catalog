@@ -4,356 +4,458 @@
     "end": 11.88,
     "text": "Chapter 2: The Hunt",
     "translation": "Chương 2: Cuộc đi săn",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.08
   },
   {
     "start": 13.72,
     "end": 18.0,
     "text": "Before I was two years old a circumstance happened which I have never forgotten.",
     "translation": "Trước khi tôi tròn hai tuổi, có một chuyện đã xảy ra mà tôi chẳng bao giờ quên được.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.58,
+    "viEnd": 4.78
   },
   {
     "start": 18.9,
     "end": 25.56,
     "text": "It was early in the spring; there had been a little frost in the night, and a light mist still hung over the woods and meadows.",
     "translation": "Đó là vào độ đầu xuân; ban đêm trời có chút sương giá, và một làn sương mỏng vẫn còn bảng lảng trên những cánh rừng cùng đồng cỏ.",
-    "para": 1
+    "para": 1,
+    "viStart": 5.08,
+    "viEnd": 10.04
   },
   {
     "start": 26.72,
     "end": 35.52,
     "text": "I and the other colts were feeding at the lower part of the field when we heard, quite in the distance, what sounded like the cry of dogs.",
     "translation": "Tôi và mấy chú ngựa non khác đang gặm cỏ ở phía cuối đồng thì nghe thấy từ xa xa vọng lại âm thanh nghe như tiếng chó sủa.",
-    "para": 1
+    "para": 1,
+    "viStart": 10.34,
+    "viEnd": 15.26
   },
   {
     "start": 36.6,
     "end": 41.8,
     "text": "The oldest of the colts raised his head, pricked his ears, and said, “There are the hounds!”",
     "translation": "Chú ngựa non lớn tuổi nhất ngẩng đầu lên, vểnh tai nghe ngóng rồi nói: “Bầy chó săn kìa!”",
-    "para": 1
+    "para": 1,
+    "viStart": 15.56,
+    "viEnd": 18.96
   },
   {
     "start": 42.62,
     "end": 51.12,
     "text": "and immediately cantered off, followed by the rest of us to the upper part of the field, where we could look over the hedge and see several fields beyond.",
     "translation": "và lập tức phi nước kiệu nhẹ lên phía đầu đồng, cả bọn chúng tôi cũng nối đuôi chạy theo, nơi có thể nhìn qua hàng rào cây để thấy mấy cánh đồng phía xa.",
-    "para": 1
+    "para": 1,
+    "viStart": 19.26,
+    "viEnd": 25.06
   },
   {
     "start": 51.7,
     "end": 59.34,
     "text": "My mother and an old riding horse of our master's were also standing near, and seemed to know all about it.",
     "translation": "Mẹ tôi và một con ngựa cưỡi già của ông chủ cũng đang đứng gần đó, trông có vẻ rất am hiểu chuyện gì sắp diễn ra.",
-    "para": 1
+    "para": 1,
+    "viStart": 25.36,
+    "viEnd": 29.8
   },
   {
     "start": 60.42,
     "end": 65.42,
     "text": "“They have found a hare,” said my mother, “and if they come this way we shall see the hunt.”",
     "translation": "“Chúng đã đánh hơi thấy một con thỏ rừng rồi,” mẹ tôi bảo, “và nếu chúng chạy về phía này thì chúng ta sẽ được thấy cuộc đi săn đấy.”",
-    "para": 2
+    "para": 2,
+    "viStart": 30.3,
+    "viEnd": 35.34
   },
   {
     "start": 67.2,
     "end": 72.06,
     "text": "And soon the dogs were all tearing down the field of young wheat next to ours.",
     "translation": "Chẳng mấy chốc, cả bầy chó săn đã ào ào lao xuống cánh đồng lúa mì non nằm sát bên đồng cỏ của chúng tôi.",
-    "para": 3
+    "para": 3,
+    "viStart": 35.84,
+    "viEnd": 40.2
   },
   {
     "start": 72.86,
     "end": 74.86,
     "text": "I never heard such a noise as they made.",
     "translation": "Tôi chưa từng nghe thấy thứ âm thanh nào ồn ã đến thế.",
-    "para": 3
+    "para": 3,
+    "viStart": 40.5,
+    "viEnd": 42.5
   },
   {
     "start": 74.86,
     "end": 81.32,
     "text": "They did not bark, nor howl, nor whine, but kept on a “yo!",
     "translation": "Chúng không sủa, không tru, cũng chẳng rên ư ử, mà cứ vang lên từng hồi “dô!",
-    "para": 3
+    "para": 3,
+    "viStart": 42.8,
+    "viEnd": 46.0
   },
   {
     "start": 81.32,
     "end": 81.62,
     "text": "yo, o, o!",
     "translation": "dô, ô, ô!",
-    "para": 3
+    "para": 3,
+    "viStart": 46.3,
+    "viEnd": 46.98
   },
   {
     "start": 81.62,
     "end": 81.98,
     "text": "yo!",
     "translation": "dô!",
-    "para": 3
+    "para": 3,
+    "viStart": 47.28,
+    "viEnd": 47.68
   },
   {
     "start": 81.98,
     "end": 82.46,
     "text": "yo, o, o!”",
     "translation": "dô, ô, ô!”",
-    "para": 3
+    "para": 3,
+    "viStart": 47.98,
+    "viEnd": 48.78
   },
   {
     "start": 84.4,
     "end": 85.78,
     "text": "at the top of their voices.",
     "translation": "hết cỡ giọng.",
-    "para": 3
+    "para": 3,
+    "viStart": 49.08,
+    "viEnd": 49.76
   },
   {
     "start": 87.14,
     "end": 94.04,
     "text": "After them came a number of men on horseback, some of them in green coats, all galloping as fast as they could.",
     "translation": "Theo sát phía sau là cả một đoàn người cưỡi ngựa, vài người mặc áo khoác xanh lục, tất cả đều đang phi nước đại nhanh hết sức.",
-    "para": 3
+    "para": 3,
+    "viStart": 50.06,
+    "viEnd": 54.74
   },
   {
     "start": 95.0,
     "end": 112.0,
     "text": "The old horse snorted and looked eagerly after them, and we young colts wanted to be galloping with them, but they were soon away into the fields lower down; here it seemed as if they had come to a stand; the dogs left off barking, and ran about every way with their noses to the ground.",
     "translation": "Con ngựa già khịt mũi và dõi mắt đầy hào hứng theo họ, còn đám ngựa non chúng tôi thì cũng muốn được phi cùng họ lắm, nhưng chẳng mấy chốc họ đã khuất xuống mấy cánh đồng phía dưới; đến đó thì dường như cuộc rượt đuổi khựng lại; bầy chó ngừng sủa và chạy tản ra khắp nơi, mũi dí sát mặt đất.",
-    "para": 3
+    "para": 3,
+    "viStart": 55.04,
+    "viEnd": 65.62
   },
   {
     "start": 113.66,
     "end": 119.14,
     "text": "“They have lost the scent,” said the old horse; “perhaps the hare will get off.”",
     "translation": "“Chúng mất dấu rồi,” con ngựa già nói; “biết đâu con thỏ rừng sẽ thoát được.”",
-    "para": 4
+    "para": 4,
+    "viStart": 66.12,
+    "viEnd": 68.96
   },
   {
     "start": 119.96,
     "end": 120.48,
     "text": "“What hare?”",
     "translation": "“Thỏ rừng nào cơ?”",
-    "para": 5
+    "para": 5,
+    "viStart": 69.46,
+    "viEnd": 70.26
   },
   {
     "start": 121.0,
     "end": 121.84,
     "text": "I said.",
     "translation": "tôi hỏi.",
-    "para": 5
+    "para": 5,
+    "viStart": 70.56,
+    "viEnd": 71.16
   },
   {
     "start": 122.8,
     "end": 123.1,
     "text": "“Oh!",
     "translation": "“Ồ!",
-    "para": 6
+    "para": 6,
+    "viStart": 71.66,
+    "viEnd": 72.02
   },
   {
     "start": 123.12,
     "end": 136.24,
     "text": "I don't know what hare; likely enough it may be one of our own hares out of the woods; any hare they can find will do for the dogs and men to run after;” and before long the dogs began their “yo!",
     "translation": "Ta chẳng biết con thỏ nào cả; rất có thể là một con thỏ sống ngay trong khu rừng của chúng ta; hễ tìm thấy con thỏ nào là cả chó lẫn người cứ thế đuổi theo thôi;” và chẳng bao lâu sau, bầy chó lại cất lên tiếng “dô!",
-    "para": 6
+    "para": 6,
+    "viStart": 72.32,
+    "viEnd": 80.48
   },
   {
     "start": 136.24,
     "end": 137.14,
     "text": "yo, o, o!”",
     "translation": "dô, ô, ô!”",
-    "para": 6
+    "para": 6,
+    "viStart": 80.78,
+    "viEnd": 81.46
   },
   {
     "start": 137.14,
     "end": 145.74,
     "text": "again, and back they came altogether at full speed, making straight for our meadow at the part where the high bank and hedge overhang the brook.",
     "translation": "vang trời, rồi tất cả cùng lao ngược trở lại với tốc độ tối đa, nhắm thẳng về phía đồng cỏ của chúng tôi ngay chỗ bờ đất cao và hàng rào cây nhô ra trên dòng suối.",
-    "para": 6
+    "para": 6,
+    "viStart": 81.76,
+    "viEnd": 87.96
   },
   {
     "start": 146.92,
     "end": 155.16,
     "text": "“Now we shall see the hare,” said my mother; and just then a hare wild with fright rushed by and made for the woods.",
     "translation": "“Giờ thì chúng ta sắp thấy con thỏ rừng rồi đây,” mẹ tôi nói; và vừa dứt lời thì một con thỏ rừng hoảng loạn tột độ lao vụt qua, cắm đầu chạy về phía khu rừng.",
-    "para": 7
+    "para": 7,
+    "viStart": 88.46,
+    "viEnd": 94.54
   },
   {
     "start": 156.66,
     "end": 163.76,
     "text": "On came the dogs; they burst over the bank, leaped the stream, and came dashing across the field followed by the huntsmen.",
     "translation": "Bầy chó săn ập tới ngay sau; chúng phóng qua bờ đất, nhảy vọt qua dòng suối rồi lao vun vút ngang qua cánh đồng, theo sau là đám thợ săn.",
-    "para": 7
+    "para": 7,
+    "viStart": 94.84,
+    "viEnd": 100.4
   },
   {
     "start": 165.46,
     "end": 169.4,
     "text": "Six or eight men leaped their horses clean over, close upon the dogs.",
     "translation": "Sáu hay tám người cưỡi ngựa thúc ngựa nhảy gọn gàng qua suối, bám sát ngay sau bầy chó.",
-    "para": 7
+    "para": 7,
+    "viStart": 100.7,
+    "viEnd": 103.98
   },
   {
     "start": 170.58,
     "end": 184.66,
     "text": "The hare tried to get through the fence; it was too thick, and she turned sharp round to make for the road, but it was too late; the dogs were upon her with their wild cries; we heard one shriek, and that was the end of her.",
     "translation": "Con thỏ rừng cố chui qua hàng rào nhưng rào quá dày, nó đành ngoặt gấp lại định chạy ra phía con đường, nhưng đã quá muộn; bầy chó đã ập lên người nó cùng những tiếng gầm rú điên dại; chúng tôi nghe thấy một tiếng kêu thất thanh, thế là hết đời con thỏ tội nghiệp.",
-    "para": 7
+    "para": 7,
+    "viStart": 104.28,
+    "viEnd": 114.3
   },
   {
     "start": 185.8,
     "end": 190.5,
     "text": "One of the huntsmen rode up and whipped off the dogs, who would soon have torn her to pieces.",
     "translation": "Một người thợ săn phi ngựa tới, vung roi xua bầy chó ra kẻo chúng xé xác nó thành từng mảnh.",
-    "para": 7
+    "para": 7,
+    "viStart": 114.6,
+    "viEnd": 118.04
   },
   {
     "start": 191.48,
     "end": 197.18,
     "text": "He held her up by the leg torn and bleeding, and all the gentlemen seemed well pleased.",
     "translation": "Ông ta túm chân con thỏ rách nát và đẫm máu giơ cao lên, còn các quý ông ai nấy trông đều hết sức hả hê.",
-    "para": 7
+    "para": 7,
+    "viStart": 118.34,
+    "viEnd": 122.62
   },
   {
     "start": 198.62,
     "end": 214.26,
     "text": "As for me, I was so astonished that I did not at first see what was going on by the brook; but when I did look there was a sad sight; two fine horses were down, one was struggling in the stream, and the other was groaning on the grass.",
     "translation": "Riêng tôi lúc ấy quá đỗi bàng hoàng nên thoạt đầu không để ý xem chuyện gì đang xảy ra bên bờ suối; nhưng khi ngoái lại nhìn, trước mắt tôi là một cảnh tượng đau lòng: hai con ngựa đẹp đã ngã gục, một con đang vùng vẫy dưới dòng nước, còn con kia nằm rên rỉ trên bãi cỏ.",
-    "para": 8
+    "para": 8,
+    "viStart": 123.12,
+    "viEnd": 133.42
   },
   {
     "start": 215.66,
     "end": 221.4,
     "text": "One of the riders was getting out of the water covered with mud, the other lay quite still.",
     "translation": "Một người cưỡi ngựa đang lóp ngóp bò lên khỏi mặt nước, người bê bết bùn đất, còn người kia thì nằm bất động.",
-    "para": 8
+    "para": 8,
+    "viStart": 133.72,
+    "viEnd": 137.76
   },
   {
     "start": 222.58,
     "end": 225.24,
     "text": "“His neck is broke,” said my mother.",
     "translation": "“Cậu ta gãy cổ rồi,” mẹ tôi khẽ nói.",
-    "para": 9
+    "para": 9,
+    "viStart": 138.26,
+    "viEnd": 139.94
   },
   {
     "start": 225.76,
     "end": 228.18,
     "text": "“And serve him right, too,” said one of the colts.",
     "translation": "“Đáng đời cậu ta lắm,” một chú ngựa non lên tiếng.",
-    "para": 10
+    "para": 10,
+    "viStart": 140.44,
+    "viEnd": 142.4
   },
   {
     "start": 229.56,
     "end": 232.92,
     "text": "I thought the same, but my mother did not join with us.",
     "translation": "Tôi cũng nghĩ y như vậy, nhưng mẹ tôi lại không đồng tình với chúng tôi.",
-    "para": 11
+    "para": 11,
+    "viStart": 142.9,
+    "viEnd": 145.54
   },
   {
     "start": 233.72,
     "end": 259.18,
     "text": "“Well, no,” she said, “you must not say that; but though I am an old horse, and have seen and heard a great deal, I never yet could make out why men are so fond of this sport; they often hurt themselves, often spoil good horses, and tear up the fields, and all for a hare or a fox, or a stag, that they could get more easily some other way; but we are only horses, and don't know.”",
     "translation": "“Ôi, không,” mẹ bảo, “các con không được nói thế; dù mẹ đã là một con ngựa già, từng chứng kiến và nghe thấy biết bao chuyện, mẹ vẫn không sao hiểu nổi vì sao con người lại say mê trò tiêu khiển này đến vậy; họ thường tự làm mình bị thương, thường làm hại những con ngựa tốt, rồi giẫm nát cả đồng ruộng, tất cả chỉ vì một con thỏ rừng, một con cáo hay một con hươu mà lẽ ra họ có thể bắt dễ dàng hơn bằng cách khác; nhưng chúng ta chỉ là loài ngựa, biết sao được.”",
-    "para": 12
+    "para": 12,
+    "viStart": 146.04,
+    "viEnd": 163.16
   },
   {
     "start": 260.86,
     "end": 264.22,
     "text": "While my mother was saying this we stood and looked on.",
     "translation": "Trong lúc mẹ tôi nói những lời ấy, chúng tôi vẫn đứng đó dõi nhìn.",
-    "para": 13
+    "para": 13,
+    "viStart": 163.66,
+    "viEnd": 166.26
   },
   {
     "start": 264.94,
     "end": 272.68,
     "text": "Many of the riders had gone to the young man; but my master, who had been watching what was going on, was the first to raise him.",
     "translation": "Nhiều người trong đoàn săn đã chạy lại chỗ chàng trai trẻ; nhưng ông chủ của tôi, người vốn đứng quan sát mọi chuyện từ đầu, là người đầu tiên đỡ cậu ta dậy.",
-    "para": 13
+    "para": 13,
+    "viStart": 166.56,
+    "viEnd": 172.32
   },
   {
     "start": 273.46,
     "end": 278.82,
     "text": "His head fell back and his arms hung down, and every one looked very serious.",
     "translation": "Đầu cậu ngoẹo ra sau, hai cánh tay buông thõng, và gương mặt ai nấy đều trở nên vô cùng nghiêm trọng.",
-    "para": 13
+    "para": 13,
+    "viStart": 172.62,
+    "viEnd": 176.42
   },
   {
     "start": 279.98,
     "end": 285.64,
     "text": "There was no noise now; even the dogs were quiet, and seemed to know that something was wrong.",
     "translation": "Giờ đây chẳng còn tiếng ồn ào nào nữa; ngay cả bầy chó cũng im bặt, dường như chúng hiểu rằng có chuyện chẳng lành vừa xảy ra.",
-    "para": 13
+    "para": 13,
+    "viStart": 176.72,
+    "viEnd": 181.6
   },
   {
     "start": 286.92,
     "end": 288.92,
     "text": "They carried him to our master's house.",
     "translation": "Họ khiêng cậu vào ngôi nhà của ông chủ chúng tôi.",
-    "para": 13
+    "para": 13,
+    "viStart": 181.9,
+    "viEnd": 183.66
   },
   {
     "start": 289.56,
     "end": 298.52,
     "text": "I heard afterward that it was young George Gordon, the squire's only son, a fine, tall young man, and the pride of his family.",
     "translation": "Về sau tôi mới nghe nói đó là cậu trẻ George Gordon, con trai độc nhất của ngài điền chủ, một chàng trai khôi ngô, cao lớn và là niềm tự hào của cả gia đình.",
-    "para": 13
+    "para": 13,
+    "viStart": 183.96,
+    "viEnd": 190.16
   },
   {
     "start": 300.5,
     "end": 308.04,
     "text": "There was now riding off in all directions to the doctor's, to the farrier's, and no doubt to Squire Gordon's, to let him know about his son.",
     "translation": "Lúc ấy mọi người tỏa đi cưỡi ngựa khắp các ngả để gọi bác sĩ, gọi thầy thuốc thú y, và hẳn là đến báo tin cho Squire Gordon biết về con trai ông.",
-    "para": 14
+    "para": 14,
+    "viStart": 190.66,
+    "viEnd": 196.58
   },
   {
     "start": 309.3,
     "end": 318.82,
     "text": "When Mr. Bond, the farrier, came to look at the black horse that lay groaning on the grass, he felt him all over, and shook his head; one of his legs was broken.",
     "translation": "Khi ông Bond, người thợ rèn kiêm thầy thuốc ngựa, đến xem xét con ngựa đen đang nằm rên rỉ trên cỏ, ông nắn khắp mình nó rồi lắc đầu; một chân của nó đã bị gãy.",
-    "para": 14
+    "para": 14,
+    "viStart": 196.88,
+    "viEnd": 203.36
   },
   {
     "start": 320.2,
     "end": 332.62,
     "text": "Then some one ran to our master's house and came back with a gun; presently there was a loud bang and a dreadful shriek, and then all was still; the black horse moved no more.",
     "translation": "Thế rồi có người chạy vào nhà ông chủ tôi và quay ra với một khẩu súng; lát sau vang lên một tiếng nổ lớn cùng một tiếng hí rợn người, rồi tất cả lặng ngắt; con ngựa đen không còn cử động nữa.",
-    "para": 14
+    "para": 14,
+    "viStart": 203.66,
+    "viEnd": 210.82
   },
   {
     "start": 333.72,
     "end": 343.3,
     "text": "My mother seemed much troubled; she said she had known that horse for years, and that his name was “Rob Roy”; he was a good horse, and there was no vice in him.",
     "translation": "Mẹ tôi trông vô cùng đau buồn; mẹ bảo mẹ đã quen con ngựa ấy nhiều năm rồi, tên nó là “Rob Roy”; nó là một con ngựa tốt, chẳng hề có lấy một tật xấu nào.",
-    "para": 15
+    "para": 15,
+    "viStart": 211.32,
+    "viEnd": 217.56
   },
   {
     "start": 343.74,
     "end": 346.48,
     "text": "She never would go to that part of the field afterward.",
     "translation": "Từ hôm ấy trở đi, mẹ tôi không bao giờ chịu bước chân lại gần góc đồng cỏ đó nữa.",
-    "para": 15
+    "para": 15,
+    "viStart": 217.86,
+    "viEnd": 221.1
   },
   {
     "start": 348.24,
     "end": 370.76,
     "text": "Not many days after we heard the church-bell tolling for a long time, and looking over the gate we saw a long, strange black coach that was covered with black cloth and was drawn by black horses; after that came another and another and another, and all were black, while the bell kept tolling, tolling.",
     "translation": "Chỉ vài ngày sau, chúng tôi nghe thấy tiếng chuông nhà thờ ngân dài mãi không thôi, và khi nhìn qua cánh cổng, chúng tôi thấy một cỗ xe đen dài kỳ lạ phủ kín vải đen, do những con ngựa đen kéo đi; theo sau hết cỗ xe này đến cỗ xe khác, tất cả đều một màu đen tang tóc, trong khi tiếng chuông vẫn cứ chậm rãi đổ hồi.",
-    "para": 16
+    "para": 16,
+    "viStart": 221.6,
+    "viEnd": 233.78
   },
   {
     "start": 371.86,
     "end": 375.8,
     "text": "They were carrying young Gordon to the churchyard to bury him.",
     "translation": "Họ đang đưa cậu trẻ Gordon ra nghĩa trang nhà thờ để an táng.",
-    "para": 16
+    "para": 16,
+    "viStart": 234.08,
+    "viEnd": 236.48
   },
   {
     "start": 376.58,
     "end": 378.18,
     "text": "He would never ride again.",
     "translation": "Cậu sẽ chẳng bao giờ còn cưỡi ngựa được nữa.",
-    "para": 16
+    "para": 16,
+    "viStart": 236.78,
+    "viEnd": 238.38
   },
   {
     "start": 379.02,
     "end": 383.96,
     "text": "What they did with Rob Roy I never knew; but 'twas all for one little hare.",
     "translation": "Họ đã làm gì với Rob Roy thì tôi không bao giờ biết; nhưng tất cả chỉ vì một chú thỏ rừng bé nhỏ.",
-    "para": 16
+    "para": 16,
+    "viStart": 238.68,
+    "viEnd": 242.64
   }
 ]

@@ -17,7 +17,9 @@
       "sentenceCount": 38,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_01_sewell_64kb.mp3",
       "durationMs": 303850,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/01_My_Early_Home.vi.mp3",
+      "durationMsVi": 176952
     },
     {
       "index": 2,
@@ -28,7 +30,9 @@
       "sentenceCount": 51,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_02_sewell_64kb.mp3",
       "durationMs": 394129,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/02_The_Hunt.vi.mp3",
+      "durationMsVi": 242976
     },
     {
       "index": 3,
@@ -318,7 +322,9 @@
       "sentenceCount": 52,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_28_sewell_64kb.mp3",
       "durationMs": 397102,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/28_A_Job_Horse_and_His_Drivers.vi.mp3",
+      "durationMsVi": 261360
     },
     {
       "index": 29,
