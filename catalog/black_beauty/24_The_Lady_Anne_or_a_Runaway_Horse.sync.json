@@ -4,748 +4,962 @@
     "end": 14.42,
     "text": "Chapter 24: The Lady Anne, or a Runaway Horse",
     "translation": "Chương 24: Lady Anne, hay con ngựa lồng chạy mất kiểm soát",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 2.68
   },
   {
     "start": 15.9,
     "end": 22.1,
     "text": "Early in the spring, Lord W---- and part of his family went up to London, and took York with them.",
     "translation": "Đầu mùa xuân, Huân tước W. cùng một phần gia đình lên London và đưa York đi theo.",
-    "para": 1
+    "para": 1,
+    "viStart": 3.18,
+    "viEnd": 6.54
   },
   {
     "start": 22.52,
     "end": 27.76,
     "text": "I and Ginger and some other horses were left at home for use, and the head groom was left in charge.",
     "translation": "Tôi, Ginger và vài con ngựa khác được để lại ở nhà để dùng, giao cho người giữ ngựa trưởng trông nom.",
-    "para": 1
+    "para": 1,
+    "viStart": 6.84,
+    "viEnd": 10.76
   },
   {
     "start": 28.6,
     "end": 37.78,
     "text": "The Lady Harriet, who remained at the hall, was a great invalid, and never went out in the carriage, and the Lady Anne preferred riding on horseback with her brother or cousins.",
     "translation": "Lady Harriet, người ở lại dinh thự, sức khỏe rất yếu và không bao giờ đi xe ngựa, còn Lady Anne thì thích cưỡi ngựa đi dạo cùng anh trai hoặc các anh chị em họ.",
-    "para": 2
+    "para": 2,
+    "viStart": 11.26,
+    "viEnd": 17.26
   },
   {
     "start": 39.0,
     "end": 42.84,
     "text": "She was a perfect horsewoman, and as gay and gentle as she was beautiful.",
     "translation": "Tiểu thư là một nữ kỵ sĩ tài giỏi, vừa vui tươi dịu dàng lại vừa xinh đẹp.",
-    "para": 2
+    "para": 2,
+    "viStart": 17.56,
+    "viEnd": 20.4
   },
   {
     "start": 43.7,
     "end": 46.96,
     "text": "She chose me for her horse, and named me “Black Auster”.",
     "translation": "Tiểu thư chọn tôi làm ngựa cưỡi của mình và đặt tên cho tôi là “Black Auster”.",
-    "para": 2
+    "para": 2,
+    "viStart": 20.7,
+    "viEnd": 23.78
   },
   {
     "start": 48.88,
     "end": 54.18,
     "text": "I enjoyed these rides very much in the clear cold air, sometimes with Ginger, sometimes with Lizzie.",
     "translation": "Tôi rất thích những chuyến đi ấy trong bầu không khí trong lành se lạnh, khi thì đi cùng Ginger, khi thì đi cùng Lizzie.",
-    "para": 2
+    "para": 2,
+    "viStart": 24.08,
+    "viEnd": 28.52
   },
   {
     "start": 55.46,
     "end": 68.14,
     "text": "This Lizzie was a bright bay mare, almost thoroughbred, and a great favorite with the gentlemen, on account of her fine action and lively spirit; but Ginger, who knew more of her than I did, told me she was rather nervous.",
     "translation": "Lizzie là một cô ngựa cái lông nâu đỏ sáng bóng, gần như thuần chủng, được các quý ông vô cùng yêu thích nhờ bước chạy thanh thoát và tinh thần sôi nổi; nhưng Ginger, người biết rõ về cô ấy hơn tôi, lại bảo tôi rằng Lizzie khá dễ hoảng loạn.",
-    "para": 2
+    "para": 2,
+    "viStart": 28.82,
+    "viEnd": 37.56
   },
   {
     "start": 69.96,
     "end": 81.16,
     "text": "There was a gentleman of the name of Blantyre staying at the hall; he always rode Lizzie, and praised her so much that one day Lady Anne ordered the side-saddle to be put on her, and the other saddle on me.",
     "translation": "Khi ấy có một quý ông tên là Blantyre đang ở chơi tại dinh thự; ông luôn cưỡi Lizzie và khen ngợi cô hết lời, đến nỗi một hôm Lady Anne ra lệnh đặt chiếc yên ngồi một bên lên lưng Lizzie, còn chiếc yên thường thì đặt lên lưng tôi.",
-    "para": 3
+    "para": 3,
+    "viStart": 38.06,
+    "viEnd": 47.02
   },
   {
     "start": 81.8,
     "end": 85.04,
     "text": "When we came to the door the gentleman seemed very uneasy.",
     "translation": "Khi chúng tôi được dắt ra trước cửa, vị quý ông trông có vẻ rất bất an.",
-    "para": 3
+    "para": 3,
+    "viStart": 47.32,
+    "viEnd": 50.0
   },
   {
     "start": 86.3,
     "end": 87.38,
     "text": "“How is this?”",
     "translation": "“Chuyện gì thế này?”",
-    "para": 4
+    "para": 4,
+    "viStart": 50.5,
+    "viEnd": 51.3
   },
   {
     "start": 87.38,
     "end": 87.86,
     "text": "he said.",
     "translation": "Ông hỏi.",
-    "para": 4
+    "para": 4,
+    "viStart": 51.6,
+    "viEnd": 52.16
   },
   {
     "start": 88.16,
     "end": 89.46,
     "text": "“Are you tired of your good Black Auster?”",
     "translation": "“Em chán chú Black Auster ngoan ngoãn của em rồi sao?”",
-    "para": 4
+    "para": 4,
+    "viStart": 52.46,
+    "viEnd": 54.46
   },
   {
     "start": 91.24,
     "end": 98.72,
     "text": "“Oh, no, not at all,” she replied, “but I am amiable enough to let you ride him for once, and I will try your charming Lizzie.",
     "translation": "“Ồ không, đâu có,” tiểu thư đáp, “nhưng em đủ rộng lượng để nhường anh cưỡi chú ấy một lần, còn em sẽ thử cưỡi cô nàng Lizzie duyên dáng của anh.",
-    "para": 5
+    "para": 5,
+    "viStart": 54.96,
+    "viEnd": 60.44
   },
   {
     "start": 99.6,
     "end": 103.96,
     "text": "You must confess that in size and appearance she is far more like a lady's horse than my own favorite.”",
     "translation": "Anh phải thú nhận là về vóc dáng lẫn ngoại hình, cô ấy giống ngựa dành cho quý cô hơn chú ngựa cưng của em nhiều.”",
-    "para": 5
+    "para": 5,
+    "viStart": 60.74,
+    "viEnd": 64.98
   },
   {
     "start": 105.76,
     "end": 112.0,
     "text": "“Do let me advise you not to mount her,” he said; “she is a charming creature, but she is too nervous for a lady.",
     "translation": "“Xin em hãy nghe lời khuyên của anh, đừng cưỡi nó,” ông nói. “Nó là một con vật rất đáng yêu, nhưng quá dễ giật mình đối với một quý cô.",
-    "para": 6
+    "para": 6,
+    "viStart": 65.48,
+    "viEnd": 70.56
   },
   {
     "start": 112.46,
     "end": 117.26,
     "text": "I assure you, she is not perfectly safe; let me beg you to have the saddles changed.”",
     "translation": "Anh cam đoan với em là nó không hoàn toàn an toàn đâu; anh khẩn khoản xin em cho đổi lại yên đi.”",
-    "para": 6
+    "para": 6,
+    "viStart": 70.86,
+    "viEnd": 74.58
   },
   {
     "start": 118.94,
     "end": 124.68,
     "text": "“My dear cousin,” said Lady Anne, laughing, “pray do not trouble your good careful head about me.",
     "translation": "“Anh họ thân mến ơi,” Lady Anne bật cười nói, “xin đừng làm bận lòng cái đầu cẩn trọng tốt bụng của anh vì em nữa.",
-    "para": 7
+    "para": 7,
+    "viStart": 75.08,
+    "viEnd": 79.32
   },
   {
     "start": 124.96,
     "end": 142.4,
     "text": "I have been a horsewoman ever since I was a baby, and I have followed the hounds a great many times, though I know you do not approve of ladies hunting; but still that is the fact, and I intend to try this Lizzie that you gentlemen are all so fond of; so please help me to mount, like a good friend as you are.”",
     "translation": "Em đã cưỡi ngựa từ thuở bé xíu, và đã theo đoàn chó săn không biết bao nhiêu lần rồi, dù em biết anh không tán thành chuyện phụ nữ đi săn; nhưng sự thật vẫn là vậy, và em quyết định sẽ thử cưỡi cô Lizzie mà các quý ông các anh đều mê mẩn này; vậy nên xin hãy giúp em lên yên như một người bạn tốt nhé.”",
-    "para": 7
+    "para": 7,
+    "viStart": 79.62,
+    "viEnd": 90.72
   },
   {
     "start": 144.12,
     "end": 153.64,
     "text": "There was no more to be said; he placed her carefully on the saddle, looked to the bit and curb, gave the reins gently into her hand, and then mounted me.",
     "translation": "Chẳng còn gì để nói thêm được nữa; ông cẩn thận đỡ tiểu thư lên yên, kiểm tra hàm thiếc và dây cằm, nhẹ nhàng trao dây cương vào tay tiểu thư rồi leo lên lưng tôi.",
-    "para": 8
+    "para": 8,
+    "viStart": 91.22,
+    "viEnd": 97.38
   },
   {
     "start": 154.78,
     "end": 159.54,
     "text": "Just as we were moving off a footman came out with a slip of paper and message from the Lady Harriet.",
     "translation": "Ngay lúc chúng tôi sắp khởi hành, một người hầu chạy ra mang theo một mảnh giấy và lời nhắn của Lady Harriet.",
-    "para": 8
+    "para": 8,
+    "viStart": 97.68,
+    "viEnd": 101.96
   },
   {
     "start": 160.26,
     "end": 164.34,
     "text": "“Would they ask this question for her at Dr. Ashley's, and bring the answer?”",
     "translation": "“Nhờ hai người ghé qua nhà bác sĩ Ashley hỏi giúp tiểu thư câu hỏi này rồi mang câu trả lời về có được không?”",
-    "para": 8
+    "para": 8,
+    "viStart": 102.26,
+    "viEnd": 106.46
   },
   {
     "start": 165.9,
     "end": 170.12,
     "text": "The village was about a mile off, and the doctor's house was the last in it.",
     "translation": "Ngôi làng cách đó khoảng một dặm, và nhà bác sĩ là ngôi nhà cuối cùng trong làng.",
-    "para": 9
+    "para": 9,
+    "viStart": 106.96,
+    "viEnd": 109.96
   },
   {
     "start": 170.8,
     "end": 173.74,
     "text": "We went along gayly enough till we came to his gate.",
     "translation": "Chúng tôi đi dọc đường rất vui vẻ cho đến khi tới cổng nhà ông.",
-    "para": 9
+    "para": 9,
+    "viStart": 110.26,
+    "viEnd": 112.46
   },
   {
     "start": 174.3,
     "end": 177.32,
     "text": "There was a short drive up to the house between tall evergreens.",
     "translation": "Từ cổng có một lối xe ngắn dẫn vào nhà, nằm giữa hai hàng cây thường xanh cao vút.",
-    "para": 9
+    "para": 9,
+    "viStart": 112.76,
+    "viEnd": 116.0
   },
   {
     "start": 179.72,
     "end": 187.2,
     "text": "Blantyre alighted at the gate, and was going to open it for Lady Anne, but she said, “I will wait for you here, and you can hang Auster's rein on the gate.”",
     "translation": "Blantyre xuống ngựa ở cổng và định mở cổng cho Lady Anne vào cùng, nhưng tiểu thư nói: “Em sẽ đợi anh ở đây, anh cứ móc dây cương của Auster lên cánh cổng nhé.”",
-    "para": 10
+    "para": 10,
+    "viStart": 116.5,
+    "viEnd": 122.62
   },
   {
     "start": 188.16,
     "end": 189.94,
     "text": "He looked at her doubtfully.",
     "translation": "Ông nhìn tiểu thư với vẻ còn do dự.",
-    "para": 11
+    "para": 11,
+    "viStart": 123.12,
+    "viEnd": 124.64
   },
   {
     "start": 190.7,
     "end": 193.04,
     "text": "“I will not be five minutes,” he said.",
     "translation": "“Anh sẽ không quá năm phút đâu,” ông nói.",
-    "para": 11
+    "para": 11,
+    "viStart": 124.94,
+    "viEnd": 126.58
   },
   {
     "start": 193.92,
     "end": 198.06,
     "text": "“Oh, do not hurry yourself; Lizzie and I shall not run away from you.”",
     "translation": "“Ồ, anh cứ thong thả; Lizzie và em sẽ chẳng chạy trốn khỏi anh đâu.”",
-    "para": 12
+    "para": 12,
+    "viStart": 127.08,
+    "viEnd": 130.0
   },
   {
     "start": 199.72,
     "end": 203.94,
     "text": "He hung my rein on one of the iron spikes, and was soon hidden among the trees.",
     "translation": "Ông móc dây cương của tôi lên một trong những mũi sắt trên cổng, rồi nhanh chóng khuất bóng sau rặng cây.",
-    "para": 13
+    "para": 13,
+    "viStart": 130.5,
+    "viEnd": 134.3
   },
   {
     "start": 205.16,
     "end": 208.9,
     "text": "Lizzie was standing quietly by the side of the road a few paces off, with her back to me.",
     "translation": "Lizzie đứng yên lặng bên vệ đường cách tôi vài bước, quay lưng về phía tôi.",
-    "para": 13
+    "para": 13,
+    "viStart": 134.6,
+    "viEnd": 137.12
   },
   {
     "start": 209.78,
     "end": 213.72,
     "text": "My young mistress was sitting easily with a loose rein, humming a little song.",
     "translation": "Cô chủ nhỏ của tôi ngồi thoải mái với dây cương thả lỏng, khẽ ngân nga một điệu hát nhỏ.",
-    "para": 13
+    "para": 13,
+    "viStart": 137.42,
+    "viEnd": 140.78
   },
   {
     "start": 214.66,
     "end": 219.66,
     "text": "I listened to my rider's footsteps until they reached the house, and heard him knock at the door.",
     "translation": "Tôi lắng nghe tiếng bước chân người cưỡi mình cho tới tận khi vào đến nhà, rồi nghe tiếng ông gõ cửa.",
-    "para": 13
+    "para": 13,
+    "viStart": 141.08,
+    "viEnd": 144.64
   },
   {
     "start": 220.78,
     "end": 232.56,
     "text": "There was a meadow on the opposite side of the road, the gate of which stood open; just then some cart horses and several young colts came trotting out in a very disorderly manner, while a boy behind was cracking a great whip.",
     "translation": "Phía bên kia đường là một bãi cỏ, cánh cổng bãi cỏ lúc ấy đang mở toang; đúng lúc đó, mấy con ngựa kéo xe thồ cùng vài chú ngựa non chạy ùa ra rất lộn xộn, trong khi một cậu bé đi phía sau đang quất chiếc roi dài kêu đen đét.",
-    "para": 13
+    "para": 13,
+    "viStart": 144.94,
+    "viEnd": 154.06
   },
   {
     "start": 233.7,
     "end": 250.68,
     "text": "The colts were wild and frolicsome, and one of them bolted across the road and blundered up against Lizzie's hind legs, and whether it was the stupid colt, or the loud cracking of the whip, or both together, I cannot say, but she gave a violent kick, and dashed off into a headlong gallop.",
     "translation": "Đám ngựa non vốn hoang dã và nghịch ngợm, một con trong số đó bất ngờ lao băng qua đường rồi đâm sầm vào hai chân sau của Lizzie; chẳng rõ là do con ngựa non ngốc nghếch kia, hay do tiếng roi quất vang trời, hay do cả hai cùng lúc, mà Lizzie tung một cú đá dữ dội rồi lao vút đi phi nước đại như điên.",
-    "para": 13
+    "para": 13,
+    "viStart": 154.36,
+    "viEnd": 166.1
   },
   {
     "start": 251.78,
     "end": 256.3,
     "text": "It was so sudden that Lady Anne was nearly unseated, but she soon recovered herself.",
     "translation": "Mọi chuyện xảy ra đột ngột đến nỗi Lady Anne suýt bị hất khỏi yên, nhưng tiểu thư nhanh chóng lấy lại thăng bằng.",
-    "para": 13
+    "para": 13,
+    "viStart": 166.4,
+    "viEnd": 170.48
   },
   {
     "start": 257.38,
     "end": 265.6,
     "text": "I gave a loud, shrill neigh for help; again and again I neighed, pawing the ground impatiently, and tossing my head to get the rein loose.",
     "translation": "Tôi cất tiếng hí vang lảnh lót gọi cứu giúp; tôi hí lên hết lần này đến lần khác, sốt ruột cào móng xuống đất và lắc mạnh đầu để gỡ dây cương ra.",
-    "para": 13
+    "para": 13,
+    "viStart": 170.78,
+    "viEnd": 176.42
   },
   {
     "start": 266.38,
     "end": 267.6,
     "text": "I had not long to wait.",
     "translation": "Tôi không phải chờ lâu.",
-    "para": 13
+    "para": 13,
+    "viStart": 176.72,
+    "viEnd": 177.68
   },
   {
     "start": 268.98,
     "end": 276.48,
     "text": "Blantyre came running to the gate; he looked anxiously about, and just caught sight of the flying figure, now far away on the road.",
     "translation": "Blantyre hớt hải chạy ra cổng; ông nhìn quanh đầy lo lắng và vừa kịp thoáng thấy bóng dáng đang lao vút đi, lúc này đã ở rất xa trên con đường.",
-    "para": 13
+    "para": 13,
+    "viStart": 177.98,
+    "viEnd": 183.66
   },
   {
     "start": 277.6,
     "end": 279.5,
     "text": "In an instant he sprang to the saddle.",
     "translation": "Chỉ trong chớp mắt, ông phóng phắt lên yên.",
-    "para": 13
+    "para": 13,
+    "viStart": 183.96,
+    "viEnd": 185.52
   },
   {
     "start": 280.3,
     "end": 289.9,
     "text": "I needed no whip, no spur, for I was as eager as my rider; he saw it, and giving me a free rein, and leaning a little forward, we dashed after them.",
     "translation": "Tôi chẳng cần roi, cũng chẳng cần đinh thúc ngựa, bởi tôi cũng nóng lòng chẳng kém gì người cưỡi mình; ông nhận ra điều đó nên thả lỏng dây cương, hơi rạp người về phía trước, và chúng tôi lao vút đuổi theo họ.",
-    "para": 13
+    "para": 13,
+    "viStart": 185.82,
+    "viEnd": 193.38
   },
   {
     "start": 291.2,
     "end": 297.78,
     "text": "For about a mile and a half the road ran straight, and then bent to the right, after which it divided into two roads.",
     "translation": "Suốt chừng một dặm rưỡi con đường chạy thẳng tắp, rồi ngoặt sang phải, sau đó chia làm hai ngả.",
-    "para": 14
+    "para": 14,
+    "viStart": 193.88,
+    "viEnd": 197.68
   },
   {
     "start": 298.98,
     "end": 301.56,
     "text": "Long before we came to the bend she was out of sight.",
     "translation": "Rất lâu trước khi chúng tôi đến chỗ ngoặt, bóng tiểu thư đã khuất hẳn khỏi tầm mắt.",
-    "para": 14
+    "para": 14,
+    "viStart": 197.98,
+    "viEnd": 200.86
   },
   {
     "start": 302.26,
     "end": 303.54,
     "text": "Which way had she turned?",
     "translation": "Họ đã rẽ theo lối nào đây?",
-    "para": 14
+    "para": 14,
+    "viStart": 201.16,
+    "viEnd": 202.32
   },
   {
     "start": 304.72,
     "end": 310.42,
     "text": "A woman was standing at her garden gate, shading her eyes with her hand, and looking eagerly up the road.",
     "translation": "Một người phụ nữ đang đứng ở cổng vườn nhà mình, lấy tay che mắt và chăm chú nhìn lên phía con đường.",
-    "para": 14
+    "para": 14,
+    "viStart": 202.62,
+    "viEnd": 206.3
   },
   {
     "start": 311.42,
     "end": 314.66,
     "text": "Scarcely drawing the rein, Blantyre shouted, “Which way?”",
     "translation": "Hầu như không hề ghìm cương, Blantyre hét lớn: “Lối nào?”",
-    "para": 14
+    "para": 14,
+    "viStart": 206.6,
+    "viEnd": 209.04
   },
   {
     "start": 315.34,
     "end": 315.98,
     "text": "“To the right!”",
     "translation": "“Bên phải!”",
-    "para": 14
+    "para": 14,
+    "viStart": 209.34,
+    "viEnd": 209.86
   },
   {
     "start": 316.34,
     "end": 326.32,
     "text": "cried the woman, pointing with her hand, and away we went up the right-hand road; then for a moment we caught sight of her; another bend and she was hidden again.",
     "translation": "Người phụ nữ kêu lên, tay chỉ về hướng ấy, và chúng tôi lao vút lên con đường bên phải; rồi trong thoáng chốc chúng tôi nhìn thấy bóng tiểu thư; qua một khúc ngoặt nữa họ lại khuất mất.",
-    "para": 14
+    "para": 14,
+    "viStart": 210.16,
+    "viEnd": 217.16
   },
   {
     "start": 327.62,
     "end": 330.46,
     "text": "Several times we caught glimpses, and then lost them.",
     "translation": "Vài lần chúng tôi lại thoáng thấy họ rồi lại mất dấu.",
-    "para": 14
+    "para": 14,
+    "viStart": 217.46,
+    "viEnd": 219.66
   },
   {
     "start": 331.02,
     "end": 333.86,
     "text": "We scarcely seemed to gain ground upon them at all.",
     "translation": "Dường như chúng tôi hầu như chẳng rút ngắn được khoảng cách nào cả.",
-    "para": 14
+    "para": 14,
+    "viStart": 219.96,
+    "viEnd": 222.32
   },
   {
     "start": 334.76,
     "end": 339.84,
     "text": "An old road-mender was standing near a heap of stones, his shovel dropped and his hands raised.",
     "translation": "Một ông lão sửa đường đang đứng cạnh một đống đá, chiếc xẻng rơi dưới đất còn hai tay giơ lên.",
-    "para": 14
+    "para": 14,
+    "viStart": 222.62,
+    "viEnd": 226.02
   },
   {
     "start": 340.98,
     "end": 343.2,
     "text": "As we came near he made a sign to speak.",
     "translation": "Khi chúng tôi đến gần, ông ra hiệu muốn nói điều gì đó.",
-    "para": 14
+    "para": 14,
+    "viStart": 226.32,
+    "viEnd": 228.48
   },
   {
     "start": 344.54,
     "end": 345.56,
     "text": "Blantyre drew the rein a little.",
     "translation": "Blantyre hơi ghìm dây cương lại một chút.",
-    "para": 14
+    "para": 14,
+    "viStart": 228.78,
+    "viEnd": 230.22
   },
   {
     "start": 346.58,
     "end": 349.98,
     "text": "“To the common, to the common, sir; she has turned off there.”",
     "translation": "“Ra bãi đất hoang, ra bãi đất hoang rồi, thưa ông; cô ấy rẽ sang lối đó đấy.”",
-    "para": 14
+    "para": 14,
+    "viStart": 230.52,
+    "viEnd": 233.72
   },
   {
     "start": 350.84,
     "end": 369.9,
     "text": "I knew this common very well; it was for the most part very uneven ground, covered with heather and dark-green furze bushes, with here and there a scrubby old thorn-tree; there were also open spaces of fine short grass, with ant-hills and mole-turns everywhere; the worst place I ever knew for a headlong gallop.",
     "translation": "Tôi biết rất rõ bãi đất hoang này; phần lớn mặt đất rất gồ ghề, phủ đầy thạch nam và những bụi kim tước xanh sẫm, lác đác vài cây gai già cỗi xù xì; cũng có những khoảng trống phủ cỏ ngắn mịn, nhưng đâu đâu cũng đầy ụ kiến và đống đất chuột chũi đùn lên; đó là nơi tệ hại nhất tôi từng biết để phi nước đại.",
-    "para": 14
+    "para": 14,
+    "viStart": 234.02,
+    "viEnd": 246.2
   },
   {
     "start": 371.52,
     "end": 377.24,
     "text": "We had hardly turned on the common, when we caught sight again of the green habit flying on before us.",
     "translation": "Chúng tôi vừa rẽ vào bãi đất hoang thì lại trông thấy bóng chiếc áo cưỡi ngựa màu xanh lá bay phần phật phía trước.",
-    "para": 15
+    "para": 15,
+    "viStart": 246.7,
+    "viEnd": 250.66
   },
   {
     "start": 377.96,
     "end": 382.58,
     "text": "My lady's hat was gone, and her long brown hair was streaming behind her.",
     "translation": "Chiếc mũ của tiểu thư đã rơi mất, mái tóc nâu dài của tiểu thư xõa tung bay phía sau.",
-    "para": 15
+    "para": 15,
+    "viStart": 250.96,
+    "viEnd": 254.16
   },
   {
     "start": 383.18,
     "end": 390.32,
     "text": "Her head and body were thrown back, as if she were pulling with all her remaining strength, and as if that strength were nearly exhausted.",
     "translation": "Đầu và thân người tiểu thư ngả hẳn ra sau, như thể tiểu thư đang dốc hết chút sức lực cuối cùng để ghìm cương, và dường như sức lực ấy đã gần cạn kiệt.",
-    "para": 15
+    "para": 15,
+    "viStart": 254.46,
+    "viEnd": 259.82
   },
   {
     "start": 391.64,
     "end": 398.34,
     "text": "It was clear that the roughness of the ground had very much lessened Lizzie's speed, and there seemed a chance that we might overtake her.",
     "translation": "Rõ ràng mặt đất gồ ghề đã làm giảm tốc độ của Lizzie đi rất nhiều, và có vẻ chúng tôi đã có cơ hội đuổi kịp cô ấy.",
-    "para": 15
+    "para": 15,
+    "viStart": 260.12,
+    "viEnd": 264.72
   },
   {
     "start": 399.36,
     "end": 414.8,
     "text": "While we were on the highroad, Blantyre had given me my head; but now, with a light hand and a practiced eye, he guided me over the ground in such a masterly manner that my pace was scarcely slackened, and we were decidedly gaining on them.",
     "translation": "Khi còn trên đường cái, Blantyre để mặc tôi tự chạy hết sức; nhưng giờ đây, bằng đôi tay nhẹ nhàng và con mắt lão luyện, ông dẫn dắt tôi vượt qua địa hình hiểm trở một cách tài tình đến nỗi tốc độ của tôi hầu như chẳng hề chậm lại, và chúng tôi đang rõ rệt tiến sát họ hơn.",
-    "para": 16
+    "para": 16,
+    "viStart": 265.22,
+    "viEnd": 275.96
   },
   {
     "start": 415.76,
     "end": 423.64,
     "text": "About halfway across the heath there had been a wide dike recently cut, and the earth from the cutting was cast up roughly on the other side.",
     "translation": "Chừng giữa bãi đất hoang có một con mương rộng mới đào, đất đào lên được đắp thành bờ lởm chởm ở phía bên kia.",
-    "para": 17
+    "para": 17,
+    "viStart": 276.46,
+    "viEnd": 280.5
   },
   {
     "start": 424.6,
     "end": 426.3,
     "text": "Surely this would stop them!",
     "translation": "Chắc chắn con mương này sẽ chặn được họ lại!",
-    "para": 17
+    "para": 17,
+    "viStart": 280.8,
+    "viEnd": 282.56
   },
   {
     "start": 427.16,
     "end": 432.96,
     "text": "But no; with scarcely a pause Lizzie took the leap, stumbled among the rough clods and fell.",
     "translation": "Nhưng không; gần như không chút chần chừ, Lizzie phóng mình nhảy qua, vấp phải những tảng đất gồ ghề rồi ngã nhào xuống.",
-    "para": 17
+    "para": 17,
+    "viStart": 282.86,
+    "viEnd": 287.06
   },
   {
     "start": 434.18,
     "end": 438.3,
     "text": "Blantyre groaned, “Now, Auster, do your best!”",
     "translation": "Blantyre rên lên: “Nào, Auster, cố hết sức lên!”",
-    "para": 17
+    "para": 17,
+    "viStart": 287.36,
+    "viEnd": 289.6
   },
   {
     "start": 438.3,
     "end": 439.2,
     "text": "He gave me a steady rein.",
     "translation": "Ông giữ dây cương thật vững vàng cho tôi.",
-    "para": 17
+    "para": 17,
+    "viStart": 289.9,
+    "viEnd": 291.42
   },
   {
     "start": 440.24,
     "end": 445.7,
     "text": "I gathered myself well together and with one determined leap cleared both dike and bank.",
     "translation": "Tôi dồn toàn bộ sức lực, lấy đà rồi tung một cú nhảy đầy quyết tâm, vượt gọn qua cả con mương lẫn bờ đất.",
-    "para": 17
+    "para": 17,
+    "viStart": 291.72,
+    "viEnd": 295.76
   },
   {
     "start": 446.76,
     "end": 451.64,
     "text": "Motionless among the heather, with her face to the earth, lay my poor young mistress.",
     "translation": "Nằm bất động giữa đám cây thạch nam, úp mặt xuống đất, là cô chủ nhỏ tội nghiệp của tôi.",
-    "para": 18
+    "para": 18,
+    "viStart": 296.26,
+    "viEnd": 299.74
   },
   {
     "start": 453.6,
     "end": 456.58,
     "text": "Blantyre kneeled down and called her name: there was no sound.",
     "translation": "Blantyre quỳ sụp xuống gọi tên tiểu thư, nhưng chẳng có tiếng đáp lại.",
-    "para": 18
+    "para": 18,
+    "viStart": 300.04,
+    "viEnd": 302.76
   },
   {
     "start": 457.7,
     "end": 462.76,
     "text": "Gently he turned her face upward: it was ghastly white and the eyes were closed.",
     "translation": "Ông nhẹ nhàng lật mặt tiểu thư lên; gương mặt ấy trắng bệch như tờ giấy và đôi mắt nhắm nghiền.",
-    "para": 18
+    "para": 18,
+    "viStart": 303.06,
+    "viEnd": 306.58
   },
   {
     "start": 463.98,
     "end": 466.46,
     "text": "“Annie, dear Annie, do speak!”",
     "translation": "“Annie, Annie thân yêu, hãy lên tiếng đi em!”",
-    "para": 18
+    "para": 18,
+    "viStart": 306.88,
+    "viEnd": 308.84
   },
   {
     "start": 467.86,
     "end": 469.12,
     "text": "But there was no answer.",
     "translation": "Nhưng vẫn không có tiếng trả lời.",
-    "para": 18
+    "para": 18,
+    "viStart": 309.14,
+    "viEnd": 310.3
   },
   {
     "start": 470.16,
     "end": 477.46,
     "text": "He unbuttoned her habit, loosened her collar, felt her hands and wrist, then started up and looked wildly round him for help.",
     "translation": "Ông cởi khuy áo cưỡi ngựa, nới lỏng cổ áo cho tiểu thư, sờ tay và bắt mạch cổ tay tiểu thư, rồi bật dậy nhìn quanh quẩn đầy hoảng hốt để tìm người giúp đỡ.",
-    "para": 18
+    "para": 18,
+    "viStart": 310.6,
+    "viEnd": 316.56
   },
   {
     "start": 478.82,
     "end": 487.14,
     "text": "At no great distance there were two men cutting turf, who, seeing Lizzie running wild without a rider, had left their work to catch her.",
     "translation": "Cách đó không xa có hai người đàn ông đang cắt cỏ đầm lầy; thấy Lizzie chạy rông không có người cưỡi, họ đã bỏ dở công việc để đuổi bắt cô ấy.",
-    "para": 19
+    "para": 19,
+    "viStart": 317.06,
+    "viEnd": 322.62
   },
   {
     "start": 488.62,
     "end": 490.02,
     "text": "Blantyre's halloo soon brought them to the spot.",
     "translation": "Tiếng gọi lớn của Blantyre nhanh chóng đưa họ chạy tới nơi.",
-    "para": 20
+    "para": 20,
+    "viStart": 323.12,
+    "viEnd": 325.44
   },
   {
     "start": 490.76,
     "end": 495.5,
     "text": "The foremost man seemed much troubled at the sight, and asked what he could do.",
     "translation": "Người đàn ông đi trước trông vô cùng lo lắng trước cảnh tượng ấy và hỏi xem mình có thể giúp được gì.",
-    "para": 20
+    "para": 20,
+    "viStart": 325.74,
+    "viEnd": 329.5
   },
   {
     "start": 496.24,
     "end": 497.46,
     "text": "“Can you ride?”",
     "translation": "“Anh có biết cưỡi ngựa không?”",
-    "para": 21
+    "para": 21,
+    "viStart": 330.0,
+    "viEnd": 331.0
   },
   {
     "start": 498.08,
     "end": 506.48,
     "text": "“Well, sir, I bean't much of a horseman, but I'd risk my neck for the Lady Anne; she was uncommon good to my wife in the winter.”",
     "translation": "“Thưa ông, tôi chẳng phải tay cưỡi ngựa giỏi giang gì, nhưng tôi sẵn sàng liều mạng vì Lady Anne; mùa đông vừa rồi tiểu thư đã đối xử vô cùng tốt với vợ tôi.”",
-    "para": 22
+    "para": 22,
+    "viStart": 331.5,
+    "viEnd": 337.14
   },
   {
     "start": 506.48,
     "end": 517.96,
     "text": "“Then mount this horse, my friend--your neck will be quite safe--and ride to the doctor's and ask him to come instantly; then on to the hall; tell them all that you know, and bid them send me the carriage, with Lady Anne's maid and help.",
     "translation": "“Vậy hãy lên lưng con ngựa này đi, anh bạn của tôi ơi, tính mạng anh sẽ hoàn toàn an toàn thôi; anh hãy phi tới nhà bác sĩ nhờ ông ấy đến ngay lập tức, rồi phóng thẳng về dinh thự, kể hết những gì anh biết và bảo họ gửi xe ngựa cùng cô hầu gái của Lady Anne và người phụ giúp ra đây.",
-    "para": 23
+    "para": 23,
+    "viStart": 337.64,
+    "viEnd": 348.42
   },
   {
     "start": 518.18,
     "end": 519.28,
     "text": "I shall stay here.”",
     "translation": "Tôi sẽ ở lại đây.”",
-    "para": 23
+    "para": 23,
+    "viStart": 348.72,
+    "viEnd": 349.6
   },
   {
     "start": 520.64,
     "end": 526.04,
     "text": "“All right, sir, I'll do my best, and I pray God the dear young lady may open her eyes soon.”",
     "translation": "“Vâng thưa ông, tôi sẽ cố hết sức, và tôi cầu Chúa cho cô tiểu thư hiền lành sớm tỉnh lại.”",
-    "para": 24
+    "para": 24,
+    "viStart": 350.1,
+    "viEnd": 353.66
   },
   {
     "start": 527.18,
     "end": 535.46,
     "text": "Then, seeing the other man, he called out, “Here, Joe, run for some water, and tell my missis to come as quick as she can to the Lady Anne.”",
     "translation": "Rồi trông thấy người đàn ông kia, anh gọi lớn: “Này Joe, chạy đi lấy ít nước, rồi bảo vợ tôi ra ngay chỗ Lady Anne càng nhanh càng tốt nhé.”",
-    "para": 24
+    "para": 24,
+    "viStart": 353.96,
+    "viEnd": 359.28
   },
   {
     "start": 536.82,
     "end": 547.22,
     "text": "He then somehow scrambled into the saddle, and with a “Gee up” and a clap on my sides with both his legs, he started on his journey, making a little circuit to avoid the dike.",
     "translation": "Nói rồi bằng cách nào đó anh trèo được lên yên, hô một tiếng thúc ngựa và kẹp hai chân vỗ vào hông tôi để lên đường, đi vòng một đoạn ngắn để tránh con mương.",
-    "para": 25
+    "para": 25,
+    "viStart": 359.78,
+    "viEnd": 365.78
   },
   {
     "start": 548.64,
     "end": 559.08,
     "text": "He had no whip, which seemed to trouble him; but my pace soon cured that difficulty, and he found the best thing he could do was to stick to the saddle and hold me in, which he did manfully.",
     "translation": "Anh không có roi, điều đó có vẻ làm anh hơi lúng túng; nhưng bước phi của tôi nhanh chóng giải quyết nỗi lo ấy, và anh nhận ra việc tốt nhất mình có thể làm là bám chặt lấy yên và giữ tôi khỏi chạy quá nhanh, điều mà anh đã làm rất cừ.",
-    "para": 25
+    "para": 25,
+    "viStart": 366.08,
+    "viEnd": 375.34
   },
   {
     "start": 560.68,
     "end": 566.0,
     "text": "I shook him as little as I could help, but once or twice on the rough ground he called out, “Steady!",
     "translation": "Tôi cố gắng chạy êm hết sức có thể để anh khỏi bị xóc, nhưng một hai lần qua chỗ đất gồ ghề anh vẫn phải kêu lên: “Chậm thôi!",
-    "para": 25
+    "para": 25,
+    "viStart": 375.64,
+    "viEnd": 380.36
   },
   {
     "start": 566.0,
     "end": 567.22,
     "text": "Woah!",
     "translation": "Đứng lại nào!",
-    "para": 25
+    "para": 25,
+    "viStart": 380.66,
+    "viEnd": 381.34
   },
   {
     "start": 567.22,
     "end": 567.44,
     "text": "Steady!”",
     "translation": "Từ từ thôi!”",
-    "para": 25
+    "para": 25,
+    "viStart": 381.64,
+    "viEnd": 382.28
   },
   {
     "start": 569.1,
     "end": 574.78,
     "text": "On the highroad we were all right; and at the doctor's and the hall he did his errand like a good man and true.",
     "translation": "Ra đến đường cái thì mọi chuyện đều êm xuôi; đến nhà bác sĩ rồi về dinh thự, anh đã làm trọn bổn phận như một con người tốt bụng và đáng tin cậy.",
-    "para": 25
+    "para": 25,
+    "viStart": 382.58,
+    "viEnd": 388.38
   },
   {
     "start": 575.56,
     "end": 577.56,
     "text": "They asked him in to take a drop of something.",
     "translation": "Họ mời anh vào uống chút gì cho lại sức.",
-    "para": 25
+    "para": 25,
+    "viStart": 388.68,
+    "viEnd": 390.16
   },
   {
     "start": 578.06,
     "end": 584.8,
     "text": "“No, no,” he said; “I'll be back to 'em again by a short cut through the fields, and be there afore the carriage.”",
     "translation": "“Không, không đâu,” anh nói, “tôi sẽ đi đường tắt băng qua cánh đồng quay lại chỗ họ ngay, để có mặt ở đó trước cả xe ngựa.”",
-    "para": 25
+    "para": 25,
+    "viStart": 390.46,
+    "viEnd": 395.5
   },
   {
     "start": 586.94,
     "end": 590.5,
     "text": "There was a great deal of hurry and excitement after the news became known.",
     "translation": "Không khí trở nên vô cùng vội vã và náo động ngay khi tin dữ lan ra.",
-    "para": 26
+    "para": 26,
+    "viStart": 396.0,
+    "viEnd": 398.92
   },
   {
     "start": 590.98,
     "end": 596.68,
     "text": "I was just turned into my box; the saddle and bridle were taken off, and a cloth thrown over me.",
     "translation": "Tôi được dắt vội vào ô chuồng; yên và dây cương được tháo ra, và một tấm chăn được phủ lên lưng tôi.",
-    "para": 26
+    "para": 26,
+    "viStart": 399.22,
+    "viEnd": 402.98
   },
   {
     "start": 597.86,
     "end": 604.04,
     "text": "Ginger was saddled and sent off in great haste for Lord George, and I soon heard the carriage roll out of the yard.",
     "translation": "Ginger được đóng yên và phóng đi thật gấp để báo tin cho Huân tước George, còn tôi thì chẳng mấy chốc nghe tiếng xe ngựa lăn bánh rời khỏi sân.",
-    "para": 27
+    "para": 27,
+    "viStart": 403.48,
+    "viEnd": 408.84
   },
   {
     "start": 605.46,
     "end": 612.04,
     "text": "It seemed a long time before Ginger came back, and before we were left alone; and then she told me all that she had seen.",
     "translation": "Cảm giác như phải chờ rất lâu Ginger mới quay về và hai đứa chúng tôi mới được ở riêng với nhau; lúc ấy cô mới kể cho tôi nghe tất cả những gì đã thấy.",
-    "para": 28
+    "para": 28,
+    "viStart": 409.34,
+    "viEnd": 415.38
   },
   {
     "start": 613.24,
     "end": 615.18,
     "text": "“I can't tell much,” she said.",
     "translation": "“Mình cũng không kể được nhiều đâu,” cô nói.",
-    "para": 29
+    "para": 29,
+    "viStart": 415.88,
+    "viEnd": 417.48
   },
   {
     "start": 615.66,
     "end": 619.82,
     "text": "“We went a gallop nearly all the way, and got there just as the doctor rode up.",
     "translation": "“Bọn mình phi nước đại gần như suốt chặng đường, và đến nơi đúng lúc bác sĩ cũng vừa cưỡi ngựa tới.",
-    "para": 29
+    "para": 29,
+    "viStart": 417.78,
+    "viEnd": 421.38
   },
   {
     "start": 619.82,
     "end": 623.1,
     "text": "There was a woman sitting on the ground with the lady's head in her lap.",
     "translation": "Có một người phụ nữ đang ngồi trên mặt đất, ôm đầu tiểu thư trong lòng.",
-    "para": 29
+    "para": 29,
+    "viStart": 421.68,
+    "viEnd": 424.2
   },
   {
     "start": 623.72,
     "end": 628.62,
     "text": "The doctor poured something into her mouth, but all that I heard was, 'She is not dead.'",
     "translation": "Bác sĩ đổ thứ gì đó vào miệng tiểu thư, nhưng tất cả những gì mình nghe được chỉ là: ‘Cô ấy chưa chết.’",
-    "para": 29
+    "para": 29,
+    "viStart": 424.5,
+    "viEnd": 428.26
   },
   {
     "start": 629.64,
     "end": 631.96,
     "text": "Then I was led off by a man to a little distance.",
     "translation": "Sau đó một người đàn ông dắt mình ra đứng cách đó một quãng.",
-    "para": 29
+    "para": 29,
+    "viStart": 428.56,
+    "viEnd": 430.72
   },
   {
     "start": 632.82,
     "end": 636.28,
     "text": "After awhile she was taken to the carriage, and we came home together.",
     "translation": "Một lát sau tiểu thư được đưa lên xe ngựa, rồi tất cả cùng trở về nhà.",
-    "para": 29
+    "para": 29,
+    "viStart": 431.02,
+    "viEnd": 433.78
   },
   {
     "start": 637.08,
     "end": 644.1,
     "text": "I heard my master say to a gentleman who stopped him to inquire, that he hoped no bones were broken, but that she had not spoken yet.”",
     "translation": "Mình nghe cậu chủ nói với một quý ông dừng lại hỏi thăm rằng cậu hy vọng không có chiếc xương nào bị gãy, nhưng tiểu thư vẫn chưa nói được lời nào.”",
-    "para": 29
+    "para": 29,
+    "viStart": 434.08,
+    "viEnd": 439.36
   },
   {
     "start": 645.54,
     "end": 655.94,
     "text": "When Lord George took Ginger for hunting, York shook his head; he said it ought to be a steady hand to train a horse for the first season, and not a random rider like Lord George.",
     "translation": "Khi Huân tước George dùng Ginger để đi săn, York đã lắc đầu ngao ngán; ông bảo đáng lẽ phải có một bàn tay vững vàng để tập luyện cho ngựa trong mùa săn đầu tiên, chứ không phải một người cưỡi bốc đồng như Huân tước George.",
-    "para": 30
+    "para": 30,
+    "viStart": 439.86,
+    "viEnd": 447.66
   },
   {
     "start": 656.86,
     "end": 665.36,
     "text": "Ginger used to like it very much, but sometimes when she came back I could see that she had been very much strained, and now and then she gave a short cough.",
     "translation": "Ginger vốn rất thích đi săn, nhưng đôi khi lúc cô trở về, tôi nhận thấy cô đã bị vắt sức quá nhiều, và thỉnh thoảng cô lại ho khan vài tiếng ngắn.",
-    "para": 31
+    "para": 31,
+    "viStart": 448.16,
+    "viEnd": 453.48
   },
   {
     "start": 666.28,
     "end": 670.98,
     "text": "She had too much spirit to complain, but I could not help feeling anxious about her.",
     "translation": "Cô quá kiêu hãnh nên chẳng bao giờ than vãn, nhưng tôi không thể ngăn mình khỏi lo lắng cho cô.",
-    "para": 31
+    "para": 31,
+    "viStart": 453.78,
+    "viEnd": 457.38
   },
   {
     "start": 671.92,
     "end": 682.44,
     "text": "Two days after the accident Blantyre paid me a visit; he patted me and praised me very much; he told Lord George that he was sure the horse knew of Annie's danger as well as he did.",
     "translation": "Hai ngày sau vụ tai nạn, Blantyre ghé thăm tôi; ông vỗ về và khen ngợi tôi hết lời; ông nói với Huân tước George rằng ông chắc chắn con ngựa hiểu rõ mối nguy hiểm của Annie chẳng kém gì ông.",
-    "para": 32
+    "para": 32,
+    "viStart": 457.88,
+    "viEnd": 465.76
   },
   {
     "start": 683.38,
     "end": 688.86,
     "text": "“I could not have held him in if I would,” said he, “she ought never to ride any other horse.”",
     "translation": "“Dù có muốn ghìm nó lại tôi cũng chẳng giữ nổi đâu,” ông nói, “từ nay cô ấy không bao giờ nên cưỡi con ngựa nào khác nữa.”",
-    "para": 32
+    "para": 32,
+    "viStart": 466.06,
+    "viEnd": 470.54
   },
   {
     "start": 690.82,
     "end": 697.48,
     "text": "I found by their conversation that my young mistress was now out of danger, and would soon be able to ride again.",
     "translation": "Qua cuộc trò chuyện của họ, tôi biết rằng cô chủ nhỏ của tôi giờ đã qua cơn nguy kịch và chẳng bao lâu nữa sẽ lại có thể cưỡi ngựa được.",
-    "para": 32
+    "para": 32,
+    "viStart": 470.84,
+    "viEnd": 475.68
   },
   {
     "start": 698.16,
     "end": 702.68,
     "text": "This was good news to me and I looked forward to a happy life.",
     "translation": "Đó là tin vui lớn đối với tôi, và tôi thầm mong chờ những tháng ngày hạnh phúc phía trước.",
-    "para": 32
+    "para": 32,
+    "viStart": 475.98,
+    "viEnd": 479.22
   }
 ]

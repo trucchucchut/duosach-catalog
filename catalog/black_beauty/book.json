@@ -316,7 +316,9 @@
       "sentenceCount": 107,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_24_sewell_64kb.mp3",
       "durationMs": 710106,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/24_The_Lady_Anne_or_a_Runaway_Horse.vi.mp3",
+      "durationMsVi": 479544
     },
     {
       "index": 25,
@@ -624,7 +626,9 @@
       "sentenceCount": 67,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_48_sewell_64kb.mp3",
       "durationMs": 438327,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/48_Farmer_Thoroughgood_and_His_Grandson_Wil.vi.mp3",
+      "durationMsVi": 299712
     },
     {
       "index": 49,
@@ -635,7 +639,9 @@
       "sentenceCount": 61,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_49_sewell_64kb.mp3",
       "durationMs": 399516,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/49_My_Last_Home.vi.mp3",
+      "durationMsVi": 269256
     }
   ]
 }

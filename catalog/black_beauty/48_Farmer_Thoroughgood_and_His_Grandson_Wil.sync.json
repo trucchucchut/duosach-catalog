@@ -4,468 +4,602 @@
     "end": 13.72,
     "text": "Chapter 48: Farmer Thoroughgood and His Grandson Willie",
     "translation": "Chương 48: Ông nông dân Thoroughgood và cháu trai Willie",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 2.48
   },
   {
     "start": 16.26,
     "end": 29.98,
     "text": "At this sale, of course I found myself in company with the old broken-down horses--some lame, some broken-winded, some old, and some that I am sure it would have been merciful to shoot.",
     "translation": "Tại phiên chợ ngựa này, dĩ nhiên tôi thấy mình đứng giữa những con ngựa già yếu tả tơi, con thì què quặt, con thì đứt hơi, con đã quá già, và có những con tôi chắc chắn rằng một phát đạn nhân đạo sẽ là điều nhân từ nhất dành cho chúng.",
-    "para": 1
+    "para": 1,
+    "viStart": 2.98,
+    "viEnd": 11.88
   },
   {
     "start": 29.98,
     "end": 36.52,
     "text": "The buyers and sellers, too, many of them, looked not much better off than the poor beasts they were bargaining about.",
     "translation": "Cả người mua lẫn kẻ bán, nhiều người trong số họ trông cũng chẳng khá khẩm hơn những con vật tội nghiệp mà họ đang mặc cả là bao.",
-    "para": 2
+    "para": 2,
+    "viStart": 12.38,
+    "viEnd": 17.34
   },
   {
     "start": 37.48,
     "end": 44.34,
     "text": "There were poor old men, trying to get a horse or a pony for a few pounds, that might drag about some little wood or coal cart.",
     "translation": "Có những ông lão nghèo khổ đang cố mua một con ngựa hay chú ngựa lùn với giá vài bảng Anh để kéo chiếc xe chở củi hay chở than nhỏ.",
-    "para": 2
+    "para": 2,
+    "viStart": 17.64,
+    "viEnd": 22.68
   },
   {
     "start": 45.62,
     "end": 51.6,
     "text": "There were poor men trying to sell a worn-out beast for two or three pounds, rather than have the greater loss of killing him.",
     "translation": "Lại có những người nghèo đang cố bán một con vật đã kiệt sức lấy hai ba bảng, còn hơn là chịu thiệt hại lớn hơn khi phải giết bỏ nó.",
-    "para": 2
+    "para": 2,
+    "viStart": 22.98,
+    "viEnd": 27.86
   },
   {
     "start": 52.54,
     "end": 65.5,
     "text": "Some of them looked as if poverty and hard times had hardened them all over; but there were others that I would have willingly used the last of my strength in serving; poor and shabby, but kind and human, with voices that I could trust.",
     "translation": "Một số người trông như thể cảnh nghèo khó và tháng ngày cơ cực đã khiến lòng họ chai sạn hoàn toàn; nhưng cũng có những người khác mà tôi sẵn lòng dốc chút sức tàn cuối cùng để phụng sự; họ nghèo nàn và ăn mặc tồi tàn, nhưng lại nhân hậu và giàu tình người, với giọng nói mà tôi có thể tin cậy.",
-    "para": 2
+    "para": 2,
+    "viStart": 28.16,
+    "viEnd": 39.18
   },
   {
     "start": 66.7,
     "end": 76.08,
     "text": "There was one tottering old man who took a great fancy to me, and I to him, but I was not strong enough--it was an anxious time!",
     "translation": "Có một ông lão bước đi run rẩy tỏ ra rất ưng ý tôi, và tôi cũng rất mến ông, nhưng tôi không đủ khỏe cho việc của ông... đó quả là một khoảng thời gian đầy lo âu!",
-    "para": 2
+    "para": 2,
+    "viStart": 39.48,
+    "viEnd": 45.84
   },
   {
     "start": 77.2,
     "end": 89.98,
     "text": "Coming from the better part of the fair, I noticed a man who looked like a gentleman farmer, with a young boy by his side; he had a broad back and round shoulders, a kind, ruddy face, and he wore a broad-brimmed hat.",
     "translation": "Đi từ khu vực khang trang hơn của phiên chợ lại, tôi chú ý thấy một người đàn ông trông giống như một vị điền chủ hào phóng, bên cạnh có một cậu bé; ông có tấm lưng rộng và đôi vai tròn, gương mặt hồng hào nhân hậu, đầu đội chiếc mũ rộng vành.",
-    "para": 2
+    "para": 2,
+    "viStart": 46.14,
+    "viEnd": 55.12
   },
   {
     "start": 91.02,
     "end": 96.58,
     "text": "When he came up to me and my companions he stood still and gave a pitiful look round upon us.",
     "translation": "Khi bước tới chỗ tôi và mấy người bạn đồng cảnh ngộ, ông đứng lặng lại và đưa ánh mắt đầy thương cảm nhìn quanh chúng tôi.",
-    "para": 2
+    "para": 2,
+    "viStart": 55.42,
+    "viEnd": 59.9
   },
   {
     "start": 97.4,
     "end": 103.36,
     "text": "I saw his eye rest on me; I had still a good mane and tail, which did something for my appearance.",
     "translation": "Tôi thấy ánh mắt ông dừng lại nơi mình; tôi vẫn còn bộ bờm và đuôi khá đẹp, điều đó phần nào vớt vát lại dáng vẻ cho tôi.",
-    "para": 2
+    "para": 2,
+    "viStart": 60.2,
+    "viEnd": 65.08
   },
   {
     "start": 103.98,
     "end": 105.56,
     "text": "I pricked my ears and looked at him.",
     "translation": "Tôi vểnh tai lên và nhìn ông.",
-    "para": 2
+    "para": 2,
+    "viStart": 65.38,
+    "viEnd": 66.62
   },
   {
     "start": 107.1,
     "end": 109.52,
     "text": "“There's a horse, Willie, that has known better days.”",
     "translation": "\"Kia là một con ngựa từng có những ngày tháng huy hoàng đấy, Willie ạ.\"",
-    "para": 3
+    "para": 3,
+    "viStart": 67.12,
+    "viEnd": 69.6
   },
   {
     "start": 110.5,
     "end": 111.34,
     "text": "“Poor old fellow!”",
     "translation": "\"Tội nghiệp bác ngựa già!\"",
-    "para": 4
+    "para": 4,
+    "viStart": 70.1,
+    "viEnd": 71.02
   },
   {
     "start": 111.78,
     "end": 115.44,
     "text": "said the boy, “do you think, grandpapa, he was ever a carriage horse?”",
     "translation": "cậu bé nói, \"ông nội ơi, ông có nghĩ bác ấy từng là một con ngựa kéo xe sang trọng không ạ?\"",
-    "para": 4
+    "para": 4,
+    "viStart": 71.32,
+    "viEnd": 75.04
   },
   {
     "start": 116.5,
     "end": 117.06,
     "text": "“Oh, yes!",
     "translation": "\"Ồ, có chứ!",
-    "para": 5
+    "para": 5,
+    "viStart": 75.54,
+    "viEnd": 76.3
   },
   {
     "start": 117.08,
     "end": 127.96,
     "text": "my boy,” said the farmer, coming closer, “he might have been anything when he was young; look at his nostrils and his ears, the shape of his neck and shoulder; there's a deal of breeding about that horse.”",
     "translation": "cháu trai của ông,\" ông nông dân bước lại gần hơn nói, \"khi còn trẻ nó có thể đã là bất cứ giống ngựa quý nào; nhìn lỗ mũi và đôi tai nó kìa, cả dáng cổ và bờ vai nữa; con ngựa này mang dòng máu rất tốt đấy.\"",
-    "para": 5
+    "para": 5,
+    "viStart": 76.6,
+    "viEnd": 85.0
   },
   {
     "start": 129.18,
     "end": 132.14,
     "text": "He put out his hand and gave me a kind pat on the neck.",
     "translation": "Ông đưa tay ra và vỗ nhẹ đầy âu yếm lên cổ tôi.",
-    "para": 5
+    "para": 5,
+    "viStart": 85.3,
+    "viEnd": 87.34
   },
   {
     "start": 132.14,
     "end": 137.02,
     "text": "I put out my nose in answer to his kindness; the boy stroked my face.",
     "translation": "Tôi khẽ đưa mũi ra đáp lại sự dịu dàng của ông; cậu bé thì vuốt ve mặt tôi.",
-    "para": 5
+    "para": 5,
+    "viStart": 87.64,
+    "viEnd": 90.8
   },
   {
     "start": 138.62,
     "end": 139.36,
     "text": "“Poor old fellow!",
     "translation": "\"Tội nghiệp bác ngựa già!",
-    "para": 6
+    "para": 6,
+    "viStart": 91.3,
+    "viEnd": 92.22
   },
   {
     "start": 140.92,
     "end": 142.46,
     "text": "see, grandpapa, how well he understands kindness.",
     "translation": "ông nội xem kìa, bác ấy hiểu lòng tốt của mình đến thế cơ mà.",
-    "para": 6
+    "para": 6,
+    "viStart": 92.52,
+    "viEnd": 95.16
   },
   {
     "start": 143.54,
     "end": 145.7,
     "text": "Could not you buy him and make him young again as you did with Ladybird?”",
     "translation": "Ông có thể mua bác ấy về và giúp bác ấy trẻ lại như ông đã làm với Ladybird được không ạ?\"",
-    "para": 6
+    "para": 6,
+    "viStart": 95.46,
+    "viEnd": 98.94
   },
   {
     "start": 147.52,
     "end": 156.38,
     "text": "“My dear boy, I can't make all old horses young; besides, Ladybird was not so very old, as she was run down and badly used.”",
     "translation": "\"Cháu yêu quý à, ông đâu thể làm cho tất cả những con ngựa già đều trẻ lại được; vả lại Ladybird đâu có quá già, chỉ là nó bị suy kiệt và đối xử tệ bạc thôi.\"",
-    "para": 7
+    "para": 7,
+    "viStart": 99.44,
+    "viEnd": 105.76
   },
   {
     "start": 157.76,
     "end": 162.36,
     "text": "“Well, grandpapa, I don't believe that this one is old; look at his mane and tail.",
     "translation": "\"Nhưng ông nội ơi, cháu không tin bác ngựa này đã già đâu; ông nhìn bờm và đuôi của bác ấy xem.",
-    "para": 8
+    "para": 8,
+    "viStart": 106.26,
+    "viEnd": 109.9
   },
   {
     "start": 163.26,
     "end": 170.18,
     "text": "I wish you would look into his mouth, and then you could tell; though he is so very thin, his eyes are not sunk like some old horses'.”",
     "translation": "Cháu ước gì ông xem thử miệng bác ấy, thế là ông sẽ biết ngay thôi; dù bác ấy gầy guộc quá, nhưng mắt bác ấy đâu có trũng sâu như mấy con ngựa già khác.\"",
-    "para": 8
+    "para": 8,
+    "viStart": 110.2,
+    "viEnd": 116.04
   },
   {
     "start": 171.48,
     "end": 172.78,
     "text": "The old gentleman laughed.",
     "translation": "Ông lão bật cười vui vẻ.",
-    "para": 9
+    "para": 9,
+    "viStart": 116.54,
+    "viEnd": 117.5
   },
   {
     "start": 173.44,
     "end": 174.38,
     "text": "“Bless the boy!",
     "translation": "\"Thật là một cậu bé đáng yêu!",
-    "para": 9
+    "para": 9,
+    "viStart": 117.8,
+    "viEnd": 119.0
   },
   {
     "start": 174.7,
     "end": 176.5,
     "text": "he is as horsey as his old grandfather.”",
     "translation": "nó sành ngựa chẳng kém gì ông nội già của nó.\"",
-    "para": 9
+    "para": 9,
+    "viStart": 119.3,
+    "viEnd": 121.14
   },
   {
     "start": 178.1,
     "end": 183.18,
     "text": "“But do look at his mouth, grandpapa, and ask the price; I am sure he would grow young in our meadows.”",
     "translation": "\"Nhưng ông cứ xem miệng bác ấy và hỏi giá đi mà ông nội; cháu chắc chắn bác ấy sẽ trẻ khỏe lại trên đồng cỏ nhà mình thôi.\"",
-    "para": 10
+    "para": 10,
+    "viStart": 121.64,
+    "viEnd": 126.16
   },
   {
     "start": 184.62,
     "end": 187.62,
     "text": "The man who had brought me for sale now put in his word.",
     "translation": "Người đàn ông dắt tôi đi bán lúc này liền xen vào nói.",
-    "para": 11
+    "para": 11,
+    "viStart": 126.66,
+    "viEnd": 128.82
   },
   {
     "start": 188.64,
     "end": 191.2,
     "text": "“The young gentleman's a real knowing one, sir.",
     "translation": "\"Cậu chủ nhỏ đúng là người tinh tường thật đấy, thưa ông.",
-    "para": 12
+    "para": 12,
+    "viStart": 129.32,
+    "viEnd": 131.32
   },
   {
     "start": 191.2,
     "end": 203.38,
     "text": "Now the fact is, this 'ere hoss is just pulled down with overwork in the cabs; he's not an old one, and I heerd as how the vetenary should say, that a six months' run off would set him right up, being as how his wind was not broken.",
     "translation": "Sự thật là con ngựa này chỉ bị kiệt sức vì làm việc quá độ ở hãng xe thuê thôi; nó chưa hề già đâu, và tôi có nghe bác sĩ thú y bảo rằng chỉ cần cho nó thả đồng nghỉ ngơi sáu tháng là sẽ hồi phục hoàn toàn, bởi hơi thở của nó vẫn còn tốt nguyên.",
-    "para": 12
+    "para": 12,
+    "viStart": 131.62,
+    "viEnd": 141.04
   },
   {
     "start": 204.08,
     "end": 214.02,
     "text": "I've had the tending of him these ten days past, and a gratefuller, pleasanter animal I never met with, and 'twould be worth a gentleman's while to give a five-pound note for him, and let him have a chance.",
     "translation": "Mười ngày qua chính tay tôi chăm sóc nó, và tôi chưa từng gặp con vật nào biết ơn, dễ chịu hơn thế, thật đáng để một quý ông bỏ ra tờ năm bảng mua nó về và cho nó một cơ hội.",
-    "para": 12
+    "para": 12,
+    "viStart": 141.34,
+    "viEnd": 148.34
   },
   {
     "start": 214.56,
     "end": 216.94,
     "text": "I'll be bound he'd be worth twenty pounds next spring.”",
     "translation": "Tôi dám cam đoan đến mùa xuân sang năm nó sẽ đáng giá hai mươi bảng đấy.\"",
-    "para": 12
+    "para": 12,
+    "viStart": 148.64,
+    "viEnd": 151.28
   },
   {
     "start": 218.32,
     "end": 221.68,
     "text": "The old gentleman laughed, and the little boy looked up eagerly.",
     "translation": "Ông lão bật cười, còn cậu bé thì ngước nhìn lên đầy háo hức.",
-    "para": 13
+    "para": 13,
+    "viStart": 151.78,
+    "viEnd": 154.02
   },
   {
     "start": 222.6,
     "end": 227.0,
     "text": "“Oh, grandpapa, did you not say the colt sold for five pounds more than you expected?",
     "translation": "\"Ôi, ông nội ơi, chẳng phải ông vừa bảo chú ngựa con kia bán được nhiều hơn năm bảng so với dự tính của ông sao?",
-    "para": 14
+    "para": 14,
+    "viStart": 154.52,
+    "viEnd": 158.56
   },
   {
     "start": 227.6,
     "end": 229.9,
     "text": "You would not be poorer if you did buy this one.”",
     "translation": "Ông sẽ chẳng nghèo đi chút nào nếu mua bác ngựa này đâu ạ.\"",
-    "para": 14
+    "para": 14,
+    "viStart": 158.86,
+    "viEnd": 161.02
   },
   {
     "start": 230.66,
     "end": 236.6,
     "text": "The farmer slowly felt my legs, which were much swelled and strained; then he looked at my mouth.",
     "translation": "Ông nông dân chậm rãi nắn bóp bốn chân tôi, lúc ấy vẫn còn sưng và căng nhức nhiều; rồi ông xem miệng tôi.",
-    "para": 15
+    "para": 15,
+    "viStart": 161.52,
+    "viEnd": 165.68
   },
   {
     "start": 237.7,
     "end": 241.3,
     "text": "“Thirteen or fourteen, I should say; just trot him out, will you?”",
     "translation": "\"Khoảng mười ba hoặc mười bốn tuổi, ta đoán thế; anh dắt nó chạy nước kiệu một đoạn xem nào?\"",
-    "para": 15
+    "para": 15,
+    "viStart": 165.98,
+    "viEnd": 169.5
   },
   {
     "start": 242.46,
     "end": 249.82,
     "text": "I arched my poor thin neck, raised my tail a little, and threw out my legs as well as I could, for they were very stiff.",
     "translation": "Tôi cố uốn cong chiếc cổ gầy guộc tội nghiệp, hơi nâng đuôi lên và bước sải chân hết sức có thể, dù chúng còn rất cứng nhắc.",
-    "para": 16
+    "para": 16,
+    "viStart": 170.0,
+    "viEnd": 174.56
   },
   {
     "start": 251.2,
     "end": 253.5,
     "text": "“What is the lowest you will take for him?”",
     "translation": "\"Giá thấp nhất anh chịu bán nó là bao nhiêu?\"",
-    "para": 17
+    "para": 17,
+    "viStart": 175.06,
+    "viEnd": 176.78
   },
   {
     "start": 253.5,
     "end": 255.68,
     "text": "said the farmer as I came back.",
     "translation": "ông nông dân hỏi khi tôi quay lại.",
-    "para": 17
+    "para": 17,
+    "viStart": 177.08,
+    "viEnd": 178.44
   },
   {
     "start": 255.92,
     "end": 259.16,
     "text": "“Five pounds, sir; that was the lowest price my master set.”",
     "translation": "\"Năm bảng, thưa ông; đó là giá thấp nhất mà chủ tôi ấn định.\"",
-    "para": 18
+    "para": 18,
+    "viStart": 178.94,
+    "viEnd": 181.42
   },
   {
     "start": 260.64,
     "end": 268.9,
     "text": "“'Tis a speculation,” said the old gentleman, shaking his head, but at the same time slowly drawing out his purse, “quite a speculation!",
     "translation": "\"Đúng là một canh bạc mạo hiểm,\" ông lão lắc đầu nói, nhưng đồng thời chậm rãi rút ví ra, \"quả thật là một canh bạc!",
-    "para": 19
+    "para": 19,
+    "viStart": 181.92,
+    "viEnd": 186.4
   },
   {
     "start": 269.8,
     "end": 271.44,
     "text": "Have you any more business here?”",
     "translation": "Anh còn việc gì ở đây nữa không?\"",
-    "para": 19
+    "para": 19,
+    "viStart": 186.7,
+    "viEnd": 187.9
   },
   {
     "start": 271.44,
     "end": 274.24,
     "text": "he said, counting the sovereigns into his hand.",
     "translation": "ông hỏi, tay đếm những đồng tiền vàng đặt vào tay người kia.",
-    "para": 19
+    "para": 19,
+    "viStart": 188.2,
+    "viEnd": 190.52
   },
   {
     "start": 275.26,
     "end": 278.76,
     "text": "“No, sir, I can take him for you to the inn, if you please.”",
     "translation": "\"Không ạ, thưa ông, tôi có thể dắt nó tới quán trọ giúp ông nếu ông muốn.\"",
-    "para": 20
+    "para": 20,
+    "viStart": 191.02,
+    "viEnd": 194.02
   },
   {
     "start": 279.28,
     "end": 282.32,
     "text": "“Do so, I am now going there.”",
     "translation": "\"Vậy anh làm giúp ta nhé, ta cũng đang đi về phía đó đây.\"",
-    "para": 21
+    "para": 21,
+    "viStart": 194.52,
+    "viEnd": 196.76
   },
   {
     "start": 283.02,
     "end": 285.8,
     "text": "They walked forward, and I was led behind.",
     "translation": "Hai ông cháu bước đi trước, còn tôi được dắt theo sau.",
-    "para": 22
+    "para": 22,
+    "viStart": 197.26,
+    "viEnd": 199.5
   },
   {
     "start": 285.8,
     "end": 291.44,
     "text": "The boy could hardly control his delight, and the old gentleman seemed to enjoy his pleasure.",
     "translation": "Cậu bé hầu như không giấu nổi niềm vui sướng, còn ông lão dường như cũng rất thích thú trước niềm vui của cháu.",
-    "para": 22
+    "para": 22,
+    "viStart": 199.8,
+    "viEnd": 203.72
   },
   {
     "start": 292.52,
     "end": 301.38,
     "text": "I had a good feed at the inn, and was then gently ridden home by a servant of my new master's, and turned into a large meadow with a shed in one corner of it.",
     "translation": "Tôi được ăn một bữa ngon lành ở quán trọ, sau đó một người hầu của chủ mới nhẹ nhàng cưỡi tôi về nhà và thả tôi ra một đồng cỏ rộng lớn có chiếc lán trú ở một góc.",
-    "para": 22
+    "para": 22,
+    "viStart": 204.02,
+    "viEnd": 210.18
   },
   {
     "start": 303.58,
     "end": 320.3,
     "text": "Mr. Thoroughgood, for that was the name of my benefactor, gave orders that I should have hay and oats every night and morning, and the run of the meadow during the day, and, “you, Willie,” said he, “must take the oversight of him; I give him in charge to you.”",
     "translation": "Ông Thoroughgood, đó là tên vị ân nhân của tôi, ra lệnh mỗi sáng tối đều phải cho tôi ăn cỏ khô và yến mạch, còn ban ngày thì được tự do chạy nhảy trên đồng cỏ, rồi ông bảo: \"Còn cháu, Willie, cháu phải trông nom nó nhé; ông giao nó cho cháu phụ trách đấy.\"",
-    "para": 23
+    "para": 23,
+    "viStart": 210.68,
+    "viEnd": 221.06
   },
   {
     "start": 320.8,
     "end": 324.24,
     "text": "The boy was proud of his charge, and undertook it in all seriousness.",
     "translation": "Cậu bé rất tự hào về trọng trách của mình và đảm nhận nó một cách hết sức nghiêm túc.",
-    "para": 24
+    "para": 24,
+    "viStart": 221.56,
+    "viEnd": 224.52
   },
   {
     "start": 325.52,
     "end": 336.06,
     "text": "There was not a day when he did not pay me a visit; sometimes picking me out from among the other horses, and giving me a bit of carrot, or something good, or sometimes standing by me while I ate my oats.",
     "translation": "Chẳng có ngày nào cậu không ra thăm tôi; khi thì chọn gọi tôi từ giữa đàn ngựa để cho tôi một mẩu cà rốt hay món gì đó ngon lành, khi thì đứng bên cạnh tôi trong lúc tôi ăn yến mạch.",
-    "para": 24
+    "para": 24,
+    "viStart": 224.82,
+    "viEnd": 231.86
   },
   {
     "start": 337.4,
     "end": 342.66,
     "text": "He always came with kind words and caresses, and of course I grew very fond of him.",
     "translation": "Cậu luôn mang đến những lời dịu dàng và cử chỉ vuốt ve, và dĩ nhiên tôi ngày càng quý mến cậu vô cùng.",
-    "para": 24
+    "para": 24,
+    "viStart": 232.16,
+    "viEnd": 235.72
   },
   {
     "start": 343.16,
     "end": 348.02,
     "text": "He called me Old Crony, as I used to come to him in the field and follow him about.",
     "translation": "Cậu gọi tôi là Bạn Già, vì tôi vẫn thường tiến lại gần cậu trên cánh đồng và lẽo đẽo đi theo cậu khắp nơi.",
-    "para": 24
+    "para": 24,
+    "viStart": 236.02,
+    "viEnd": 240.22
   },
   {
     "start": 349.3,
     "end": 353.32,
     "text": "Sometimes he brought his grandfather, who always looked closely at my legs.",
     "translation": "Thỉnh thoảng cậu dẫn ông nội ra cùng, và ông luôn kiểm tra rất kỹ bốn chân của tôi.",
-    "para": 24
+    "para": 24,
+    "viStart": 240.52,
+    "viEnd": 243.48
   },
   {
     "start": 354.54,
     "end": 361.88,
     "text": "“This is our point, Willie,” he would say; “but he is improving so steadily that I think we shall see a change for the better in the spring.”",
     "translation": "\"Đây là điểm mấu chốt của chúng ta đấy, Willie,\" ông thường nói, \"nhưng nó đang tiến triển đều đặn đến mức ông nghĩ đến mùa xuân ta sẽ thấy nó đổi khác tốt đẹp hẳn lên.\"",
-    "para": 25
+    "para": 25,
+    "viStart": 243.98,
+    "viEnd": 250.5
   },
   {
     "start": 363.72,
     "end": 372.4,
     "text": "The perfect rest, the good food, the soft turf, and gentle exercise, soon began to tell on my condition and my spirits.",
     "translation": "Sự nghỉ ngơi trọn vẹn, thức ăn bổ dưỡng, thảm cỏ êm ái cùng những buổi vận động nhẹ nhàng chẳng mấy chốc đã phát huy tác dụng rõ rệt lên thể chất và tinh thần tôi.",
-    "para": 26
+    "para": 26,
+    "viStart": 251.0,
+    "viEnd": 257.08
   },
   {
     "start": 373.3,
     "end": 382.46,
     "text": "I had a good constitution from my mother, and I was never strained when I was young, so that I had a better chance than many horses who have been worked before they came to their full strength.",
     "translation": "Tôi vốn thừa hưởng thể trạng tốt từ mẹ mình, lại chưa từng bị ép làm việc quá sức khi còn non trẻ, nên tôi có nhiều cơ hội hồi phục hơn hẳn những con ngựa bị bắt lao động trước khi trưởng thành đầy đủ.",
-    "para": 26
+    "para": 26,
+    "viStart": 257.38,
+    "viEnd": 264.78
   },
   {
     "start": 383.64,
     "end": 388.64,
     "text": "During the winter my legs improved so much that I began to feel quite young again.",
     "translation": "Suốt mùa đông, bốn chân tôi khỏe lên nhiều đến nỗi tôi bắt đầu cảm thấy mình như trẻ lại.",
-    "para": 26
+    "para": 26,
+    "viStart": 265.08,
+    "viEnd": 268.48
   },
   {
     "start": 389.92,
     "end": 394.82,
     "text": "The spring came round, and one day in March Mr. Thoroughgood determined that he would try me in the phaeton.",
     "translation": "Mùa xuân quay về, và một ngày tháng Ba nọ, ông Thoroughgood quyết định thử thắng tôi vào chiếc xe mui trần nhẹ.",
-    "para": 26
+    "para": 26,
+    "viStart": 268.78,
+    "viEnd": 272.9
   },
   {
     "start": 396.28,
     "end": 399.66,
     "text": "I was well pleased, and he and Willie drove me a few miles.",
     "translation": "Tôi rất vui lòng, và ông cùng Willie đã đánh xe đi vài dặm.",
-    "para": 26
+    "para": 26,
+    "viStart": 273.2,
+    "viEnd": 275.8
   },
   {
     "start": 400.5,
     "end": 404.08,
     "text": "My legs were not stiff now, and I did the work with perfect ease.",
     "translation": "Bốn chân tôi giờ chẳng còn cứng nhắc nữa, và tôi hoàn thành quãng đường một cách nhẹ nhàng, dễ dàng hoàn toàn.",
-    "para": 26
+    "para": 26,
+    "viStart": 276.1,
+    "viEnd": 280.18
   },
   {
     "start": 405.28,
     "end": 410.96,
     "text": "“He's growing young, Willie; we must give him a little gentle work now, and by mid-summer he will be as good as Ladybird.",
     "translation": "\"Nó đang trẻ lại rồi đấy, Willie ạ; bây giờ ta phải cho nó làm chút việc nhẹ nhàng, và đến giữa mùa hè nó sẽ tốt chẳng kém gì Ladybird đâu.",
-    "para": 27
+    "para": 27,
+    "viStart": 280.68,
+    "viEnd": 286.4
   },
   {
     "start": 412.14,
     "end": 415.54,
     "text": "He has a beautiful mouth and good paces; they can't be better.”",
     "translation": "Miệng nó rất nhạy và bước chạy thật đẹp; không thể chê vào đâu được.\"",
-    "para": 27
+    "para": 27,
+    "viStart": 286.7,
+    "viEnd": 289.26
   },
   {
     "start": 416.7,
     "end": 419.78,
     "text": "“Oh, grandpapa, how glad I am you bought him!”",
     "translation": "\"Ôi, ông nội ơi, cháu mừng quá vì ông đã mua bác ấy!\"",
-    "para": 28
+    "para": 28,
+    "viStart": 289.76,
+    "viEnd": 291.88
   },
   {
     "start": 420.54,
     "end": 438.3,
     "text": "“So am I, my boy; but he has to thank you more than me; we must now be looking out for a quiet, genteel place for him, where he will be valued.”",
     "translation": "\"Ông cũng vậy, cháu trai ạ; nhưng nó phải cảm ơn cháu nhiều hơn là cảm ơn ông đấy; giờ ta phải bắt đầu tìm cho nó một gia đình yên tĩnh, tử tế, nơi nó sẽ được trân trọng.\"",
-    "para": 29
+    "para": 29,
+    "viStart": 292.38,
+    "viEnd": 299.38
   }
 ]
