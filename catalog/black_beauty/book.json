@@ -264,7 +264,9 @@
       "sentenceCount": 50,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_20_sewell_64kb.mp3",
       "durationMs": 328370,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/20_Joe_Green.vi.mp3",
+      "durationMsVi": 214368
     },
     {
       "index": 21,
@@ -275,7 +277,9 @@
       "sentenceCount": 53,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_21_sewell_64kb.mp3",
       "durationMs": 327256,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/21_The_Parting.vi.mp3",
+      "durationMsVi": 225240
     },
     {
       "index": 22,
@@ -577,7 +581,9 @@
       "sentenceCount": 95,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_45_sewell_64kb.mp3",
       "durationMs": 653636,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/45_Jerry_s_New_Year.vi.mp3",
+      "durationMsVi": 461280
     },
     {
       "index": 46,
