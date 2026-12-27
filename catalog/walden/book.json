@@ -277,7 +277,9 @@
       "sentenceCount": 156,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c16_64kb.mp3",
       "durationMs": 2292000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/walden/16_The_Pond_in_Winter.vi.mp3",
+      "durationMsVi": 1216872
     },
     {
       "index": 22,
