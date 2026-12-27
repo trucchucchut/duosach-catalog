@@ -4,405 +4,521 @@
     "end": 12.88,
     "text": "Chapter 32: A Horse Fair",
     "translation": "Chương 32: Hội chợ ngựa",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.36
   },
   {
     "start": 15.92,
     "end": 22.74,
     "text": "No doubt a horse fair is a very amusing place to those who have nothing to lose; at any rate, there is plenty to see.",
     "translation": "Chắc hẳn hội chợ ngựa là một nơi rất vui mắt đối với những ai chẳng có gì để mất; dù sao đi nữa, ở đó cũng có biết bao nhiêu điều để ngắm nhìn.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.86,
+    "viEnd": 7.3
   },
   {
     "start": 23.68,
     "end": 50.72,
     "text": "Long strings of young horses out of the country, fresh from the marshes; and droves of shaggy little Welsh ponies, no higher than Merrylegs; and hundreds of cart horses of all sorts, some of them with their long tails braided up and tied with scarlet cord; and a good many like myself, handsome and high-bred, but fallen into the middle class, through some accident or blemish, unsoundness of wind, or some other complaint.",
     "translation": "Từng dãy dài ngựa non từ vùng quê, mới rời khỏi những cánh đồng lầy; từng đàn ngựa lùn xứ Welsh lông xù, chẳng cao hơn Merrylegs là bao; hàng trăm con ngựa kéo xe đủ mọi giống loài, nhiều con có chiếc đuôi dài tết gọn và buộc dây đỏ thắm; và cũng có rất nhiều con giống như tôi, vốn đẹp đẽ và thuộc dòng giống quý phái, nhưng lại sa sút xuống hạng trung lưu vì một tai nạn, một vết sẹo, bệnh yếu hơi thở hay một tật bệnh nào đó.",
-    "para": 2
+    "para": 2,
+    "viStart": 7.8,
+    "viEnd": 24.8
   },
   {
     "start": 52.08,
     "end": 64.54,
     "text": "There were some splendid animals quite in their prime, and fit for anything; they were throwing out their legs and showing off their paces in high style, as they were trotted out with a leading rein, the groom running by the side.",
     "translation": "Có những con ngựa tuyệt đẹp đang ở độ sung sức nhất, làm việc gì cũng giỏi; chúng vung chân sải bước đầy kiêu hãnh, phô diễn dáng chạy thanh tao khi được người giữ ngựa cầm dây dắt chạy bên cạnh.",
-    "para": 2
+    "para": 2,
+    "viStart": 25.1,
+    "viEnd": 32.34
   },
   {
     "start": 65.68,
     "end": 95.08,
     "text": "But round in the background there were a number of poor things, sadly broken down with hard work, with their knees knuckling over and their hind legs swinging out at every step, and there were some very dejected-looking old horses, with the under lip hanging down and the ears lying back heavily, as if there were no more pleasure in life, and no more hope; there were some so thin you might see all their ribs, and some with old sores on their backs and hips.",
     "translation": "Nhưng lùi về phía sau là biết bao sinh linh đáng thương, suy sụp thảm hại vì lao động quá sức, đầu gối khuỵu xuống, hai chân sau loạng choạng ở mỗi bước đi; lại có những con ngựa già trông vô cùng tiều tụy, môi dưới trễ xuống và đôi tai cụp nặng nề ra sau, như thể cuộc đời này chẳng còn niềm vui hay hy vọng nào nữa; có con gầy trơ cả từng chiếc xương sườn, có con mang đầy những vết loét cũ trên lưng và hông.",
-    "para": 2
+    "para": 2,
+    "viStart": 32.64,
+    "viEnd": 48.28
   },
   {
     "start": 95.92,
     "end": 101.66,
     "text": "These were sad sights for a horse to look upon, who knows not but he may come to the same state.",
     "translation": "Đó là những cảnh tượng thật đau lòng đối với một con ngựa khi nhìn thấy, bởi nào ai biết liệu mai này mình có rơi vào hoàn cảnh giống như thế hay không.",
-    "para": 2
+    "para": 2,
+    "viStart": 48.58,
+    "viEnd": 54.14
   },
   {
     "start": 104.44,
     "end": 117.86,
     "text": "There was a great deal of bargaining, of running up and beating down; and if a horse may speak his mind so far as he understands, I should say there were more lies told and more trickery at that horse fair than a clever man could give an account of.",
     "translation": "Cảnh mặc cả diễn ra vô cùng ồn ào, người nói thách kẻ trả giá; và nếu một con ngựa được phép nói thật lòng mình trong phạm vi hiểu biết của nó, tôi dám chắc rằng số lời nói dối và mánh khóe ở hội chợ ngựa ấy còn nhiều hơn cả những gì một người khôn ngoan có thể kể xiết.",
-    "para": 3
+    "para": 3,
+    "viStart": 54.64,
+    "viEnd": 65.06
   },
   {
     "start": 118.98,
     "end": 125.1,
     "text": "I was put with two or three other strong, useful-looking horses, and a good many people came to look at us.",
     "translation": "Tôi được xếp đứng cùng hai ba con ngựa khỏe mạnh, trông có vẻ chăm chỉ khác, và khá nhiều người đã ghé lại xem chúng tôi.",
-    "para": 3
+    "para": 3,
+    "viStart": 65.36,
+    "viEnd": 70.0
   },
   {
     "start": 125.96,
     "end": 132.86,
     "text": "The gentlemen always turned from me when they saw my broken knees; though the man who had me swore it was only a slip in the stall.",
     "translation": "Các quý ông hễ nhìn thấy vết sẹo vỡ gối của tôi là lập tức quay đi, mặc cho người bán tôi cứ thề sống thề chết rằng đó chỉ là một cú trượt chân trong chuồng.",
-    "para": 3
+    "para": 3,
+    "viStart": 70.3,
+    "viEnd": 76.18
   },
   {
     "start": 134.24,
     "end": 144.9,
     "text": "The first thing was to pull my mouth open, then to look at my eyes, then feel all the way down my legs, and give me a hard feel of the skin and flesh, and then try my paces.",
     "translation": "Việc đầu tiên họ làm là banh miệng tôi ra xem, rồi nhìn vào mắt tôi, sau đó vuốt dọc xuống chân, nắn mạnh vào da thịt tôi, rồi thử dáng chạy của tôi.",
-    "para": 4
+    "para": 4,
+    "viStart": 76.68,
+    "viEnd": 82.52
   },
   {
     "start": 146.38,
     "end": 150.1,
     "text": "It was wonderful what a difference there was in the way these things were done.",
     "translation": "Thật đáng ngạc nhiên khi thấy cách họ làm những việc ấy khác nhau đến nhường nào.",
-    "para": 4
+    "para": 4,
+    "viStart": 82.82,
+    "viEnd": 85.66
   },
   {
     "start": 150.9,
     "end": 162.32,
     "text": "Some did it in a rough, offhand way, as if one was only a piece of wood; while others would take their hands gently over one's body, with a pat now and then, as much as to say, “By your leave.”",
     "translation": "Có kẻ làm thật thô bạo, cộc cằn, như thể tôi chỉ là một khúc gỗ; trong khi những người khác lại nhẹ nhàng đưa tay vuốt dọc thân mình tôi, thỉnh thoảng vỗ về một cái, như thể muốn nói: “Cho tôi xin phép nhé.”",
-    "para": 4
+    "para": 4,
+    "viStart": 85.96,
+    "viEnd": 94.08
   },
   {
     "start": 163.6,
     "end": 172.24,
     "text": "Of course I judged a good deal of the buyers by their manners to myself.",
     "translation": "Tất nhiên, tôi đánh giá khá nhiều về những người mua qua thái độ của họ đối với mình.",
-    "para": 4
+    "para": 4,
+    "viStart": 94.38,
+    "viEnd": 97.54
   },
   {
     "start": 172.24,
     "end": 172.34,
     "text": "There was one man, I thought, if he would buy me, I should be happy.",
     "translation": "Có một người đàn ông khiến tôi thầm nghĩ rằng nếu ông ấy mua tôi, chắc hẳn tôi sẽ được hạnh phúc.",
-    "para": 5
+    "para": 5,
+    "viStart": 98.04,
+    "viEnd": 101.6
   },
   {
     "start": 172.24,
     "end": 178.36,
     "text": "He was not a gentleman, nor yet one of the loud, flashy sort that call themselves so.",
     "translation": "Ông ấy không phải là một quý ông giàu sang, cũng chẳng thuộc hạng người ăn nói ầm ĩ, chưng diện hào nhoáng hay tự nhận mình là quý ông.",
-    "para": 5
+    "para": 5,
+    "viStart": 101.9,
+    "viEnd": 106.78
   },
   {
     "start": 178.94,
     "end": 183.1,
     "text": "He was rather a small man, but well made, and quick in all his motions.",
     "translation": "Ông có vóc dáng hơi nhỏ nhắn nhưng rắn rỏi và mọi cử chỉ đều rất nhanh nhẹn.",
-    "para": 5
+    "para": 5,
+    "viStart": 107.08,
+    "viEnd": 110.24
   },
   {
     "start": 184.28,
     "end": 192.82,
     "text": "I knew in a moment by the way he handled me, that he was used to horses; he spoke gently, and his gray eye had a kindly, cheery look in it.",
     "translation": "Chỉ qua cách ông ấy chạm vào tôi, tôi biết ngay ông là người rất quen thuộc với loài ngựa; ông nói chuyện thật dịu dàng, và đôi mắt xám của ông ánh lên vẻ nhân hậu, vui tươi.",
-    "para": 5
+    "para": 5,
+    "viStart": 110.54,
+    "viEnd": 117.06
   },
   {
     "start": 193.92,
     "end": 208.84,
     "text": "It may seem strange to say--but it is true all the same--that the clean, fresh smell there was about him made me take to him; no smell of old beer and tobacco, which I hated, but a fresh smell as if he had come out of a hayloft.",
     "translation": "Nói ra nghe có vẻ lạ — nhưng đó lại là sự thật — mùi hương sạch sẽ, tươi mát tỏa ra từ người ông khiến tôi có cảm tình ngay lập tức; không hề có mùi bia cũ và thuốc lá mà tôi vốn ghét cay ghét đắng, mà là một mùi thơm dịu nhẹ như thể ông vừa bước ra từ kho cỏ khô vậy.",
-    "para": 5
+    "para": 5,
+    "viStart": 117.36,
+    "viEnd": 128.22
   },
   {
     "start": 210.82,
     "end": 215.2,
     "text": "He offered twenty-three pounds for me, but that was refused, and he walked away.",
     "translation": "Ông trả giá hai mươi ba bảng để mua tôi, nhưng người bán từ chối, thế là ông bỏ đi.",
-    "para": 5
+    "para": 5,
+    "viStart": 128.52,
+    "viEnd": 132.08
   },
   {
     "start": 216.32,
     "end": 221.72,
     "text": "I looked after him, but he was gone, and a very hard-looking, loud-voiced man came.",
     "translation": "Tôi dõi mắt nhìn theo, nhưng ông đã khuất bóng, và một gã đàn ông trông rất dữ dằn, giọng nói sang sảng bước tới.",
-    "para": 5
+    "para": 5,
+    "viStart": 132.38,
+    "viEnd": 136.74
   },
   {
     "start": 222.58,
     "end": 226.22,
     "text": "I was dreadfully afraid he would have me; but he walked off.",
     "translation": "Tôi sợ hãi vô cùng, chỉ lo gã sẽ mua mình; nhưng rồi gã cũng bỏ đi.",
-    "para": 5
+    "para": 5,
+    "viStart": 137.04,
+    "viEnd": 139.92
   },
   {
     "start": 227.24,
     "end": 229.14,
     "text": "One or two more came who did not mean business.",
     "translation": "Một hai người nữa ghé qua nhưng chẳng có ý định mua thật sự.",
-    "para": 5
+    "para": 5,
+    "viStart": 140.22,
+    "viEnd": 142.58
   },
   {
     "start": 230.28,
     "end": 234.1,
     "text": "Then the hard-faced man came back again and offered twenty-three pounds.",
     "translation": "Rồi gã đàn ông mặt mày dữ tợn kia lại quay trở lại và trả hai mươi ba bảng.",
-    "para": 5
+    "para": 5,
+    "viStart": 142.88,
+    "viEnd": 145.96
   },
   {
     "start": 235.12,
     "end": 245.0,
     "text": "A very close bargain was being driven, for my salesman began to think he should not get all he asked, and must come down; but just then the gray-eyed man came back again.",
     "translation": "Cuộc mặc cả diễn ra rất căng thẳng, vì người bán tôi bắt đầu nghĩ rằng mình sẽ không bán được đúng giá đòi hỏi và đành phải hạ xuống; nhưng đúng lúc ấy, người đàn ông có đôi mắt xám lại quay trở lại.",
-    "para": 5
+    "para": 5,
+    "viStart": 146.26,
+    "viEnd": 153.86
   },
   {
     "start": 245.74,
     "end": 248.52,
     "text": "I could not help reaching out my head toward him.",
     "translation": "Tôi không kìm được liền vươn đầu về phía ông.",
-    "para": 5
+    "para": 5,
+    "viStart": 154.16,
+    "viEnd": 155.68
   },
   {
     "start": 249.16,
     "end": 251.04,
     "text": "He stroked my face kindly.",
     "translation": "Ông âu yếm vuốt ve khuôn mặt tôi.",
-    "para": 5
+    "para": 5,
+    "viStart": 155.98,
+    "viEnd": 157.42
   },
   {
     "start": 252.46,
     "end": 256.52,
     "text": "“Well, old chap,” he said, “I think we should suit each other.",
     "translation": "“Nào, anh bạn già,” ông nói, “tôi nghĩ chúng ta sẽ rất hợp nhau đấy.",
-    "para": 6
+    "para": 6,
+    "viStart": 157.92,
+    "viEnd": 160.68
   },
   {
     "start": 257.22,
     "end": 260.32,
     "text": "I'll give twenty-four for him.”",
     "translation": "Tôi trả hai mươi bốn bảng cho con ngựa này.”",
-    "para": 6
+    "para": 6,
+    "viStart": 160.98,
+    "viEnd": 162.54
   },
   {
     "start": 260.32,
     "end": 263.36,
     "text": "“Say twenty-five and you shall have him.”",
     "translation": "“Thêm thành hai mươi lăm bảng đi thì ông cứ việc dắt nó về.”",
-    "para": 7
+    "para": 7,
+    "viStart": 163.04,
+    "viEnd": 165.32
   },
   {
     "start": 263.36,
     "end": 271.6,
     "text": "“Twenty-four ten,” said my friend, in a very decided tone, “and not another sixpence--yes or no?”",
     "translation": "“Hai mươi bốn bảng mười shilling,” người bạn của tôi đáp bằng giọng hết sức dứt khoát, “và không thêm lấy một xu nào nữa — bán hay không?”",
-    "para": 8
+    "para": 8,
+    "viStart": 165.82,
+    "viEnd": 170.62
   },
   {
     "start": 272.4,
     "end": 281.74,
     "text": "“Done,” said the salesman; “and you may depend upon it there's a monstrous deal of quality in that horse, and if you want him for cab work he's a bargain.”",
     "translation": "“Chốt luôn,” người bán nói; “ông cứ tin chắc rằng con ngựa này có phẩm chất tuyệt vời lắm đấy, nếu ông định dùng nó kéo xe ngựa thuê thì đúng là một món hời.”",
-    "para": 9
+    "para": 9,
+    "viStart": 171.12,
+    "viEnd": 176.92
   },
   {
     "start": 281.74,
     "end": 289.78,
     "text": "The money was paid on the spot, and my new master took my halter, and led me out of the fair to an inn, where he had a saddle and bridle ready.",
     "translation": "Tiền được trả ngay tại chỗ, và ông chủ mới cầm dây cương dắt tôi rời khỏi hội chợ đến một quán trọ, nơi ông đã chuẩn bị sẵn yên và hàm thiếc.",
-    "para": 10
+    "para": 10,
+    "viStart": 177.42,
+    "viEnd": 182.94
   },
   {
     "start": 290.9,
     "end": 297.3,
     "text": "He gave me a good feed of oats and stood by while I ate it, talking to himself and talking to me.",
     "translation": "Ông cho tôi ăn một bữa yến mạch thật ngon rồi đứng bên cạnh ngắm tôi ăn, vừa lẩm bẩm nói một mình vừa trò chuyện với tôi.",
-    "para": 10
+    "para": 10,
+    "viStart": 183.24,
+    "viEnd": 187.64
   },
   {
     "start": 298.32,
     "end": 310.96,
     "text": "Half an hour after we were on our way to London, through pleasant lanes and country roads, until we came into the great London thoroughfare, on which we traveled steadily, till in the twilight we reached the great city.",
     "translation": "Nửa giờ sau, chúng tôi lên đường đi London, băng qua những con đường làng êm đềm và những lối nhỏ miền quê, cho đến khi nhập vào đại lộ lớn dẫn về London; chúng tôi đi đều đặn mãi cho tới lúc hoàng hôn buông xuống thì đặt chân vào thành phố rộng lớn.",
-    "para": 10
+    "para": 10,
+    "viStart": 187.94,
+    "viEnd": 197.28
   },
   {
     "start": 312.32,
     "end": 320.14,
     "text": "The gas lamps were already lighted; there were streets to the right, and streets to the left, and streets crossing each other, for mile upon mile.",
     "translation": "Những ngọn đèn khí đốt đã thắp sáng; đường phố trải dài sang phải, sang trái, đan xen ngang dọc hết dặm này sang dặm khác.",
-    "para": 10
+    "para": 10,
+    "viStart": 197.58,
+    "viEnd": 202.06
   },
   {
     "start": 321.14,
     "end": 323.42,
     "text": "I thought we should never come to the end of them.",
     "translation": "Tôi cứ ngỡ chúng tôi sẽ chẳng bao giờ đi hết được những con phố ấy.",
-    "para": 10
+    "para": 10,
+    "viStart": 202.36,
+    "viEnd": 204.76
   },
   {
     "start": 324.18,
     "end": 332.18,
     "text": "At last, in passing through one, we came to a long cab stand, when my rider called out in a cheery voice, “Good-night, governor!”",
     "translation": "Cuối cùng, khi đi ngang qua một con phố, chúng tôi đến một bến xe ngựa dài, và người cưỡi tôi cất giọng vui vẻ gọi lớn: “Chúc ngủ ngon nhé, bác cả!”",
-    "para": 10
+    "para": 10,
+    "viStart": 205.06,
+    "viEnd": 210.86
   },
   {
     "start": 332.18,
     "end": 334.64,
     "text": "“Halloo!”",
     "translation": "“Chào cậu!”",
-    "para": 11
+    "para": 11,
+    "viStart": 211.36,
+    "viEnd": 211.84
   },
   {
     "start": 334.64,
     "end": 335.24,
     "text": "cried a voice.",
     "translation": "một giọng nói đáp lại.",
-    "para": 11
+    "para": 11,
+    "viStart": 212.14,
+    "viEnd": 213.06
   },
   {
     "start": 335.54,
     "end": 337.0,
     "text": "“Have you got a good one?”",
     "translation": "“Kiếm được một con ngon lành chứ?”",
-    "para": 11
+    "para": 11,
+    "viStart": 213.36,
+    "viEnd": 214.52
   },
   {
     "start": 337.28,
     "end": 339.5,
     "text": "“I think so,” replied my owner.",
     "translation": "“Tôi nghĩ là vậy,” ông chủ tôi trả lời.",
-    "para": 12
+    "para": 12,
+    "viStart": 215.02,
+    "viEnd": 216.54
   },
   {
     "start": 340.56,
     "end": 342.18,
     "text": "“I wish you luck with him.”",
     "translation": "“Chúc cậu gặp nhiều may mắn với nó nhé.”",
-    "para": 13
+    "para": 13,
+    "viStart": 217.04,
+    "viEnd": 218.52
   },
   {
     "start": 342.78,
     "end": 345.52,
     "text": "“Thank you, governor,” and he rode on.",
     "translation": "“Cảm ơn bác cả,” ông đáp rồi cho tôi đi tiếp.",
-    "para": 14
+    "para": 14,
+    "viStart": 219.02,
+    "viEnd": 220.82
   },
   {
     "start": 346.4,
     "end": 358.18,
     "text": "We soon turned up one of the side streets, and about halfway up that we turned into a very narrow street, with rather poor-looking houses on one side, and what seemed to be coach-houses and stables on the other.",
     "translation": "Chẳng mấy chốc chúng tôi rẽ vào một con phố nhỏ, đi được chừng nửa đoạn lại quẹo vào một con hẻm rất hẹp, một bên là những ngôi nhà trông khá giản dị, còn bên kia dường như là nhà để xe và chuồng ngựa.",
-    "para": 14
+    "para": 14,
+    "viStart": 221.12,
+    "viEnd": 228.56
   },
   {
     "start": 359.5,
     "end": 361.96,
     "text": "My owner pulled up at one of the houses and whistled.",
     "translation": "Ông chủ tôi dừng lại trước một ngôi nhà rồi huýt sáo.",
-    "para": 15
+    "para": 15,
+    "viStart": 229.06,
+    "viEnd": 230.94
   },
   {
     "start": 362.88,
     "end": 367.58,
     "text": "The door flew open, and a young woman, followed by a little girl and boy, ran out.",
     "translation": "Cánh cửa bật mở, một người phụ nữ trẻ chạy ùa ra, theo sau là một cô bé và một cậu bé.",
-    "para": 15
+    "para": 15,
+    "viStart": 231.24,
+    "viEnd": 234.92
   },
   {
     "start": 368.28,
     "end": 371.02,
     "text": "There was a very lively greeting as my rider dismounted.",
     "translation": "Cả nhà ríu rít chào đón khi ông chủ tôi xuống ngựa.",
-    "para": 15
+    "para": 15,
+    "viStart": 235.22,
+    "viEnd": 237.14
   },
   {
     "start": 372.68,
     "end": 376.86,
     "text": "“Now, then, Harry, my boy, open the gates, and mother will bring us the lantern.”",
     "translation": "“Nào, Harry con trai, mở cổng ra đi, còn mẹ sẽ mang đèn lồng ra cho bố con mình.”",
-    "para": 16
+    "para": 16,
+    "viStart": 237.64,
+    "viEnd": 241.08
   },
   {
     "start": 378.5,
     "end": 382.52,
     "text": "The next minute they were all standing round me in a small stable-yard.",
     "translation": "Ngay phút sau, tất cả họ đã đứng vây quanh tôi trong một khoảng sân chuồng nhỏ.",
-    "para": 17
+    "para": 17,
+    "viStart": 241.58,
+    "viEnd": 244.38
   },
   {
     "start": 383.08,
     "end": 384.66,
     "text": "“Is he gentle, father?”",
     "translation": "“Nó có hiền không hả bố?”",
-    "para": 18
+    "para": 18,
+    "viStart": 244.88,
+    "viEnd": 245.92
   },
   {
     "start": 385.54,
     "end": 389.26,
     "text": "“Yes, Dolly, as gentle as your own kitten; come and pat him.”",
     "translation": "“Hiền lắm, Dolly ạ, hiền như chú mèo con của con vậy; lại đây vỗ về nó đi.”",
-    "para": 19
+    "para": 19,
+    "viStart": 246.42,
+    "viEnd": 249.78
   },
   {
     "start": 390.18,
     "end": 394.16,
     "text": "At once the little hand was patting about all over my shoulder without fear.",
     "translation": "Lập tức bàn tay nhỏ nhắn ấy đưa lên vỗ nhè nhẹ khắp vai tôi mà chẳng hề sợ sệt.",
-    "para": 20
+    "para": 20,
+    "viStart": 250.28,
+    "viEnd": 253.56
   },
   {
     "start": 394.94,
     "end": 395.74,
     "text": "How good it felt!",
     "translation": "Cảm giác ấy thật dễ chịu biết bao!",
-    "para": 20
+    "para": 20,
+    "viStart": 253.86,
+    "viEnd": 255.38
   },
   {
     "start": 397.56,
     "end": 401.66,
     "text": "“Let me get him a bran mash while you rub him down,” said the mother.",
     "translation": "“Để em đi pha cho nó một chậu cháo cám trong lúc anh lau khô người cho nó nhé,” người mẹ nói.",
-    "para": 21
+    "para": 21,
+    "viStart": 255.88,
+    "viEnd": 259.52
   },
   {
     "start": 402.72,
     "end": 407.8,
     "text": "“Do, Polly, it's just what he wants; and I know you've got a beautiful mash ready for me.”",
     "translation": "“Ừ, Polly, nó đang cần đúng thứ đó đấy; mà anh cũng biết em đã chuẩn bị sẵn một bữa thật ngon cho anh rồi.”",
-    "para": 22
+    "para": 22,
+    "viStart": 260.02,
+    "viEnd": 264.3
   },
   {
     "start": 409.08,
     "end": 410.36,
     "text": "“Sausage dumpling and apple turnover!”",
     "translation": "“Bánh bao xúc xích và bánh táo nướng!”",
-    "para": 23
+    "para": 23,
+    "viStart": 264.8,
+    "viEnd": 266.08
   },
   {
     "start": 411.56,
     "end": 413.86,
     "text": "shouted the boy, which set them all laughing.",
     "translation": "cậu bé reo lên khiến cả nhà cùng bật cười vui vẻ.",
-    "para": 23
+    "para": 23,
+    "viStart": 266.38,
+    "viEnd": 268.18
   },
   {
     "start": 414.94,
     "end": 424.18,
     "text": "I was led into a comfortable, clean-smelling stall, with plenty of dry straw, and after a capital supper I lay down, thinking I was going to be happy.",
     "translation": "Tôi được dắt vào một ô chuồng ấm cúng, thơm tho sạch sẽ, trải đầy rơm khô, và sau một bữa tối tuyệt hảo, tôi nằm xuống, lòng thầm nghĩ rằng mình sắp được sống những ngày hạnh phúc.",
-    "para": 23
+    "para": 23,
+    "viStart": 268.48,
+    "viEnd": 275.6
   }
 ]

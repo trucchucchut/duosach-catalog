@@ -4,272 +4,350 @@
     "end": 12.18,
     "text": "Chapter 31: A Humbug",
     "translation": "Chương 31: Kẻ giả tạo",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.16
   },
   {
     "start": 13.9,
     "end": 18.68,
     "text": "My master was not immediately suited, but in a few days my new groom came.",
     "translation": "Ông chủ của tôi chưa tìm ngay được người ưng ý, nhưng vài ngày sau thì người giữ ngựa mới đã đến.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.66,
+    "viEnd": 5.22
   },
   {
     "start": 19.68,
     "end": 26.4,
     "text": "He was a tall, good-looking fellow enough; but if ever there was a humbug in the shape of a groom Alfred Smirk was the man.",
     "translation": "Anh ta là một chàng trai cao ráo, coi cũng khá điển trai; nhưng nếu trên đời này từng có một kẻ giả tạo trong lốt người giữ ngựa, thì Alfred Smirk chính là người ấy.",
-    "para": 1
+    "para": 1,
+    "viStart": 5.52,
+    "viEnd": 11.96
   },
   {
     "start": 27.18,
     "end": 35.1,
     "text": "He was very civil to me, and never used me ill; in fact, he did a great deal of stroking and patting when his master was there to see it.",
     "translation": "Anh ta rất lịch sự với tôi và chưa bao giờ đối xử tệ bạc; thực ra, hễ có ông chủ đứng đó trông thấy, anh ta lại vuốt ve, vỗ về tôi rất nhiều.",
-    "para": 1
+    "para": 1,
+    "viStart": 12.26,
+    "viEnd": 18.02
   },
   {
     "start": 35.56,
     "end": 50.3,
     "text": "He always brushed my mane and tail with water and my hoofs with oil before he brought me to the door, to make me look smart; but as to cleaning my feet or looking to my shoes, or grooming me thoroughly, he thought no more of that than if I had been a cow.",
     "translation": "Trước khi dắt tôi ra trước cửa, anh ta luôn chải bờm và đuôi tôi bằng nước, lại thoa dầu lên móng để trông tôi thật bảnh bao; nhưng chuyện rửa chân, kiểm tra móng sắt hay chải chuốt cho tôi thật kỹ lưỡng thì anh ta chẳng hề đoái hoài, cứ như thể tôi chỉ là một con bò vậy.",
-    "para": 1
+    "para": 1,
+    "viStart": 18.32,
+    "viEnd": 28.42
   },
   {
     "start": 50.9,
     "end": 55.36,
     "text": "He left my bit rusty, my saddle damp, and my crupper stiff.",
     "translation": "Anh ta để mặc hàm thiếc của tôi rỉ sét, yên ngựa ẩm ướt, còn dây buộc đuôi thì khô cứng.",
-    "para": 1
+    "para": 1,
+    "viStart": 28.72,
+    "viEnd": 32.36
   },
   {
     "start": 56.76,
     "end": 65.8,
     "text": "Alfred Smirk considered himself very handsome; he spent a great deal of time about his hair, whiskers and necktie, before a little looking-glass in the harness-room.",
     "translation": "Alfred Smirk tự cho mình rất đẹp trai; anh ta tốn bao nhiêu thì giờ chăm chút mái tóc, bộ ria mép và chiếc cà vạt trước tấm gương nhỏ trong phòng chứa yên cương.",
-    "para": 2
+    "para": 2,
+    "viStart": 32.86,
+    "viEnd": 38.74
   },
   {
     "start": 66.54,
     "end": 78.98,
     "text": "When his master was speaking to him it was always, “Yes, sir; yes, sir”--touching his hat at every word; and every one thought he was a very nice young man and that Mr. Barry was very fortunate to meet with him.",
     "translation": "Mỗi khi ông chủ nói chuyện với anh ta, lúc nào cũng là “Vâng, thưa ông; vâng, thưa ông” — cứ nói một tiếng lại đưa tay chạm vành mũ; và ai nấy đều nghĩ anh ta là một chàng trai rất tử tế, còn ông Barry thật may mắn khi thuê được anh ta.",
-    "para": 2
+    "para": 2,
+    "viStart": 39.04,
+    "viEnd": 47.98
   },
   {
     "start": 79.74,
     "end": 84.9,
     "text": "I should say he was the laziest, most conceited fellow I ever came near.",
     "translation": "Riêng tôi thì thấy anh ta là kẻ lười biếng và tự mãn nhất mà tôi từng tiếp xúc.",
-    "para": 2
+    "para": 2,
+    "viStart": 48.28,
+    "viEnd": 51.36
   },
   {
     "start": 85.92,
     "end": 91.16,
     "text": "Of course, it was a great thing not to be ill-used, but then a horse wants more than that.",
     "translation": "Dĩ nhiên, không bị ngược đãi đã là một điều rất đáng quý, nhưng một con ngựa đâu chỉ cần có thế.",
-    "para": 2
+    "para": 2,
+    "viStart": 51.66,
+    "viEnd": 55.3
   },
   {
     "start": 91.96,
     "end": 97.82,
     "text": "I had a loose box, and might have been very comfortable if he had not been too indolent to clean it out.",
     "translation": "Tôi được ở trong một ô chuồng rộng rãi, lẽ ra đã rất thoải mái nếu anh ta không quá lười biếng đến mức chẳng buồn dọn sạch.",
-    "para": 2
+    "para": 2,
+    "viStart": 55.6,
+    "viEnd": 60.24
   },
   {
     "start": 98.72,
     "end": 110.74,
     "text": "He never took all the straw away, and the smell from what lay underneath was very bad; while the strong vapors that rose made my eyes smart and inflame, and I did not feel the same appetite for my food.",
     "translation": "Anh ta chẳng bao giờ dọn hết lớp rơm cũ, nên mùi bốc lên từ lớp rơm mục bên dưới vô cùng khó chịu; hơi khí nồng nặc xộc lên làm mắt tôi cay xè và sưng đỏ, khiến tôi cũng chẳng còn thấy ngon miệng khi ăn nữa.",
-    "para": 2
+    "para": 2,
+    "viStart": 60.54,
+    "viEnd": 68.54
   },
   {
     "start": 112.4,
     "end": 121.1,
     "text": "One day his master came in and said, “Alfred, the stable smells rather strong; should not you give that stall a good scrub and throw down plenty of water?”",
     "translation": "Một hôm, ông chủ bước vào chuồng và nói: “Alfred, chuồng ngựa có mùi nặng quá; anh không nên cọ rửa ô chuồng thật kỹ và dội thật nhiều nước hay sao?”",
-    "para": 3
+    "para": 3,
+    "viStart": 69.04,
+    "viEnd": 74.6
   },
   {
     "start": 122.7,
     "end": 133.08,
     "text": "“Well, sir,” he said, touching his cap, “I'll do so if you please, sir; but it is rather dangerous, sir, throwing down water in a horse's box; they are very apt to take cold, sir.",
     "translation": "“Thưa ông,” anh ta vừa nói vừa chạm tay lên mũ, “nếu ông muốn thì tôi sẽ làm ngay, thưa ông; nhưng dội nước trong chuồng ngựa khá nguy hiểm, thưa ông, ngựa rất dễ bị cảm lạnh, thưa ông.",
-    "para": 4
+    "para": 4,
+    "viStart": 75.1,
+    "viEnd": 82.02
   },
   {
     "start": 133.48,
     "end": 138.16,
     "text": "I should not like to do him an injury, but I'll do it if you please, sir.”",
     "translation": "Tôi chẳng muốn làm hại nó chút nào, nhưng nếu ông bảo thì tôi xin làm, thưa ông.”",
-    "para": 4
+    "para": 4,
+    "viStart": 82.32,
+    "viEnd": 85.48
   },
   {
     "start": 138.98,
     "end": 144.88,
     "text": "“Well,” said his master, “I should not like him to take cold; but I don't like the smell of this stable.",
     "translation": "“Ừm,” ông chủ nói, “tôi cũng không muốn nó bị cảm lạnh; nhưng tôi không chịu được mùi trong chuồng này.",
-    "para": 5
+    "para": 5,
+    "viStart": 85.98,
+    "viEnd": 89.7
   },
   {
     "start": 145.56,
     "end": 146.4,
     "text": "Do you think the drains are all right?”",
     "translation": "Anh có nghĩ đường cống thoát nước vẫn ổn không?”",
-    "para": 5
+    "para": 5,
+    "viStart": 90.0,
+    "viEnd": 91.76
   },
   {
     "start": 148.48,
     "end": 155.18,
     "text": "“Well, sir, now you mention it, I think the drain does sometimes send back a smell; there may be something wrong, sir.”",
     "translation": "“Thưa ông, nghe ông nhắc tới, tôi cũng thấy đường cống thỉnh thoảng có mùi bốc ngược lên; có lẽ nó bị hỏng chỗ nào đó, thưa ông.”",
-    "para": 6
+    "para": 6,
+    "viStart": 92.26,
+    "viEnd": 97.02
   },
   {
     "start": 156.28,
     "end": 159.96,
     "text": "“Then send for the bricklayer and have it seen to,” said his master.",
     "translation": "“Vậy thì gọi thợ xây đến kiểm tra ngay đi,” ông chủ bảo.",
-    "para": 7
+    "para": 7,
+    "viStart": 97.52,
+    "viEnd": 99.64
   },
   {
     "start": 161.02,
     "end": 162.38,
     "text": "“Yes, sir, I will.”",
     "translation": "“Vâng, thưa ông, tôi đi gọi ngay.”",
-    "para": 8
+    "para": 8,
+    "viStart": 100.14,
+    "viEnd": 101.46
   },
   {
     "start": 163.82,
     "end": 174.68,
     "text": "The bricklayer came and pulled up a great many bricks, but found nothing amiss; so he put down some lime and charged the master five shillings, and the smell in my box was as bad as ever.",
     "translation": "Người thợ xây đến, cạy lên rất nhiều viên gạch nhưng chẳng thấy hỏng hóc gì cả; thế là ông ta rắc ít vôi xuống rồi tính ông chủ năm đồng shilling, còn mùi hôi trong chuồng tôi thì vẫn tệ như cũ.",
-    "para": 9
+    "para": 9,
+    "viStart": 101.96,
+    "viEnd": 109.28
   },
   {
     "start": 175.52,
     "end": 183.88,
     "text": "But that was not all: standing as I did on a quantity of moist straw my feet grew unhealthy and tender, and the master used to say:",
     "translation": "Nhưng chuyện đâu chỉ dừng lại ở đó: cứ phải đứng mãi trên lớp rơm ẩm ướt, đôi chân tôi dần trở nên yếu ớt và đau nhức, đến nỗi ông chủ thường bảo:",
-    "para": 9
+    "para": 9,
+    "viStart": 109.58,
+    "viEnd": 115.14
   },
   {
     "start": 184.26,
     "end": 187.8,
     "text": "“I don't know what is the matter with this horse; he goes very fumble-footed.",
     "translation": "“Tôi chẳng hiểu con ngựa này bị làm sao nữa; bước chân nó cứ lóng ngóng vụng về.",
-    "para": 10
+    "para": 10,
+    "viStart": 115.64,
+    "viEnd": 118.6
   },
   {
     "start": 188.26,
     "end": 190.1,
     "text": "I am sometimes afraid he will stumble.”",
     "translation": "Đôi lúc tôi sợ nó sẽ vấp ngã mất.”",
-    "para": 10
+    "para": 10,
+    "viStart": 118.9,
+    "viEnd": 120.38
   },
   {
     "start": 191.2,
     "end": 196.46,
     "text": "“Yes, sir,” said Alfred, “I have noticed the same myself, when I have exercised him.”",
     "translation": "“Vâng, thưa ông,” Alfred đáp, “chính tôi cũng nhận thấy như vậy mỗi khi dắt nó đi tập.”",
-    "para": 11
+    "para": 11,
+    "viStart": 120.88,
+    "viEnd": 124.16
   },
   {
     "start": 197.52,
     "end": 209.92,
     "text": "Now the fact was that he hardly ever did exercise me, and when the master was busy I often stood for days together without stretching my legs at all, and yet being fed just as high as if I were at hard work.",
     "translation": "Thế nhưng sự thật là anh ta hầu như chẳng bao giờ dắt tôi đi tập cả; những lúc ông chủ bận rộn, tôi thường phải đứng liền mấy ngày trời không được duỗi chân lấy một bước, vậy mà vẫn được cho ăn đầy đủ như thể đang làm việc nặng nhọc.",
-    "para": 12
+    "para": 12,
+    "viStart": 124.66,
+    "viEnd": 133.28
   },
   {
     "start": 210.74,
     "end": 217.34,
     "text": "This often disordered my health, and made me sometimes heavy and dull, but more often restless and feverish.",
     "translation": "Điều đó thường xuyên làm rối loạn sức khỏe của tôi, khiến tôi lúc thì nặng nề, ủ rũ, nhưng phần lớn lại bứt rứt và nóng nảy trong người.",
-    "para": 12
+    "para": 12,
+    "viStart": 133.58,
+    "viEnd": 138.58
   },
   {
     "start": 218.6,
     "end": 239.2,
     "text": "He never even gave me a meal of green food or a bran mash, which would have cooled me, for he was altogether as ignorant as he was conceited; and then, instead of exercise or change of food, I had to take horse balls and draughts; which, beside the nuisance of having them poured down my throat, used to make me feel ill and uncomfortable.",
     "translation": "Anh ta thậm chí chưa bao giờ cho tôi ăn một bữa cỏ tươi hay cháo cám để giải nhiệt, bởi anh ta dốt nát bao nhiêu thì lại tự phụ bấy nhiêu; thế rồi, thay vì cho tôi vận động hay đổi thức ăn, tôi lại phải nuốt những viên thuốc ngựa và nước thuốc đắng ngắt; ngoài nỗi khổ bị đổ thẳng vào họng, chúng còn khiến tôi cảm thấy mệt mỏi và khó chịu vô cùng.",
-    "para": 12
+    "para": 12,
+    "viStart": 138.88,
+    "viEnd": 151.7
   },
   {
     "start": 241.12,
     "end": 255.68,
     "text": "One day my feet were so tender that, trotting over some fresh stones with my master on my back, I made two such serious stumbles that, as he came down Lansdown into the city, he stopped at the farrier's, and asked him to see what was the matter with me.",
     "translation": "Một ngày nọ, chân tôi đau nhức đến mức khi đang chạy nước kiệu qua một đoạn đường mới rải đá với ông chủ trên lưng, tôi đã vấp suýt ngã hai lần thật mạnh; thế nên khi xuống dốc Lansdown vào thành phố, ông dừng lại trước tiệm thợ rèn móng ngựa và nhờ ông thợ xem giúp tôi bị làm sao.",
-    "para": 13
+    "para": 13,
+    "viStart": 152.2,
+    "viEnd": 162.5
   },
   {
     "start": 257.0,
     "end": 264.22,
     "text": "The man took up my feet one by one and examined them; then standing up and dusting his hands one against the other, he said:",
     "translation": "Người thợ nhấc từng chân tôi lên xem xét kỹ lưỡng; rồi ông đứng thẳng dậy, phủi phủi hai bàn tay vào nhau và nói:",
-    "para": 13
+    "para": 13,
+    "viStart": 162.8,
+    "viEnd": 167.0
   },
   {
     "start": 264.84,
     "end": 271.38,
     "text": "“Your horse has got the 'thrush', and badly, too; his feet are very tender; it is fortunate that he has not been down.",
     "translation": "“Ngựa của ông bị bệnh thối móng rồi, mà lại khá nặng nữa; bàn chân nó đau lắm; thật may là nó chưa bị ngã khuỵu đấy.",
-    "para": 14
+    "para": 14,
+    "viStart": 167.5,
+    "viEnd": 172.02
   },
   {
     "start": 271.92,
     "end": 274.12,
     "text": "I wonder your groom has not seen to it before.",
     "translation": "Tôi lấy làm lạ sao người giữ ngựa của ông lại không phát hiện ra sớm hơn.",
-    "para": 14
+    "para": 14,
+    "viStart": 172.32,
+    "viEnd": 174.92
   },
   {
     "start": 274.62,
     "end": 279.42,
     "text": "This is the sort of thing we find in foul stables, where the litter is never properly cleaned out.",
     "translation": "Đây chính là thứ bệnh hay gặp ở những chuồng ngựa bẩn thỉu, nơi lớp rơm lót chẳng bao giờ được dọn sạch đàng hoàng.",
-    "para": 14
+    "para": 14,
+    "viStart": 175.22,
+    "viEnd": 179.58
   },
   {
     "start": 280.08,
     "end": 286.4,
     "text": "If you will send him here to-morrow I will attend to the hoof, and I will direct your man how to apply the liniment which I will give him.”",
     "translation": "Nếu ngày mai ông cho dắt nó tới đây, tôi sẽ xử lý phần móng và hướng dẫn người làm của ông cách bôi loại thuốc tôi sẽ đưa.”",
-    "para": 14
+    "para": 14,
+    "viStart": 179.88,
+    "viEnd": 184.76
   },
   {
     "start": 287.54,
     "end": 296.06,
     "text": "The next day I had my feet thoroughly cleansed and stuffed with tow soaked in some strong lotion; and an unpleasant business it was.",
     "translation": "Hôm sau, bốn chân tôi được rửa sạch sẽ và nhét đầy sợi gai tẩm một thứ nước thuốc rất mạnh; thật là một việc chẳng dễ chịu chút nào.",
-    "para": 15
+    "para": 15,
+    "viStart": 185.26,
+    "viEnd": 190.38
   },
   {
     "start": 297.36,
     "end": 303.08,
     "text": "The farrier ordered all the litter to be taken out of my box day by day, and the floor kept very clean.",
     "translation": "Người thợ đóng móng dặn phải dọn sạch toàn bộ rơm lót trong chuồng tôi mỗi ngày và giữ nền chuồng thật sạch sẽ.",
-    "para": 16
+    "para": 16,
+    "viStart": 190.88,
+    "viEnd": 194.8
   },
   {
     "start": 303.88,
     "end": 309.8,
     "text": "Then I was to have bran mashes, a little green food, and not so much corn, till my feet were well again.",
     "translation": "Ngoài ra, tôi phải ăn cháo cám, thêm chút cỏ xanh và bớt ngũ cốc đi cho đến khi chân khỏi hẳn.",
-    "para": 16
+    "para": 16,
+    "viStart": 195.1,
+    "viEnd": 198.98
   },
   {
     "start": 311.1,
     "end": 322.8,
     "text": "With this treatment I soon regained my spirits; but Mr. Barry was so much disgusted at being twice deceived by his grooms that he determined to give up keeping a horse, and to hire when he wanted one.",
     "translation": "Nhờ được chăm sóc như thế, chẳng bao lâu tôi đã lấy lại tinh thần; nhưng ông Barry quá chán nản vì hai lần liền bị người giữ ngựa lừa dối, nên ông quyết định không nuôi ngựa nữa mà khi nào cần thì đi thuê.",
-    "para": 16
+    "para": 16,
+    "viStart": 199.28,
+    "viEnd": 206.84
   },
   {
     "start": 323.56,
     "end": 328.46,
     "text": "I was therefore kept till my feet were quite sound, and was then sold again.",
     "translation": "Vì vậy, tôi được giữ lại cho đến khi chân hoàn toàn lành lặn, rồi lại bị đem đi bán một lần nữa.",
-    "para": 16
+    "para": 16,
+    "viStart": 207.14,
+    "viEnd": 210.82
   }
 ]
