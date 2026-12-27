@@ -173,7 +173,9 @@
       "sentenceCount": 126,
       "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_13_dickens_64kb.mp3",
       "durationMs": 1360000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_tale_of_two_cities/13_B2_Monseigneur_in_Town.vi.mp3",
+      "durationMsVi": 824208
     },
     {
       "index": 14,
