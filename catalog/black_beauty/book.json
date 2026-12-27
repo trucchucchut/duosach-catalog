@@ -147,7 +147,9 @@
       "sentenceCount": 42,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_11_sewell_64kb.mp3",
       "durationMs": 360135,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/11_Plain_Speaking.vi.mp3",
+      "durationMsVi": 252312
     },
     {
       "index": 12,
@@ -442,7 +444,9 @@
       "sentenceCount": 66,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_36_sewell_64kb.mp3",
       "durationMs": 508544,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/36_The_Sunday_Cab.vi.mp3",
+      "durationMsVi": 346632
     },
     {
       "index": 37,

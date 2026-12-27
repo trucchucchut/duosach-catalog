@@ -4,461 +4,593 @@
     "end": 12.82,
     "text": "Chapter 36: The Sunday Cab",
     "translation": "Chương 36: Xe ngựa ngày Chủ nhật",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.6
   },
   {
     "start": 15.94,
     "end": 22.76,
     "text": "One morning, as Jerry had just put me into the shafts and was fastening the traces, a gentleman walked into the yard.",
     "translation": "Một buổi sáng, khi Jerry vừa đưa tôi vào càng xe và đang buộc dây kéo, một quý ông bước vào sân.",
-    "para": 1
+    "para": 1,
+    "viStart": 2.1,
+    "viEnd": 5.9
   },
   {
     "start": 23.6,
     "end": 25.48,
     "text": "“Your servant, sir,” said Jerry.",
     "translation": "“Kính chào ông,” Jerry nói.",
-    "para": 1
+    "para": 1,
+    "viStart": 6.2,
+    "viEnd": 7.28
   },
   {
     "start": 26.48,
     "end": 28.7,
     "text": "“Good-morning, Mr. Barker,” said the gentleman.",
     "translation": "“Chào buổi sáng, ông Barker,” vị quý ông đáp.",
-    "para": 2
+    "para": 2,
+    "viStart": 7.78,
+    "viEnd": 9.62
   },
   {
     "start": 28.7,
     "end": 34.2,
     "text": "“I should be glad to make some arrangements with you for taking Mrs. Briggs regularly to church on Sunday mornings.",
     "translation": "“Tôi muốn thu xếp với ông việc đưa bà Briggs đi nhà thờ đều đặn vào các sáng Chủ nhật.",
-    "para": 2
+    "para": 2,
+    "viStart": 9.92,
+    "viEnd": 13.24
   },
   {
     "start": 34.78,
     "end": 38.4,
     "text": "We go to the New Church now, and that is rather further than she can walk.”",
     "translation": "Hiện giờ chúng tôi đi lễ ở Nhà thờ Mới, quãng đường ấy hơi xa quá sức đi bộ của bà ấy.”",
-    "para": 2
+    "para": 2,
+    "viStart": 13.54,
+    "viEnd": 17.02
   },
   {
     "start": 39.88,
     "end": 47.7,
     "text": "“Thank you, sir,” said Jerry, “but I have only taken out a six-days' license,* and therefore I could not take a fare on a Sunday; it would not be legal.”",
     "translation": "“Cảm ơn ông,” Jerry đáp, “nhưng tôi chỉ đăng ký giấy phép chạy sáu ngày một tuần thôi, nên tôi không thể chở khách vào ngày Chủ nhật được; làm vậy là trái luật.”",
-    "para": 3
+    "para": 3,
+    "viStart": 17.52,
+    "viEnd": 23.4
   },
   {
     "start": 47.7,
     "end": 49.12,
     "text": "* A few years since the annual charge for a cab license was very much reduced, and the difference between the six and seven days' cabs was abolished.",
     "translation": "Chú thích: Vài năm trước, lệ phí thường niên cho giấy phép xe ngựa đã được giảm đi rất nhiều, và sự phân biệt giữa giấy phép xe chạy sáu ngày và bảy ngày cũng đã bị bãi bỏ.",
-    "para": 4
+    "para": 4,
+    "viStart": 23.9,
+    "viEnd": 30.46
   },
   {
     "start": 49.12,
     "end": 49.56,
     "text": "“Oh!”",
     "translation": "“Ồ!”",
-    "para": 5
+    "para": 5,
+    "viStart": 30.96,
+    "viEnd": 31.32
   },
   {
     "start": 49.9,
     "end": 56.08,
     "text": "said the other, “I did not know yours was a six-days' cab; but of course it would be very easy to alter your license.",
     "translation": "người kia nói, “tôi không biết xe của ông là xe chạy sáu ngày; nhưng tất nhiên việc đổi giấy phép cũng dễ thôi mà.",
-    "para": 5
+    "para": 5,
+    "viStart": 31.62,
+    "viEnd": 35.86
   },
   {
     "start": 56.56,
     "end": 62.72,
     "text": "I would see that you did not lose by it; the fact is, Mrs. Briggs very much prefers you to drive her.”",
     "translation": "Tôi sẽ bảo đảm ông không bị thiệt đâu; sự thật là bà Briggs rất thích được chính ông đánh xe đưa đi.”",
-    "para": 5
+    "para": 5,
+    "viStart": 36.16,
+    "viEnd": 39.76
   },
   {
     "start": 63.94,
     "end": 71.66,
     "text": "“I should be glad to oblige the lady, sir, but I had a seven-days' license once, and the work was too hard for me, and too hard for my horses.",
     "translation": "“Tôi rất sẵn lòng phục vụ phu nhân, thưa ông, nhưng trước đây tôi từng dùng giấy phép bảy ngày rồi, và công việc quá sức đối với tôi cũng như đối với lũ ngựa của tôi.",
-    "para": 6
+    "para": 6,
+    "viStart": 40.26,
+    "viEnd": 45.98
   },
   {
     "start": 72.4,
     "end": 83.5,
     "text": "Year in and year out, not a day's rest, and never a Sunday with my wife and children; and never able to go to a place of worship, which I had always been used to do before I took to the driving box.",
     "translation": "Năm này qua năm khác chẳng có lấy một ngày nghỉ, chẳng bao giờ có ngày Chủ nhật bên vợ con, cũng chẳng bao giờ đi lễ nhà thờ được như thói quen của tôi trước khi cầm cương đánh xe.",
-    "para": 6
+    "para": 6,
+    "viStart": 46.28,
+    "viEnd": 53.04
   },
   {
     "start": 84.34,
     "end": 89.14,
     "text": "So for the last five years I have only taken a six-days' license, and I find it better all the way round.”",
     "translation": "Vì vậy, suốt năm năm qua tôi chỉ lấy giấy phép sáu ngày thôi, và tôi thấy như thế tốt hơn về mọi mặt.”",
-    "para": 6
+    "para": 6,
+    "viStart": 53.34,
+    "viEnd": 57.3
   },
   {
     "start": 91.48,
     "end": 109.6,
     "text": "“Well, of course,” replied Mr. Briggs, “it is very proper that every person should have rest, and be able to go to church on Sundays, but I should have thought you would not have minded such a short distance for the horse, and only once a day; you would have all the afternoon and evening for yourself, and we are very good customers, you know.”",
     "translation": "“Ừ thì dĩ nhiên,” ông Briggs đáp, “ai cũng nên được nghỉ ngơi và đi nhà thờ vào ngày Chủ nhật, nhưng tôi cứ nghĩ ông sẽ chẳng ngại một quãng đường ngắn như thế cho con ngựa, lại chỉ có một lần trong ngày; ông vẫn còn trọn cả buổi chiều và buổi tối cho riêng mình, vả lại chúng tôi là khách hàng rất tốt của ông, ông biết đấy.”",
-    "para": 7
+    "para": 7,
+    "viStart": 57.8,
+    "viEnd": 69.74
   },
   {
     "start": 110.5,
     "end": 122.44,
     "text": "“Yes, sir, that is true, and I am grateful for all favors, I am sure; and anything that I could do to oblige you, or the lady, I should be proud and happy to do; but I can't give up my Sundays, sir, indeed I can't.",
     "translation": "“Vâng, thưa ông, điều đó rất đúng và tôi luôn biết ơn mọi sự chiếu cố của ông bà; bất cứ việc gì có thể làm để phục vụ ông hay phu nhân, tôi đều lấy làm vinh hạnh và vui lòng làm ngay; nhưng tôi không thể bỏ ngày Chủ nhật của mình được, thưa ông, thật sự không thể.",
-    "para": 8
+    "para": 8,
+    "viStart": 70.24,
+    "viEnd": 80.5
   },
   {
     "start": 122.68,
     "end": 145.98,
     "text": "I read that God made man, and he made horses and all the other beasts, and as soon as He had made them He made a day of rest, and bade that all should rest one day in seven; and I think, sir, He must have known what was good for them, and I am sure it is good for me; I am stronger and healthier altogether, now that I have a day of rest; the horses are fresh too, and do not wear up nearly so fast.",
     "translation": "Tôi đọc thấy rằng Chúa đã tạo ra con người, tạo ra loài ngựa và muôn loài thú khác, rồi ngay sau khi tạo ra chúng, Ngài lập nên một ngày nghỉ và truyền rằng tất cả đều phải nghỉ ngơi một ngày trong bảy ngày; tôi nghĩ, thưa ông, hẳn Ngài biết rõ điều gì tốt cho chúng, và tôi chắc chắn điều đó tốt cho tôi; từ khi có ngày nghỉ, tôi thấy mình khỏe mạnh và cường tráng hơn hẳn; lũ ngựa cũng tươi tỉnh hơn và không bị suy kiệt nhanh như trước.",
-    "para": 8
+    "para": 8,
+    "viStart": 80.8,
+    "viEnd": 97.52
   },
   {
     "start": 146.96,
     "end": 156.16,
     "text": "The six-day drivers all tell me the same, and I have laid by more money in the savings bank than ever I did before; and as for the wife and children, sir, why, heart alive!",
     "translation": "Những người đánh xe sáu ngày đều nói với tôi y như vậy, và tôi còn gửi tiết kiệm được nhiều tiền hơn trước kia nữa; còn về vợ con tôi ư, thưa ông, trời đất ơi!",
-    "para": 8
+    "para": 8,
+    "viStart": 97.82,
+    "viEnd": 103.82
   },
   {
     "start": 157.22,
     "end": 159.86,
     "text": "they would not go back to the seven days for all they could see.”",
     "translation": "Đánh đổi thế nào họ cũng chẳng chịu quay lại cảnh làm việc bảy ngày một tuần đâu.”",
-    "para": 8
+    "para": 8,
+    "viStart": 104.12,
+    "viEnd": 106.96
   },
   {
     "start": 162.18,
     "end": 163.52,
     "text": "“Oh, very well,” said the gentleman.",
     "translation": "“Ồ, được thôi,” vị quý ông nói.",
-    "para": 9
+    "para": 9,
+    "viStart": 107.46,
+    "viEnd": 108.82
   },
   {
     "start": 163.92,
     "end": 165.92,
     "text": "“Don't trouble yourself, Mr. Barker, any further.",
     "translation": "“Ông Barker không cần bận tâm thêm nữa.",
-    "para": 9
+    "para": 9,
+    "viStart": 109.12,
+    "viEnd": 110.6
   },
   {
     "start": 168.34,
     "end": 169.9,
     "text": "I will inquire somewhere else,” and he walked away.",
     "translation": "Tôi sẽ đi hỏi người khác vậy,” nói rồi ông bước đi.",
-    "para": 9
+    "para": 9,
+    "viStart": 110.9,
+    "viEnd": 112.9
   },
   {
     "start": 171.5,
     "end": 176.96,
     "text": "“Well,” says Jerry to me, “we can't help it, Jack, old boy; we must have our Sundays.”",
     "translation": "“Thôi,” Jerry bảo tôi, “đành chịu vậy, Jack anh bạn già ạ; chúng ta phải giữ lấy ngày Chủ nhật của mình thôi.”",
-    "para": 10
+    "para": 10,
+    "viStart": 113.4,
+    "viEnd": 117.92
   },
   {
     "start": 177.92,
     "end": 178.38,
     "text": "“Polly!”",
     "translation": "“Polly ơi!”",
-    "para": 11
+    "para": 11,
+    "viStart": 118.42,
+    "viEnd": 119.02
   },
   {
     "start": 178.38,
     "end": 179.72,
     "text": "he shouted, “Polly!",
     "translation": "ông gọi lớn, “Polly!",
-    "para": 11
+    "para": 11,
+    "viStart": 119.32,
+    "viEnd": 120.24
   },
   {
     "start": 179.8,
     "end": 181.66,
     "text": "come here.”",
     "translation": "Ra đây một chút nào.”",
-    "para": 11
+    "para": 11,
+    "viStart": 120.54,
+    "viEnd": 121.38
   },
   {
     "start": 181.66,
     "end": 183.04,
     "text": "She was there in a minute.",
     "translation": "Chỉ một thoáng sau bà đã có mặt.",
-    "para": 12
+    "para": 12,
+    "viStart": 121.88,
+    "viEnd": 123.12
   },
   {
     "start": 184.18,
     "end": 186.88,
     "text": "“What is it all about, Jerry?”",
     "translation": "“Có chuyện gì thế, Jerry?”",
-    "para": 13
+    "para": 13,
+    "viStart": 123.62,
+    "viEnd": 124.78
   },
   {
     "start": 186.88,
     "end": 191.12,
     "text": "“Why, my dear, Mr. Briggs wants me to take Mrs. Briggs to church every Sunday morning.",
     "translation": "“Thế này em ạ, ông Briggs muốn anh đưa bà Briggs đi nhà thờ vào mỗi sáng Chủ nhật.",
-    "para": 14
+    "para": 14,
+    "viStart": 125.28,
+    "viEnd": 128.64
   },
   {
     "start": 191.52,
     "end": 192.94,
     "text": "I say I have only a six-days' license.",
     "translation": "Anh bảo anh chỉ có giấy phép sáu ngày.",
-    "para": 14
+    "para": 14,
+    "viStart": 128.94,
+    "viEnd": 130.42
   },
   {
     "start": 193.8,
     "end": 200.82,
     "text": "He says, 'Get a seven-days' license, and I'll make it worth your while;' and you know, Polly, they are very good customers to us.",
     "translation": "Ông ấy nói: ‘Cứ đổi sang giấy phép bảy ngày đi, tôi sẽ trả công xứng đáng’; mà em biết đấy, Polly, ông bà ấy là khách rất sộp của nhà mình.",
-    "para": 14
+    "para": 14,
+    "viStart": 130.72,
+    "viEnd": 136.24
   },
   {
     "start": 201.58,
     "end": 224.04,
     "text": "Mrs. Briggs often goes out shopping for hours, or making calls, and then she pays down fair and honorable like a lady; there's no beating down or making three hours into two hours and a half, as some folks do; and it is easy work for the horses; not like tearing along to catch trains for people that are always a quarter of an hour too late; and if I don't oblige her in this matter it is very likely we shall lose them altogether.",
     "translation": "Bà Briggs thường đi mua sắm hay thăm hỏi bạn bè hàng giờ liền, rồi bà trả tiền rất sòng phẳng và hào phóng đúng phong thái một quý bà; chẳng hề kỳ kèo bớt xén hay tính ba tiếng thành hai tiếng rưỡi như vài người khác; mà việc ấy lại nhẹ nhàng cho lũ ngựa, không giống như phải phóng bán mạng ra ga cho những người lúc nào cũng trễ mất mười lăm phút; nếu anh không chiều ý bà ấy lần này, rất có thể chúng ta sẽ mất hẳn mối khách ấy.",
-    "para": 14
+    "para": 14,
+    "viStart": 136.54,
+    "viEnd": 152.52
   },
   {
     "start": 224.8,
     "end": 226.18,
     "text": "What do you say, little woman?”",
     "translation": "Em nghĩ sao, bà xã nhỏ bé của anh?”",
-    "para": 14
+    "para": 14,
+    "viStart": 152.82,
+    "viEnd": 154.42
   },
   {
     "start": 227.28,
     "end": 239.78,
     "text": "“I say, Jerry,” says she, speaking very slowly, “I say, if Mrs. Briggs would give you a sovereign every Sunday morning, I would not have you a seven-days' cabman again.",
     "translation": "“Em nghĩ thế này, Jerry ạ,” bà chậm rãi nói, “em nói thật, cho dù bà Briggs có trả anh một đồng vàng mỗi sáng Chủ nhật, em cũng không muốn anh quay lại làm người đánh xe bảy ngày một tuần nữa.",
-    "para": 15
+    "para": 15,
+    "viStart": 154.92,
+    "viEnd": 162.28
   },
   {
     "start": 240.56,
     "end": 245.96,
     "text": "We have known what it was to have no Sundays, and now we know what it is to call them our own.",
     "translation": "Chúng ta từng nếm trải cảnh không có ngày Chủ nhật rồi, và giờ chúng ta biết cảm giác có được ngày Chủ nhật cho riêng mình quý giá đến nhường nào.",
-    "para": 15
+    "para": 15,
+    "viStart": 162.58,
+    "viEnd": 167.78
   },
   {
     "start": 246.56,
     "end": 269.24,
     "text": "Thank God, you earn enough to keep us, though it is sometimes close work to pay for all the oats and hay, the license, and the rent besides; but Harry will soon be earning something, and I would rather struggle on harder than we do than go back to those horrid times when you hardly had a minute to look at your own children, and we never could go to a place of worship together, or have a happy, quiet day.",
     "translation": "Tạ ơn Chúa, anh kiếm đủ tiền nuôi gia đình, dù đôi lúc cũng chật vật để lo tiền yến mạch, cỏ khô, tiền giấy phép rồi lại tiền thuê nhà; nhưng Harry sắp kiếm được tiền phụ giúp rồi, và em thà chịu khó tằn tiện vất vả hơn nữa chứ quyết không quay lại quãng thời gian khủng khiếp khi anh chẳng có nổi một phút ngắm nhìn con cái, khi cả nhà mình chẳng bao giờ được cùng nhau đi lễ hay tận hưởng một ngày bình yên, hạnh phúc.",
-    "para": 15
+    "para": 15,
+    "viStart": 168.08,
+    "viEnd": 183.32
   },
   {
     "start": 270.06,
     "end": 274.64,
     "text": "God forbid that we should ever turn back to those times; that's what I say, Jerry.”",
     "translation": "Cầu Chúa đừng để chúng ta phải quay lại thời đó bao giờ nữa; ý em là vậy đấy, Jerry ạ.”",
-    "para": 15
+    "para": 15,
+    "viStart": 183.62,
+    "viEnd": 187.54
   },
   {
     "start": 276.36,
     "end": 282.22,
     "text": "“And that is just what I told Mr. Briggs, my dear,” said Jerry, “and what I mean to stick to.",
     "translation": "“Và đó cũng chính là điều anh đã nói với ông Briggs, em yêu ạ,” Jerry nói, “và là điều anh quyết giữ vững.",
-    "para": 16
+    "para": 16,
+    "viStart": 188.04,
+    "viEnd": 192.04
   },
   {
     "start": 282.5,
     "end": 291.54,
     "text": "So don't go and fret yourself, Polly” (for she had begun to cry); “I would not go back to the old times if I earned twice as much, so that is settled, little woman.",
     "translation": "Thế nên đừng lo nghĩ nữa, Polly” — vì bà đã bắt đầu rưng rưng khóc — “dù có kiếm được gấp đôi anh cũng không quay lại cảnh cũ đâu, thế là chốt nhé, vợ yêu.",
-    "para": 16
+    "para": 16,
+    "viStart": 192.34,
+    "viEnd": 198.42
   },
   {
     "start": 292.2,
     "end": 294.86,
     "text": "Now, cheer up, and I'll be off to the stand.”",
     "translation": "Nào, vui lên đi, anh ra bến xe đây.”",
-    "para": 16
+    "para": 16,
+    "viStart": 198.72,
+    "viEnd": 200.36
   },
   {
     "start": 297.42,
     "end": 305.56,
     "text": "Three weeks had passed away after this conversation, and no order had come from Mrs. Briggs; so there was nothing but taking jobs from the stand.",
     "translation": "Ba tuần trôi qua kể từ cuộc trò chuyện ấy mà chẳng thấy bà Briggs gọi xe lần nào nữa; thế là chỉ còn cách ra bến đón khách vãng lai.",
-    "para": 17
+    "para": 17,
+    "viStart": 200.86,
+    "viEnd": 206.06
   },
   {
     "start": 306.54,
     "end": 310.86,
     "text": "Jerry took it to heart a good deal, for of course the work was harder for horse and man.",
     "translation": "Jerry cũng nặng lòng lắm, vì tất nhiên công việc vất vả hơn cho cả người lẫn ngựa.",
-    "para": 17
+    "para": 17,
+    "viStart": 206.36,
+    "viEnd": 209.44
   },
   {
     "start": 311.54,
     "end": 316.56,
     "text": "But Polly would always cheer him up, and say, “Never mind, father, never, mind.",
     "translation": "Nhưng Polly luôn ở bên động viên ông và bảo: “Đừng bận tâm, bố nó ạ, đừng bận tâm.",
-    "para": 17
+    "para": 17,
+    "viStart": 209.74,
+    "viEnd": 213.22
   },
   {
     "start": 317.2,
     "end": 321.76,
     "text": "“'Do your best, And leave the rest, 'Twill all come right Some day or night.'”",
     "translation": "‘Cứ làm hết sức mình, Phần còn lại để trời tính, Rồi mọi chuyện sẽ ổn thôi, Một ngày hay đêm nào đó.’”",
-    "para": 18
+    "para": 18,
+    "viStart": 213.72,
+    "viEnd": 217.84
   },
   {
     "start": 323.4,
     "end": 327.7,
     "text": "It soon became known that Jerry had lost his best customer, and for what reason.",
     "translation": "Chẳng mấy chốc cả bến xe đều biết chuyện Jerry mất mối khách tốt nhất của mình, và biết rõ lý do vì sao.",
-    "para": 19
+    "para": 19,
+    "viStart": 218.34,
+    "viEnd": 222.3
   },
   {
     "start": 328.64,
     "end": 332.58,
     "text": "Most of the men said he was a fool, but two or three took his part.",
     "translation": "Hầu hết cánh đánh xe đều bảo ông là đồ ngốc, nhưng có hai ba người đứng về phía ông.",
-    "para": 19
+    "para": 19,
+    "viStart": 222.6,
+    "viEnd": 225.76
   },
   {
     "start": 333.6,
     "end": 341.6,
     "text": "“If workingmen don't stick to their Sunday,” said Truman, “they'll soon have none left; it is every man's right and every beast's right.",
     "translation": "“Nếu người lao động không kiên quyết giữ lấy ngày Chủ nhật của mình,” Truman nói, “chẳng mấy chốc họ sẽ chẳng còn ngày nghỉ nào nữa; đó là quyền của mỗi con người và quyền của mỗi con vật.",
-    "para": 20
+    "para": 20,
+    "viStart": 226.26,
+    "viEnd": 232.94
   },
   {
     "start": 342.14,
     "end": 352.34,
     "text": "By God's law we have a day of rest, and by the law of England we have a day of rest; and I say we ought to hold to the rights these laws give us and keep them for our children.”",
     "translation": "Theo luật của Chúa ta có một ngày nghỉ, và theo luật nước Anh ta cũng có một ngày nghỉ; tôi cho rằng chúng ta phải giữ vững quyền lợi mà luật pháp ban cho và bảo vệ nó cho con cháu mình.”",
-    "para": 20
+    "para": 20,
+    "viStart": 233.24,
+    "viEnd": 239.96
   },
   {
     "start": 353.3,
     "end": 359.46,
     "text": "“All very well for you religious chaps to talk so,” said Larry; “but I'll turn a shilling when I can.",
     "translation": "“Mấy anh sùng đạo các anh nói nghe hay lắm,” Larry chen vào; “nhưng tôi thì hễ kiếm được đồng shilling nào là tôi kiếm ngay.",
-    "para": 21
+    "para": 21,
+    "viStart": 240.46,
+    "viEnd": 245.02
   },
   {
     "start": 359.8,
     "end": 364.16,
     "text": "I don't believe in religion, for I don't see that your religious people are any better than the rest.”",
     "translation": "Tôi chẳng tin vào tôn giáo đâu, vì tôi có thấy mấy người đi lễ nhà thờ của các anh tốt hơn ai đâu.”",
-    "para": 21
+    "para": 21,
+    "viStart": 245.32,
+    "viEnd": 249.08
   },
   {
     "start": 365.68,
     "end": 369.7,
     "text": "“If they are not better,” put in Jerry, “it is because they are not religious.",
     "translation": "“Nếu họ không tốt hơn,” Jerry tiếp lời, “thì đó là bởi họ chưa thực sự sống có đạo.",
-    "para": 22
+    "para": 22,
+    "viStart": 249.58,
+    "viEnd": 252.9
   },
   {
     "start": 370.46,
     "end": 374.66,
     "text": "You might as well say that our country's laws are not good because some people break them.",
     "translation": "Anh cũng có thể bảo luật pháp nước ta chẳng ra gì chỉ vì có kẻ phạm luật đấy thôi.",
-    "para": 22
+    "para": 22,
+    "viStart": 253.2,
+    "viEnd": 256.44
   },
   {
     "start": 375.28,
     "end": 384.32,
     "text": "If a man gives way to his temper, and speaks evil of his neighbor, and does not pay his debts, he is not religious, I don't care how much he goes to church.",
     "translation": "Nếu một người cứ để mặc cơn nóng giận chi phối, nói xấu hàng xóm và quỵt nợ, thì anh ta không phải người có đạo, bất kể anh ta đi nhà thờ chăm chỉ đến đâu.",
-    "para": 22
+    "para": 22,
+    "viStart": 256.74,
+    "viEnd": 262.98
   },
   {
     "start": 385.16,
     "end": 389.2,
     "text": "If some men are shams and humbugs, that does not make religion untrue.",
     "translation": "Việc một vài kẻ giả tạo, đạo đức giả tồn tại không làm cho tôn giáo trở thành giả dối.",
-    "para": 22
+    "para": 22,
+    "viStart": 263.28,
+    "viEnd": 266.48
   },
   {
     "start": 390.08,
     "end": 397.82,
     "text": "Real religion is the best and truest thing in the world, and the only thing that can make a man really happy or make the world we live in any better.”",
     "translation": "Đức tin chân chính là điều tốt đẹp và chân thật nhất trên đời, là điều duy nhất có thể khiến con người thực sự hạnh phúc và làm cho thế giới ta đang sống trở nên tốt đẹp hơn.”",
-    "para": 22
+    "para": 22,
+    "viStart": 266.78,
+    "viEnd": 272.86
   },
   {
     "start": 399.86,
     "end": 417.2,
     "text": "“If religion was good for anything,” said Jones, “it would prevent your religious people from making us work on Sundays, as you know many of them do, and that's why I say religion is nothing but a sham; why, if it was not for the church and chapel-goers it would be hardly worth while our coming out on a Sunday.",
     "translation": "“Nếu tôn giáo thực sự có ích,” Jones nói, “thì nó đã ngăn mấy người sùng đạo của anh bắt bọn tôi đi làm ngày Chủ nhật, như anh thừa biết nhiều người trong số họ vẫn làm đấy; đó là lý do tôi bảo tôn giáo chỉ là trò bịp bợm; chà, nếu không nhờ những người đi nhà thờ với đi nhà nguyện thì bọn tôi ra đường ngày Chủ nhật cũng chẳng bõ công.",
-    "para": 23
+    "para": 23,
+    "viStart": 273.36,
+    "viEnd": 285.86
   },
   {
     "start": 417.98,
     "end": 421.52,
     "text": "But they have their privileges, as they call them, and I go without.",
     "translation": "Họ thì hưởng đặc quyền của họ, như họ vẫn gọi, còn tôi thì trắng tay.",
-    "para": 23
+    "para": 23,
+    "viStart": 286.16,
+    "viEnd": 288.96
   },
   {
     "start": 422.56,
     "end": 428.04,
     "text": "I shall expect them to answer for my soul, if I can't get a chance of saving it.”",
     "translation": "Tôi sẽ bắt họ chịu trách nhiệm cho linh hồn tôi, nếu tôi chẳng có cơ hội nào để cứu rỗi nó.”",
-    "para": 23
+    "para": 23,
+    "viStart": 289.26,
+    "viEnd": 292.94
   },
   {
     "start": 428.04,
     "end": 431.22,
     "text": "Several of the men applauded this, till Jerry said:",
     "translation": "Mấy người đàn ông vỗ tay tán thưởng câu nói ấy, cho đến khi Jerry lên tiếng:",
-    "para": 24
+    "para": 24,
+    "viStart": 293.44,
+    "viEnd": 296.4
   },
   {
     "start": 431.86,
     "end": 451.94,
     "text": "“That may sound well enough, but it won't do; every man must look after his own soul; you can't lay it down at another man's door like a foundling and expect him to take care of it; and don't you see, if you are always sitting on your box waiting for a fare, they will say, 'If we don't take him some one else will, and he does not look for any Sunday.'",
     "translation": "“Nghe thì có vẻ xuôi tai đấy, nhưng không ổn đâu; mỗi người phải tự lo lấy linh hồn của chính mình; anh không thể đặt nó trước cửa nhà người khác như một đứa trẻ bị bỏ rơi rồi mong họ chăm sóc hộ; vả lại anh không thấy sao, nếu anh cứ ngồi lì trên ghế lái chờ khách, họ sẽ nghĩ: ‘Mình không đi xe anh ta thì người khác cũng đi, mà anh ta có cần ngày Chủ nhật đâu.’",
-    "para": 25
+    "para": 25,
+    "viStart": 296.9,
+    "viEnd": 310.88
   },
   {
     "start": 453.24,
     "end": 469.34,
     "text": "Of course, they don't go to the bottom of it, or they would see if they never came for a cab it would be no use your standing there; but people don't always like to go to the bottom of things; it may not be convenient to do it; but if you Sunday drivers would all strike for a day of rest the thing would be done.”",
     "translation": "Tất nhiên, họ không nghĩ sâu xa đến tận gốc rễ vấn đề, chứ nếu nghĩ kỹ họ sẽ thấy nếu chẳng ai gọi xe thì anh có đứng chờ ở đó cũng vô ích; nhưng người ta không phải lúc nào cũng thích suy xét đến tận gốc rễ, vì làm thế đôi khi bất tiện cho họ; nhưng nếu tất cả các anh đánh xe Chủ nhật cùng đồng lòng đòi một ngày nghỉ, chuyện đó chắc chắn sẽ thành công.”",
-    "para": 25
+    "para": 25,
+    "viStart": 311.18,
+    "viEnd": 324.8
   },
   {
     "start": 470.86,
     "end": 474.34,
     "text": "“And what would all the good people do if they could not get to their favorite preachers?”",
     "translation": "“Thế tất cả những người tử tế kia biết làm sao nếu họ không tới nghe vị mục sư họ yêu thích giảng đạo được?”",
-    "para": 26
+    "para": 26,
+    "viStart": 325.3,
+    "viEnd": 329.42
   },
   {
     "start": 475.1,
     "end": 475.54,
     "text": "said Larry.",
     "translation": "Larry hỏi vặn.",
-    "para": 26
+    "para": 26,
+    "viStart": 329.72,
+    "viEnd": 330.48
   },
   {
     "start": 477.24,
     "end": 487.88,
     "text": "“'Tis not for me to lay down plans for other people,” said Jerry, “but if they can't walk so far they can go to what is nearer; and if it should rain they can put on their mackintoshes as they do on a week-day.",
     "translation": "“Tôi không có quyền sắp đặt kế hoạch cho người khác,” Jerry đáp, “nhưng nếu họ không đi bộ xa được thì họ có thể đến nhà thờ gần hơn; còn nếu trời mưa thì họ cứ mặc áo mưa như những ngày thường trong tuần thôi.",
-    "para": 27
+    "para": 27,
+    "viStart": 330.98,
+    "viEnd": 338.78
   },
   {
     "start": 488.9,
     "end": 495.62,
     "text": "If a thing is right it can be done, and if it is wrong it can be done without; and a good man will find a way.",
     "translation": "Việc gì đúng thì sẽ làm được, việc gì sai thì có thể bỏ qua; người lương thiện luôn tìm ra cách.",
-    "para": 27
+    "para": 27,
+    "viStart": 339.08,
+    "viEnd": 342.64
   },
   {
     "start": 496.22,
     "end": 499.26,
     "text": "And that is as true for us cabmen as it is for the church-goers.”",
     "translation": "Và điều đó đúng với cánh đánh xe chúng ta chẳng kém gì với những người đi lễ nhà thờ.”",
-    "para": 27
+    "para": 27,
+    "viStart": 342.94,
+    "viEnd": 346.3
   }
 ]
