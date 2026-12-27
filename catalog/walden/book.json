@@ -134,7 +134,9 @@
       "sentenceCount": 129,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c05_64kb.mp3",
       "durationMs": 1917000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/walden/05_Solitude.vi.mp3",
+      "durationMsVi": 829464
     },
     {
       "index": 11,
