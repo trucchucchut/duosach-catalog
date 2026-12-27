@@ -394,7 +394,9 @@
       "sentenceCount": 182,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_30_dickens_64kb.mp3",
       "durationMs": 1365107,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/30_Chapter_XXX.vi.mp3",
+      "durationMsVi": 827976
     },
     {
       "index": 31,
