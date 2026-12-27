@@ -329,7 +329,9 @@
       "sentenceCount": 48,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_25_sewell_64kb.mp3",
       "durationMs": 418835,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/25_Reuben_Smith.vi.mp3",
+      "durationMsVi": 268224
     },
     {
       "index": 26,
