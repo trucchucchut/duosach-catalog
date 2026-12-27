@@ -4,1868 +4,2402 @@
     "end": 13.22,
     "text": "Chapter VII: The Sounding of the Call",
     "translation": "Chương VII: Tiếng gọi vang lên",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.28
   },
   {
     "start": 14.42,
     "end": 31.56,
     "text": "When Buck earned sixteen hundred dollars in five minutes for John Thornton, he made it possible for his master to pay off certain debts and to journey with his partners into the East after a fabled lost mine, the history of which was as old as the history of the country.",
     "translation": "Khi Buck kiếm về cho John Thornton một nghìn sáu trăm đô la chỉ trong năm phút, nó đã giúp chủ mình trả xong những món nợ cũ và cùng các bạn đồng hành lên đường tiến về phương Đông, đi tìm một mỏ vàng thất lạc trong truyền thuyết mà lịch sử của nó cổ xưa ngang tầm lịch sử vùng đất này.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.78,
+    "viEnd": 11.96
   },
   {
     "start": 32.24,
     "end": 40.02,
     "text": "Many men had sought it; few had found it; and more than a few there were who had never returned from the quest.",
     "translation": "Biết bao người đã đi tìm nó; rất ít kẻ tìm thấy; và chẳng ít người đã một đi không bao giờ trở lại từ cuộc hành trình ấy.",
-    "para": 1
+    "para": 1,
+    "viStart": 12.26,
+    "viEnd": 17.02
   },
   {
     "start": 40.86,
     "end": 44.74,
     "text": "This lost mine was steeped in tragedy and shrouded in mystery.",
     "translation": "Mỏ vàng thất lạc này thấm đẫm bi kịch và phủ kín màn sương huyền bí.",
-    "para": 1
+    "para": 1,
+    "viStart": 17.32,
+    "viEnd": 19.96
   },
   {
     "start": 45.36,
     "end": 47.0,
     "text": "No one knew of the first man.",
     "translation": "Không ai biết người đầu tiên tìm ra nó là ai.",
-    "para": 1
+    "para": 1,
+    "viStart": 20.26,
+    "viEnd": 22.02
   },
   {
     "start": 47.52,
     "end": 51.14,
     "text": "The oldest tradition stopped before it got back to him.",
     "translation": "Truyền thuyết cổ xưa nhất cũng dừng lại trước khi chạm tới bóng dáng người ấy.",
-    "para": 1
+    "para": 1,
+    "viStart": 22.32,
+    "viEnd": 24.88
   },
   {
     "start": 51.14,
     "end": 56.06,
     "text": "From the beginning there had been an ancient and ramshackle cabin.",
     "translation": "Từ thuở ban sơ đã có một căn chòi gỗ cổ xưa, xiêu vẹo.",
-    "para": 1
+    "para": 1,
+    "viStart": 25.18,
+    "viEnd": 27.7
   },
   {
     "start": 56.92,
     "end": 67.2,
     "text": "Dying men had sworn to it, and to the mine the site of which it marked, clinching their testimony with nuggets that were unlike any known grade of gold in the Northland.",
     "translation": "Những người hấp hối từng thề độc về sự tồn tại của nó, cùng mỏ vàng mà nó đánh dấu, chứng minh cho lời trăn trối bằng những cục vàng cốm khác hẳn bất kỳ loại vàng nào từng được biết đến ở miền Bắc.",
-    "para": 1
+    "para": 1,
+    "viStart": 28.0,
+    "viEnd": 35.24
   },
   {
     "start": 68.56,
     "end": 86.0,
     "text": "But no living man had looted this treasure house, and the dead were dead; wherefore John Thornton and Pete and Hans, with Buck and half a dozen other dogs, faced into the East on an unknown trail to achieve where men and dogs as good as themselves had failed.",
     "translation": "Thế nhưng chưa một người sống nào từng khai thác kho báu ấy, còn kẻ chết thì đã chết rồi; bởi vậy John Thornton, Pete và Hans, cùng với Buck và nửa tá con chó khác, quay mặt về hướng Đông bước lên một cung đường vô định để chinh phục nơi mà biết bao con người và bầy chó kiệt xuất chẳng kém gì họ đã từng thất bại.",
-    "para": 2
+    "para": 2,
+    "viStart": 35.74,
+    "viEnd": 47.44
   },
   {
     "start": 86.42,
     "end": 102.88,
     "text": "They sledded seventy miles up the Yukon, swung to the left into the Stewart River, passed the Mayo and the McQuestion, and held on until the Stewart itself became a streamlet, threading the upstanding peaks which marked the backbone of the continent.",
     "translation": "Họ đánh xe trượt tuyết ngược dòng Yukon bảy mươi dặm, rẽ trái vào sông Stewart, vượt qua hai nhánh Mayo và McQuestion, rồi cứ thế tiến mãi cho đến khi chính con sông Stewart thu nhỏ lại thành một dòng suối mảnh, luồn lách giữa những đỉnh núi sừng sững tạo thành xương sống của cả lục địa.",
-    "para": 2
+    "para": 2,
+    "viStart": 47.74,
+    "viEnd": 59.16
   },
   {
     "start": 104.18,
     "end": 106.64,
     "text": "John Thornton asked little of man or nature.",
     "translation": "John Thornton chẳng đòi hỏi nhiều từ con người hay thiên nhiên.",
-    "para": 3
+    "para": 3,
+    "viStart": 59.66,
+    "viEnd": 61.7
   },
   {
     "start": 107.34,
     "end": 109.04,
     "text": "He was unafraid of the wild.",
     "translation": "Anh không hề sợ chốn hoang vu.",
-    "para": 3
+    "para": 3,
+    "viStart": 62.0,
+    "viEnd": 63.2
   },
   {
     "start": 109.64,
     "end": 117.8,
     "text": "With a handful of salt and a rifle he could plunge into the wilderness and fare wherever he pleased and as long as he pleased.",
     "translation": "Chỉ với một nắm muối và một khẩu súng trường, anh có thể lao thẳng vào miền hoang dã, đi bất cứ đâu mình thích và ở lại bao lâu tùy ý.",
-    "para": 3
+    "para": 3,
+    "viStart": 63.5,
+    "viEnd": 68.7
   },
   {
     "start": 118.48,
     "end": 134.06,
     "text": "Being in no haste, Indian fashion, he hunted his dinner in the course of the day’s travel; and if he failed to find it, like the Indian, he kept on travelling, secure in the knowledge that sooner or later he would come to it.",
     "translation": "Chẳng hề vội vã theo đúng phong thái người da đỏ, anh săn bữa tối ngay trên chặng đường di chuyển trong ngày; còn nếu không săn được gì, cũng giống như người da đỏ, anh cứ tiếp tục bước đi, vững tin rằng sớm hay muộn mình cũng sẽ gặp mồi.",
-    "para": 3
+    "para": 3,
+    "viStart": 69.0,
+    "viEnd": 77.82
   },
   {
     "start": 134.58,
     "end": 147.42,
     "text": "So, on this great journey into the East, straight meat was the bill of fare, ammunition and tools principally made up the load on the sled, and the time-card was drawn upon the limitless future.",
     "translation": "Vì vậy, trong chuyến viễn chinh vĩ đại về phương Đông này, thực đơn chỉ thuần có thịt, hành lý trên xe trượt tuyết chủ yếu là đạn dược và dụng cụ, còn lịch trình thì được vạch ra trên khoảng thời gian vô tận của tương lai.",
-    "para": 3
+    "para": 3,
+    "viStart": 78.12,
+    "viEnd": 86.36
   },
   {
     "start": 148.5,
     "end": 155.16,
     "text": "To Buck it was boundless delight, this hunting, fishing, and indefinite wandering through strange places.",
     "translation": "Đối với Buck, những ngày săn bắn, bắt cá và lang thang bất tận qua những miền đất lạ ấy là một niềm hạnh phúc vô bờ bến.",
-    "para": 4
+    "para": 4,
+    "viStart": 86.86,
+    "viEnd": 91.66
   },
   {
     "start": 155.82,
     "end": 172.94,
     "text": "For weeks at a time they would hold on steadily, day after day; and for weeks upon end they would camp, here and there, the dogs loafing and the men burning holes through frozen muck and gravel and washing countless pans of dirt by the heat of the fire.",
     "translation": "Có khi suốt nhiều tuần liền họ đều đặn tiến bước, ngày nối ngày; rồi lại có những tuần nối tiếp tuần họ dựng trại rải rác đó đây, lũ chó nằm dài lười biếng còn mấy người đàn ông thì đốt lửa nung chảy lớp đất bùn và sỏi đóng băng, rồi đãi vô số chảo đất bên hơi ấm của đống lửa.",
-    "para": 4
+    "para": 4,
+    "viStart": 91.96,
+    "viEnd": 102.34
   },
   {
     "start": 173.74,
     "end": 182.12,
     "text": "Sometimes they went hungry, sometimes they feasted riotously, all according to the abundance of game and the fortune of hunting.",
     "translation": "Đôi lúc họ chịu đói, đôi lúc lại ăn uống linh đình thỏa thuê, tất cả tùy thuộc vào sự dồi dào của muông thú và vận may đi săn.",
-    "para": 4
+    "para": 4,
+    "viStart": 102.64,
+    "viEnd": 107.56
   },
   {
     "start": 182.84,
     "end": 195.92,
     "text": "Summer arrived, and dogs and men packed on their backs, rafted across blue mountain lakes, and descended or ascended unknown rivers in slender boats whipsawed from the standing forest.",
     "translation": "Mùa hè kéo đến, người và chó cùng mang thồ trên lưng, kết bè vượt qua những hồ nước xanh biếc trên núi, rồi xuôi dòng hay ngược dòng những con sông vô danh trên những chiếc thuyền mảnh mai được xẻ ván ngay từ gỗ rừng.",
-    "para": 4
+    "para": 4,
+    "viStart": 107.86,
+    "viEnd": 115.66
   },
   {
     "start": 196.92,
     "end": 207.24,
     "text": "The months came and went, and back and forth they twisted through the uncharted vastness, where no men were and yet where men had been if the Lost Cabin were true.",
     "translation": "Tháng lại tháng trôi qua, họ cứ quanh co ngược xuôi giữa mênh mông hoang dã chưa hề lên bản đồ, nơi không một bóng người nhưng lẽ ra đã từng có người đặt chân tới nếu Căn Chòi Thất Lạc quả thật có tồn tại.",
-    "para": 5
+    "para": 5,
+    "viStart": 116.16,
+    "viEnd": 123.56
   },
   {
     "start": 207.88,
     "end": 229.34,
     "text": "They went across divides in summer blizzards, shivered under the midnight sun on naked mountains between the timber line and the eternal snows, dropped into summer valleys amid swarming gnats and flies, and in the shadows of glaciers picked strawberries and flowers as ripe and fair as any the Southland could boast.",
     "translation": "Họ băng qua những đèo cao giữa bão tuyết mùa hè, run cầm cập dưới ánh mặt trời nửa đêm trên những đỉnh núi trơ trụi nằm giữa ranh giới rừng cây và vùng tuyết vĩnh cửu, đổ xuống những thung lũng mùa hè mịt mù ruồi muỗi, và ngay dưới bóng những dòng sông băng lại hái được những trái dâu tây cùng đóa hoa chín mọng, tươi đẹp chẳng kém gì miền Nam tự hào.",
-    "para": 5
+    "para": 5,
+    "viStart": 123.86,
+    "viEnd": 136.88
   },
   {
     "start": 230.14,
     "end": 250.56,
     "text": "In the fall of the year they penetrated a weird lake country, sad and silent, where wildfowl had been, but where then there was no life nor sign of life—only the blowing of chill winds, the forming of ice in sheltered places, and the melancholy rippling of waves on lonely beaches.",
     "translation": "Vào mùa thu năm ấy, họ tiến sâu vào một miền hồ kỳ dị, u buồn và tĩnh mịch, nơi chim trời từng trú ngụ nhưng giờ đây chẳng còn một bóng sự sống hay dấu hiệu nào của sự sống — chỉ có những cơn gió lạnh thổi qua, lớp băng đang kết váng ở những góc khuất gió, và tiếng sóng vỗ rì rào buồn bã lên những bãi bờ cô quạnh.",
-    "para": 5
+    "para": 5,
+    "viStart": 137.18,
+    "viEnd": 149.4
   },
   {
     "start": 252.0,
     "end": 257.46,
     "text": "And through another winter they wandered on the obliterated trails of men who had gone before.",
     "translation": "Rồi suốt một mùa đông nữa, họ lang thang trên những dấu vết đã mờ nhòa của những người đi trước.",
-    "para": 6
+    "para": 6,
+    "viStart": 149.9,
+    "viEnd": 153.22
   },
   {
     "start": 258.08,
     "end": 266.22,
     "text": "Once, they came upon a path blazed through the forest, an ancient path, and the Lost Cabin seemed very near.",
     "translation": "Có lần, họ bắt gặp một lối mòn có dấu chặt cây dẫn đường xuyên qua rừng rậm, một lối mòn cổ xưa, và Căn Chòi Thất Lạc tưởng chừng như đã ở ngay trước mắt.",
-    "para": 6
+    "para": 6,
+    "viStart": 153.52,
+    "viEnd": 159.36
   },
   {
     "start": 266.22,
     "end": 275.8,
     "text": "But the path began nowhere and ended nowhere, and it remained mystery, as the man who made it and the reason he made it remained mystery.",
     "translation": "Nhưng lối mòn ấy chẳng bắt đầu từ đâu và cũng chẳng dẫn tới đâu cả, nó mãi mãi là một bí ẩn, cũng bí ẩn hệt như con người đã vạch ra nó và lý do người ấy làm vậy.",
-    "para": 6
+    "para": 6,
+    "viStart": 159.66,
+    "viEnd": 166.46
   },
   {
     "start": 276.68,
     "end": 286.66,
     "text": "Another time they chanced upon the time-graven wreckage of a hunting lodge, and amid the shreds of rotted blankets John Thornton found a long-barrelled flint-lock.",
     "translation": "Lần khác, họ tình cờ gặp tàn tích nhuốm màu thời gian của một căn lều đi săn, và giữa những mảnh chăn mục nát, John Thornton tìm thấy một khẩu súng kíp nòng dài.",
-    "para": 6
+    "para": 6,
+    "viStart": 166.76,
+    "viEnd": 173.28
   },
   {
     "start": 287.62,
     "end": 306.16,
     "text": "He knew it for a Hudson Bay Company gun of the young days in the Northwest, when such a gun was worth its height in beaver skins packed flat, And that was all—no hint as to the man who in an early day had reared the lodge and left the gun among the blankets.",
     "translation": "Anh nhận ra đó là khẩu súng của Công ty Hudson Bay từ thuở khai phá miền Tây Bắc, cái thời mà một khẩu súng như thế đáng giá bằng chồng da hải ly ép phẳng cao ngang tầm nó; và chỉ có thế thôi — chẳng có lấy một manh mối nào về con người thuở xa xưa đã dựng căn lều này rồi bỏ lại khẩu súng giữa đống chăn.",
-    "para": 6
+    "para": 6,
+    "viStart": 173.58,
+    "viEnd": 184.84
   },
   {
     "start": 307.84,
     "end": 321.8,
     "text": "Spring came on once more, and at the end of all their wandering they found, not the Lost Cabin, but a shallow placer in a broad valley where the gold showed like yellow butter across the bottom of the washing-pan.",
     "translation": "Mùa xuân một lần nữa lại về, và cuối chặng đường lang bạt kỳ hồ, họ tìm thấy không phải Căn Chòi Thất Lạc, mà là một bãi sa khoáng nông trong một thung lũng rộng lớn, nơi vàng hiện lên óng ánh như lớp bơ vàng trải khắp đáy chảo đãi.",
-    "para": 7
+    "para": 7,
+    "viStart": 185.34,
+    "viEnd": 194.0
   },
   {
     "start": 321.8,
     "end": 323.46,
     "text": "They sought no farther.",
     "translation": "Họ không đi tìm xa hơn nữa.",
-    "para": 7
+    "para": 7,
+    "viStart": 194.3,
+    "viEnd": 195.5
   },
   {
     "start": 324.16,
     "end": 330.64,
     "text": "Each day they worked earned them thousands of dollars in clean dust and nuggets, and they worked every day.",
     "translation": "Mỗi ngày lao động mang về cho họ hàng nghìn đô la vàng cám và vàng cốm tinh khiết, và họ làm việc không nghỉ một ngày nào.",
-    "para": 7
+    "para": 7,
+    "viStart": 195.8,
+    "viEnd": 200.44
   },
   {
     "start": 331.24,
     "end": 340.2,
     "text": "The gold was sacked in moose-hide bags, fifty pounds to the bag, and piled like so much firewood outside the spruce-bough lodge.",
     "translation": "Vàng được đóng vào những chiếc túi da nai sừng tấm, mỗi túi nặng năm mươi bảng, rồi chất thành đống cao như củi bên ngoài căn lều lợp cành vân sam.",
-    "para": 7
+    "para": 7,
+    "viStart": 200.74,
+    "viEnd": 206.18
   },
   {
     "start": 340.66,
     "end": 347.94,
     "text": "Like giants they toiled, days flashing on the heels of days like dreams as they heaped the treasure up.",
     "translation": "Họ lao động hăng say như những người khổng lồ, ngày nối ngày vùn vụt trôi qua như trong giấc mơ khi kho báu cứ thế chất cao mãi lên.",
-    "para": 7
+    "para": 7,
+    "viStart": 206.48,
+    "viEnd": 211.32
   },
   {
     "start": 348.76,
     "end": 357.68,
     "text": "There was nothing for the dogs to do, save the hauling in of meat now and again that Thornton killed, and Buck spent long hours musing by the fire.",
     "translation": "Lũ chó chẳng có việc gì làm, ngoại trừ thỉnh thoảng kéo thịt thú mà Thornton săn được về trại, nên Buck dành hàng giờ liền nằm trầm ngâm bên đống lửa.",
-    "para": 8
+    "para": 8,
+    "viStart": 211.82,
+    "viEnd": 217.42
   },
   {
     "start": 358.38,
     "end": 371.16,
     "text": "The vision of the short-legged hairy man came to him more frequently, now that there was little work to be done; and often, blinking by the fire, Buck wandered with him in that other world which he remembered.",
     "translation": "Hình ảnh người đàn ông lông lá chân ngắn hiện về với nó thường xuyên hơn, giờ đây khi chẳng còn mấy việc phải làm; và nhiều khi, chớp mắt bên ánh lửa, Buck lại cùng con người ấy lang thang trong thế giới xa xưa mà nó còn nhớ.",
-    "para": 8
+    "para": 8,
+    "viStart": 217.72,
+    "viEnd": 225.88
   },
   {
     "start": 371.16,
     "end": 375.1,
     "text": "The salient thing of this other world seemed fear.",
     "translation": "Đặc trưng nổi bật nhất của thế giới kia dường như là nỗi sợ hãi.",
-    "para": 9
+    "para": 9,
+    "viStart": 226.38,
+    "viEnd": 228.7
   },
   {
     "start": 375.58,
     "end": 392.64,
     "text": "When he watched the hairy man sleeping by the fire, head between his knees and hands clasped above, Buck saw that he slept restlessly, with many starts and awakenings, at which times he would peer fearfully into the darkness and fling more wood upon the fire.",
     "translation": "Khi ngắm nhìn người đàn ông lông lá ngủ bên đống lửa, đầu gục giữa hai đầu gối và hai tay vòng ôm phía trên, Buck thấy gã ngủ không yên giấc, chốc chốc lại giật mình tỉnh dậy, sợ hãi dáo dác nhìn vào bóng tối rồi ném thêm củi vào lửa.",
-    "para": 9
+    "para": 9,
+    "viStart": 229.0,
+    "viEnd": 237.82
   },
   {
     "start": 393.6,
     "end": 408.6,
     "text": "Did they walk by the beach of a sea, where the hairy man gathered shellfish and ate them as he gathered, it was with eyes that roved everywhere for hidden danger and with legs prepared to run like the wind at its first appearance.",
     "translation": "Những khi họ đi dọc bờ biển, nơi người đàn ông lông lá nhặt sò ốc rồi vừa nhặt vừa ăn, đôi mắt gã luôn đảo khắp bốn phía dò tìm hiểm họa ẩn nấp, còn đôi chân thì luôn sẵn sàng chạy nhanh như gió ngay khi nguy hiểm vừa ló dạng.",
-    "para": 9
+    "para": 9,
+    "viStart": 238.12,
+    "viEnd": 246.72
   },
   {
     "start": 409.56,
     "end": 424.42,
     "text": "Through the forest they crept noiselessly, Buck at the hairy man’s heels; and they were alert and vigilant, the pair of them, ears twitching and moving and nostrils quivering, for the man heard and smelled as keenly as Buck.",
     "translation": "Họ lặng lẽ len lỏi qua rừng rậm, Buck bám sát gót người đàn ông lông lá; cả hai đều cảnh giác và tỉnh táo tột độ, đôi tai khẽ giật động đậy và cánh mũi phập phồng, bởi người đàn ông ấy nghe và đánh hơi thính nhạy chẳng kém gì Buck.",
-    "para": 9
+    "para": 9,
+    "viStart": 247.02,
+    "viEnd": 256.16
   },
   {
     "start": 425.32,
     "end": 440.82,
     "text": "The hairy man could spring up into the trees and travel ahead as fast as on the ground, swinging by the arms from limb to limb, sometimes a dozen feet apart, letting go and catching, never falling, never missing his grip.",
     "translation": "Người đàn ông lông lá có thể phóng vọt lên cây rồi di chuyển nhanh chẳng kém gì dưới mặt đất, dùng tay đu từ cành này sang cành khác, có khi cách nhau cả chục bộ, buông tay rồi chộp lấy, chẳng bao giờ rơi ngã, chẳng bao giờ trượt tay.",
-    "para": 9
+    "para": 9,
+    "viStart": 256.46,
+    "viEnd": 265.08
   },
   {
     "start": 441.58,
     "end": 453.59,
     "text": "In fact, he seemed as much at home among the trees as on the ground; and Buck had memories of nights of vigil spent beneath trees wherein the hairy man roosted, holding on tightly as he slept.",
     "translation": "Thực ra, gã tỏ ra quen thuộc trên tán cây chẳng kém gì trên mặt đất; và Buck vẫn giữ trong ký ức những đêm canh gác dưới gốc cây nơi người đàn ông lông lá đậu ngủ, hai tay bám chặt vào cành ngay cả trong giấc ngủ.",
-    "para": 9
+    "para": 9,
+    "viStart": 265.38,
+    "viEnd": 273.7
   },
   {
     "start": 454.81,
     "end": 461.45,
     "text": "And closely akin to the visions of the hairy man was the call still sounding in the depths of the forest.",
     "translation": "Và gắn bó mật thiết với những ảo ảnh về người đàn ông lông lá ấy chính là tiếng gọi vẫn đang ngân vang từ sâu thẳm cánh rừng.",
-    "para": 10
+    "para": 10,
+    "viStart": 274.2,
+    "viEnd": 278.72
   },
   {
     "start": 462.19,
     "end": 465.43,
     "text": "It filled him with a great unrest and strange desires.",
     "translation": "Nó gieo vào lòng Buck một nỗi bồn chồn khôn nguôi và những khao khát kỳ lạ.",
-    "para": 10
+    "para": 10,
+    "viStart": 279.02,
+    "viEnd": 281.9
   },
   {
     "start": 466.13,
     "end": 473.91,
     "text": "It caused him to feel a vague, sweet gladness, and he was aware of wild yearnings and stirrings for he knew not what.",
     "translation": "Nó khiến nó cảm thấy một niềm vui mơ hồ, ngọt ngào, và nó nhận ra trong mình những nỗi nhớ nhung hoang dại cùng những xao động chẳng rõ vì điều gì.",
-    "para": 10
+    "para": 10,
+    "viStart": 282.2,
+    "viEnd": 287.84
   },
   {
     "start": 474.83,
     "end": 485.03,
     "text": "Sometimes he pursued the call into the forest, looking for it as though it were a tangible thing, barking softly or defiantly, as the mood might dictate.",
     "translation": "Đôi lúc nó lần theo tiếng gọi đi vào rừng, tìm kiếm nó như thể đó là một vật thể hữu hình, khi thì sủa khẽ, lúc lại sủa vang đầy thách thức, tùy theo tâm trạng thúc giục.",
-    "para": 10
+    "para": 10,
+    "viStart": 288.14,
+    "viEnd": 294.62
   },
   {
     "start": 485.97,
     "end": 508.99,
     "text": "He would thrust his nose into the cool wood moss, or into the black soil where long grasses grew, and snort with joy at the fat earth smells; or he would crouch for hours, as if in concealment, behind fungus-covered trunks of fallen trees, wide-eyed and wide-eared to all that moved and sounded about him.",
     "translation": "Nó dúi mũi vào lớp rêu rừng mát lạnh hay lớp đất đen nơi cỏ mọc cao rậm, khịt mũi khoan khoái trước mùi đất béo ngậy; hoặc nó thu mình nằm phục hàng giờ như đang ẩn nấp sau những thân cây đổ phủ đầy nấm, mở căng mắt và vểnh căng tai đón lấy mọi chuyển động và âm thanh xung quanh.",
-    "para": 10
+    "para": 10,
+    "viStart": 294.92,
+    "viEnd": 305.74
   },
   {
     "start": 508.99,
     "end": 515.11,
     "text": "It might be, lying thus, that he hoped to surprise this call he could not understand.",
     "translation": "Có lẽ, nằm rình như vậy, nó hy vọng sẽ bất ngờ bắt gặp được tiếng gọi mà mình không sao hiểu nổi ấy.",
-    "para": 10
+    "para": 10,
+    "viStart": 306.04,
+    "viEnd": 310.0
   },
   {
     "start": 515.81,
     "end": 518.81,
     "text": "But he did not know why he did these various things.",
     "translation": "Nhưng nó chẳng biết tại sao mình lại làm đủ thứ chuyện như thế.",
-    "para": 10
+    "para": 10,
+    "viStart": 310.3,
+    "viEnd": 312.38
   },
   {
     "start": 519.57,
     "end": 524.53,
     "text": "He was impelled to do them, and did not reason about them at all.",
     "translation": "Nó bị thôi thúc phải làm vậy, chứ hoàn toàn không suy xét lý lẽ gì cả.",
-    "para": 10
+    "para": 10,
+    "viStart": 312.68,
+    "viEnd": 315.48
   },
   {
     "start": 525.79,
     "end": 527.99,
     "text": "Irresistible impulses seized him.",
     "translation": "Những xung lực không thể cưỡng nổi chiếm trọn lấy nó.",
-    "para": 11
+    "para": 11,
+    "viStart": 315.98,
+    "viEnd": 317.74
   },
   {
     "start": 528.35,
     "end": 548.63,
     "text": "He would be lying in camp, dozing lazily in the heat of the day, when suddenly his head would lift and his ears cock up, intent and listening, and he would spring to his feet and dash away, and on and on, for hours, through the forest aisles and across the open spaces where the niggerheads bunched.",
     "translation": "Đang nằm trong trại lim dim ngủ gật giữa cái nóng ban trưa, bỗng dưng đầu nó ngẩng phắt lên, đôi tai dựng đứng căng thẳng lắng nghe, rồi nó bật dậy lao vút đi, chạy mãi, chạy mãi suốt hàng giờ liền qua những lối đi trong rừng và băng ngang những khoảng đất trống chi chít gò cỏ lác.",
-    "para": 11
+    "para": 11,
+    "viStart": 318.04,
+    "viEnd": 328.58
   },
   {
     "start": 549.37,
     "end": 555.79,
     "text": "He loved to run down dry watercourses, and to creep and spy upon the bird life in the woods.",
     "translation": "Nó thích chạy dọc theo những lòng suối cạn, rồi rón rén rình mò đời sống của lũ chim trong rừng.",
-    "para": 11
+    "para": 11,
+    "viStart": 328.88,
+    "viEnd": 332.4
   },
   {
     "start": 556.75,
     "end": 563.83,
     "text": "For a day at a time he would lie in the underbrush where he could watch the partridges drumming and strutting up and down.",
     "translation": "Suốt cả ngày trời nó có thể nằm im trong bụi rậm để ngắm những con gà gô vỗ cánh thình thịch và ưỡn ngực đi lại.",
-    "para": 11
+    "para": 11,
+    "viStart": 332.7,
+    "viEnd": 337.02
   },
   {
     "start": 564.29,
     "end": 584.49,
     "text": "But especially he loved to run in the dim twilight of the summer midnights, listening to the subdued and sleepy murmurs of the forest, reading signs and sounds as man may read a book, and seeking for the mysterious something that called—called, waking or sleeping, at all times, for him to come.",
     "translation": "Nhưng hơn hết thảy, nó thích chạy giữa ánh hoàng hôn mờ ảo của những đêm hè không tắt nắng, lắng nghe tiếng thì thầm trầm lắng và ngái ngủ của rừng già, đọc hiểu mọi dấu hiệu và âm thanh hệt như con người đọc một cuốn sách, và mải miết đi tìm cái điều kỳ bí nào đó đang gọi — lúc thức cũng như lúc ngủ, vào mọi khoảnh khắc, không ngừng gọi nó lên đường.",
-    "para": 11
+    "para": 11,
+    "viStart": 337.32,
+    "viEnd": 349.94
   },
   {
     "start": 585.75,
     "end": 594.09,
     "text": "One night he sprang from sleep with a start, eager-eyed, nostrils quivering and scenting, his mane bristling in recurrent waves.",
     "translation": "Một đêm nọ, nó giật mình bật dậy khỏi giấc ngủ, đôi mắt sáng rực háo hức, cánh mũi phập phồng đánh hơi, bờm lông trên gáy dựng lên từng đợt nối tiếp nhau.",
-    "para": 12
+    "para": 12,
+    "viStart": 350.44,
+    "viEnd": 356.32
   },
   {
     "start": 594.91,
     "end": 609.75,
     "text": "From the forest came the call (or one note of it, for the call was many noted), distinct and definite as never before,—a long-drawn howl, like, yet unlike, any noise made by husky dog.",
     "translation": "Từ trong rừng vọng ra tiếng gọi — hay đúng hơn là một nốt nhạc của nó, bởi tiếng gọi ấy có muôn vàn cung bậc — rõ ràng và dứt khoát hơn bao giờ hết: một tiếng hú kéo dài, vừa giống mà lại vừa khác hẳn bất kỳ âm thanh nào do loài chó kéo xe phát ra.",
-    "para": 12
+    "para": 12,
+    "viStart": 356.62,
+    "viEnd": 366.56
   },
   {
     "start": 610.57,
     "end": 615.13,
     "text": "And he knew it, in the old familiar way, as a sound heard before.",
     "translation": "Và nó nhận ra tiếng hú ấy, theo một cách quen thuộc tự ngàn xưa, như một âm thanh nó đã từng nghe qua.",
-    "para": 12
+    "para": 12,
+    "viStart": 366.86,
+    "viEnd": 371.02
   },
   {
     "start": 615.13,
     "end": 620.15,
     "text": "He sprang through the sleeping camp and in swift silence dashed through the woods.",
     "translation": "Nó phóng vút qua khu trại đang say ngủ rồi lao nhanh và lặng lẽ vào giữa rừng cây.",
-    "para": 12
+    "para": 12,
+    "viStart": 371.32,
+    "viEnd": 374.6
   },
   {
     "start": 620.97,
     "end": 638.49,
     "text": "As he drew closer to the cry he went more slowly, with caution in every movement, till he came to an open place among the trees, and looking out saw, erect on haunches, with nose pointed to the sky, a long, lean, timber wolf.",
     "translation": "Càng đến gần tiếng kêu, nó càng bước chậm lại, thận trọng trong từng cử động, cho đến khi tới một khoảng đất trống giữa rừng cây; ngó ra nhìn, nó thấy một con sói rừng thân dài, gầy guộc đang ngồi chồm hỗm trên hai chân sau, mõm chĩa thẳng lên trời.",
-    "para": 12
+    "para": 12,
+    "viStart": 374.9,
+    "viEnd": 384.4
   },
   {
     "start": 638.49,
     "end": 644.67,
     "text": "He had made no noise, yet it ceased from its howling and tried to sense his presence.",
     "translation": "Nó chẳng hề gây ra một tiếng động nào, vậy mà con sói đã ngừng hú và cố dò tìm sự hiện diện của nó.",
-    "para": 13
+    "para": 13,
+    "viStart": 384.9,
+    "viEnd": 388.94
   },
   {
     "start": 645.35,
     "end": 654.89,
     "text": "Buck stalked into the open, half crouching, body gathered compactly together, tail straight and stiff, feet falling with unwonted care.",
     "translation": "Buck rón rén tiến ra khoảng trống, người hơi cúi thấp, thân hình thu gọn lại săn chắc, đuôi duỗi thẳng cứng đờ, từng bước chân đặt xuống với sự cẩn trọng khác thường.",
-    "para": 13
+    "para": 13,
+    "viStart": 389.24,
+    "viEnd": 394.88
   },
   {
     "start": 655.57,
     "end": 660.69,
     "text": "Every movement advertised commingled threatening and overture of friendliness.",
     "translation": "Mỗi cử động đều toát lên sự pha trộn giữa lời đe dọa và cử chỉ cầu hòa thân thiện.",
-    "para": 13
+    "para": 13,
+    "viStart": 395.18,
+    "viEnd": 398.62
   },
   {
     "start": 661.49,
     "end": 665.77,
     "text": "It was the menacing truce that marks the meeting of wild beasts that prey.",
     "translation": "Đó là thứ thỏa ước đình chiến đầy hiểm nguy vốn đánh dấu cuộc chạm trán giữa những loài thú săn mồi hoang dã.",
-    "para": 13
+    "para": 13,
+    "viStart": 398.92,
+    "viEnd": 402.64
   },
   {
     "start": 666.13,
     "end": 669.09,
     "text": "But the wolf fled at sight of him.",
     "translation": "Nhưng con sói vừa trông thấy nó liền bỏ chạy.",
-    "para": 13
+    "para": 13,
+    "viStart": 402.94,
+    "viEnd": 404.7
   },
   {
     "start": 669.27,
     "end": 673.47,
     "text": "He followed, with wild leapings, in a frenzy to overtake.",
     "translation": "Nó phóng theo bằng những bước nhảy hoang dại, điên cuồng muốn đuổi kịp.",
-    "para": 13
+    "para": 13,
+    "viStart": 405.0,
+    "viEnd": 407.32
   },
   {
     "start": 674.31,
     "end": 679.61,
     "text": "He ran him into a blind channel, in the bed of the creek where a timber jam barred the way.",
     "translation": "Nó dồn con sói vào một nhánh lạch cụt dưới lòng suối, nơi một đống gỗ trôi chắn ngang lối đi.",
-    "para": 13
+    "para": 13,
+    "viStart": 407.62,
+    "viEnd": 411.26
   },
   {
     "start": 680.05,
     "end": 694.37,
     "text": "The wolf whirled about, pivoting on his hind legs after the fashion of Joe and of all cornered husky dogs, snarling and bristling, clipping his teeth together in a continuous and rapid succession of snaps.",
     "translation": "Con sói xoay phắt người lại, lấy hai chân sau làm trụ theo đúng kiểu của Joe và mọi con chó kéo xe khi bị dồn vào đường cùng, nhe răng gầm gừ, lông dựng đứng, hai hàm răng táp vào nhau liên hồi tạo thành những tiếng cắp cắp dồn dập.",
-    "para": 13
+    "para": 13,
+    "viStart": 411.56,
+    "viEnd": 420.5
   },
   {
     "start": 695.09,
     "end": 700.53,
     "text": "Buck did not attack, but circled him about and hedged him in with friendly advances.",
     "translation": "Buck không tấn công, mà chỉ đi vòng quanh vây lỏng lấy nó với những cử chỉ thân thiện.",
-    "para": 14
+    "para": 14,
+    "viStart": 421.0,
+    "viEnd": 424.2
   },
   {
     "start": 701.45,
     "end": 708.71,
     "text": "The wolf was suspicious and afraid; for Buck made three of him in weight, while his head barely reached Buck’s shoulder.",
     "translation": "Con sói vừa nghi hoặc vừa hoảng sợ; bởi Buck nặng gấp ba lần nó, còn đầu nó thì mới chỉ cao ngang vai Buck.",
-    "para": 14
+    "para": 14,
+    "viStart": 424.5,
+    "viEnd": 428.86
   },
   {
     "start": 709.59,
     "end": 714.03,
     "text": "Watching his chance, he darted away, and the chase was resumed.",
     "translation": "Canh đúng sơ hở, nó vọt chạy thoát thân, và cuộc rượt đuổi lại tiếp diễn.",
-    "para": 14
+    "para": 14,
+    "viStart": 429.16,
+    "viEnd": 432.0
   },
   {
     "start": 714.55,
     "end": 723.17,
     "text": "Time and again he was cornered, and the thing repeated, though he was in poor condition, or Buck could not so easily have overtaken him.",
     "translation": "Hết lần này đến lần khác nó bị dồn vào góc kẹt, và cảnh cũ lại lặp lại, bởi thể trạng nó đang yếu chứ nếu không Buck chẳng dễ dàng đuổi kịp nó đến thế.",
-    "para": 14
+    "para": 14,
+    "viStart": 432.3,
+    "viEnd": 438.14
   },
   {
     "start": 723.17,
     "end": 733.11,
     "text": "He would run till Buck’s head was even with his flank, when he would whirl around at bay, only to dash away again at the first opportunity.",
     "translation": "Nó cứ chạy cho đến khi đầu Buck đuổi kịp ngang hông mình, lúc ấy mới quay ngoắt lại chống trả, để rồi hễ thấy cơ hội đầu tiên là lại vọt đi.",
-    "para": 14
+    "para": 14,
+    "viStart": 438.44,
+    "viEnd": 443.84
   },
   {
     "start": 734.53,
     "end": 743.83,
     "text": "But in the end Buck’s pertinacity was rewarded; for the wolf, finding that no harm was intended, finally sniffed noses with him.",
     "translation": "Nhưng cuối cùng sự kiên trì của Buck cũng được đền đáp; nhận ra đối phương không có ác ý, con sói rốt cuộc cũng chịu chạm mũi đánh hơi với nó.",
-    "para": 15
+    "para": 15,
+    "viStart": 444.34,
+    "viEnd": 449.38
   },
   {
     "start": 744.15,
     "end": 750.43,
     "text": "Then they became friendly, and played about in the nervous, half-coy way with which fierce beasts belie their fierceness.",
     "translation": "Thế rồi chúng trở nên thân thiện, nô đùa với nhau theo cái lối e dè, nửa rụt rè nửa cảnh giác mà các loài mãnh thú thường dùng để che giấu sự hung dữ của mình.",
-    "para": 15
+    "para": 15,
+    "viStart": 449.68,
+    "viEnd": 455.72
   },
   {
     "start": 752.55,
     "end": 759.71,
     "text": "After some time of this the wolf started off at an easy lope in a manner that plainly showed he was going somewhere.",
     "translation": "Sau một lúc đùa giỡn như vậy, con sói bắt đầu rảo bước chạy nước kiệu khoan thai theo dáng vẻ rõ ràng là đang hướng tới một nơi nào đó.",
-    "para": 15
+    "para": 15,
+    "viStart": 456.02,
+    "viEnd": 461.18
   },
   {
     "start": 760.31,
     "end": 774.15,
     "text": "He made it clear to Buck that he was to come, and they ran side by side through the sombre twilight, straight up the creek bed, into the gorge from which it issued, and across the bleak divide where it took its rise.",
     "translation": "Nó ra hiệu rõ cho Buck đi theo, và cả hai sóng đôi chạy xuyên qua màn tranh tối tranh sáng u trầm, ngược thẳng lòng suối, tiến vào hẻm núi nơi dòng suối khởi nguồn, rồi vượt qua đỉnh đèo hoang vắng nơi nó bắt đầu.",
-    "para": 15
+    "para": 15,
+    "viStart": 461.48,
+    "viEnd": 469.64
   },
   {
     "start": 775.51,
     "end": 792.01,
     "text": "On the opposite slope of the watershed they came down into a level country where were great stretches of forest and many streams, and through these great stretches they ran steadily, hour after hour, the sun rising higher and the day growing warmer.",
     "translation": "Bên sườn đối diện của đường phân thủy, chúng đổ xuống một vùng đất bằng phẳng trải rộng những cánh rừng bạt ngàn cùng vô số dòng suối, và xuyên qua những khoảng rừng mênh mông ấy, chúng cứ đều đặn chạy mãi, giờ này qua giờ khác, khi mặt trời lên cao dần và ngày một ấm áp hơn.",
-    "para": 16
+    "para": 16,
+    "viStart": 470.14,
+    "viEnd": 480.24
   },
   {
     "start": 793.01,
     "end": 794.69,
     "text": "Buck was wildly glad.",
     "translation": "Buck mừng rỡ đến điên cuồng.",
-    "para": 16
+    "para": 16,
+    "viStart": 480.54,
+    "viEnd": 481.66
   },
   {
     "start": 795.45,
     "end": 803.67,
     "text": "He knew he was at last answering the call, running by the side of his wood brother toward the place from where the call surely came.",
     "translation": "Nó biết rằng cuối cùng mình cũng đang đáp lại tiếng gọi, đang sóng bước bên người anh em chốn rừng xanh tiến về nơi mà tiếng gọi chắc chắn phát ra.",
-    "para": 16
+    "para": 16,
+    "viStart": 481.96,
+    "viEnd": 487.24
   },
   {
     "start": 804.41,
     "end": 813.03,
     "text": "Old memories were coming upon him fast, and he was stirring to them as of old he stirred to the realities of which they were the shadows.",
     "translation": "Những ký ức cổ xưa ùa về trong nó dồn dập, và nó rung động trước chúng hệt như thuở xa xưa từng rung động trước những thực tại mà ký ức hôm nay chỉ là chiếc bóng.",
-    "para": 16
+    "para": 16,
+    "viStart": 487.54,
+    "viEnd": 493.82
   },
   {
     "start": 814.13,
     "end": 828.15,
     "text": "He had done this thing before, somewhere in that other and dimly remembered world, and he was doing it again, now, running free in the open, the unpacked earth underfoot, the wide sky overhead.",
     "translation": "Nó đã từng làm điều này trước đây, ở đâu đó trong thế giới xa xăm mờ ảo trong trí nhớ, và giờ đây nó lại đang làm điều đó một lần nữa, tự do sải bước giữa chốn khoáng đạt, dưới chân là lớp đất hoang sơ chưa dấu giày, trên đầu là bầu trời rộng lớn.",
-    "para": 16
+    "para": 16,
+    "viStart": 494.12,
+    "viEnd": 503.58
   },
   {
     "start": 829.29,
     "end": 835.29,
     "text": "They stopped by a running stream to drink, and, stopping, Buck remembered John Thornton.",
     "translation": "Chúng dừng lại bên một dòng suối chảy để uống nước, và ngay khi dừng bước, Buck chợt nhớ tới John Thornton.",
-    "para": 17
+    "para": 17,
+    "viStart": 504.08,
+    "viEnd": 508.04
   },
   {
     "start": 836.07,
     "end": 836.99,
     "text": "He sat down.",
     "translation": "Nó ngồi phệt xuống.",
-    "para": 17
+    "para": 17,
+    "viStart": 508.34,
+    "viEnd": 509.14
   },
   {
     "start": 837.31,
     "end": 847.99,
     "text": "The wolf started on toward the place from where the call surely came, then returned to him, sniffing noses and making actions as though to encourage him.",
     "translation": "Con sói chạy tiếp về phía nơi tiếng gọi chắc chắn phát ra, rồi quay ngược lại chỗ nó, chạm mũi đánh hơi và làm đủ mọi cử chỉ như muốn thúc giục nó đi cùng.",
-    "para": 17
+    "para": 17,
+    "viStart": 509.44,
+    "viEnd": 515.96
   },
   {
     "start": 848.21,
     "end": 851.71,
     "text": "But Buck turned about and started slowly on the back track.",
     "translation": "Nhưng Buck quay đầu lại và chậm rãi bước theo dấu cũ trở về.",
-    "para": 17
+    "para": 17,
+    "viStart": 516.26,
+    "viEnd": 518.54
   },
   {
     "start": 852.19,
     "end": 857.01,
     "text": "For the better part of an hour the wild brother ran by his side, whining softly.",
     "translation": "Suốt gần một tiếng đồng hồ, người anh em hoang dã chạy song song bên cạnh nó, rên ư ử khẽ khàng.",
-    "para": 17
+    "para": 17,
+    "viStart": 518.84,
+    "viEnd": 522.52
   },
   {
     "start": 857.01,
     "end": 861.87,
     "text": "Then he sat down, pointed his nose upward, and howled.",
     "translation": "Rồi con sói ngồi xuống, ngẩng mõm lên trời và cất tiếng hú.",
-    "para": 17
+    "para": 17,
+    "viStart": 522.82,
+    "viEnd": 525.22
   },
   {
     "start": 862.53,
     "end": 871.69,
     "text": "It was a mournful howl, and as Buck held steadily on his way he heard it grow faint and fainter until it was lost in the distance.",
     "translation": "Đó là một tiếng hú ai oán, và khi Buck kiên định sải bước trên đường về, nó nghe tiếng hú ấy nhỏ dần, nhỏ dần mãi cho đến khi tan biến vào khoảng không xa thẳm.",
-    "para": 17
+    "para": 17,
+    "viStart": 525.52,
+    "viEnd": 531.56
   },
   {
     "start": 872.89,
     "end": 893.49,
     "text": "John Thornton was eating dinner when Buck dashed into camp and sprang upon him in a frenzy of affection, overturning him, scrambling upon him, licking his face, biting his hand—“playing the general tom-fool,” as John Thornton characterized it, the while he shook Buck back and forth and cursed him lovingly.",
     "translation": "John Thornton đang ăn tối thì Buck lao bổ vào trại, nhảy chồm lên người anh trong cơn cuồng nhiệt yêu thương, xô ngã anh ra đất, trèo lên người anh, liếm khắp mặt anh, ngoạm lấy bàn tay anh — “làm đủ trò ngớ ngẩn” như cách John Thornton gọi, trong khi anh cứ thế ôm đầu Buck lắc qua lắc lại và mắng yêu nó rối rít.",
-    "para": 18
+    "para": 18,
+    "viStart": 532.06,
+    "viEnd": 544.2
   },
   {
     "start": 894.77,
     "end": 899.53,
     "text": "For two days and nights Buck never left camp, never let Thornton out of his sight.",
     "translation": "Suốt hai ngày hai đêm liền, Buck không rời khỏi trại nửa bước, không để Thornton rời khỏi tầm mắt mình lấy một giây.",
-    "para": 19
+    "para": 19,
+    "viStart": 544.7,
+    "viEnd": 549.1
   },
   {
     "start": 900.15,
     "end": 908.39,
     "text": "He followed him about at his work, watched him while he ate, saw him into his blankets at night and out of them in the morning.",
     "translation": "Nó lẽo đẽo theo anh lúc anh làm việc, ngồi canh anh khi anh ăn, đưa anh vào chăn lúc đêm xuống và đón anh ra khỏi chăn mỗi sáng mai.",
-    "para": 19
+    "para": 19,
+    "viStart": 549.4,
+    "viEnd": 554.4
   },
   {
     "start": 909.09,
     "end": 914.39,
     "text": "But after two days the call in the forest began to sound more imperiously than ever.",
     "translation": "Nhưng sau hai ngày, tiếng gọi trong rừng sâu lại bắt đầu ngân vang đầy uy quyền hơn bao giờ hết.",
-    "para": 19
+    "para": 19,
+    "viStart": 554.7,
+    "viEnd": 558.42
   },
   {
     "start": 915.19,
     "end": 928.49,
     "text": "Buck’s restlessness came back on him, and he was haunted by recollections of the wild brother, and of the smiling land beyond the divide and the run side by side through the wide forest stretches.",
     "translation": "Nỗi bồn chồn lại ùa về xâm chiếm lấy Buck, và nó bị ám ảnh bởi những hồi ức về người anh em hoang dã, về miền đất tươi đẹp bên kia đỉnh đèo cùng chặng đường sóng đôi chạy xuyên qua những cánh rừng bạt ngàn.",
-    "para": 19
+    "para": 19,
+    "viStart": 558.72,
+    "viEnd": 566.44
   },
   {
     "start": 929.47,
     "end": 940.15,
     "text": "Once again he took to wandering in the woods, but the wild brother came no more; and though he listened through long vigils, the mournful howl was never raised.",
     "translation": "Một lần nữa nó lại bỏ vào rừng lang thang, nhưng người anh em hoang dã không bao giờ xuất hiện nữa; và dù nó có thức trắng bao đêm dài lắng nghe, tiếng hú ai oán kia cũng chẳng còn cất lên.",
-    "para": 19
+    "para": 19,
+    "viStart": 566.74,
+    "viEnd": 573.62
   },
   {
     "start": 940.95,
     "end": 952.55,
     "text": "He began to sleep out at night, staying away from camp for days at a time; and once he crossed the divide at the head of the creek and went down into the land of timber and streams.",
     "translation": "Nó bắt đầu ngủ lại ngoài rừng qua đêm, bỏ trại đi liền mấy ngày trời; và có lần nó vượt qua đỉnh đèo nơi thượng nguồn con suối để đổ xuống miền đất ngập tràn rừng gỗ và sông suối kia.",
-    "para": 20
+    "para": 20,
+    "viStart": 574.12,
+    "viEnd": 581.2
   },
   {
     "start": 953.41,
     "end": 964.95,
     "text": "There he wandered for a week, seeking vainly for fresh sign of the wild brother, killing his meat as he travelled and travelling with the long, easy lope that seems never to tire.",
     "translation": "Ở đó nó lang thang suốt một tuần lễ, tìm kiếm trong vô vọng dấu vết mới của người anh em hoang dã, vừa đi vừa tự săn thịt để ăn, sải bước bằng dáng chạy nước kiệu dài khoan thai tưởng chừng chẳng bao giờ biết mệt.",
-    "para": 20
+    "para": 20,
+    "viStart": 581.5,
+    "viEnd": 589.38
   },
   {
     "start": 964.95,
     "end": 980.63,
     "text": "He fished for salmon in a broad stream that emptied somewhere into the sea, and by this stream he killed a large black bear, blinded by the mosquitoes while likewise fishing, and raging through the forest helpless and terrible.",
     "translation": "Nó bắt cá hồi trên một con suối rộng đổ ra tận biển ở nơi nào đó, và ngay bên bờ suối này, nó đã hạ gục một con gấu đen to lớn đang điên cuồng gào thét giữa rừng một cách bất lực và khủng khiếp vì bị đàn muỗi đốt mù cả mắt trong lúc cũng đang đi bắt cá.",
-    "para": 20
+    "para": 20,
+    "viStart": 589.68,
+    "viEnd": 599.86
   },
   {
     "start": 981.93,
     "end": 987.35,
     "text": "Even so, it was a hard fight, and it aroused the last latent remnants of Buck’s ferocity.",
     "translation": "Dẫu vậy, đó vẫn là một trận chiến khốc liệt, và nó đã đánh thức những tàn dư cuối cùng còn ngủ yên của bản tính hung tàn trong Buck.",
-    "para": 20
+    "para": 20,
+    "viStart": 600.16,
+    "viEnd": 605.2
   },
   {
     "start": 989.31,
     "end": 1002.73,
     "text": "And two days later, when he returned to his kill and found a dozen wolverenes quarrelling over the spoil, he scattered them like chaff; and those that fled left two behind who would quarrel no more.",
     "translation": "Hai ngày sau, khi quay lại chỗ con mồi và thấy cả tá chồn sói đang tranh giành chiến lợi phẩm, nó đã đánh tan tác lũ chúng như trấu bay trước gió; và đám tháo chạy bỏ lại phía sau hai xác chết sẽ chẳng bao giờ còn tranh cãi nữa.",
-    "para": 20
+    "para": 20,
+    "viStart": 605.5,
+    "viEnd": 614.26
   },
   {
     "start": 1003.59,
     "end": 1006.87,
     "text": "The blood-longing became stronger than ever before.",
     "translation": "Cơn khát máu trở nên mãnh liệt hơn bao giờ hết.",
-    "para": 21
+    "para": 21,
+    "viStart": 614.76,
+    "viEnd": 616.52
   },
   {
     "start": 1007.49,
     "end": 1022.45,
     "text": "He was a killer, a thing that preyed, living on the things that lived, unaided, alone, by virtue of his own strength and prowess, surviving triumphantly in a hostile environment where only the strong survived.",
     "translation": "Nó là một kẻ sát sinh, một loài thú săn mồi, sống dựa vào những sinh vật sống khác, không cần ai trợ giúp, đơn độc một mình, nhờ vào chính sức mạnh và bản lĩnh của bản thân, sống sót đầy kiêu hãnh giữa một môi trường khắc nghiệt nơi chỉ kẻ mạnh mới tồn tại.",
-    "para": 21
+    "para": 21,
+    "viStart": 616.82,
+    "viEnd": 626.72
   },
   {
     "start": 1023.07,
     "end": 1031.89,
     "text": "Because of all this he became possessed of a great pride in himself, which communicated itself like a contagion to his physical being.",
     "translation": "Chính bởi tất cả những điều đó, một niềm kiêu hãnh lớn lao về bản thân đã chiếm trọn lấy nó, lan tỏa như một luồng sinh khí thấm vào từng thớ thịt cơ thể.",
-    "para": 21
+    "para": 21,
+    "viStart": 627.02,
+    "viEnd": 632.7
   },
   {
     "start": 1032.63,
     "end": 1045.93,
     "text": "It advertised itself in all his movements, was apparent in the play of every muscle, spoke plainly as speech in the way he carried himself, and made his glorious furry coat if anything more glorious.",
     "translation": "Niềm kiêu hãnh ấy toát ra trong từng bước di chuyển, hiện rõ trong nhịp chuyển động của mỗi múi cơ, cất lời rành mạch như tiếng nói qua dáng đi đứng oai vệ, và khiến bộ lông dày tuyệt đẹp của nó nếu có thể thì lại càng thêm phần lộng lẫy.",
-    "para": 21
+    "para": 21,
+    "viStart": 633.0,
+    "viEnd": 641.58
   },
   {
     "start": 1046.97,
     "end": 1060.99,
     "text": "But for the stray brown on his muzzle and above his eyes, and for the splash of white hair that ran midmost down his chest, he might well have been mistaken for a gigantic wolf, larger than the largest of the breed.",
     "translation": "Nếu không có vệt lông nâu vương trên mõm và phía trên đôi mắt, cùng dải lông trắng chạy chính giữa xuống tận ngực, người ta hẳn đã lầm tưởng nó là một con sói khổng lồ, to lớn hơn cả những con sói lớn nhất trong giống loài ấy.",
-    "para": 21
+    "para": 21,
+    "viStart": 641.88,
+    "viEnd": 650.68
   },
   {
     "start": 1061.51,
     "end": 1070.39,
     "text": "From his St. Bernard father he had inherited size and weight, but it was his shepherd mother who had given shape to that size and weight.",
     "translation": "Từ người cha giống St. Bernard, nó thừa hưởng tầm vóc và sức nặng, nhưng chính người mẹ giống chó chăn cừu đã đúc nên dáng hình cân đối cho tầm vóc và sức nặng ấy.",
-    "para": 21
+    "para": 21,
+    "viStart": 650.98,
+    "viEnd": 657.1
   },
   {
     "start": 1071.17,
     "end": 1082.55,
     "text": "His muzzle was the long wolf muzzle, save that it was larger than the muzzle of any wolf; and his head, somewhat broader, was the wolf head on a massive scale.",
     "translation": "Mõm nó là chiếc mõm dài của loài sói, chỉ khác là lớn hơn mõm của bất kỳ con sói nào; còn cái đầu hơi bè rộng hơn của nó chính là đầu sói được phóng đại lên gấp bội.",
-    "para": 21
+    "para": 21,
+    "viStart": 657.4,
+    "viEnd": 663.56
   },
   {
     "start": 1083.43,
     "end": 1102.09,
     "text": "His cunning was wolf cunning, and wild cunning; his intelligence, shepherd intelligence and St. Bernard intelligence; and all this, plus an experience gained in the fiercest of schools, made him as formidable a creature as any that roamed the wild.",
     "translation": "Sự tinh ranh của nó là sự tinh ranh của loài sói và chốn hoang dã; trí thông minh của nó là trí thông minh của giống chó chăn cừu và giống St. Bernard; tất cả những điều ấy, cộng thêm kinh nghiệm tôi luyện qua trường đời khốc liệt nhất, đã biến nó thành một sinh vật đáng gờm chẳng kém bất kỳ mãnh thú nào ngang dọc chốn rừng sâu.",
-    "para": 22
+    "para": 22,
+    "viStart": 664.06,
+    "viEnd": 676.16
   },
   {
     "start": 1102.91,
     "end": 1112.31,
     "text": "A carnivorous animal living on a straight meat diet, he was in full flower, at the high tide of his life, overspilling with vigor and virility.",
     "translation": "Là một loài thú ăn thịt sống thuần bằng thịt tươi, nó đang ở độ sung mãn rực rỡ nhất, ở đỉnh cao của đời mình, căng tràn sức sống và vẻ oai phong cường tráng.",
-    "para": 22
+    "para": 22,
+    "viStart": 676.46,
+    "viEnd": 682.3
   },
   {
     "start": 1113.53,
     "end": 1124.09,
     "text": "When Thornton passed a caressing hand along his back, a snapping and crackling followed the hand, each hair discharging its pent magnetism at the contact.",
     "translation": "Mỗi khi Thornton đưa tay vuốt ve dọc sống lưng nó, những tiếng lách tách nhỏ vang lên theo từng nhịp tay, từng sợi lông phóng ra luồng điện tích căng nén ngay khi chạm vào.",
-    "para": 22
+    "para": 22,
+    "viStart": 682.6,
+    "viEnd": 688.88
   },
   {
     "start": 1124.87,
     "end": 1137.03,
     "text": "Every part, brain and body, nerve tissue and fibre, was keyed to the most exquisite pitch; and between all the parts there was a perfect equilibrium or adjustment.",
     "translation": "Mọi bộ phận, từ trí óc đến thể xác, từ dây thần kinh đến thớ cơ, đều được lên dây cót đến độ tinh vi tuyệt hảo nhất; và giữa tất cả các bộ phận ấy là một sự cân bằng và hòa hợp hoàn mỹ.",
-    "para": 22
+    "para": 22,
+    "viStart": 689.18,
+    "viEnd": 696.62
   },
   {
     "start": 1137.89,
     "end": 1144.41,
     "text": "To sights and sounds and events which required action, he responded with lightning-like rapidity.",
     "translation": "Trước mọi hình ảnh, âm thanh hay biến cố đòi hỏi hành động, nó phản ứng nhanh như chớp giật.",
-    "para": 22
+    "para": 22,
+    "viStart": 696.92,
+    "viEnd": 700.64
   },
   {
     "start": 1144.99,
     "end": 1151.87,
     "text": "Quickly as a husky dog could leap to defend from attack or to attack, he could leap twice as quickly.",
     "translation": "Một con chó kéo xe có thể phóng lên phòng thủ hay tấn công nhanh bao nhiêu, thì nó có thể phóng nhanh gấp đôi bấy nhiêu.",
-    "para": 22
+    "para": 22,
+    "viStart": 700.94,
+    "viEnd": 705.46
   },
   {
     "start": 1151.87,
     "end": 1161.55,
     "text": "He saw the movement, or heard sound, and responded in less time than another dog required to compass the mere seeing or hearing.",
     "translation": "Nó nhìn thấy cử động, hay nghe thấy âm thanh, và đã phản ứng xong trong khoảng thời gian còn ngắn hơn thời gian một con chó khác cần để chỉ kịp nhìn thấy hoặc nghe thấy.",
-    "para": 22
+    "para": 22,
+    "viStart": 705.76,
+    "viEnd": 712.12
   },
   {
     "start": 1162.53,
     "end": 1166.59,
     "text": "He perceived and determined and responded in the same instant.",
     "translation": "Nó cảm nhận, quyết định và hành động trong cùng một khoảnh khắc.",
-    "para": 22
+    "para": 22,
+    "viStart": 712.42,
+    "viEnd": 714.5
   },
   {
     "start": 1167.55,
     "end": 1179.15,
     "text": "In point of fact the three actions of perceiving, determining, and responding were sequential; but so infinitesimal were the intervals of time between them that they appeared simultaneous.",
     "translation": "Thực ra thì ba hành động cảm nhận, quyết định và phản ứng vẫn diễn ra nối tiếp nhau; nhưng khoảng cách thời gian giữa chúng nhỏ bé đến mức tưởng chừng như xảy ra đồng thời.",
-    "para": 22
+    "para": 22,
+    "viStart": 714.8,
+    "viEnd": 720.76
   },
   {
     "start": 1180.15,
     "end": 1186.57,
     "text": "His muscles were surcharged with vitality, and snapped into play sharply, like steel springs.",
     "translation": "Cơ bắp nó căng đầy sinh lực, bật tung vào cuộc sắc gọn như những chiếc lò xo thép.",
-    "para": 22
+    "para": 22,
+    "viStart": 721.06,
+    "viEnd": 724.18
   },
   {
     "start": 1187.55,
     "end": 1199.39,
     "text": "Life streamed through him in splendid flood, glad and rampant, until it seemed that it would burst him asunder in sheer ecstasy and pour forth generously over the world.",
     "translation": "Sự sống cuộn chảy trong huyết quản nó thành một dòng thác huy hoàng, hân hoan và mãnh liệt, tưởng chừng như muốn làm nổ tung thân xác nó trong niềm ngất ngây tột độ để tuôn trào hào phóng ra khắp thế gian.",
-    "para": 22
+    "para": 22,
+    "viStart": 724.48,
+    "viEnd": 731.92
   },
   {
     "start": 1200.33,
     "end": 1207.11,
     "text": "“Never was there such a dog,” said John Thornton one day, as the partners watched Buck marching out of camp.",
     "translation": "“Chưa từng có con chó nào như thế trên đời,” John Thornton nói vào một ngày nọ, khi mấy người bạn cùng đứng nhìn Buck hiên ngang bước ra khỏi trại.",
-    "para": 23
+    "para": 23,
+    "viStart": 732.42,
+    "viEnd": 737.82
   },
   {
     "start": 1207.85,
     "end": 1210.85,
     "text": "“When he was made, the mould was broke,” said Pete.",
     "translation": "“Đúc xong nó rồi thì cái khuôn cũng vỡ luôn,” Pete nói.",
-    "para": 24
+    "para": 24,
+    "viStart": 738.32,
+    "viEnd": 740.32
   },
   {
     "start": 1210.85,
     "end": 1212.73,
     "text": "“Py jingo!",
     "translation": "“Trời đất ơi!",
-    "para": 25
+    "para": 25,
+    "viStart": 740.82,
+    "viEnd": 741.5
   },
   {
     "start": 1212.73,
     "end": 1215.11,
     "text": "I t’ink so mineself,” Hans affirmed.",
     "translation": "Chính tôi cũng nghĩ vậy,” Hans quả quyết.",
-    "para": 25
+    "para": 25,
+    "viStart": 741.8,
+    "viEnd": 743.36
   },
   {
     "start": 1216.39,
     "end": 1225.85,
     "text": "They saw him marching out of camp, but they did not see the instant and terrible transformation which took place as soon as he was within the secrecy of the forest.",
     "translation": "Họ nhìn thấy nó hiên ngang bước ra khỏi trại, nhưng họ không thấy cuộc biến hình tức thì và đáng sợ diễn ra ngay khi nó khuất vào chốn bí mật của rừng sâu.",
-    "para": 26
+    "para": 26,
+    "viStart": 743.86,
+    "viEnd": 749.54
   },
   {
     "start": 1226.47,
     "end": 1227.69,
     "text": "He no longer marched.",
     "translation": "Nó không còn bước đi hiên ngang nữa.",
-    "para": 26
+    "para": 26,
+    "viStart": 749.84,
+    "viEnd": 751.16
   },
   {
     "start": 1228.25,
     "end": 1237.89,
     "text": "At once he became a thing of the wild, stealing along softly, cat-footed, a passing shadow that appeared and disappeared among the shadows.",
     "translation": "Ngay lập tức, nó hóa thành một sinh vật của chốn hoang vu, lặng lẽ rón rén như bước chân mèo, một chiếc bóng lướt qua rồi thoắt ẩn thoắt hiện giữa muôn trùng bóng tối.",
-    "para": 26
+    "para": 26,
+    "viStart": 751.46,
+    "viEnd": 757.54
   },
   {
     "start": 1238.89,
     "end": 1246.53,
     "text": "He knew how to take advantage of every cover, to crawl on his belly like a snake, and like a snake to leap and strike.",
     "translation": "Nó biết tận dụng mọi vật che chắn, trườn sát bụng xuống đất như một con rắn, và cũng như rắn, bật vọt lên tung đòn chí mạng.",
-    "para": 26
+    "para": 26,
+    "viStart": 757.84,
+    "viEnd": 762.72
   },
   {
     "start": 1247.29,
     "end": 1260.77,
     "text": "He could take a ptarmigan from its nest, kill a rabbit as it slept, and snap in mid air the little chipmunks fleeing a second too late for the trees.",
     "translation": "Nó có thể bắt gọn một con gà gô tuyết ngay trong tổ, hạ sát một con thỏ khi nó đang ngủ, và đớp gọn giữa không trung những chú sóc chuột chạy trốn lên cây chậm mất một giây.",
-    "para": 26
+    "para": 26,
+    "viStart": 763.02,
+    "viEnd": 769.34
   },
   {
     "start": 1260.77,
     "end": 1264.01,
     "text": "Fish, in open pools, were not too quick for him; nor were beaver, mending their dams, too wary.",
     "translation": "Cá bơi trong những vũng nước thoáng cũng chẳng đủ nhanh để thoát khỏi nó; lũ hải ly đang sửa đập cũng chẳng đủ cảnh giác trước nó.",
-    "para": 26
+    "para": 26,
+    "viStart": 769.64,
+    "viEnd": 774.32
   },
   {
     "start": 1265.49,
     "end": 1270.81,
     "text": "He killed to eat, not from wantonness; but he preferred to eat what he killed himself.",
     "translation": "Nó giết để ăn chứ không phải để thỏa thú tàn sát; nhưng nó thích tự mình săn lấy thứ mình ăn.",
-    "para": 26
+    "para": 26,
+    "viStart": 774.62,
+    "viEnd": 778.3
   },
   {
     "start": 1271.67,
     "end": 1284.47,
     "text": "So a lurking humor ran through his deeds, and it was his delight to steal upon the squirrels, and, when he all but had them, to let them go, chattering in mortal fear to the treetops.",
     "translation": "Bởi vậy trong những hành động của nó còn thoáng chút hóm hỉnh ngầm, và nó rất lấy làm thích thú khi rón rén rình bắt lũ sóc, để rồi ngay lúc suýt chộp được thì thả chúng chạy biến, chí chóe kêu lên trong nỗi kinh hoàng tột độ mà leo tót lên ngọn cây.",
-    "para": 26
+    "para": 26,
+    "viStart": 778.6,
+    "viEnd": 788.06
   },
   {
     "start": 1285.69,
     "end": 1295.89,
     "text": "As the fall of the year came on, the moose appeared in greater abundance, moving slowly down to meet the winter in the lower and less rigorous valleys.",
     "translation": "Khi mùa thu kéo đến, loài nai sừng tấm xuất hiện ngày càng nhiều, chậm rãi di cư xuống những thung lũng thấp hơn và bớt khắc nghiệt hơn để tránh đông.",
-    "para": 27
+    "para": 27,
+    "viStart": 788.56,
+    "viEnd": 794.0
   },
   {
     "start": 1297.11,
     "end": 1308.81,
     "text": "Buck had already dragged down a stray part-grown calf; but he wished strongly for larger and more formidable quarry, and he came upon it one day on the divide at the head of the creek.",
     "translation": "Buck đã từng quật ngã một con nai non đi lạc; nhưng nó khao khát một con mồi lớn hơn và đáng gờm hơn nhiều, và một ngày nọ nó đã bắt gặp con mồi ấy ngay trên đỉnh đèo đầu nguồn con suối.",
-    "para": 27
+    "para": 27,
+    "viStart": 794.3,
+    "viEnd": 801.22
   },
   {
     "start": 1308.81,
     "end": 1316.35,
     "text": "A band of twenty moose had crossed over from the land of streams and timber, and chief among them was a great bull.",
     "translation": "Một đàn hai mươi con nai sừng tấm vừa vượt đèo từ miền sông suối rừng rậm sang, và đứng đầu đàn là một con nai đực khổng lồ.",
-    "para": 27
+    "para": 27,
+    "viStart": 801.52,
+    "viEnd": 806.44
   },
   {
     "start": 1317.59,
     "end": 1326.65,
     "text": "He was in a savage temper, and, standing over six feet from the ground, was as formidable an antagonist as even Buck could desire.",
     "translation": "Nó đang ở trong cơn hung hãn, thân hình đứng cao hơn sáu bộ tính từ mặt đất, quả là một địch thủ đáng gờm đến mức ngay cả Buck cũng phải thèm muốn.",
-    "para": 27
+    "para": 27,
+    "viStart": 806.74,
+    "viEnd": 812.18
   },
   {
     "start": 1327.43,
     "end": 1335.99,
     "text": "Back and forth the bull tossed his great palmated antlers, branching to fourteen points and embracing seven feet within the tips.",
     "translation": "Con nai đực lắc mạnh cặp gạc lớn hình bàn tay qua lại, chia tới mười bốn nhánh và sải rộng tới bảy bộ giữa hai đầu chóp.",
-    "para": 27
+    "para": 27,
+    "viStart": 812.48,
+    "viEnd": 817.04
   },
   {
     "start": 1335.99,
     "end": 1342.67,
     "text": "His small eyes burned with a vicious and bitter light, while he roared with fury at sight of Buck.",
     "translation": "Đôi mắt nhỏ của nó rực lên ánh nhìn hung ác và cay nghiệt, miệng rống lên đầy thịnh nộ ngay khi trông thấy Buck.",
-    "para": 27
+    "para": 27,
+    "viStart": 817.34,
+    "viEnd": 821.42
   },
   {
     "start": 1344.49,
     "end": 1351.35,
     "text": "From the bull’s side, just forward of the flank, protruded a feathered arrow-end, which accounted for his savageness.",
     "translation": "Bên hông con nai, ngay phía trước phần sườn, thò ra đuôi một mũi tên có gắn lông vũ — chính thứ ấy giải thích cho cơn hung tợn của nó.",
-    "para": 28
+    "para": 28,
+    "viStart": 821.92,
+    "viEnd": 826.84
   },
   {
     "start": 1352.33,
     "end": 1360.55,
     "text": "Guided by that instinct which came from the old hunting days of the primordial world, Buck proceeded to cut the bull out from the herd.",
     "translation": "Được dẫn dắt bởi bản năng thừa hưởng từ những cuộc đi săn cổ xưa của thế giới nguyên thủy, Buck bắt đầu tách con nai đực ra khỏi đàn.",
-    "para": 28
+    "para": 28,
+    "viStart": 827.14,
+    "viEnd": 831.94
   },
   {
     "start": 1361.21,
     "end": 1362.71,
     "text": "It was no slight task.",
     "translation": "Đó không phải là việc dễ dàng.",
-    "para": 28
+    "para": 28,
+    "viStart": 832.24,
+    "viEnd": 833.56
   },
   {
     "start": 1362.71,
     "end": 1373.85,
     "text": "He would bark and dance about in front of the bull, just out of reach of the great antlers and of the terrible splay hoofs which could have stamped his life out with a single blow.",
     "translation": "Nó vừa sủa vừa nhảy múa lượn lờ trước mặt con nai, luôn giữ khoảng cách vừa khéo ngoài tầm vung của cặp gạc đồ sộ và những chiếc móng guốc xòe rộng kinh hoàng chỉ cần một cú giẫm là đủ nghiền nát sinh mạng nó.",
-    "para": 28
+    "para": 28,
+    "viStart": 833.86,
+    "viEnd": 841.3
   },
   {
     "start": 1374.63,
     "end": 1382.17,
     "text": "Unable to turn his back on the fanged danger and go on, the bull would be driven into paroxysms of rage.",
     "translation": "Không thể quay lưng lại trước mối hiểm họa đầy răng nanh để bỏ đi, con nai đực bị đẩy vào hết cơn cuồng nộ này đến cơn cuồng nộ khác.",
-    "para": 28
+    "para": 28,
+    "viStart": 841.6,
+    "viEnd": 846.72
   },
   {
     "start": 1383.37,
     "end": 1391.91,
     "text": "At such moments he charged Buck, who retreated craftily, luring him on by a simulated inability to escape.",
     "translation": "Vào những lúc như thế, nó húc thẳng vào Buck, còn Buck thì khéo léo lùi lại, giả vờ như không chạy thoát nổi để dụ nó lao sâu thêm nữa.",
-    "para": 28
+    "para": 28,
+    "viStart": 847.02,
+    "viEnd": 852.42
   },
   {
     "start": 1393.01,
     "end": 1402.87,
     "text": "But when he was thus separated from his fellows, two or three of the younger bulls would charge back upon Buck and enable the wounded bull to rejoin the herd.",
     "translation": "Nhưng hễ con nai đầu đàn bị tách rời khỏi đồng loại, hai hoặc ba con nai đực trẻ hơn lập tức quay lại húc về phía Buck, tạo cơ hội cho con nai bị thương nhập lại vào đàn.",
-    "para": 28
+    "para": 28,
+    "viStart": 852.72,
+    "viEnd": 858.96
   },
   {
     "start": 1403.83,
     "end": 1439.07,
     "text": "There is a patience of the wild—dogged, tireless, persistent as life itself—that holds motionless for endless hours the spider in its web, the snake in its coils, the panther in its ambuscade; this patience belongs peculiarly to life when it hunts its living food; and it belonged to Buck as he clung to the flank of the herd, retarding its march, irritating the young bulls, worrying the cows with their half-grown calves, and driving the wounded bull mad with helpless rage.",
     "translation": "Có một sự kiên nhẫn của chốn hoang dã — lì lợm, không biết mệt mỏi, bền bỉ như chính sự sống — thứ kiên nhẫn giữ bất động suốt hàng giờ vô tận con nhện trên mạng, con rắn cuộn tròn, con báo nằm phục kích; thứ kiên nhẫn ấy thuộc riêng về sự sống khi nó đi săn nguồn thức ăn sống; và nó thuộc về Buck khi Buck bám riết bên sườn đàn nai, làm chậm bước di chuyển của chúng, chọc tức những con nai đực trẻ, quấy nhiễu những con nai cái cùng lũ con mới lớn, và đẩy con nai đực bị thương vào cơn điên loạn bất lực.",
-    "para": 29
+    "para": 29,
+    "viStart": 859.46,
+    "viEnd": 878.94
   },
   {
     "start": 1439.81,
     "end": 1441.55,
     "text": "For half a day this continued.",
     "translation": "Cảnh tượng ấy kéo dài suốt nửa ngày trời.",
-    "para": 29
+    "para": 29,
+    "viStart": 879.24,
+    "viEnd": 880.88
   },
   {
     "start": 1442.59,
     "end": 1460.07,
     "text": "Buck multiplied himself, attacking from all sides, enveloping the herd in a whirlwind of menace, cutting out his victim as fast as it could rejoin its mates, wearing out the patience of creatures preyed upon, which is a lesser patience than that of creatures preying.",
     "translation": "Buck như phân thân ra khắp nơi, tấn công từ mọi phía, bao vây cả đàn trong một cơn lốc đe dọa, tách con mồi ra nhanh chẳng kém tốc độ nó tìm cách nhập lại bầy, bào mòn dần sự kiên nhẫn của kẻ bị săn — vốn luôn kém bền bỉ hơn sự kiên nhẫn của kẻ đi săn.",
-    "para": 29
+    "para": 29,
+    "viStart": 881.18,
+    "viEnd": 890.92
   },
   {
     "start": 1461.77,
     "end": 1476.55,
     "text": "As the day wore along and the sun dropped to its bed in the northwest (the darkness had come back and the fall nights were six hours long), the young bulls retraced their steps more and more reluctantly to the aid of their beset leader.",
     "translation": "Khi ngày tàn dần và mặt trời lặn xuống giường phía tây bắc — bóng đêm đã trở lại và những đêm mùa thu kéo dài sáu tiếng — những con nai đực trẻ ngày càng miễn cưỡng quay lại ứng cứu thủ lĩnh đang bị vây khốn của mình.",
-    "para": 30
+    "para": 30,
+    "viStart": 891.42,
+    "viEnd": 899.7
   },
   {
     "start": 1477.63,
     "end": 1487.29,
     "text": "The down-coming winter was harrying them on to the lower levels, and it seemed they could never shake off this tireless creature that held them back.",
     "translation": "Mùa đông đang ập xuống thúc giục chúng tiến về những vùng đất thấp, và dường như chúng chẳng bao giờ có thể cắt đuôi sinh vật không biết mệt mỏi đang níu chân mình lại.",
-    "para": 30
+    "para": 30,
+    "viStart": 900.0,
+    "viEnd": 905.72
   },
   {
     "start": 1487.77,
     "end": 1492.73,
     "text": "Besides, it was not the life of the herd, or of the young bulls, that was threatened.",
     "translation": "Vả lại, sinh mạng bị đe dọa đâu phải là của cả đàn hay của những con nai đực trẻ.",
-    "para": 30
+    "para": 30,
+    "viStart": 906.02,
+    "viEnd": 909.42
   },
   {
     "start": 1493.27,
     "end": 1501.97,
     "text": "The life of only one member was demanded, which was a remoter interest than their lives, and in the end they were content to pay the toll.",
     "translation": "Chỉ duy nhất mạng sống của một cá thể bị đòi hỏi — một mối bận tâm xa xôi hơn nhiều so với mạng sống của chính chúng — và rốt cuộc chúng bằng lòng trả món nợ máu ấy.",
-    "para": 30
+    "para": 30,
+    "viStart": 909.72,
+    "viEnd": 916.0
   },
   {
     "start": 1502.49,
     "end": 1517.17,
     "text": "As twilight fell the old bull stood with lowered head, watching his mates—the cows he had known, the calves he had fathered, the bulls he had mastered—as they shambled on at a rapid pace through the fading light.",
     "translation": "Khi hoàng hôn buông xuống, con nai đực già đứng cúi gằm đầu, dõi mắt nhìn đồng loại của mình — những con nai cái nó từng quen biết, những con nai con do nó sinh ra, những con nai đực nó từng khuất phục — đang hối hả lúp xúp bỏ chạy xuyên qua ánh chiều tà đang tắt.",
-    "para": 31
+    "para": 31,
+    "viStart": 916.5,
+    "viEnd": 926.16
   },
   {
     "start": 1517.63,
     "end": 1524.33,
     "text": "He could not follow, for before his nose leaped the merciless fanged terror that would not let him go.",
     "translation": "Nó không thể đi theo, bởi ngay trước mũi nó là nỗi kinh hoàng răng nanh tàn nhẫn đang nhảy chồm lên, quyết không buông tha.",
-    "para": 31
+    "para": 31,
+    "viStart": 926.46,
+    "viEnd": 931.02
   },
   {
     "start": 1525.69,
     "end": 1539.03,
     "text": "Three hundredweight more than half a ton he weighed; he had lived a long, strong life, full of fight and struggle, and at the end he faced death at the teeth of a creature whose head did not reach beyond his great knuckled knees.",
     "translation": "Nó nặng tới hơn nửa tấn ba tạ; nó đã sống một cuộc đời dài lâu, cường tráng, đầy rẫy chiến đấu và vật lộn, để rồi cuối cùng phải đối mặt với cái chết dưới hàm răng của một sinh vật mà đầu thậm chí còn chẳng cao quá đầu gối xương xẩu đồ sộ của nó.",
-    "para": 31
+    "para": 31,
+    "viStart": 931.32,
+    "viEnd": 940.78
   },
   {
     "start": 1539.95,
     "end": 1551.39,
     "text": "From then on, night and day, Buck never left his prey, never gave it a moment’s rest, never permitted it to browse the leaves of trees or the shoots of young birch and willow.",
     "translation": "Từ giây phút ấy trở đi, ngày cũng như đêm, Buck không bao giờ rời con mồi nửa bước, không cho nó một phút nghỉ ngơi, không cho phép nó gặm lấy một chiếc lá cây hay chồi non của cây bạch dương, cây liễu.",
-    "para": 32
+    "para": 32,
+    "viStart": 941.28,
+    "viEnd": 949.28
   },
   {
     "start": 1552.51,
     "end": 1560.07,
     "text": "Nor did he give the wounded bull opportunity to slake his burning thirst in the slender trickling streams they crossed.",
     "translation": "Nó cũng chẳng để con nai bị thương có cơ hội giải cơn khát cháy cổ ở những dòng suối mảnh róc rách mà chúng đi qua.",
-    "para": 32
+    "para": 32,
+    "viStart": 949.58,
+    "viEnd": 953.98
   },
   {
     "start": 1560.87,
     "end": 1564.91,
     "text": "Often, in desperation, he burst into long stretches of flight.",
     "translation": "Nhiều lần, trong cơn tuyệt vọng, con nai vùng chạy những quãng đường dài hòng thoát thân.",
-    "para": 32
+    "para": 32,
+    "viStart": 954.28,
+    "viEnd": 957.2
   },
   {
     "start": 1565.59,
     "end": 1579.93,
     "text": "At such times Buck did not attempt to stay him, but loped easily at his heels, satisfied with the way the game was played, lying down when the moose stood still, attacking him fiercely when he strove to eat or drink.",
     "translation": "Những lúc ấy Buck chẳng hề cố ngăn chặn, mà chỉ thong dong chạy nước kiệu bám sát gót, hài lòng với cách cuộc chơi đang diễn ra, nằm xuống nghỉ khi con nai đứng yên, và lao vào tấn công dữ dội hễ nó cố ăn hay uống.",
-    "para": 32
+    "para": 32,
+    "viStart": 957.5,
+    "viEnd": 965.54
   },
   {
     "start": 1581.13,
     "end": 1588.15,
     "text": "The great head drooped more and more under its tree of horns, and the shambling trot grew weak and weaker.",
     "translation": "Cái đầu đồ sộ ngày càng rũ thấp hơn dưới tán gạc nặng trĩu, còn bước chạy khập khiễng thì mỗi lúc một yếu ớt dần.",
-    "para": 33
+    "para": 33,
+    "viStart": 966.04,
+    "viEnd": 970.16
   },
   {
     "start": 1588.79,
     "end": 1600.77,
     "text": "He took to standing for long periods, with nose to the ground and dejected ears dropped limply; and Buck found more time in which to get water for himself and in which to rest.",
     "translation": "Nó bắt đầu đứng bất động suốt những khoảng thời gian dài, mũi chúi sát mặt đất và đôi tai ủ rũ rủ xuống thõng thượt; nhờ thế Buck cũng có thêm thời gian đi uống nước và nghỉ ngơi.",
-    "para": 33
+    "para": 33,
+    "viStart": 970.46,
+    "viEnd": 976.94
   },
   {
     "start": 1601.37,
     "end": 1611.01,
     "text": "At such moments, panting with red lolling tongue and with eyes fixed upon the big bull, it appeared to Buck that a change was coming over the face of things.",
     "translation": "Trong những khoảnh khắc ấy, thở hổn hển với chiếc lưỡi đỏ lè ra ngoài và đôi mắt dán chặt vào con nai lớn, Buck chợt cảm thấy một sự đổi thay đang lan tới trên diện mạo của vùng đất.",
-    "para": 33
+    "para": 33,
+    "viStart": 977.24,
+    "viEnd": 983.84
   },
   {
     "start": 1611.55,
     "end": 1613.57,
     "text": "He could feel a new stir in the land.",
     "translation": "Nó cảm nhận được một luồng xao động mới trong khu rừng.",
-    "para": 33
+    "para": 33,
+    "viStart": 984.14,
+    "viEnd": 986.14
   },
   {
     "start": 1613.99,
     "end": 1618.79,
     "text": "As the moose were coming into the land, other kinds of life were coming in.",
     "translation": "Cũng như đàn nai sừng tấm đang kéo về đây, những dạng sự sống khác cũng đang tràn vào vùng đất này.",
-    "para": 33
+    "para": 33,
+    "viStart": 986.44,
+    "viEnd": 990.16
   },
   {
     "start": 1619.35,
     "end": 1622.83,
     "text": "Forest and stream and air seemed palpitant with their presence.",
     "translation": "Rừng cây, dòng suối và bầu không khí dường như đều đang phập phồng trước sự hiện diện của chúng.",
-    "para": 33
+    "para": 33,
+    "viStart": 990.46,
+    "viEnd": 993.82
   },
   {
     "start": 1623.67,
     "end": 1631.91,
     "text": "The news of it was borne in upon him, not by sight, or sound, or smell, but by some other and subtler sense.",
     "translation": "Tin tức ấy truyền tới nó không phải qua thị giác, thính giác hay khứu giác, mà qua một giác quan khác tinh vi hơn nhiều.",
-    "para": 33
+    "para": 33,
+    "viStart": 994.12,
+    "viEnd": 998.48
   },
   {
     "start": 1632.53,
     "end": 1646.23,
     "text": "He heard nothing, saw nothing, yet knew that the land was somehow different; that through it strange things were afoot and ranging; and he resolved to investigate after he had finished the business in hand.",
     "translation": "Nó chẳng nghe thấy gì, chẳng nhìn thấy gì, nhưng vẫn biết chắc rằng vùng đất này đã khác đi đôi chút; rằng những điều kỳ lạ đang rục rịch chuyển động khắp nơi; và nó quyết định sẽ đi dò xét sau khi giải quyết xong việc đang làm dở.",
-    "para": 33
+    "para": 33,
+    "viStart": 998.78,
+    "viEnd": 1007.76
   },
   {
     "start": 1646.85,
     "end": 1651.13,
     "text": "At last, at the end of the fourth day, he pulled the great moose down.",
     "translation": "Cuối cùng, vào cuối ngày thứ tư, nó quật ngã được con nai sừng tấm khổng lồ.",
-    "para": 34
+    "para": 34,
+    "viStart": 1008.26,
+    "viEnd": 1011.18
   },
   {
     "start": 1651.57,
     "end": 1657.51,
     "text": "For a day and a night he remained by the kill, eating and sleeping, turn and turn about.",
     "translation": "Suốt một ngày một đêm, nó ở lại bên xác con mồi, cứ ăn rồi lại ngủ, hết ngủ lại ăn.",
-    "para": 34
+    "para": 34,
+    "viStart": 1011.48,
+    "viEnd": 1015.08
   },
   {
     "start": 1658.13,
     "end": 1663.47,
     "text": "Then, rested, refreshed and strong, he turned his face toward camp and John Thornton.",
     "translation": "Xong xuôi, đã được nghỉ ngơi, hồi sức và căng tràn sinh lực, nó quay mặt hướng về phía khu trại và John Thornton.",
-    "para": 34
+    "para": 34,
+    "viStart": 1015.38,
+    "viEnd": 1019.82
   },
   {
     "start": 1663.47,
     "end": 1679.29,
     "text": "He broke into the long easy lope, and went on, hour after hour, never at loss for the tangled way, heading straight home through strange country with a certitude of direction that put man and his magnetic needle to shame.",
     "translation": "Nó sải bước chạy nước kiệu dài khoan thai, cứ thế tiến bước giờ này qua giờ khác, chẳng bao giờ lạc lối giữa chốn rừng rậm chằng chịt, nhắm thẳng đường về nhà xuyên qua miền đất lạ với khả năng định hướng chuẩn xác đến mức khiến con người cùng chiếc la bàn từ tính của họ phải hổ thẹn.",
-    "para": 34
+    "para": 34,
+    "viStart": 1020.12,
+    "viEnd": 1030.18
   },
   {
     "start": 1680.35,
     "end": 1684.93,
     "text": "As he held on he became more and more conscious of the new stir in the land.",
     "translation": "Càng đi sâu hơn, nó càng cảm nhận rõ rệt luồng xao động mới trên mảnh đất này.",
-    "para": 35
+    "para": 35,
+    "viStart": 1030.68,
+    "viEnd": 1033.56
   },
   {
     "start": 1685.37,
     "end": 1690.01,
     "text": "There was life abroad in it different from the life which had been there throughout the summer.",
     "translation": "Có một thứ sự sống đang hiện diện khắp nơi, khác hẳn thứ sự sống vốn có ở đây suốt mùa hè.",
-    "para": 35
+    "para": 35,
+    "viStart": 1033.86,
+    "viEnd": 1037.42
   },
   {
     "start": 1690.01,
     "end": 1695.15,
     "text": "No longer was this fact borne in upon him in some subtle, mysterious way.",
     "translation": "Sự thật ấy không còn truyền tới nó theo cách mơ hồ, huyền bí nữa.",
-    "para": 35
+    "para": 35,
+    "viStart": 1037.72,
+    "viEnd": 1040.24
   },
   {
     "start": 1695.73,
     "end": 1700.97,
     "text": "The birds talked of it, the squirrels chattered about it, the very breeze whispered of it.",
     "translation": "Lũ chim đang bàn tán về nó, lũ sóc đang chí chóe kể về nó, đến cả làn gió nhẹ cũng đang thì thầm về nó.",
-    "para": 35
+    "para": 35,
+    "viStart": 1040.54,
+    "viEnd": 1044.78
   },
   {
     "start": 1701.31,
     "end": 1710.17,
     "text": "Several times he stopped and drew in the fresh morning air in great sniffs, reading a message which made him leap on with greater speed.",
     "translation": "Mấy lần nó dừng bước, hít những hơi dài không khí ban mai trong lành, đọc ra một thông điệp khiến nó phóng đi với tốc độ nhanh hơn nữa.",
-    "para": 35
+    "para": 35,
+    "viStart": 1045.08,
+    "viEnd": 1050.2
   },
   {
     "start": 1710.77,
     "end": 1724.11,
     "text": "He was oppressed with a sense of calamity happening, if it were not calamity already happened; and as he crossed the last watershed and dropped down into the valley toward camp, he proceeded with greater caution.",
     "translation": "Lòng nó trĩu nặng dự cảm về một tai họa đang xảy ra, nếu không muốn nói là đã xảy ra rồi; và khi vượt qua đường phân thủy cuối cùng rồi đổ xuống thung lũng hướng về khu trại, nó bước đi với sự thận trọng cao độ hơn.",
-    "para": 35
+    "para": 35,
+    "viStart": 1050.5,
+    "viEnd": 1058.46
   },
   {
     "start": 1725.25,
     "end": 1733.51,
     "text": "Three miles away he came upon a fresh trail that sent his neck hair rippling and bristling, It led straight toward camp and John Thornton.",
     "translation": "Cách trại ba dặm, nó bắt gặp một dấu vết mới tinh khiến lông gáy nó dựng ngược lên rờn rợn. Dấu vết ấy dẫn thẳng tới khu trại và John Thornton.",
-    "para": 36
+    "para": 36,
+    "viStart": 1058.96,
+    "viEnd": 1064.56
   },
   {
     "start": 1734.15,
     "end": 1744.41,
     "text": "Buck hurried on, swiftly and stealthily, every nerve straining and tense, alert to the multitudinous details which told a story—all but the end.",
     "translation": "Buck vội vã lao tới, nhanh nhẹn và lặng lẽ, mọi dây thần kinh đều căng cứng, cảnh giác trước vô vàn chi tiết đang kể lại một câu chuyện — đầy đủ mọi thứ trừ đoạn kết.",
-    "para": 36
+    "para": 36,
+    "viStart": 1064.86,
+    "viEnd": 1071.1
   },
   {
     "start": 1745.33,
     "end": 1750.97,
     "text": "His nose gave him a varying description of the passage of the life on the heels of which he was travelling.",
     "translation": "Chiếc mũi truyền cho nó những mô tả biến đổi không ngừng về hành trình của đám sinh linh mà nó đang bám sát gót theo sau.",
-    "para": 36
+    "para": 36,
+    "viStart": 1071.4,
+    "viEnd": 1075.6
   },
   {
     "start": 1751.99,
     "end": 1754.63,
     "text": "He remarked the pregnant silence of the forest.",
     "translation": "Nó nhận thấy sự im lặng nặng nề đầy điềm gở của khu rừng.",
-    "para": 36
+    "para": 36,
+    "viStart": 1075.9,
+    "viEnd": 1078.06
   },
   {
     "start": 1755.25,
     "end": 1756.35,
     "text": "The bird life had flitted.",
     "translation": "Bầy chim đã bay đi sạch.",
-    "para": 36
+    "para": 36,
+    "viStart": 1078.36,
+    "viEnd": 1079.44
   },
   {
     "start": 1757.25,
     "end": 1758.69,
     "text": "The squirrels were in hiding.",
     "translation": "Lũ sóc đều đã trốn biệt.",
-    "para": 36
+    "para": 36,
+    "viStart": 1079.74,
+    "viEnd": 1080.9
   },
   {
     "start": 1759.25,
     "end": 1769.71,
     "text": "One only he saw,—a sleek gray fellow, flattened against a gray dead limb so that he seemed a part of it, a woody excrescence upon the wood itself.",
     "translation": "Nó chỉ trông thấy duy nhất một con — một chú sóc xám mượt mà ép chặt thân mình vào một cành cây khô màu xám đến mức trông như một phần của cành cây, một mấu gỗ mọc ra từ chính thân gỗ vậy.",
-    "para": 36
+    "para": 36,
+    "viStart": 1081.2,
+    "viEnd": 1088.4
   },
   {
     "start": 1769.71,
     "end": 1780.89,
     "text": "As Buck slid along with the obscureness of a gliding shadow, his nose was jerked suddenly to the side as though a positive force had gripped and pulled it.",
     "translation": "Khi Buck đang lướt đi mờ ảo như một chiếc bóng trôi, chiếc mũi nó bỗng bị giật ngoắt sang một bên như thể có một lực vô hình nào đó nắm chặt lấy mà kéo đi.",
-    "para": 37
+    "para": 37,
+    "viStart": 1088.9,
+    "viEnd": 1095.26
   },
   {
     "start": 1781.15,
     "end": 1783.91,
     "text": "He followed the new scent into a thicket and found Nig.",
     "translation": "Nó lần theo mùi hương mới ấy chui vào một bụi rậm và tìm thấy Nig.",
-    "para": 37
+    "para": 37,
+    "viStart": 1095.56,
+    "viEnd": 1098.2
   },
   {
     "start": 1784.77,
     "end": 1793.99,
     "text": "He was lying on his side, dead where he had dragged himself, an arrow protruding, head and feathers, from either side of his body.",
     "translation": "Nig nằm nghiêng một bên, chết ngay tại nơi nó vừa cố lết tới, một mũi tên cắm xuyên qua thân thể, đầu mũi tên và đuôi lông vũ thò ra ở cả hai bên sườn.",
-    "para": 37
+    "para": 37,
+    "viStart": 1098.5,
+    "viEnd": 1104.46
   },
   {
     "start": 1793.99,
     "end": 1800.89,
     "text": "A hundred yards farther on, Buck came upon one of the sled-dogs Thornton had bought in Dawson.",
     "translation": "Đi thêm một trăm thước nữa, Buck bắt gặp một trong những con chó kéo xe mà Thornton đã mua ở Dawson.",
-    "para": 38
+    "para": 38,
+    "viStart": 1104.96,
+    "viEnd": 1108.92
   },
   {
     "start": 1801.71,
     "end": 1809.25,
     "text": "This dog was thrashing about in a death-struggle, directly on the trail, and Buck passed around him without stopping.",
     "translation": "Con chó ấy đang giãy giụa trong cơn hấp hối ngay giữa lối mòn, và Buck lách qua nó không dừng lại.",
-    "para": 38
+    "para": 38,
+    "viStart": 1109.22,
+    "viEnd": 1113.02
   },
   {
     "start": 1809.83,
     "end": 1816.33,
     "text": "From the camp came the faint sound of many voices, rising and falling in a sing-song chant.",
     "translation": "Từ khu trại vọng lại tiếng nhiều giọng người yếu ớt, lên bổng xuống trầm theo một điệu hát đều đều.",
-    "para": 38
+    "para": 38,
+    "viStart": 1113.32,
+    "viEnd": 1116.72
   },
   {
     "start": 1817.81,
     "end": 1825.49,
     "text": "Bellying forward to the edge of the clearing, he found Hans, lying on his face, feathered with arrows like a porcupine.",
     "translation": "Trườn sát bụng tiến tới rìa khoảng đất trống, nó thấy Hans nằm úp mặt xuống đất, tên cắm tua tủa khắp người như lông nhím.",
-    "para": 38
+    "para": 38,
+    "viStart": 1117.02,
+    "viEnd": 1121.7
   },
   {
     "start": 1826.35,
     "end": 1834.53,
     "text": "At the same instant Buck peered out where the spruce-bough lodge had been and saw what made his hair leap straight up on his neck and shoulders.",
     "translation": "Ngay khoảnh khắc ấy, Buck phóng tầm mắt về phía nơi từng dựng căn lều cành vân sam và nhìn thấy cảnh tượng khiến lông trên cổ và vai nó dựng đứng cả lên.",
-    "para": 38
+    "para": 38,
+    "viStart": 1122.0,
+    "viEnd": 1127.64
   },
   {
     "start": 1835.69,
     "end": 1838.85,
     "text": "A gust of overpowering rage swept over him.",
     "translation": "Một cơn cuồng nộ không gì ngăn nổi ập xuống cuốn phăng lấy nó.",
-    "para": 38
+    "para": 38,
+    "viStart": 1127.94,
+    "viEnd": 1130.06
   },
   {
     "start": 1839.39,
     "end": 1844.33,
     "text": "He did not know that he growled, but he growled aloud with a terrible ferocity.",
     "translation": "Nó chẳng hề hay biết mình đang gầm lên, nhưng tiếng gầm bật ra khỏi cổ họng nó mang theo sự hung tợn kinh hoàng.",
-    "para": 38
+    "para": 38,
+    "viStart": 1130.36,
+    "viEnd": 1134.6
   },
   {
     "start": 1845.25,
     "end": 1855.39,
     "text": "For the last time in his life he allowed passion to usurp cunning and reason, and it was because of his great love for John Thornton that he lost his head.",
     "translation": "Lần cuối cùng trong đời, nó để cho cơn xúc cảm lấn át sự tinh ranh và lý trí, và chính vì tình yêu quá đỗi lớn lao dành cho John Thornton mà nó đã đánh mất sự tỉnh táo.",
-    "para": 38
+    "para": 38,
+    "viStart": 1134.9,
+    "viEnd": 1141.9
   },
   {
     "start": 1855.81,
     "end": 1867.63,
     "text": "The Yeehats were dancing about the wreckage of the spruce-bough lodge when they heard a fearful roaring and saw rushing upon them an animal the like of which they had never seen before.",
     "translation": "Đám người Yeehats đang nhảy múa quanh đống đổ nát của căn lều cành vân sam thì chợt nghe một tiếng gầm rùng rợn và thấy một con mãnh thú chưa từng có trên đời đang lao thẳng vào chúng.",
-    "para": 39
+    "para": 39,
+    "viStart": 1142.4,
+    "viEnd": 1149.12
   },
   {
     "start": 1868.55,
     "end": 1875.59,
     "text": "It was Buck, a live hurricane of fury, hurling himself upon them in a frenzy to destroy.",
     "translation": "Đó là Buck, một cơn bão cuồng nộ bằng xương bằng thịt, tự ném mình vào giữa đám đông trong cơn điên cuồng hủy diệt.",
-    "para": 39
+    "para": 39,
+    "viStart": 1149.42,
+    "viEnd": 1153.38
   },
   {
     "start": 1875.59,
     "end": 1885.43,
     "text": "He sprang at the foremost man (it was the chief of the Yeehats), ripping the throat wide open till the rent jugular spouted a fountain of blood.",
     "translation": "Nó phóng thẳng vào kẻ đi đầu — chính là tù trưởng của bộ tộc Yeehats — xé toạc cổ họng gã cho đến khi động mạch đứt phăng phun ra một vòi máu.",
-    "para": 39
+    "para": 39,
+    "viStart": 1153.68,
+    "viEnd": 1159.28
   },
   {
     "start": 1886.15,
     "end": 1893.85,
     "text": "He did not pause to worry the victim, but ripped in passing, with the next bound tearing wide the throat of a second man.",
     "translation": "Nó không dừng lại để cắn xé nạn nhân, mà chỉ rạch qua trong chớp mắt, rồi ngay cú phóng tiếp theo đã xé toang cổ họng kẻ thứ hai.",
-    "para": 39
+    "para": 39,
+    "viStart": 1159.58,
+    "viEnd": 1164.7
   },
   {
     "start": 1894.29,
     "end": 1896.11,
     "text": "There was no withstanding him.",
     "translation": "Không gì có thể cản nổi nó.",
-    "para": 39
+    "para": 39,
+    "viStart": 1165.0,
+    "viEnd": 1166.16
   },
   {
     "start": 1896.41,
     "end": 1906.45,
     "text": "He plunged about in their very midst, tearing, rending, destroying, in constant and terrific motion which defied the arrows they discharged at him.",
     "translation": "Nó lao bổ vào ngay giữa vòng vây của chúng, cào xé, giằng giật, tàn sát, trong một chuỗi chuyển động liên hồi và kinh hồn khiến những mũi tên chúng bắn ra đều trở nên vô ích.",
-    "para": 39
+    "para": 39,
+    "viStart": 1166.46,
+    "viEnd": 1172.94
   },
   {
     "start": 1906.63,
     "end": 1927.33,
     "text": "In fact, so inconceivably rapid were his movements, and so closely were the Indians tangled together, that they shot one another with the arrows; and one young hunter, hurling a spear at Buck in mid air, drove it through the chest of another hunter with such force that the point broke through the skin of the back and stood out beyond.",
     "translation": "Thực tế, tốc độ của nó nhanh đến mức không thể tưởng tượng nổi, còn đám người da đỏ lại chen chúc rối rắm vào nhau, đến nỗi chúng tự bắn tên trúng lẫn nhau; và một tay thợ săn trẻ, khi phóng ngọn lao về phía Buck đang bay giữa không trung, đã đâm xuyên qua ngực một thợ săn khác mạnh đến nỗi mũi lao trổ thẳng qua lớp da lưng mà nhô ra phía sau.",
-    "para": 39
+    "para": 39,
+    "viStart": 1173.24,
+    "viEnd": 1186.5
   },
   {
     "start": 1927.85,
     "end": 1935.95,
     "text": "Then a panic seized the Yeehats, and they fled in terror to the woods, proclaiming as they fled the advent of the Evil Spirit.",
     "translation": "Thế rồi cơn hoảng loạn tột độ ập xuống đám người Yeehats, chúng kinh hoàng bỏ chạy tán loạn vào rừng, vừa chạy vừa gào thét báo tin Ác Thần đã giáng xuống.",
-    "para": 39
+    "para": 39,
+    "viStart": 1186.8,
+    "viEnd": 1192.64
   },
   {
     "start": 1937.09,
     "end": 1944.87,
     "text": "And truly Buck was the Fiend incarnate, raging at their heels and dragging them down like deer as they raced through the trees.",
     "translation": "Và quả thật Buck chính là Hiện Thân của Quỷ Dữ, điên cuồng bám sát gót chúng và quật ngã từng tên như quật ngã bầy hươu khi chúng tháo chạy xuyên qua rừng cây.",
-    "para": 40
+    "para": 40,
+    "viStart": 1193.14,
+    "viEnd": 1199.26
   },
   {
     "start": 1945.63,
     "end": 1947.23,
     "text": "It was a fateful day for the Yeehats.",
     "translation": "Đó là một ngày định mệnh kinh hoàng đối với bộ tộc Yeehats.",
-    "para": 40
+    "para": 40,
+    "viStart": 1199.56,
+    "viEnd": 1202.12
   },
   {
     "start": 1948.43,
     "end": 1958.55,
     "text": "They scattered far and wide over the country, and it was not till a week later that the last of the survivors gathered together in a lower valley and counted their losses.",
     "translation": "Chúng chạy tán loạn khắp mọi ngả trên vùng đất, và phải đến một tuần sau, những kẻ sống sót cuối cùng mới dám tụ họp lại trong một thung lũng phía dưới để kiểm đếm tổn thất.",
-    "para": 40
+    "para": 40,
+    "viStart": 1202.42,
+    "viEnd": 1208.62
   },
   {
     "start": 1958.55,
     "end": 1965.13,
     "text": "As for Buck, wearying of the pursuit, he returned to the desolated camp.",
     "translation": "Còn về phần Buck, khi đã thấm mệt với cuộc truy đuổi, nó quay trở về khu trại tan hoang.",
-    "para": 40
+    "para": 40,
+    "viStart": 1208.92,
+    "viEnd": 1212.28
   },
   {
     "start": 1965.83,
     "end": 1970.77,
     "text": "He found Pete where he had been killed in his blankets in the first moment of surprise.",
     "translation": "Nó tìm thấy Pete ngay tại nơi anh bị giết trong chăn ở khoảnh khắc bị tập kích bất ngờ đầu tiên.",
-    "para": 40
+    "para": 40,
+    "viStart": 1212.58,
+    "viEnd": 1216.06
   },
   {
     "start": 1971.85,
     "end": 1979.37,
     "text": "Thornton’s desperate struggle was fresh-written on the earth, and Buck scented every detail of it down to the edge of a deep pool.",
     "translation": "Cuộc vật lộn tuyệt vọng của Thornton vẫn còn in hằn dấu vết mới nguyên trên mặt đất, và Buck đánh hơi lần theo từng chi tiết một dẫn thẳng xuống mép một vũng nước sâu.",
-    "para": 40
+    "para": 40,
+    "viStart": 1216.36,
+    "viEnd": 1222.44
   },
   {
     "start": 1980.17,
     "end": 1985.41,
     "text": "By the edge, head and fore feet in the water, lay Skeet, faithful to the last.",
     "translation": "Ngay bên bờ nước, đầu và hai chân trước nhúng xuống dòng nước, Skeet nằm bất động, trung thành cho đến hơi thở cuối cùng.",
-    "para": 40
+    "para": 40,
+    "viStart": 1222.74,
+    "viEnd": 1227.1
   },
   {
     "start": 1985.41,
     "end": 2000.47,
     "text": "The pool itself, muddy and discolored from the sluice boxes, effectually hid what it contained, and it contained John Thornton; for Buck followed his trace into the water, from which no trace led away.",
     "translation": "Bản thân vũng nước, đục ngầu và đổi màu từ những máng đãi vàng, đã che giấu kín mít thứ nằm dưới đáy — và bên dưới ấy chính là John Thornton; bởi Buck đã lần theo dấu hơi của anh đi thẳng xuống mặt nước, mà chẳng có dấu hơi nào bước ngược trở lên.",
-    "para": 40
+    "para": 40,
+    "viStart": 1227.4,
+    "viEnd": 1236.74
   },
   {
     "start": 2001.59,
     "end": 2006.31,
     "text": "All day Buck brooded by the pool or roamed restlessly about the camp.",
     "translation": "Suốt cả ngày hôm ấy, Buck nằm trầm ngâm bên vũng nước hoặc bồn chồn đi đi lại lại quanh khu trại.",
-    "para": 41
+    "para": 41,
+    "viStart": 1237.24,
+    "viEnd": 1241.2
   },
   {
     "start": 2006.73,
     "end": 2016.57,
     "text": "Death, as a cessation of movement, as a passing out and away from the lives of the living, he knew, and he knew John Thornton was dead.",
     "translation": "Cái chết — với tư cách là sự chấm dứt mọi chuyển động, là sự lìa bỏ và tan biến khỏi cõi sống — nó hiểu rất rõ, và nó biết John Thornton đã chết.",
-    "para": 41
+    "para": 41,
+    "viStart": 1241.5,
+    "viEnd": 1247.66
   },
   {
     "start": 2017.21,
     "end": 2025.09,
     "text": "It left a great void in him, somewhat akin to hunger, but a void which ached and ached, and which food could not fill.",
     "translation": "Điều đó để lại trong lòng nó một khoảng trống mênh mông, tựa như cơn đói, nhưng là một khoảng trống đau nhói khôn nguôi mà chẳng thức ăn nào lấp đầy nổi.",
-    "para": 41
+    "para": 41,
+    "viStart": 1247.96,
+    "viEnd": 1253.52
   },
   {
     "start": 2025.77,
     "end": 2038.85,
     "text": "At times, when he paused to contemplate the carcasses of the Yeehats, he forgot the pain of it; and at such times he was aware of a great pride in himself,—a pride greater than any he had yet experienced.",
     "translation": "Thỉnh thoảng, khi dừng lại ngắm nhìn xác lũ người Yeehats, nó tạm quên đi nỗi đau ấy; và vào những lúc như thế, nó cảm thấy một niềm kiêu hãnh lớn lao về bản thân — niềm kiêu hãnh vĩ đại hơn bất cứ điều gì nó từng trải nghiệm.",
-    "para": 41
+    "para": 41,
+    "viStart": 1253.82,
+    "viEnd": 1262.58
   },
   {
     "start": 2039.67,
     "end": 2046.39,
     "text": "He had killed man, the noblest game of all, and he had killed in the face of the law of club and fang.",
     "translation": "Nó đã giết được con người, con mồi cao quý nhất trong muôn loài, và nó đã giết ngay trước mũi của luật dùi cui và răng nanh.",
-    "para": 41
+    "para": 41,
+    "viStart": 1262.88,
+    "viEnd": 1267.28
   },
   {
     "start": 2046.97,
     "end": 2047.75,
     "text": "He sniffed the bodies curiously.",
     "translation": "Nó tò mò hít ngửi những cái xác.",
-    "para": 41
+    "para": 41,
+    "viStart": 1267.58,
+    "viEnd": 1268.9
   },
   {
     "start": 2049.41,
     "end": 2050.97,
     "text": "They had died so easily.",
     "translation": "Chúng chết sao mà dễ dàng đến thế.",
-    "para": 41
+    "para": 41,
+    "viStart": 1269.2,
+    "viEnd": 1270.68
   },
   {
     "start": 2051.89,
     "end": 2054.67,
     "text": "It was harder to kill a husky dog than them.",
     "translation": "Giết một con chó kéo xe còn khó hơn giết chúng nhiều.",
-    "para": 41
+    "para": 41,
+    "viStart": 1270.98,
+    "viEnd": 1272.98
   },
   {
     "start": 2055.33,
     "end": 2059.91,
     "text": "They were no match at all, were it not for their arrows and spears and clubs.",
     "translation": "Chúng hoàn toàn chẳng phải là đối thủ, nếu không có những mũi tên, ngọn lao và cây dùi cui của chúng.",
-    "para": 41
+    "para": 41,
+    "viStart": 1273.28,
+    "viEnd": 1277.32
   },
   {
     "start": 2061.77,
     "end": 2067.93,
     "text": "Thenceforward he would be unafraid of them except when they bore in their hands their arrows, spears, and clubs.",
     "translation": "Từ nay trở đi, nó sẽ chẳng bao giờ còn sợ chúng nữa, ngoại trừ khi trên tay chúng lăm lăm cung tên, giáo mác và dùi cui.",
-    "para": 41
+    "para": 41,
+    "viStart": 1277.62,
+    "viEnd": 1282.34
   },
   {
     "start": 2069.37,
     "end": 2077.53,
     "text": "Night came on, and a full moon rose high over the trees into the sky, lighting the land till it lay bathed in ghostly day.",
     "translation": "Màn đêm buông xuống, và vầng trăng tròn nhô cao khỏi ngọn cây lên giữa bầu trời, rọi sáng cả vùng đất cho đến khi mọi vật tắm mình trong thứ ánh sáng ban ngày ma mị.",
-    "para": 42
+    "para": 42,
+    "viStart": 1282.84,
+    "viEnd": 1289.0
   },
   {
     "start": 2078.09,
     "end": 2090.89,
     "text": "And with the coming of the night, brooding and mourning by the pool, Buck became alive to a stirring of the new life in the forest other than that which the Yeehats had made, He stood up, listening and scenting.",
     "translation": "Và khi đêm xuống, trong lúc đang ủ rũ thương tiếc bên vũng nước, Buck chợt nhận ra sự chuyển động của một nguồn sống mới trong rừng, khác hẳn với những gì người Yeehats đã gây ra. Nó đứng dậy, căng tai lắng nghe và đánh hơi.",
-    "para": 42
+    "para": 42,
+    "viStart": 1289.3,
+    "viEnd": 1297.78
   },
   {
     "start": 2091.99,
     "end": 2097.83,
     "text": "From far away drifted a faint, sharp yelp, followed by a chorus of similar sharp yelps.",
     "translation": "Từ xa xăm vọng lại một tiếng sủa ăng ẳng nhỏ và sắc, nối tiếp ngay sau đó là cả một dàn đồng ca những tiếng sủa sắc lẹm tương tự.",
-    "para": 42
+    "para": 42,
+    "viStart": 1298.08,
+    "viEnd": 1303.2
   },
   {
     "start": 2097.83,
     "end": 2102.13,
     "text": "As the moments passed the yelps grew closer and louder.",
     "translation": "Từng khoảnh khắc trôi qua, những tiếng kêu ấy mỗi lúc một gần hơn và vang dội hơn.",
-    "para": 42
+    "para": 42,
+    "viStart": 1303.5,
+    "viEnd": 1306.5
   },
   {
     "start": 2103.25,
     "end": 2108.25,
     "text": "Again Buck knew them as things heard in that other world which persisted in his memory.",
     "translation": "Một lần nữa Buck lại nhận ra chúng như những thanh âm từng nghe trong thế giới xa xưa vẫn bền bỉ tồn tại trong ký ức mình.",
-    "para": 42
+    "para": 42,
+    "viStart": 1306.8,
+    "viEnd": 1311.44
   },
   {
     "start": 2108.91,
     "end": 2112.21,
     "text": "He walked to the centre of the open space and listened.",
     "translation": "Nó bước ra giữa khoảng đất trống và lắng nghe.",
-    "para": 42
+    "para": 42,
+    "viStart": 1311.74,
+    "viEnd": 1313.46
   },
   {
     "start": 2112.77,
     "end": 2119.77,
     "text": "It was the call, the many-noted call, sounding more luringly and compellingly than ever before.",
     "translation": "Đó chính là tiếng gọi, tiếng gọi muôn cung bậc, đang ngân vang mê hoặc và thôi thúc hơn bao giờ hết.",
-    "para": 42
+    "para": 42,
+    "viStart": 1313.76,
+    "viEnd": 1317.52
   },
   {
     "start": 2120.89,
     "end": 2123.55,
     "text": "And as never before, he was ready to obey.",
     "translation": "Và hơn bao giờ hết, nó đã sẵn sàng tuân theo.",
-    "para": 42
+    "para": 42,
+    "viStart": 1317.82,
+    "viEnd": 1319.78
   },
   {
     "start": 2124.35,
     "end": 2125.75,
     "text": "John Thornton was dead.",
     "translation": "John Thornton đã chết.",
-    "para": 42
+    "para": 42,
+    "viStart": 1320.08,
+    "viEnd": 1321.0
   },
   {
     "start": 2125.75,
     "end": 2127.95,
     "text": "The last tie was broken.",
     "translation": "Sợi dây ràng buộc cuối cùng đã đứt đoạn.",
-    "para": 42
+    "para": 42,
+    "viStart": 1321.3,
+    "viEnd": 1322.98
   },
   {
     "start": 2129.21,
     "end": 2133.43,
     "text": "Man and the claims of man no longer bound him.",
     "translation": "Loài người và những quyền lực của loài người không còn trói buộc được nó nữa.",
-    "para": 42
+    "para": 42,
+    "viStart": 1323.28,
+    "viEnd": 1325.84
   },
   {
     "start": 2134.33,
     "end": 2146.45,
     "text": "Hunting their living meat, as the Yeehats were hunting it, on the flanks of the migrating moose, the wolf pack had at last crossed over from the land of streams and timber and invaded Buck’s valley.",
     "translation": "Lần theo nguồn thịt sống cũng hệt như người Yeehats, bám sát bên sườn những đàn nai sừng tấm di cư, bầy sói cuối cùng cũng đã vượt đèo từ miền sông suối rừng rậm sang và tràn vào thung lũng của Buck.",
-    "para": 43
+    "para": 43,
+    "viStart": 1326.34,
+    "viEnd": 1333.86
   },
   {
     "start": 2147.27,
     "end": 2158.49,
     "text": "Into the clearing where the moonlight streamed, they poured in a silvery flood; and in the centre of the clearing stood Buck, motionless as a statue, waiting their coming.",
     "translation": "Vào khoảng đất trống nơi ánh trăng tràn ngập, chúng đổ tới như một dòng thác ánh bạc; và ngay chính giữa khoảng trống ấy, Buck đứng sừng sững, bất động như một pho tượng, chờ đón chúng tiến lại.",
-    "para": 43
+    "para": 43,
+    "viStart": 1334.16,
+    "viEnd": 1341.28
   },
   {
     "start": 2159.25,
     "end": 2167.63,
     "text": "They were awed, so still and large he stood, and a moment’s pause fell, till the boldest one leaped straight for him.",
     "translation": "Chúng thoáng chùn bước kinh ngạc trước dáng đứng bất động và to lớn của nó, và một khoảnh khắc im lặng bao trùm, cho đến khi con sói táo tợn nhất phóng thẳng vào nó.",
-    "para": 43
+    "para": 43,
+    "viStart": 1341.58,
+    "viEnd": 1347.62
   },
   {
     "start": 2168.25,
     "end": 2170.91,
     "text": "Like a flash Buck struck, breaking the neck.",
     "translation": "Nhanh như chớp, Buck tung đòn, cắn gãy cổ đối phương.",
-    "para": 43
+    "para": 43,
+    "viStart": 1347.92,
+    "viEnd": 1350.0
   },
   {
     "start": 2171.67,
     "end": 2178.33,
     "text": "Then he stood, without movement, as before, the stricken wolf rolling in agony behind him.",
     "translation": "Rồi nó lại đứng im không nhúc nhích như trước, mặc con sói trúng đòn lăn lộn quằn quại phía sau lưng.",
-    "para": 43
+    "para": 43,
+    "viStart": 1350.3,
+    "viEnd": 1353.98
   },
   {
     "start": 2178.33,
     "end": 2187.59,
     "text": "Three others tried it in sharp succession; and one after the other they drew back, streaming blood from slashed throats or shoulders.",
     "translation": "Ba con khác liên tiếp xông lên thử sức; và hết con này đến con khác đều phải lùi lại, máu tuôn xối xả từ cổ họng hoặc bờ vai bị xé rách.",
-    "para": 43
+    "para": 43,
+    "viStart": 1354.28,
+    "viEnd": 1359.76
   },
   {
     "start": 2188.99,
     "end": 2197.33,
     "text": "This was sufficient to fling the whole pack forward, pell-mell, crowded together, blocked and confused by its eagerness to pull down the prey.",
     "translation": "Chừng ấy là đủ để kích động cả bầy lao bổ về phía trước, nháo nhào chen chúc, vướng víu và rối loạn vì quá hăm hở muốn quật ngã con mồi.",
-    "para": 44
+    "para": 44,
+    "viStart": 1360.26,
+    "viEnd": 1365.58
   },
   {
     "start": 2199.05,
     "end": 2201.99,
     "text": "Buck’s marvellous quickness and agility stood him in good stead.",
     "translation": "Sự nhanh nhẹn và linh hoạt phi thường của Buck phát huy tác dụng tuyệt vời.",
-    "para": 44
+    "para": 44,
+    "viStart": 1365.88,
+    "viEnd": 1368.4
   },
   {
     "start": 2202.73,
     "end": 2214.17,
     "text": "Pivoting on his hind legs, and snapping and gashing, he was everywhere at once, presenting a front which was apparently unbroken so swiftly did he whirl and guard from side to side.",
     "translation": "Lấy hai chân sau làm trụ xoay người, vừa đớp vừa xé toạc, nó dường như có mặt ở khắp mọi nơi cùng một lúc, dựng nên một phòng tuyến tưởng chừng bất khả xâm phạm bởi tốc độ xoay chuyển phòng thủ từ bên này sang bên kia nhanh đến chóng mặt.",
-    "para": 44
+    "para": 44,
+    "viStart": 1368.7,
+    "viEnd": 1377.24
   },
   {
     "start": 2214.79,
     "end": 2224.77,
     "text": "But to prevent them from getting behind him, he was forced back, down past the pool and into the creek bed, till he brought up against a high gravel bank.",
     "translation": "Nhưng để ngăn chúng vòng ra đánh úp phía sau, nó buộc phải lùi dần xuống qua vũng nước rồi vào lòng suối, cho đến khi lưng áp sát vào một bờ sỏi cao.",
-    "para": 44
+    "para": 44,
+    "viStart": 1377.54,
+    "viEnd": 1383.18
   },
   {
     "start": 2225.33,
     "end": 2237.73,
     "text": "He worked along to a right angle in the bank which the men had made in the course of mining, and in this angle he came to bay, protected on three sides and with nothing to do but face the front.",
     "translation": "Nó lần dọc theo bờ sỏi tới một góc vuông mà mấy người đàn ông từng đào trong lúc đãi vàng, và trong góc khuất ấy nó đứng vững chống trả, ba mặt đều được che chở, chẳng còn việc gì khác ngoài việc đối diện thẳng phía trước.",
-    "para": 44
+    "para": 44,
+    "viStart": 1383.48,
+    "viEnd": 1391.52
   },
   {
     "start": 2238.95,
     "end": 2243.61,
     "text": "And so well did he face it, that at the end of half an hour the wolves drew back discomfited.",
     "translation": "Và nó chống trả xuất sắc đến nỗi sau nửa tiếng đồng hồ, cả bầy sói đành chán nản rút lui.",
-    "para": 45
+    "para": 45,
+    "viStart": 1392.02,
+    "viEnd": 1395.82
   },
   {
     "start": 2245.15,
     "end": 2251.07,
     "text": "The tongues of all were out and lolling, the white fangs showing cruelly white in the moonlight.",
     "translation": "Con nào con nấy đều thè dài lưỡi thở dốc, những chiếc răng nanh trắng ởn lấp lánh lạnh lẽo dưới ánh trăng.",
-    "para": 45
+    "para": 45,
+    "viStart": 1396.12,
+    "viEnd": 1400.04
   },
   {
     "start": 2251.93,
     "end": 2261.89,
     "text": "Some were lying down with heads raised and ears pricked forward; others stood on their feet, watching him; and still others were lapping water from the pool.",
     "translation": "Vài con nằm xuống nhưng đầu vẫn ngẩng cao và tai vểnh về phía trước; số khác đứng nguyên tại chỗ chăm chú canh chừng nó; còn vài con nữa thì cúi xuống liếm nước dưới vũng.",
-    "para": 45
+    "para": 45,
+    "viStart": 1400.34,
+    "viEnd": 1406.54
   },
   {
     "start": 2261.89,
     "end": 2273.29,
     "text": "One wolf, long and lean and gray, advanced cautiously, in a friendly manner, and Buck recognized the wild brother with whom he had run for a night and a day.",
     "translation": "Một con sói thân dài, gầy guộc, lông xám thận trọng tiến lên với vẻ thân thiện, và Buck lập tức nhận ra người anh em hoang dã mà nó từng sóng đôi chạy suốt một đêm một ngày.",
-    "para": 45
+    "para": 45,
+    "viStart": 1406.84,
+    "viEnd": 1413.6
   },
   {
     "start": 2274.37,
     "end": 2279.35,
     "text": "He was whining softly, and, as Buck whined, they touched noses.",
     "translation": "Con sói khẽ rên ư ử, và khi Buck đáp lại bằng tiếng ư ử, cả hai chạm mũi vào nhau.",
-    "para": 45
+    "para": 45,
+    "viStart": 1413.9,
+    "viEnd": 1417.46
   },
   {
     "start": 2280.49,
     "end": 2284.53,
     "text": "Then an old wolf, gaunt and battle-scarred, came forward.",
     "translation": "Kế đó, một con sói già gầy gò, mình mẩy đầy sẹo chiến trận bước lên phía trước.",
-    "para": 46
+    "para": 46,
+    "viStart": 1417.96,
+    "viEnd": 1421.16
   },
   {
     "start": 2285.31,
     "end": 2297.85,
     "text": "Buck writhed his lips into the preliminary of a snarl, but sniffed noses with him, Whereupon the old wolf sat down, pointed nose at the moon, and broke out the long wolf howl.",
     "translation": "Buck hơi nhếch môi chuẩn bị gầm gừ, nhưng rồi vẫn chạm mũi đánh hơi với nó. Ngay lập tức, con sói già ngồi xuống, ngẩng mõm lên vầng trăng, và cất lên tiếng hú sói ngân dài.",
-    "para": 46
+    "para": 46,
+    "viStart": 1421.46,
+    "viEnd": 1428.14
   },
   {
     "start": 2298.55,
     "end": 2300.35,
     "text": "The others sat down and howled.",
     "translation": "Cả bầy đồng loạt ngồi xuống và cùng cất tiếng hú.",
-    "para": 46
+    "para": 46,
+    "viStart": 1428.44,
+    "viEnd": 1430.36
   },
   {
     "start": 2301.15,
     "end": 2304.73,
     "text": "And now the call came to Buck in unmistakable accents.",
     "translation": "Và giờ đây, tiếng gọi đã đến với Buck bằng những âm điệu rõ ràng không thể nhầm lẫn.",
-    "para": 46
+    "para": 46,
+    "viStart": 1430.66,
+    "viEnd": 1433.7
   },
   {
     "start": 2305.33,
     "end": 2307.15,
     "text": "He, too, sat down and howled.",
     "translation": "Nó cũng ngồi xuống và cất tiếng hú vang.",
-    "para": 46
+    "para": 46,
+    "viStart": 1434.0,
+    "viEnd": 1435.48
   },
   {
     "start": 2308.05,
     "end": 2315.51,
     "text": "This over, he came out of his angle and the pack crowded around him, sniffing in half-friendly, half-savage manner.",
     "translation": "Dứt tiếng hú, nó bước ra khỏi góc bờ sỏi và cả bầy sói vây quanh lấy nó, hít ngửi bằng thái độ nửa thân thiện nửa hoang dã.",
-    "para": 46
+    "para": 46,
+    "viStart": 1435.78,
+    "viEnd": 1440.82
   },
   {
     "start": 2315.51,
     "end": 2320.23,
     "text": "The leaders lifted the yelp of the pack and sprang away into the woods.",
     "translation": "Những con đầu đàn cất lên tiếng sủa hiệu lệnh của cả bầy rồi phóng vọt vào rừng.",
-    "para": 46
+    "para": 46,
+    "viStart": 1441.12,
+    "viEnd": 1444.0
   },
   {
     "start": 2321.31,
     "end": 2324.53,
     "text": "The wolves swung in behind, yelping in chorus.",
     "translation": "Cả đàn sói nối đuôi nhau lao theo, đồng thanh sủa vang.",
-    "para": 46
+    "para": 46,
+    "viStart": 1444.3,
+    "viEnd": 1446.62
   },
   {
     "start": 2325.47,
     "end": 2331.49,
     "text": "And Buck ran with them, side by side with the wild brother, yelping as he ran.",
     "translation": "Và Buck chạy cùng chúng, sóng vai bên người anh em hoang dã, miệng cũng cất tiếng sủa vang khi sải bước.",
-    "para": 46
+    "para": 46,
+    "viStart": 1446.92,
+    "viEnd": 1450.64
   },
   {
     "start": 2332.71,
     "end": 2335.15,
     "text": "And here may well end the story of Buck.",
     "translation": "Và câu chuyện về Buck hoàn toàn có thể khép lại tại đây.",
-    "para": 47
+    "para": 47,
+    "viStart": 1451.14,
+    "viEnd": 1453.06
   },
   {
     "start": 2335.93,
     "end": 2348.29,
     "text": "The years were not many when the Yeehats noted a change in the breed of timber wolves; for some were seen with splashes of brown on head and muzzle, and with a rift of white centring down the chest.",
     "translation": "Chẳng mấy năm sau, người Yeehats nhận thấy một sự thay đổi ở giống sói rừng; bởi người ta bắt gặp những con sói có vệt lông nâu trên đầu và mõm, cùng một dải lông trắng chạy chính giữa xuống tận ngực.",
-    "para": 47
+    "para": 47,
+    "viStart": 1453.36,
+    "viEnd": 1461.04
   },
   {
     "start": 2348.93,
     "end": 2354.77,
     "text": "But more remarkable than this, the Yeehats tell of a Ghost Dog that runs at the head of the pack.",
     "translation": "Nhưng kỳ lạ hơn thế nữa, người Yeehats truyền tai nhau về một con Chó Ma luôn chạy dẫn đầu đàn sói.",
-    "para": 47
+    "para": 47,
+    "viStart": 1461.34,
+    "viEnd": 1465.46
   },
   {
     "start": 2355.43,
     "end": 2368.03,
     "text": "They are afraid of this Ghost Dog, for it has cunning greater than they, stealing from their camps in fierce winters, robbing their traps, slaying their dogs, and defying their bravest hunters.",
     "translation": "Họ khiếp sợ con Chó Ma này, bởi nó tinh ranh hơn cả con người, lẻn vào trại họ trộm đồ giữa những mùa đông khắc nghiệt, phá sạch bẫy thú của họ, giết chết chó của họ và thách thức cả những tay thợ săn dũng cảm nhất của họ.",
-    "para": 47
+    "para": 47,
+    "viStart": 1465.76,
+    "viEnd": 1474.12
   },
   {
     "start": 2369.91,
     "end": 2371.61,
     "text": "Nay, the tale grows worse.",
     "translation": "Không chỉ vậy, câu chuyện còn trở nên rùng rợn hơn.",
-    "para": 48
+    "para": 48,
+    "viStart": 1474.62,
+    "viEnd": 1476.58
   },
   {
     "start": 2372.25,
     "end": 2385.27,
     "text": "Hunters there are who fail to return to the camp, and hunters there have been whom their tribesmen found with throats slashed cruelly open and with wolf prints about them in the snow greater than the prints of any wolf.",
     "translation": "Có những tay thợ săn một đi không trở lại trại, và có những tay thợ săn được người trong bộ tộc tìm thấy với cổ họng bị xé toạc tàn nhẫn, xung quanh hằn trên tuyết là những dấu chân sói to lớn hơn dấu chân của bất kỳ con sói nào.",
-    "para": 48
+    "para": 48,
+    "viStart": 1476.88,
+    "viEnd": 1485.68
   },
   {
     "start": 2385.97,
     "end": 2392.61,
     "text": "Each fall, when the Yeehats follow the movement of the moose, there is a certain valley which they never enter.",
     "translation": "Mỗi độ thu về, khi người Yeehats lần theo bước chân di cư của đàn nai sừng tấm, có một thung lũng nọ mà họ tuyệt đối không bao giờ dám đặt chân vào.",
-    "para": 48
+    "para": 48,
+    "viStart": 1485.98,
+    "viEnd": 1491.82
   },
   {
     "start": 2393.07,
     "end": 2402.37,
     "text": "And women there are who become sad when the word goes over the fire of how the Evil Spirit came to select that valley for an abiding-place.",
     "translation": "Và có những người đàn bà bỗng trở nên u sầu mỗi khi bên ánh lửa có ai nhắc lại chuyện Ác Thần đã chọn thung lũng ấy làm chốn nương thân như thế nào.",
-    "para": 48
+    "para": 48,
+    "viStart": 1492.12,
+    "viEnd": 1497.6
   },
   {
     "start": 2403.53,
     "end": 2409.83,
     "text": "In the summers there is one visitor, however, to that valley, of which the Yeehats do not know.",
     "translation": "Tuy nhiên, vào những mùa hè, vẫn có một vị khách ghé thăm thung lũng ấy mà người Yeehats không hề hay biết.",
-    "para": 49
+    "para": 49,
+    "viStart": 1498.1,
+    "viEnd": 1502.34
   },
   {
     "start": 2410.25,
     "end": 2415.97,
     "text": "It is a great, gloriously coated wolf, like, and yet unlike, all other wolves.",
     "translation": "Đó là một con sói khổng lồ mang bộ lông lộng lẫy, vừa giống mà lại vừa khác hẳn mọi con sói khác.",
-    "para": 49
+    "para": 49,
+    "viStart": 1502.64,
+    "viEnd": 1506.36
   },
   {
     "start": 2416.97,
     "end": 2423.31,
     "text": "He crosses alone from the smiling timber land and comes down into an open space among the trees.",
     "translation": "Nó đơn độc băng qua miền rừng cây tươi đẹp rồi bước xuống một khoảng đất trống giữa rừng.",
-    "para": 49
+    "para": 49,
+    "viStart": 1506.66,
+    "viEnd": 1509.86
   },
   {
     "start": 2423.31,
     "end": 2444.11,
     "text": "Here a yellow stream flows from rotted moose-hide sacks and sinks into the ground, with long grasses growing through it and vegetable mould overrunning it and hiding its yellow from the sun; and here he muses for a time, howling once, long and mournfully, ere he departs.",
     "translation": "Ở nơi ấy, một dòng vàng óng chảy ra từ những chiếc túi da nai mục nát rồi thấm dần vào lòng đất, những ngọn cỏ cao mọc xuyên qua nó và lớp mùn thực vật phủ kín lấy nó, giấu đi sắc vàng trước ánh mặt trời; và tại đây, nó trầm ngâm đứng lặng một hồi lâu, cất lên một tiếng hú duy nhất, ngân dài và ai oán, trước khi quay bước rời đi.",
-    "para": 49
+    "para": 49,
+    "viStart": 1510.16,
+    "viEnd": 1523.18
   },
   {
     "start": 2445.69,
     "end": 2447.53,
     "text": "But he is not always alone.",
     "translation": "Nhưng nó không phải lúc nào cũng cô độc.",
-    "para": 50
+    "para": 50,
+    "viStart": 1523.68,
+    "viEnd": 1525.12
   },
   {
     "start": 2448.13,
     "end": 2469.09,
     "text": "When the long winter nights come on and the wolves follow their meat into the lower valleys, he may be seen running at the head of the pack through the pale moonlight or glimmering borealis, leaping gigantic above his fellows, his great throat a-bellow as he sings a song of the younger world, which is the song of the pack.",
     "translation": "Khi những đêm đông dài dằng dặc kéo về và bầy sói lần theo nguồn thịt sống tiến xuống những thung lũng thấp hơn, người ta có thể thấy nó chạy dẫn đầu cả đàn xuyên qua ánh trăng nhợt nhạt hay vầng cực quang lung linh, phóng những bước nhảy khổng lồ vượt trội hơn hẳn đồng loại, cổ họng vạm vỡ vang rền khi nó cất lên khúc ca của thế giới thuở sơ khai — khúc ca của cả bầy sói.",
-    "para": 50
+    "para": 50,
+    "viStart": 1525.42,
+    "viEnd": 1538.96
   }
 ]
