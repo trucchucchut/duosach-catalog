@@ -30,7 +30,9 @@
       "sentenceCount": 124,
       "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_02_dickens_64kb.mp3",
       "durationMs": 893000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_tale_of_two_cities/02_B1_The_Mail.vi.mp3",
+      "durationMsVi": 494256
     },
     {
       "index": 3,
@@ -41,7 +43,9 @@
       "sentenceCount": 76,
       "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_03_dickens_64kb.mp3",
       "durationMs": 727000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_tale_of_two_cities/03_B1_The_Night_Shadows.vi.mp3",
+      "durationMsVi": 376752
     },
     {
       "index": 4,
