@@ -4,251 +4,323 @@
     "end": 12.34,
     "text": "Chapter 14: James Howard",
     "translation": "Chương 14: James Howard",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.28
   },
   {
     "start": 13.66,
     "end": 26.16,
     "text": "Early one morning in December John had just led me into my box after my daily exercise, and was strapping my cloth on and James was coming in from the corn chamber with some oats, when the master came into the stable.",
     "translation": "Một buổi sáng sớm tháng Mười Hai, John vừa dắt tôi vào chuồng sau buổi tập hàng ngày và đang buộc tấm chăn phủ lên lưng tôi, còn James thì từ kho ngũ cốc bước vào với một ít yến mạch, đúng lúc ông chủ đi vào chuồng ngựa.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.78,
+    "viEnd": 9.62
   },
   {
     "start": 26.82,
     "end": 31.02,
     "text": "He looked rather serious, and held an open letter in his hand.",
     "translation": "Trông ông có vẻ khá nghiêm nghị, tay cầm một bức thư đã mở.",
-    "para": 1
+    "para": 1,
+    "viStart": 9.92,
+    "viEnd": 12.24
   },
   {
     "start": 31.52,
     "end": 35.68,
     "text": "John fastened the door of my box, touched his cap, and waited for orders.",
     "translation": "John cài chốt cửa chuồng tôi lại, đưa tay chạm mũ chào và chờ lệnh.",
-    "para": 1
+    "para": 1,
+    "viStart": 12.54,
+    "viEnd": 14.98
   },
   {
     "start": 37.1,
     "end": 38.96,
     "text": "“Good-morning, John,” said the master.",
     "translation": "“Chào buổi sáng, John,” ông chủ nói.",
-    "para": 2
+    "para": 2,
+    "viStart": 15.48,
+    "viEnd": 16.88
   },
   {
     "start": 39.62,
     "end": 42.06,
     "text": "“I want to know if you have any complaint to make of James.”",
     "translation": "“Tôi muốn biết anh có điều gì phàn nàn về James không.”",
-    "para": 2
+    "para": 2,
+    "viStart": 17.18,
+    "viEnd": 19.02
   },
   {
     "start": 44.14,
     "end": 44.29,
     "text": "“Complaint, sir?",
     "translation": "“Phàn nàn sao, thưa ông?",
-    "para": 3
+    "para": 3,
+    "viStart": 19.52,
+    "viEnd": 20.56
   },
   {
     "start": 44.5,
     "end": 45.08,
     "text": "No, sir.”",
     "translation": "Không ạ, thưa ông.”",
-    "para": 3
+    "para": 3,
+    "viStart": 20.86,
+    "viEnd": 21.7
   },
   {
     "start": 46.14,
     "end": 49.32,
     "text": "“Is he industrious at his work and respectful to you?”",
     "translation": "“Cậu ấy có chăm chỉ trong công việc và lễ phép với anh không?”",
-    "para": 4
+    "para": 4,
+    "viStart": 22.2,
+    "viEnd": 24.32
   },
   {
     "start": 49.68,
     "end": 50.94,
     "text": "“Yes, sir, always.”",
     "translation": "“Vâng, thưa ông, lúc nào cũng vậy ạ.”",
-    "para": 5
+    "para": 5,
+    "viStart": 24.82,
+    "viEnd": 26.46
   },
   {
     "start": 52.24,
     "end": 54.92,
     "text": "“You never find he slights his work when your back is turned?”",
     "translation": "“Anh chưa bao giờ thấy cậu ấy làm việc qua loa khi anh quay lưng đi chứ?”",
-    "para": 6
+    "para": 6,
+    "viStart": 26.96,
+    "viEnd": 29.68
   },
   {
     "start": 55.68,
     "end": 56.9,
     "text": "“Never, sir.”",
     "translation": "“Chưa bao giờ ạ, thưa ông.”",
-    "para": 7
+    "para": 7,
+    "viStart": 30.18,
+    "viEnd": 31.22
   },
   {
     "start": 58.06,
     "end": 60.8,
     "text": "“That's well; but I must put another question.",
     "translation": "“Tốt lắm; nhưng tôi phải hỏi thêm một câu nữa.",
-    "para": 8
+    "para": 8,
+    "viStart": 31.72,
+    "viEnd": 33.52
   },
   {
     "start": 61.48,
     "end": 74.32,
     "text": "Have you no reason to suspect, when he goes out with the horses to exercise them or to take a message, that he stops about talking to his acquaintances, or goes into houses where he has no business, leaving the horses outside?”",
     "translation": "Anh có lý do gì để nghi ngờ rằng khi cậu ấy dắt ngựa ra ngoài tập luyện hay đi đưa tin, cậu ấy hay dừng lại tán gẫu với người quen, hoặc ghé vào những ngôi nhà không có việc gì, bỏ mặc ngựa đứng bên ngoài không?”",
-    "para": 8
+    "para": 8,
+    "viStart": 33.82,
+    "viEnd": 41.62
   },
   {
     "start": 75.82,
     "end": 94.82,
     "text": "“No, sir, certainly not; and if anybody has been saying that about James, I don't believe it, and I don't mean to believe it unless I have it fairly proved before witnesses; it's not for me to say who has been trying to take away James' character, but I will say this, sir, that a steadier, pleasanter, honester, smarter young fellow I never had in this stable.",
     "translation": "“Không, thưa ông, chắc chắn là không; và nếu có ai nói xấu James như thế, tôi không tin, và tôi sẽ không đời nào tin trừ phi chuyện đó được chứng minh rõ ràng trước mặt nhân chứng; tôi không dám bàn xem ai đã cố tình bôi nhọ thanh danh của James, nhưng tôi xin nói thế này, thưa ông, rằng một chàng trai trẻ điềm đạm, dễ mến, trung thực và lanh lợi hơn cậu ấy thì tôi chưa từng có trong chuồng ngựa này.",
-    "para": 9
+    "para": 9,
+    "viStart": 42.12,
+    "viEnd": 57.18
   },
   {
     "start": 95.44,
     "end": 112.46,
     "text": "I can trust his word and I can trust his work; he is gentle and clever with the horses, and I would rather have them in charge with him than with half the young fellows I know of in laced hats and liveries; and whoever wants a character of James Howard,” said John, with a decided jerk of his head, “let them come to John Manly.”",
     "translation": "Tôi có thể tin vào lời nói của cậu ấy và tôi có thể tin vào công việc của cậu ấy; cậu ấy dịu dàng và khéo léo với loài ngựa, tôi thà giao chúng cho cậu ấy chăm sóc còn hơn là giao cho phân nửa đám thanh niên đội mũ viền ren, mặc đồng phục bảnh bao mà tôi từng biết; và bất kỳ ai muốn hỏi về tư cách của James Howard,” John nói với một cái hất đầu đầy quả quyết, “thì cứ đến gặp John Manly này.”",
-    "para": 9
+    "para": 9,
+    "viStart": 57.48,
+    "viEnd": 72.42
   },
   {
     "start": 114.88,
     "end": 136.34,
     "text": "The master stood all this time grave and attentive, but as John finished his speech a broad smile spread over his face, and looking kindly across at James, who all this time had stood still at the door, he said, “James, my lad, set down the oats and come here; I am very glad to find that John's opinion of your character agrees so exactly with my own.",
     "translation": "Suốt nãy giờ ông chủ vẫn đứng nghe với vẻ nghiêm trang và chăm chú, nhưng khi John vừa dứt lời, một nụ cười rạng rỡ nở trên khuôn mặt ông, và nhìn dịu dàng sang phía James — người nãy giờ vẫn đứng yên lặng ở cửa — ông nói: “James, cháu trai của ta, đặt yến mạch xuống rồi lại đây; ta rất vui khi thấy nhận xét của John về tư cách của cháu hoàn toàn trùng khớp với suy nghĩ của ta.",
-    "para": 10
+    "para": 10,
+    "viStart": 72.92,
+    "viEnd": 87.1
   },
   {
     "start": 137.08,
     "end": 152.8,
     "text": "John is a cautious man,” he said, with a droll smile, “and it is not always easy to get his opinion about people, so I thought if I beat the bush on this side the birds would fly out, and I should learn what I wanted to know quickly; so now we will come to business.",
     "translation": "John là người thận trọng,” ông nói với một nụ cười hóm hỉnh, “không phải lúc nào cũng dễ nghe được nhận xét của anh ấy về người khác, nên ta nghĩ nếu ta khẽ đánh động bụi rậm bên này thì chim sẽ bay ra, và ta sẽ nhanh chóng biết được điều mình muốn biết; vậy bây giờ chúng ta vào việc chính nhé.",
-    "para": 10
+    "para": 10,
+    "viStart": 87.4,
+    "viEnd": 97.9
   },
   {
     "start": 153.9,
     "end": 157.9,
     "text": "I have a letter from my brother-in-law, Sir Clifford Williams, of Clifford Hall.",
     "translation": "Ta nhận được thư của anh rể ta, Sir Clifford Williams ở Clifford Hall.",
-    "para": 10
+    "para": 10,
+    "viStart": 98.2,
+    "viEnd": 101.28
   },
   {
     "start": 158.54,
     "end": 163.94,
     "text": "He wants me to find him a trustworthy young groom, about twenty or twenty-one, who knows his business.",
     "translation": "Ông ấy muốn ta tìm giúp một người chăm ngựa trẻ đáng tin cậy, chừng hai mươi hay hai mươi mốt tuổi, am hiểu công việc.",
-    "para": 10
+    "para": 10,
+    "viStart": 101.58,
+    "viEnd": 106.26
   },
   {
     "start": 164.52,
     "end": 176.7,
     "text": "His old coachman, who has lived with him thirty years, is getting feeble, and he wants a man to work with him and get into his ways, who would be able, when the old man was pensioned off, to step into his place.",
     "translation": "Người đánh xe già đã phục vụ ông ấy suốt ba mươi năm nay bắt đầu yếu rồi, và ông ấy muốn một người làm việc cùng bác ấy để quen với nề nếp, rồi khi bác già nghỉ hưu thì có thể thay thế vào vị trí đó.",
-    "para": 10
+    "para": 10,
+    "viStart": 106.56,
+    "viEnd": 114.12
   },
   {
     "start": 177.3,
     "end": 185.06,
     "text": "He would have eighteen shillings a week at first, a stable suit, a driving suit, a bedroom over the coachhouse, and a boy under him.",
     "translation": "Lúc đầu cậu ấy sẽ nhận được mười tám đồng shilling mỗi tuần, một bộ đồ làm chuồng, một bộ đồ đánh xe, một phòng ngủ phía trên nhà để xe, và một cậu bé phụ việc dưới quyền.",
-    "para": 10
+    "para": 10,
+    "viStart": 114.42,
+    "viEnd": 120.78
   },
   {
     "start": 185.56,
     "end": 190.06,
     "text": "Sir Clifford is a good master, and if you could get the place it would be a good start for you.",
     "translation": "Sir Clifford là một ông chủ tốt, và nếu cháu nhận được chỗ đó thì sẽ là một khởi đầu rất tốt cho cháu.",
-    "para": 10
+    "para": 10,
+    "viStart": 121.08,
+    "viEnd": 125.36
   },
   {
     "start": 190.46,
     "end": 195.34,
     "text": "I don't want to part with you, and if you left us I know John would lose his right hand.”",
     "translation": "Ta không muốn chia tay cháu đâu, và nếu cháu rời đi, ta biết John sẽ mất đi cánh tay phải của mình.”",
-    "para": 10
+    "para": 10,
+    "viStart": 125.66,
+    "viEnd": 129.62
   },
   {
     "start": 196.14,
     "end": 201.08,
     "text": "“That I should, sir,” said John, “but I would not stand in his light for the world.”",
     "translation": "“Đúng là như thế, thưa ông,” John nói, “nhưng tôi sẽ không đời nào cản trở tiền đồ của cậu ấy.”",
-    "para": 11
+    "para": 11,
+    "viStart": 130.12,
+    "viEnd": 133.88
   },
   {
     "start": 201.98,
     "end": 203.56,
     "text": "“How old are you, James?”",
     "translation": "“Cháu bao nhiêu tuổi rồi, James?”",
-    "para": 12
+    "para": 12,
+    "viStart": 134.38,
+    "viEnd": 135.62
   },
   {
     "start": 203.56,
     "end": 204.22,
     "text": "said master.",
     "translation": "ông chủ hỏi.",
-    "para": 12
+    "para": 12,
+    "viStart": 135.92,
+    "viEnd": 136.6
   },
   {
     "start": 205.36,
     "end": 207.28,
     "text": "“Nineteen next May, sir.”",
     "translation": "“Tháng Năm tới cháu tròn mười chín tuổi, thưa ông.”",
-    "para": 13
+    "para": 13,
+    "viStart": 137.1,
+    "viEnd": 138.86
   },
   {
     "start": 207.9,
     "end": 211.18,
     "text": "“That's young; what do you think, John?”",
     "translation": "“Thế thì hơi trẻ; anh nghĩ sao, John?”",
-    "para": 14
+    "para": 14,
+    "viStart": 139.36,
+    "viEnd": 140.8
   },
   {
     "start": 211.18,
     "end": 227.4,
     "text": "“Well, sir, it is young; but he is as steady as a man, and is strong, and well grown, and though he has not had much experience in driving, he has a light firm hand and a quick eye, and he is very careful, and I am quite sure no horse of his will be ruined for want of having his feet and shoes looked after.”",
     "translation": "“Vâng, thưa ông, đúng là còn trẻ; nhưng cậu ấy chững chạc chẳng kém người lớn, lại khỏe mạnh và cao lớn, và dù chưa có nhiều kinh nghiệm đánh xe, cậu ấy có đôi tay vừa nhẹ nhàng vừa vững vàng, đôi mắt tinh nhanh, lại rất cẩn thận, và tôi hoàn toàn chắc chắn sẽ chẳng có con ngựa nào của cậu ấy bị hư hỏng vì thiếu sự chăm sóc chân và móng cả.”",
-    "para": 15
+    "para": 15,
+    "viStart": 141.3,
+    "viEnd": 154.96
   },
   {
     "start": 228.84,
     "end": 246.74,
     "text": "“Your word will go the furthest, John,” said the master, “for Sir Clifford adds in a postscript, 'If I could find a man trained by your John I should like him better than any other;' so, James, lad, think it over, talk to your mother at dinner-time, and then let me know what you wish.”",
     "translation": "“Lời nói của anh có trọng lượng nhất đấy, John,” ông chủ nói, “bởi Sir Clifford còn viết thêm trong phần tái bút: 'Nếu tôi tìm được một người do anh John của chú đào tạo thì tôi sẽ thích hơn bất kỳ ai khác'; vậy nên, James à, cháu cứ suy nghĩ kỹ đi, bàn bạc với mẹ cháu vào giờ ăn trưa, rồi cho ta biết nguyện vọng của cháu nhé.”",
-    "para": 16
+    "para": 16,
+    "viStart": 155.46,
+    "viEnd": 167.96
   },
   {
     "start": 248.18,
     "end": 262.2,
     "text": "In a few days after this conversation it was fully settled that James should go to Clifford Hall, in a month or six weeks, as it suited his master, and in the meantime he was to get all the practice in driving that could be given to him.",
     "translation": "Vài ngày sau cuộc trò chuyện đó, mọi việc được thu xếp ổn thỏa rằng James sẽ tới Clifford Hall trong vòng một tháng hoặc sáu tuần nữa, tùy theo sự thuận tiện của ông chủ, và trong thời gian đó cậu sẽ được tạo mọi cơ hội để luyện tập đánh xe nhiều nhất có thể.",
-    "para": 17
+    "para": 17,
+    "viStart": 168.46,
+    "viEnd": 178.56
   },
   {
     "start": 262.92,
     "end": 278.96,
     "text": "I never knew the carriage to go out so often before; when the mistress did not go out the master drove himself in the two-wheeled chaise; but now, whether it was master or the young ladies, or only an errand, Ginger and I were put in the carriage and James drove us.",
     "translation": "Tôi chưa từng thấy cỗ xe ngựa ra ngoài thường xuyên đến vậy trước đây; khi bà chủ không đi đâu, ông chủ thường tự mình đánh chiếc xe hai bánh; nhưng giờ đây, dù là ông chủ, các tiểu thư, hay chỉ đi chạy việc vặt, Ginger và tôi đều được thắng vào cỗ xe lớn để James cầm cương.",
-    "para": 17
+    "para": 17,
+    "viStart": 178.86,
+    "viEnd": 188.8
   },
   {
     "start": 279.76,
     "end": 286.34,
     "text": "At the first John rode with him on the box, telling him this and that, and after that James drove alone.",
     "translation": "Ban đầu John ngồi cạnh cậu trên ghế xà ích, chỉ bảo điều này điều nọ, và sau đó James tự đánh xe một mình.",
-    "para": 17
+    "para": 17,
+    "viStart": 189.1,
+    "viEnd": 193.46
   },
   {
     "start": 287.96,
     "end": 294.9,
     "text": "Then it was wonderful what a number of places the master would go to in the city on Saturday, and what queer streets we were driven through.",
     "translation": "Thật đáng ngạc nhiên khi thấy vào mỗi ngày thứ Bảy, ông chủ đi đến bao nhiêu là nơi trong thành phố, và chúng tôi được đánh qua biết bao con phố ngoắt ngoéo.",
-    "para": 18
+    "para": 18,
+    "viStart": 193.96,
+    "viEnd": 199.8
   },
   {
     "start": 295.7,
     "end": 320.57,
     "text": "He was sure to go to the railway station just as the train was coming in, and cabs and carriages, carts and omnibuses were all trying to get over the bridge together; that bridge wanted good horses and good drivers when the railway bell was ringing, for it was narrow, and there was a very sharp turn up to the station, where it would not have been at all difficult for people to run into each other, if they did not look sharp and keep their wits about them.",
     "translation": "Ông nhất định sẽ ghé qua nhà ga xe lửa đúng lúc tàu sắp về, khi xe ngựa cho thuê, xe tư nhân, xe chở hàng và xe buýt ngựa đều cố chen nhau qua cầu cùng một lúc; cây cầu đó đòi hỏi cả ngựa giỏi lẫn người đánh xe giỏi mỗi khi chuông nhà ga reo vang, bởi nó rất hẹp, lại có một khúc cua cực gắt dẫn lên nhà ga, nơi người ta rất dễ va chạm vào nhau nếu không nhanh mắt quan sát và giữ cho đầu óc thật tỉnh táo.",
-    "para": 18
+    "para": 18,
+    "viStart": 200.1,
+    "viEnd": 216.42
   }
 ]

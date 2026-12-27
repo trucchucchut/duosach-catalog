@@ -186,7 +186,9 @@
       "sentenceCount": 36,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_14_sewell_64kb.mp3",
       "durationMs": 329844,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/14_James_Howard.vi.mp3",
+      "durationMsVi": 216744
     },
     {
       "index": 15,
@@ -197,7 +199,9 @@
       "sentenceCount": 53,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_15_sewell_64kb.mp3",
       "durationMs": 339330,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/15_The_Old_Hostler.vi.mp3",
+      "durationMsVi": 235584
     },
     {
       "index": 16,
@@ -487,7 +491,9 @@
       "sentenceCount": 49,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_39_sewell_64kb.mp3",
       "durationMs": 401547,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/39_Seedy_Sam.vi.mp3",
+      "durationMsVi": 286224
     },
     {
       "index": 40,
