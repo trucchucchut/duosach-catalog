@@ -355,7 +355,9 @@
       "sentenceCount": 149,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_27_dickens_64kb.mp3",
       "durationMs": 1200065,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/27_Chapter_XXVII.vi.mp3",
+      "durationMsVi": 724560
     },
     {
       "index": 28,
