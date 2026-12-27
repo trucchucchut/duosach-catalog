@@ -303,7 +303,9 @@
       "sentenceCount": 49,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_23_sewell_64kb.mp3",
       "durationMs": 386686,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/23_A_Strike_for_Liberty.vi.mp3",
+      "durationMsVi": 244992
     },
     {
       "index": 24,
@@ -609,7 +611,9 @@
       "sentenceCount": 57,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_47_sewell_64kb.mp3",
       "durationMs": 498155,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/47_Hard_Times.vi.mp3",
+      "durationMsVi": 326016
     },
     {
       "index": 48,
