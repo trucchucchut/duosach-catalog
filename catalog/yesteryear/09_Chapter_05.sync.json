@@ -1,0 +1,506 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.377,
+    "text": "IN THE DAYLIGHT, it’s easier to see how ramshackle this house truly is.",
+    "translation": "DƯỚI ÁNH SÁNG BAN NGÀY, càng dễ thấy ngôi nhà này thực sự tồi tàn đến mức nào.",
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 2.96
+  },
+  {
+    "start": 2.677,
+    "end": 3.871,
+    "text": "The floorboards are old and rotted.",
+    "translation": "Những tấm ván sàn cũ kỹ và mục nát.",
+    "para": 0,
+    "viStart": 3.26,
+    "viEnd": 4.66
+  },
+  {
+    "start": 4.171,
+    "end": 6.325,
+    "text": "Through the ceiling eaves in the kitchen, I can see slivers of sky.",
+    "translation": "Qua khe mái hiên trên trần bếp, tôi có thể nhìn thấy những vệt trời xanh.",
+    "para": 0,
+    "viStart": 4.96,
+    "viEnd": 7.64
+  },
+  {
+    "start": 6.625,
+    "end": 14.884,
+    "text": "As for the kitchen, it’s as simple as mine at home: a long wooden countertop; a big sink made of cast iron; a series of open shelves holding big containers, each of which I peer into and inspect.",
+    "translation": "Còn căn bếp thì đơn giản hệt như bếp nhà tôi: một mặt bàn gỗ dài; một bồn rửa lớn bằng gang; một dãy kệ mở bày những chiếc hũ lớn, tôi ghé mắt nhìn vào kiểm tra từng chiếc một.",
+    "para": 0,
+    "viStart": 7.94,
+    "viEnd": 14.98
+  },
+  {
+    "start": 15.184,
+    "end": 19.616,
+    "text": "Some of the contents I recognize: flour and animal fat and potatoes, jarred peaches and cherries and pears.",
+    "translation": "Một vài thứ bên trong tôi nhận ra ngay: bột mì, mỡ động vật, khoai tây, rồi đào, anh đào và lê ngâm trong hũ.",
+    "para": 0,
+    "viStart": 15.28,
+    "viEnd": 19.72
+  },
+  {
+    "start": 19.916,
+    "end": 23.646,
+    "text": "Then there are containers of seeds and syrups and strange-colored substances I can’t begin to name.",
+    "translation": "Ngoài ra còn có những hũ hạt giống, si-rô và những thứ chất lỏng có màu sắc kỳ quái mà tôi chẳng tài nào gọi tên nổi.",
+    "para": 0,
+    "viStart": 20.02,
+    "viEnd": 24.86
+  },
+  {
+    "start": 23.946,
+    "end": 28.166,
+    "text": "“For aches and pains,” the older girl said, when she saw me scrutinizing a jar containing a scarlet-colored syrup.",
+    "translation": "“Để chữa đau nhức đấy,” cô bé lớn nói, khi thấy tôi đang săm soi một chiếc lọ đựng thứ si-rô màu đỏ thẫm.",
+    "para": 0,
+    "viStart": 25.16,
+    "viEnd": 29.12
+  },
+  {
+    "start": 28.466,
+    "end": 29.751,
+    "text": "She frowned at me, suddenly watchful.",
+    "translation": "Con bé chau mày nhìn tôi, bỗng nhiên tỏ vẻ cảnh giác.",
+    "para": 0,
+    "viStart": 29.42,
+    "viEnd": 31.46
+  },
+  {
+    "start": 30.051,
+    "end": 30.787,
+    "text": "“Do you have a headache?”",
+    "translation": "“Mẹ bị đau đầu à?”",
+    "para": 0,
+    "viStart": 31.76,
+    "viEnd": 32.64
+  },
+  {
+    "start": 31.287,
+    "end": 32.69,
+    "text": "I did, but I wasn’t going to tell her that.",
+    "translation": "Tôi có đau đầu, nhưng tôi chẳng đời nào nói với con bé điều đó.",
+    "para": 1,
+    "viStart": 33.14,
+    "viEnd": 35.7
+  },
+  {
+    "start": 33.19,
+    "end": 37.376,
+    "text": "In this kitchen, there’s no hidden pantry containing a massive refrigerator, two dishwashers, and a microwave.",
+    "translation": "Trong căn bếp này, không có phòng đựng thức ăn ẩn phía sau với chiếc tủ lạnh khổng lồ, hai máy rửa bát và một lò vi sóng.",
+    "para": 2,
+    "viStart": 36.2,
+    "viEnd": 40.84
+  },
+  {
+    "start": 37.676,
+    "end": 41.576,
+    "text": "There’s no laundry room with a shelf of chemical-free, scent-free, dye-free detergents. No bathroom, either.",
+    "translation": "Không có phòng giặt đồ với cả kệ nước giặt không hóa chất, không hương liệu, không phẩm màu. Cũng chẳng có phòng tắm luôn.",
+    "para": 2,
+    "viStart": 41.14,
+    "viEnd": 45.54
+  },
+  {
+    "start": 41.876,
+    "end": 45.066,
+    "text": "Through the kitchen window I can see a small shed by the chicken coop, undoubtedly an outhouse.",
+    "translation": "Qua cửa sổ bếp, tôi thấy một cái chòi nhỏ cạnh chuồng gà, chắc chắn là nhà vệ sinh ngoài trời.",
+    "para": 2,
+    "viStart": 45.84,
+    "viEnd": 49.48
+  },
+  {
+    "start": 45.366,
+    "end": 49.947,
+    "text": "(I am actively, at this moment, ignoring the nerve cells screaming upward at my brain about how badly I’d like to use it.)",
+    "translation": "(Ngay lúc này đây, tôi đang chủ động phớt lờ những tế bào thần kinh đang gào thét lên não về việc tôi cần dùng nó đến mức nào.)",
+    "para": 2,
+    "viStart": 49.78,
+    "viEnd": 54.46
+  },
+  {
+    "start": 50.447,
+    "end": 56.249,
+    "text": "The floor plan of this house is identical to mine: a small, single-story house, with a large kitchen and living space, and four bedrooms down the hall.",
+    "translation": "Sơ đồ mặt bằng của ngôi nhà này giống hệt nhà tôi: một ngôi nhà nhỏ một tầng, với khu bếp và phòng khách rộng rãi, cùng bốn phòng ngủ dọc hành lang.",
+    "para": 3,
+    "viStart": 54.96,
+    "viEnd": 60.44
+  },
+  {
+    "start": 56.549,
+    "end": 65.074,
+    "text": "The bedrooms are in the same locations, but instead of bunk beds and Pottery Barn bureaus, the children’s rooms have straw mattresses and exposed wooden shelves, each of which holds a few small piles of ratty-looking clothing.",
+    "translation": "Các phòng ngủ nằm ở đúng những vị trí y hệt, nhưng thay vì giường tầng và tủ quần áo Pottery Barn, phòng của lũ trẻ chỉ có đệm rơm và những chiếc kệ gỗ thô, mỗi kệ chất vài chồng quần áo nhỏ trông rách rưới.",
+    "para": 3,
+    "viStart": 60.74,
+    "viEnd": 69.02
+  },
+  {
+    "start": 65.574,
+    "end": 68.081,
+    "text": "Like a time machine, I keep thinking as I poke my head into every room.",
+    "translation": "Như một cỗ máy thời gian vậy, tôi cứ nghĩ mãi như thế khi thò đầu nhìn vào từng căn phòng.",
+    "para": 4,
+    "viStart": 69.52,
+    "viEnd": 73.16
+  },
+  {
+    "start": 68.381,
+    "end": 69.907,
+    "text": "Like a bruised and beaten version of my life.",
+    "translation": "Như một phiên bản bầm dập và tơi tả của cuộc đời tôi.",
+    "para": 4,
+    "viStart": 73.46,
+    "viEnd": 75.5
+  },
+  {
+    "start": 70.407,
+    "end": 71.573,
+    "text": "Finally I can’t take it anymore.",
+    "translation": "Cuối cùng tôi không chịu đựng nổi nữa.",
+    "para": 5,
+    "viStart": 76.0,
+    "viEnd": 77.32
+  },
+  {
+    "start": 71.873,
+    "end": 74.534,
+    "text": "I approach the girls at the table and say formally, “I need to use the restroom.”",
+    "translation": "Tôi bước đến chỗ hai cô bé bên bàn ăn và nói một cách trang trọng: “Tôi cần đi vệ sinh.”",
+    "para": 5,
+    "viStart": 77.62,
+    "viEnd": 81.14
+  },
+  {
+    "start": 75.034,
+    "end": 77.124,
+    "text": "“Then go,” the older girl says, without even turning around.",
+    "translation": "“Thì đi đi,” cô bé lớn đáp, thậm chí chẳng buồn quay đầu lại.",
+    "para": 6,
+    "viStart": 81.64,
+    "viEnd": 84.16
+  },
+  {
+    "start": 77.624,
+    "end": 80.597,
+    "text": "My head is pounding quietly, a drumbeat reminder of what happened earlier this morning.",
+    "translation": "Đầu tôi đang nhức nhối âm ỉ, như tiếng trống nhắc nhở về chuyện vừa xảy ra sáng sớm nay.",
+    "para": 7,
+    "viStart": 84.66,
+    "viEnd": 88.02
+  },
+  {
+    "start": 80.897,
+    "end": 82.471,
+    "text": "A good wife doesn’t speak to her husband that way.",
+    "translation": "Một người vợ ngoan không ăn nói với chồng mình theo kiểu đó đâu.",
+    "para": 7,
+    "viStart": 88.32,
+    "viEnd": 90.44
+  },
+  {
+    "start": 82.771,
+    "end": 83.806,
+    "text": "I step outside onto the porch.",
+    "translation": "Tôi bước ra ngoài hiên.",
+    "para": 7,
+    "viStart": 90.74,
+    "viEnd": 91.58
+  },
+  {
+    "start": 84.106,
+    "end": 91.206,
+    "text": "The sudden brightness sends a high, arcing warning flare of pain through my skull, which momentarily lights up every thought I’ve ever had, and then just as quickly douses them in darkness.",
+    "translation": "Ánh sáng đột ngột phóng một vệt đau chói lòa hình vòng cung xuyên qua hộp sọ tôi, trong khoảnh khắc thắp sáng mọi suy nghĩ tôi từng có, rồi cũng nhanh chóng dập tắt tất cả trong bóng tối.",
+    "para": 7,
+    "viStart": 91.88,
+    "viEnd": 98.2
+  },
+  {
+    "start": 91.506,
+    "end": 92.88,
+    "text": "A breeze lifts my hair, cooling my neck.",
+    "translation": "Một làn gió nhẹ thổi tung mái tóc, làm dịu mát cổ tôi.",
+    "para": 7,
+    "viStart": 98.5,
+    "viEnd": 100.86
+  },
+  {
+    "start": 93.18,
+    "end": 96.129,
+    "text": "As my eyes adjust to the daylight and the pain recedes, I see that it’s autumn here.",
+    "translation": "Khi mắt tôi dần thích nghi với ánh sáng ban ngày và cơn đau dịu xuống, tôi nhận ra ở đây đang là mùa thu.",
+    "para": 7,
+    "viStart": 101.16,
+    "viEnd": 105.12
+  },
+  {
+    "start": 96.429,
+    "end": 100.237,
+    "text": "The leaves on the trees are a deep golden brown, and the faraway mountains are just barely snowcapped.",
+    "translation": "Lá trên cây chuyển màu nâu vàng sẫm, còn những dãy núi xa xa mới chỉ lấm tấm tuyết trên đỉnh.",
+    "para": 7,
+    "viStart": 105.42,
+    "viEnd": 108.86
+  },
+  {
+    "start": 100.537,
+    "end": 101.984,
+    "text": "By mid-November, they’ll be coated in white.",
+    "translation": "Đến giữa tháng Mười Một, chúng sẽ được phủ trắng xóa.",
+    "para": 7,
+    "viStart": 109.16,
+    "viEnd": 111.24
+  },
+  {
+    "start": 102.484,
+    "end": 113.114,
+    "text": "I stare at the mountains, my gaze slowly traveling back to the ranch, over the dips and rolls of thousands of acres of rugged Idaho wilderness, dotted by scrubs of sagebrush and not much else, until finally I reach the far fence line of the crumbling paddocks by the barn.",
+    "translation": "Tôi nhìn chằm chằm vào những ngọn núi, ánh mắt từ từ trượt trở lại trang trại, lướt qua những triền dốc nhấp nhô của hàng nghìn mẫu đất hoang sơ gồ ghề vùng Idaho, điểm xuyết những bụi ngải đắng chứ chẳng có mấy thứ khác, cho đến khi cuối cùng chạm tới hàng rào xa tít của mấy bãi quây ngựa đang đổ nát cạnh nhà kho.",
+    "para": 8,
+    "viStart": 111.74,
+    "viEnd": 123.1
+  },
+  {
+    "start": 113.414,
+    "end": 117.277,
+    "text": "A shabby show of an enclosure, nothing like my fences, which are painted every summer a blinding church-white.",
+    "translation": "Một cái bãi rào xập xệ chẳng ra thể thống gì, khác hẳn những hàng rào nhà tôi, vốn mùa hè nào cũng được sơn lại một màu trắng nhà thờ chói lòa.",
+    "para": 8,
+    "viStart": 123.4,
+    "viEnd": 128.76
+  },
+  {
+    "start": 117.777,
+    "end": 123.504,
+    "text": "Suddenly one of the boys—door threshold; shorter one; Noah!—walks out of the barn with a horse, guiding him to the paddocks. Our horse. Snickers.",
+    "translation": "Đột nhiên một trong hai cậu bé — khung cửa chính; đứa thấp hơn; Noah! — bước ra khỏi nhà kho cùng một con ngựa, dắt nó về phía bãi quây. Con ngựa của chúng tôi. Snickers.",
+    "para": 9,
+    "viStart": 129.26,
+    "viEnd": 136.14
+  },
+  {
+    "start": 123.804,
+    "end": 125.215,
+    "text": "Beloved brown and white beast. Only—",
+    "translation": "Chú ngựa lang nâu trắng yêu quý. Chỉ có điều—",
+    "para": 9,
+    "viStart": 136.44,
+    "viEnd": 138.24
+  },
+  {
+    "start": 125.715,
+    "end": 126.528,
+    "text": "No. Not our horse.",
+    "translation": "Không. Không phải ngựa của chúng tôi.",
+    "para": 10,
+    "viStart": 138.74,
+    "viEnd": 140.1
+  },
+  {
+    "start": 127.028,
+    "end": 128.96,
+    "text": "It feels like I’m looking at the world through an oil slick.",
+    "translation": "Cảm giác như tôi đang nhìn thế giới qua một lớp váng dầu vậy.",
+    "para": 11,
+    "viStart": 140.6,
+    "viEnd": 142.84
+  },
+  {
+    "start": 129.46,
+    "end": 131.275,
+    "text": "The horse’s patches are in a slightly different place.",
+    "translation": "Những mảng lông trên mình con ngựa nằm ở vị trí hơi khác một chút.",
+    "para": 12,
+    "viStart": 143.34,
+    "viEnd": 145.74
+  },
+  {
+    "start": 131.575,
+    "end": 136.097,
+    "text": "The stripe of white on this horse’s nose is wider than the one on Snickers’s, and there’s an extra white patch by his belly.",
+    "translation": "Vệt trắng trên sống mũi con ngựa này rộng hơn vệt trắng trên mũi Snickers, và nó còn có thêm một mảng trắng nữa ở gần bụng.",
+    "para": 12,
+    "viStart": 146.04,
+    "viEnd": 150.64
+  },
+  {
+    "start": 136.597,
+    "end": 137.882,
+    "text": "We should never have bought a horse to begin with.",
+    "translation": "Ngay từ đầu chúng tôi đáng lẽ không bao giờ nên mua ngựa.",
+    "para": 13,
+    "viStart": 151.14,
+    "viEnd": 153.22
+  },
+  {
+    "start": 138.182,
+    "end": 146.936,
+    "text": "None of us were riders, and I kept telling Caleb to be reasonable, to think about it, to consider for one second how much work a horse would be, but Caleb insisted we would learn, he insisted it was essential, back when he—back when we—",
+    "translation": "Chẳng ai trong số chúng tôi biết cưỡi ngựa cả, và tôi đã nói mãi với Caleb rằng hãy thực tế một chút, hãy suy nghĩ kỹ đi, hãy thử cân nhắc dù chỉ một giây xem nuôi một con ngựa vất vả đến nhường nào, nhưng Caleb cứ khăng khăng chúng tôi sẽ học, anh khăng khăng điều đó là thiết yếu, hồi anh — hồi chúng tôi—",
+    "para": 13,
+    "viStart": 153.52,
+    "viEnd": 165.32
+  },
+  {
+    "start": 147.436,
+    "end": 148.714,
+    "text": "A sudden agoraphobia sweeps over me.",
+    "translation": "Một cơn sợ không gian rộng bất ngờ ập xuống người tôi.",
+    "para": 14,
+    "viStart": 165.82,
+    "viEnd": 167.82
+  },
+  {
+    "start": 149.014,
+    "end": 150.196,
+    "text": "The fields, the woods, the mountains.",
+    "translation": "Những cánh đồng, những khu rừng, những ngọn núi.",
+    "para": 14,
+    "viStart": 168.12,
+    "viEnd": 170.04
+  },
+  {
+    "start": 150.496,
+    "end": 151.403,
+    "text": "An infinite stretch of land.",
+    "translation": "Một dải đất trải dài vô tận.",
+    "para": 14,
+    "viStart": 170.34,
+    "viEnd": 171.62
+  },
+  {
+    "start": 151.703,
+    "end": 154.087,
+    "text": "The Wild, Wild West. Gold rush. Cowboys and Indians.",
+    "translation": "Miền Tây hoang dã. Cơn sốt vàng. Cao bồi và người da đỏ.",
+    "para": 14,
+    "viStart": 171.92,
+    "viEnd": 174.6
+  },
+  {
+    "start": 154.387,
+    "end": 157.111,
+    "text": "Mountains of dead buffalo. Manifest destiny! Smallpox blankets.",
+    "translation": "Những ngọn núi xác bò rừng. Sứ mệnh hiển nhiên! Những tấm chăn nhiễm bệnh đậu mùa.",
+    "para": 14,
+    "viStart": 174.9,
+    "viEnd": 177.7
+  },
+  {
+    "start": 157.411,
+    "end": 164.093,
+    "text": "Rifles and covered wagons and dust bowls and herds of mustangs and Area 51 and spaceships and aliens, less like Planet Earth and more like Planet Mars—",
+    "translation": "Súng trường, xe ngựa mui bạt, bão bụi, những đàn ngựa hoang, Vùng 51, phi thuyền và người ngoài hành tinh — trông chẳng giống Hành tinh Trái Đất mà giống Hành tinh Sao Hỏa hơn—",
+    "para": 14,
+    "viStart": 178.0,
+    "viEnd": 184.56
+  },
+  {
+    "start": 164.593,
+    "end": 167.17,
+    "text": "Suddenly I’m half walking, half jogging across the clearing to the outhouse.",
+    "translation": "Đột nhiên tôi nửa đi bộ nửa chạy băng qua khoảng đất trống về phía nhà vệ sinh ngoài trời.",
+    "para": 15,
+    "viStart": 185.06,
+    "viEnd": 188.22
+  },
+  {
+    "start": 167.47,
+    "end": 168.776,
+    "text": "I throw open the door and step inside.",
+    "translation": "Tôi đẩy tung cửa và bước vào trong.",
+    "para": 15,
+    "viStart": 188.52,
+    "viEnd": 189.84
+  },
+  {
+    "start": 169.076,
+    "end": 171.983,
+    "text": "The stench takes my breath away, but still, I shut the door tightly behind me.",
+    "translation": "Mùi hôi thối nồng nặc khiến tôi nghẹt thở, nhưng tôi vẫn đóng chặt cửa lại sau lưng.",
+    "para": 15,
+    "viStart": 190.14,
+    "viEnd": 193.14
+  },
+  {
+    "start": 172.283,
+    "end": 177.129,
+    "text": "I feel like a child again, operating on dream logic: if I keep myself hidden beneath the covers, the monsters won’t see me.",
+    "translation": "Tôi cảm thấy mình lại như một đứa trẻ, vận hành theo thứ logic của giấc mơ: miễn là mình trốn kỹ dưới chăn, lũ quái vật sẽ không nhìn thấy mình.",
+    "para": 15,
+    "viStart": 193.44,
+    "viEnd": 198.68
+  },
+  {
+    "start": 177.629,
+    "end": 181.24,
+    "text": "Speaking of children and dream logic—silly, it couldn’t possibly work, but—well—what if it did?",
+    "translation": "Nhắc đến trẻ con và logic giấc mơ — thật ngớ ngẩn, chẳng thể nào có tác dụng được, nhưng — chà — nhỡ đâu nó lại hiệu quả thì sao?",
+    "para": 16,
+    "viStart": 199.18,
+    "viEnd": 204.62
+  },
+  {
+    "start": 181.74,
+    "end": 182.907,
+    "text": "Forgive me, Lord—I have to try.",
+    "translation": "Xin Chúa tha thứ cho con — con phải thử thôi.",
+    "para": 17,
+    "viStart": 205.12,
+    "viEnd": 207.08
+  },
+  {
+    "start": 183.407,
+    "end": 188.044,
+    "text": "After I’m finished peeing, I stand up straight, close my eyes, organize my thoughts, and click my heels together three times.",
+    "translation": "Sau khi đi tiểu xong, tôi đứng thẳng dậy, nhắm mắt lại, sắp xếp lại tâm trí, rồi gõ hai gót chân vào nhau ba lần.",
+    "para": 18,
+    "viStart": 207.58,
+    "viEnd": 212.06
+  },
+  {
+    "start": 188.544,
+    "end": 189.381,
+    "text": "There’s no place like home.",
+    "translation": "Không đâu bằng nhà mình.",
+    "para": 19,
+    "viStart": 212.56,
+    "viEnd": 213.48
+  },
+  {
+    "start": 189.881,
+    "end": 190.717,
+    "text": "There’s no place like home.",
+    "translation": "Không đâu bằng nhà mình.",
+    "para": 20,
+    "viStart": 213.98,
+    "viEnd": 214.86
+  },
+  {
+    "start": 191.217,
+    "end": 192.053,
+    "text": "There’s no place like home.",
+    "translation": "Không đâu bằng nhà mình.",
+    "para": 21,
+    "viStart": 215.36,
+    "viEnd": 216.24
+  },
+  {
+    "start": 192.553,
+    "end": 193.818,
+    "text": "I throw the door open and say, “Shit.”",
+    "translation": "Tôi đẩy tung cánh cửa và buột miệng: “Chết tiệt.”",
+    "para": 22,
+    "viStart": 216.74,
+    "viEnd": 218.46
+  }
+]

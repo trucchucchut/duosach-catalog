@@ -3,7 +3,7 @@
   "titleEn": "Yesteryear",
   "titleVi": "Yesteryear — Năm Tháng Xưa",
   "author": "Caro Claire Burke",
-  "narrator": "Sohee (Qwen3-TTS 1.7B · 1.35x) & Kim Thanh (VieNeu-TTS · 2.0x)",
+  "narrator": "Heart (Kokoro-82M · 1.5x) & Kim Thanh (VieNeu-TTS · 2.0x)",
   "year": 2026,
   "category": "Contemporary Fiction",
   "level": "B2",
@@ -86,9 +86,48 @@
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/06_Chapter_02.vi.mp3",
       "durationMsVi": 327864
+    },
+    {
+      "index": 7,
+      "slug": "07_Chapter_03",
+      "titleEn": "Chapter 3",
+      "titleVi": "Chương 3",
+      "syncFile": "07_Chapter_03.sync.json",
+      "sentenceCount": 165,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/07_Chapter_03.mp3",
+      "durationMs": 458976,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/07_Chapter_03.vi.mp3",
+      "durationMsVi": 556512
+    },
+    {
+      "index": 8,
+      "slug": "08_Chapter_04",
+      "titleEn": "Chapter 4",
+      "titleVi": "Chương 4",
+      "syncFile": "08_Chapter_04.sync.json",
+      "sentenceCount": 112,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/08_Chapter_04.mp3",
+      "durationMs": 329856,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/08_Chapter_04.vi.mp3",
+      "durationMsVi": 397200
+    },
+    {
+      "index": 9,
+      "slug": "09_Chapter_05",
+      "titleEn": "Chapter 5",
+      "titleVi": "Chương 5",
+      "syncFile": "09_Chapter_05.sync.json",
+      "sentenceCount": 56,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/09_Chapter_05.mp3",
+      "durationMs": 193872,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/09_Chapter_05.vi.mp3",
+      "durationMsVi": 218472
     }
   ],
-  "totalTime": "1:12:07",
+  "totalTime": "1:28:30",
   "whisperAligned": true,
   "coverFile": "cover.jpg"
 }

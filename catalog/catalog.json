@@ -5,13 +5,13 @@
       "titleEn": "Yesteryear",
       "titleVi": "Yesteryear — Năm Tháng Xưa",
       "author": "Caro Claire Burke",
-      "narrator": "Sohee (Qwen3-TTS 1.7B · 1.35x) & Kim Thanh (VieNeu-TTS · 2.0x)",
+      "narrator": "Heart (Kokoro-82M · 1.5x) & Kim Thanh (VieNeu-TTS · 2.0x)",
       "year": 2026,
       "category": "Contemporary Fiction",
       "level": "B2",
-      "chapterCount": 6,
-      "sentenceCount": 991,
-      "totalDurationMs": 4327320,
+      "chapterCount": 9,
+      "sentenceCount": 1324,
+      "totalDurationMs": 5310024,
       "coverFile": "cover.jpg"
     },
     {
