@@ -212,7 +212,9 @@
       "sentenceCount": 189,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c11_64kb.mp3",
       "durationMs": 2186000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/walden/11_Higher_Laws.vi.mp3",
+      "durationMsVi": 1081776
     },
     {
       "index": 17,
