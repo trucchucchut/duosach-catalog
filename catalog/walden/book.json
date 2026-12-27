@@ -160,7 +160,9 @@
       "sentenceCount": 129,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c07_64kb.mp3",
       "durationMs": 1817000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/walden/07_The_Bean_Field.vi.mp3",
+      "durationMsVi": 967152
     },
     {
       "index": 13,
@@ -171,7 +173,9 @@
       "sentenceCount": 56,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c08_64kb.mp3",
       "durationMs": 849000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/walden/08_The_Village.vi.mp3",
+      "durationMsVi": 459888
     },
     {
       "index": 14,
