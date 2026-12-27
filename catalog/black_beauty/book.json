@@ -56,7 +56,9 @@
       "sentenceCount": 46,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_04_sewell_64kb.mp3",
       "durationMs": 354005,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/04_Birtwick_Park.vi.mp3",
+      "durationMsVi": 220176
     },
     {
       "index": 5,
@@ -350,7 +352,9 @@
       "sentenceCount": 45,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_30_sewell_64kb.mp3",
       "durationMs": 299750,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/30_A_Thief.vi.mp3",
+      "durationMsVi": 203712
     },
     {
       "index": 31,
