@@ -368,7 +368,9 @@
       "sentenceCount": 122,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_28_dickens_64kb.mp3",
       "durationMs": 902922,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/28_Chapter_XXVIII.vi.mp3",
+      "durationMsVi": 583272
     },
     {
       "index": 29,
@@ -700,7 +702,9 @@
       "sentenceCount": 255,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_54_dickens_64kb.mp3",
       "durationMs": 2163121,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/54_Chapter_LIV.vi.mp3",
+      "durationMsVi": 1337664
     },
     {
       "index": 55,
