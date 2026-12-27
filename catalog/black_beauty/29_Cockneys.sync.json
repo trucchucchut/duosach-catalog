@@ -4,727 +4,935 @@
     "end": 12.34,
     "text": "Chapter 29: Cockneys",
     "translation": "Chương 29: Dân thị thành",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.32
   },
   {
     "start": 13.94,
     "end": 22.96,
     "text": "Then there is the steam-engine style of driving; these drivers were mostly people from towns, who never had a horse of their own and generally traveled by rail.",
     "translation": "Lại còn có kiểu đánh xe theo phong cách đầu máy hơi nước nữa; những tay lái kiểu này phần lớn là dân sống ở thị thành, chưa từng tự nuôi một con ngựa nào và thường chỉ đi lại bằng tàu hỏa.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.82,
+    "viEnd": 8.62
   },
   {
     "start": 23.64,
     "end": 27.78,
     "text": "They always seemed to think that a horse was something like a steam-engine, only smaller.",
     "translation": "Họ dường như lúc nào cũng nghĩ một con ngựa cũng giống như một đầu máy hơi nước, chỉ có điều nhỏ hơn thôi.",
-    "para": 2
+    "para": 2,
+    "viStart": 9.12,
+    "viEnd": 12.8
   },
   {
     "start": 27.78,
     "end": 37.26,
     "text": "At any rate, they think that if only they pay for it a horse is bound to go just as far and just as fast and with just as heavy a load as they please.",
     "translation": "Dù sao đi nữa, họ cứ đinh ninh rằng chỉ cần bỏ tiền thuê thì con ngựa buộc phải chạy bao xa tùy thích, nhanh bao nhiêu tùy thích và chở nặng đến đâu cũng được.",
-    "para": 2
+    "para": 2,
+    "viStart": 13.1,
+    "viEnd": 18.94
   },
   {
     "start": 38.12,
     "end": 52.24,
     "text": "And be the roads heavy and muddy, or dry and good; be they stony or smooth, uphill or downhill, it is all the same--on, on, on, one must go, at the same pace, with no relief and no consideration.",
     "translation": "Và mặc kệ con đường có lầy lội nặng nề hay khô ráo êm ái, sỏi đá lởm chởm hay bằng phẳng, lên dốc hay xuống dốc, với họ tất cả đều như nhau cả: cứ đi, đi nữa, đi mãi, giữ nguyên một tốc độ, chẳng chút nghỉ ngơi và chẳng chút cảm thông.",
-    "para": 2
+    "para": 2,
+    "viStart": 19.24,
+    "viEnd": 29.02
   },
   {
     "start": 53.24,
     "end": 56.62,
     "text": "These people never think of getting out to walk up a steep hill.",
     "translation": "Những người như thế chẳng bao giờ nghĩ đến chuyện bước xuống đi bộ khi xe lên dốc đứng.",
-    "para": 3
+    "para": 3,
+    "viStart": 29.52,
+    "viEnd": 32.56
   },
   {
     "start": 57.12,
     "end": 60.38,
     "text": "Oh, no, they have paid to ride, and ride they will!",
     "translation": "Ồ không, họ đã trả tiền để ngồi xe, nên nhất quyết họ phải ngồi trên xe!",
-    "para": 3
+    "para": 3,
+    "viStart": 32.86,
+    "viEnd": 35.7
   },
   {
     "start": 60.96,
     "end": 61.58,
     "text": "The horse?",
     "translation": "Còn con ngựa ư?",
-    "para": 3
+    "para": 3,
+    "viStart": 36.0,
+    "viEnd": 36.72
   },
   {
     "start": 61.9,
     "end": 63.06,
     "text": "Oh, he's used to it!",
     "translation": "Ồ, nó quen rồi mà!",
-    "para": 3
+    "para": 3,
+    "viStart": 37.02,
+    "viEnd": 38.1
   },
   {
     "start": 63.44,
     "end": 66.68,
     "text": "What were horses made for, if not to drag people uphill?",
     "translation": "Ngựa sinh ra để làm gì nếu không phải để kéo người lên dốc?",
-    "para": 3
+    "para": 3,
+    "viStart": 38.4,
+    "viEnd": 40.64
   },
   {
     "start": 67.38,
     "end": 67.76,
     "text": "Walk!",
     "translation": "Đi bộ ư!",
-    "para": 3
+    "para": 3,
+    "viStart": 40.94,
+    "viEnd": 41.62
   },
   {
     "start": 68.12,
     "end": 69.2,
     "text": "A good joke indeed!",
     "translation": "Thật là chuyện nực cười!",
-    "para": 3
+    "para": 3,
+    "viStart": 41.92,
+    "viEnd": 42.92
   },
   {
     "start": 70.44,
     "end": 77.8,
     "text": "And so the whip is plied and the rein is chucked and often a rough, scolding voice cries out, “Go along, you lazy beast!”",
     "translation": "Và thế là cây roi cứ vung lên, dây cương cứ giật mạnh, kèm theo giọng quát tháo thô lỗ: “Đi mau lên, đồ súc vật lười biếng!”",
-    "para": 3
+    "para": 3,
+    "viStart": 43.22,
+    "viEnd": 48.22
   },
   {
     "start": 79.24,
     "end": 88.6,
     "text": "And then another slash of the whip, when all the time we are doing our very best to get along, uncomplaining and obedient, though often sorely harassed and down-hearted.",
     "translation": "Rồi lại thêm một lằn roi nữa quất xuống, trong khi suốt thời gian đó chúng tôi vẫn đang cố gắng hết sức mình để bước tới, ngoan ngoãn không một lời kêu ca, dù trong lòng thường vô cùng kiệt quệ và buồn tủi.",
-    "para": 3
+    "para": 3,
+    "viStart": 48.52,
+    "viEnd": 55.88
   },
   {
     "start": 90.94,
     "end": 94.86,
     "text": "This steam-engine style of driving wears us up faster than any other kind.",
     "translation": "Lối đánh xe kiểu đầu máy hơi nước này vắt kiệt sức lực của chúng tôi nhanh hơn bất kỳ kiểu nào khác.",
-    "para": 4
+    "para": 4,
+    "viStart": 56.38,
+    "viEnd": 59.9
   },
   {
     "start": 95.6,
     "end": 102.82,
     "text": "I would far rather go twenty miles with a good considerate driver than I would go ten with some of these; it would take less out of me.",
     "translation": "Tôi thà đi hai mươi dặm với một người đánh xe tử tế, biết cảm thông còn hơn phải đi mười dặm với mấy người kiểu này; như thế còn đỡ mệt hơn nhiều.",
-    "para": 4
+    "para": 4,
+    "viStart": 60.2,
+    "viEnd": 65.76
   },
   {
     "start": 104.24,
     "end": 126.86,
     "text": "Another thing, they scarcely ever put on the brake, however steep the downhill may be, and thus bad accidents sometimes happen; or if they do put it on, they often forget to take it off at the bottom of the hill, and more than once I have had to pull halfway up the next hill, with one of the wheels held by the brake, before my driver chose to think about it; and that is a terrible strain on a horse.",
     "translation": "Một chuyện nữa là họ hầu như chẳng bao giờ kéo phanh, bất kể con dốc xuống có dựng đứng đến đâu, nên thỉnh thoảng những tai nạn thảm khốc đã xảy ra; hoặc nếu có kéo phanh thì xuống đến chân dốc họ lại quên bẵng việc nhả phanh ra, và không ít lần tôi đã phải kéo xe lên tận nửa con dốc tiếp theo trong khi một bánh xe vẫn bị phanh khóa cứng, mãi sau người đánh xe mới chịu nhớ ra; điều đó thật sự là một cực hình đối với loài ngựa.",
-    "para": 5
+    "para": 5,
+    "viStart": 66.26,
+    "viEnd": 82.46
   },
   {
     "start": 129.36,
     "end": 153.56,
     "text": "Then these cockneys, instead of starting at an easy pace, as a gentleman would do, generally set off at full speed from the very stable-yard; and when they want to stop, they first whip us, and then pull up so suddenly that we are nearly thrown on our haunches, and our mouths jagged with the bit--they call that pulling up with a dash; and when they turn a corner they do it as sharply as if there were no right side or wrong side of the road.",
     "translation": "Chưa hết, đám dân thị thành này, thay vì xuất phát với tốc độ thong thả như một quý ông thực thụ, thường phóng vọt đi hết tốc lực ngay từ trong sân chuồng ngựa; còn khi muốn dừng lại, trước hết họ quất roi vào chúng tôi rồi bất ngờ giật phanh đứng khựng lại đến mức chúng tôi suýt ngã ngồi xuống đất, miệng bị hàm thiếc cứa đau điếng, họ gọi đó là “dừng xe đầy phong độ”; và khi rẽ qua góc cua, họ bẻ lái gấp gáp cứ như thể trên đường chẳng hề có luật đi bên phải hay bên trái vậy.",
-    "para": 6
+    "para": 6,
+    "viStart": 82.96,
+    "viEnd": 100.68
   },
   {
     "start": 155.36,
     "end": 159.58,
     "text": "I well remember one spring evening I and Rory had been out for the day.",
     "translation": "Tôi nhớ mãi một buổi chiều mùa xuân nọ, Rory và tôi được đưa đi làm việc cả ngày.",
-    "para": 7
+    "para": 7,
+    "viStart": 101.18,
+    "viEnd": 104.46
   },
   {
     "start": 160.4,
     "end": 165.68,
     "text": "(Rory was the horse that mostly went with me when a pair was ordered, and a good honest fellow he was.)",
     "translation": "Rory là chú ngựa thường đi cặp cùng tôi mỗi khi có khách đặt xe song mã, và chú là một người bạn rất tốt bụng, thật thà.",
-    "para": 7
+    "para": 7,
+    "viStart": 104.76,
+    "viEnd": 109.28
   },
   {
     "start": 166.7,
     "end": 172.64,
     "text": "We had our own driver, and as he was always considerate and gentle with us, we had a very pleasant day.",
     "translation": "Hôm ấy chính người đánh xe của chuồng chúng tôi cầm cương, mà anh ta lúc nào cũng chu đáo và dịu dàng nên chúng tôi đã có một ngày thật dễ chịu.",
-    "para": 7
+    "para": 7,
+    "viStart": 109.58,
+    "viEnd": 114.9
   },
   {
     "start": 173.6,
     "end": 176.54,
     "text": "We were coming home at a good smart pace, about twilight.",
     "translation": "Chúng tôi đang trên đường trở về nhà với bước chạy khá nhanh vào lúc chạng vạng tối.",
-    "para": 7
+    "para": 7,
+    "viStart": 115.2,
+    "viEnd": 118.16
   },
   {
     "start": 177.46,
     "end": 185.46,
     "text": "Our road turned sharp to the left; but as we were close to the hedge on our own side, and there was plenty of room to pass, our driver did not pull us in.",
     "translation": "Con đường chúng tôi đi ngoặt gấp sang bên trái; nhưng vì chúng tôi đi sát hàng rào đúng phần đường của mình và vẫn còn thừa chỗ cho xe ngược chiều đi qua nên người đánh xe không ghìm chúng tôi chậm lại.",
-    "para": 7
+    "para": 7,
+    "viStart": 118.46,
+    "viEnd": 125.38
   },
   {
     "start": 186.38,
     "end": 191.42,
     "text": "As we neared the corner I heard a horse and two wheels coming rapidly down the hill toward us.",
     "translation": "Khi đến gần khúc cua, tôi nghe tiếng một con ngựa và cỗ xe hai bánh đang lao xuống dốc rất nhanh về phía chúng tôi.",
-    "para": 7
+    "para": 7,
+    "viStart": 125.68,
+    "viEnd": 129.96
   },
   {
     "start": 191.96,
     "end": 196.6,
     "text": "The hedge was high, and I could see nothing, but the next moment we were upon each other.",
     "translation": "Hàng rào cao quá nên tôi chẳng nhìn thấy gì, nhưng ngay khoảnh khắc sau, hai xe đã đâm sầm vào nhau.",
-    "para": 7
+    "para": 7,
+    "viStart": 130.26,
+    "viEnd": 134.1
   },
   {
     "start": 197.84,
     "end": 200.5,
     "text": "Happily for me, I was on the side next the hedge.",
     "translation": "May mắn cho tôi là tôi ở phía sát hàng rào.",
-    "para": 7
+    "para": 7,
+    "viStart": 134.4,
+    "viEnd": 136.08
   },
   {
     "start": 201.38,
     "end": 205.8,
     "text": "Rory was on the left side of the pole, and had not even a shaft to protect him.",
     "translation": "Còn Rory ở phía bên trái càng xe chính, thậm chí chẳng có thanh càng phụ nào che chắn cho chú.",
-    "para": 7
+    "para": 7,
+    "viStart": 136.38,
+    "viEnd": 140.1
   },
   {
     "start": 206.52,
     "end": 213.22,
     "text": "The man who was driving was making straight for the corner, and when he came in sight of us he had no time to pull over to his own side.",
     "translation": "Người đánh xe kia lao thẳng vào góc cua, đến khi nhìn thấy chúng tôi thì đã quá muộn không kịp đánh lái về đúng phần đường của mình nữa.",
-    "para": 7
+    "para": 7,
+    "viStart": 140.4,
+    "viEnd": 145.24
   },
   {
     "start": 214.12,
     "end": 216.04,
     "text": "The whole shock came upon Rory.",
     "translation": "Toàn bộ cú va chạm giáng thẳng vào Rory.",
-    "para": 7
+    "para": 7,
+    "viStart": 145.54,
+    "viEnd": 147.18
   },
   {
     "start": 217.1,
     "end": 222.56,
     "text": "The gig shaft ran right into the chest, making him stagger back with a cry that I shall never forget.",
     "translation": "Thanh càng của chiếc xe hai bánh đâm thẳng vào ngực chú, khiến chú loạng choạng lùi lại với một tiếng kêu thảm thiết mà tôi sẽ không bao giờ quên.",
-    "para": 7
+    "para": 7,
+    "viStart": 147.48,
+    "viEnd": 152.44
   },
   {
     "start": 223.58,
     "end": 226.94,
     "text": "The other horse was thrown upon his haunches and one shaft broken.",
     "translation": "Con ngựa bên kia bị hất ngã ngồi xuống đất và một bên càng xe gãy đôi.",
-    "para": 7
+    "para": 7,
+    "viStart": 152.74,
+    "viEnd": 155.62
   },
   {
     "start": 228.0,
     "end": 234.12,
     "text": "It turned out that it was a horse from our own stables, with the high-wheeled gig that the young men were so fond of.",
     "translation": "Hóa ra đó cũng là một con ngựa từ chính chuồng của chúng tôi, kéo chiếc xe hai bánh cao mà đám thanh niên rất thích thuê.",
-    "para": 7
+    "para": 7,
+    "viStart": 155.92,
+    "viEnd": 160.56
   },
   {
     "start": 235.44,
     "end": 243.38,
     "text": "The driver was one of those random, ignorant fellows, who don't even know which is their own side of the road, or, if they know, don't care.",
     "translation": "Kẻ cầm cương là một trong những gã bốc đồng và thiếu hiểu biết, thậm chí chẳng rõ bên nào là phần đường của mình, hoặc có biết cũng chẳng thèm quan tâm.",
-    "para": 8
+    "para": 8,
+    "viStart": 161.06,
+    "viEnd": 166.5
   },
   {
     "start": 244.16,
     "end": 249.78,
     "text": "And there was poor Rory with his flesh torn open and bleeding, and the blood streaming down.",
     "translation": "Và thế là Rory tội nghiệp đứng đó với lồng ngực bị rách toạc, máu chảy ròng ròng.",
-    "para": 8
+    "para": 8,
+    "viStart": 166.8,
+    "viEnd": 169.92
   },
   {
     "start": 250.68,
     "end": 256.98,
     "text": "They said if it had been a little more to one side it would have killed him; and a good thing for him, poor fellow, if it had.",
     "translation": "Người ta bảo chỉ cần lệch sang một bên thêm chút nữa thôi là chú đã mất mạng rồi; mà nghĩ lại, nếu được chết ngay lúc đó thì có lẽ lại là phúc cho chú, anh bạn tội nghiệp ạ.",
-    "para": 8
+    "para": 8,
+    "viStart": 170.22,
+    "viEnd": 177.02
   },
   {
     "start": 257.86,
     "end": 267.96,
     "text": "As it was, it was a long time before the wound healed, and then he was sold for coal-carting; and what that is, up and down those steep hills, only horses know.",
     "translation": "Còn thực tế là phải mất rất lâu vết thương mới lành, sau đó chú bị bán đi kéo xe chở than; mà công việc kéo than lên xuống những con dốc dựng đứng kia khổ sở đến mức nào thì chỉ có loài ngựa mới thấu hiểu.",
-    "para": 9
+    "para": 9,
+    "viStart": 177.52,
+    "viEnd": 185.04
   },
   {
     "start": 269.08,
     "end": 280.74,
     "text": "Some of the sights I saw there, where a horse had to come downhill with a heavily loaded two-wheel cart behind him, on which no brake could be placed, make me sad even now to think of.",
     "translation": "Một vài cảnh tượng tôi từng chứng kiến ở đó, khi một con ngựa phải xuống dốc với chiếc xe hai bánh chất đầy hàng nặng trĩu phía sau mà chẳng lắp nổi phanh, đến tận bây giờ nghĩ lại vẫn khiến lòng tôi quặn đau.",
-    "para": 9
+    "para": 9,
+    "viStart": 185.34,
+    "viEnd": 192.94
   },
   {
     "start": 282.28,
     "end": 288.82,
     "text": "After Rory was disabled I often went in the carriage with a mare named Peggy, who stood in the next stall to mine.",
     "translation": "Sau khi Rory không còn làm việc được nữa, tôi thường kéo xe cùng một cô ngựa cái tên là Peggy, đứng ở ô chuồng ngay cạnh tôi.",
-    "para": 10
+    "para": 10,
+    "viStart": 193.44,
+    "viEnd": 198.24
   },
   {
     "start": 289.62,
     "end": 296.5,
     "text": "She was a strong, well-made animal, of a bright dun color, beautifully dappled, and with a dark-brown mane and tail.",
     "translation": "Cô là một con ngựa khỏe khoắn, vóc dáng cân đối, bộ lông nâu vàng sáng có những đốm vằn rất đẹp, bờm và đuôi màu nâu sẫm.",
-    "para": 10
+    "para": 10,
+    "viStart": 198.54,
+    "viEnd": 203.34
   },
   {
     "start": 297.54,
     "end": 302.9,
     "text": "There was no high breeding about her, but she was very pretty and remarkably sweet-tempered and willing.",
     "translation": "Cô không thuộc giống quý tộc, nhưng rất xinh xắn, tính tình dịu dàng và ngoan ngoãn lạ thường.",
-    "para": 10
+    "para": 10,
+    "viStart": 203.64,
+    "viEnd": 207.12
   },
   {
     "start": 304.44,
     "end": 309.56,
     "text": "Still, there was an anxious look about her eye, by which I knew that she had some trouble.",
     "translation": "Dẫu vậy, nơi khóe mắt cô vẫn phảng phất một nét lo âu, khiến tôi biết cô đang mang trong lòng nỗi khổ tâm nào đó.",
-    "para": 10
+    "para": 10,
+    "viStart": 207.42,
+    "viEnd": 211.74
   },
   {
     "start": 311.44,
     "end": 321.52,
     "text": "The first time we went out together I thought she had a very odd pace; she seemed to go partly a trot, partly a canter, three or four paces, and then a little jump forward.",
     "translation": "Lần đầu tiên đi làm cùng nhau, tôi thấy dáng chạy của cô rất kỳ lạ; cô dường như vừa chạy kiệu vừa phi nước nhỏ, đi được ba bốn bước lại hơi nhảy chồm lên phía trước một cái.",
-    "para": 10
+    "para": 10,
+    "viStart": 212.04,
+    "viEnd": 218.16
   },
   {
     "start": 323.0,
     "end": 327.54,
     "text": "It was very unpleasant for any horse who pulled with her, and made me quite fidgety.",
     "translation": "Điều đó thật khó chịu đối với bất kỳ con ngựa nào kéo xe cặp cùng cô, khiến tôi cứ bồn chồn không yên.",
-    "para": 11
+    "para": 11,
+    "viStart": 218.66,
+    "viEnd": 222.42
   },
   {
     "start": 328.38,
     "end": 332.88,
     "text": "When we got home I asked her what made her go in that odd, awkward way.",
     "translation": "Khi về đến chuồng, tôi hỏi cô điều gì khiến cô chạy theo kiểu kỳ quặc và gượng gạo như vậy.",
-    "para": 11
+    "para": 11,
+    "viStart": 222.72,
+    "viEnd": 226.08
   },
   {
     "start": 334.3,
     "end": 339.66,
     "text": "“Ah,” she said in a troubled manner, “I know my paces are very bad, but what can I do?",
     "translation": "“Ôi,” cô đáp với vẻ buồn bã, “mình biết dáng chạy của mình tệ lắm, nhưng biết làm sao được?",
-    "para": 12
+    "para": 12,
+    "viStart": 226.58,
+    "viEnd": 230.18
   },
   {
     "start": 339.92,
     "end": 343.32,
     "text": "It really is not my fault; it is just because my legs are so short.",
     "translation": "Thật sự không phải lỗi của mình đâu; chỉ tại chân mình ngắn quá thôi.",
-    "para": 12
+    "para": 12,
+    "viStart": 230.48,
+    "viEnd": 233.12
   },
   {
     "start": 343.82,
     "end": 352.1,
     "text": "I stand nearly as high as you, but your legs are a good three inches longer above your knee than mine, and of course you can take a much longer step and go much faster.",
     "translation": "Mình đứng cao gần bằng cậu, nhưng phần chân trên đầu gối của cậu dài hơn mình đến ba tấc Anh, nên tất nhiên cậu bước sải dài hơn và chạy nhanh hơn nhiều.",
-    "para": 12
+    "para": 12,
+    "viStart": 233.42,
+    "viEnd": 239.02
   },
   {
     "start": 352.68,
     "end": 354.26,
     "text": "You see I did not make myself.",
     "translation": "Cậu thấy đấy, mình đâu có tự tạo ra thân hình của mình.",
-    "para": 12
+    "para": 12,
+    "viStart": 239.32,
+    "viEnd": 241.44
   },
   {
     "start": 354.26,
     "end": 358.14,
     "text": "I wish I could have done so; I would have had long legs then.",
     "translation": "Giá mà mình tự chọn được, mình đã chọn đôi chân thật dài rồi.",
-    "para": 12
+    "para": 12,
+    "viStart": 241.74,
+    "viEnd": 244.06
   },
   {
     "start": 358.46,
     "end": 362.5,
     "text": "All my troubles come from my short legs,” said Peggy, in a desponding tone.",
     "translation": "Mọi nỗi khổ của mình đều xuất phát từ đôi chân ngắn này cả,” Peggy nói bằng giọng chán nản.",
-    "para": 12
+    "para": 12,
+    "viStart": 244.36,
+    "viEnd": 247.8
   },
   {
     "start": 364.64,
     "end": 368.98,
     "text": "“But how is it,” I said, “when you are so strong and good-tempered and willing?”",
     "translation": "“Nhưng tại sao lại thế,” tôi hỏi, “khi mà cậu khỏe mạnh, hiền lành và chăm chỉ đến vậy?”",
-    "para": 13
+    "para": 13,
+    "viStart": 248.3,
+    "viEnd": 251.86
   },
   {
     "start": 370.28,
     "end": 379.26,
     "text": "“Why, you see,” said she, “men will go so fast, and if one can't keep up to other horses it is nothing but whip, whip, whip, all the time.",
     "translation": "“Thì cậu biết đấy,” cô đáp, “con người lúc nào cũng muốn đi thật nhanh, và nếu mình không theo kịp những con ngựa khác thì chẳng còn gì ngoài roi, roi, và roi suốt dọc đường.",
-    "para": 14
+    "para": 14,
+    "viStart": 252.36,
+    "viEnd": 258.68
   },
   {
     "start": 379.54,
     "end": 384.28,
     "text": "And so I have had to keep up as I could, and have got into this ugly shuffling pace.",
     "translation": "Thế nên mình phải cố gắng bám theo hết sức có thể, và dần dà nhiễm phải cái dáng chạy lật đật xấu xí này.",
-    "para": 14
+    "para": 14,
+    "viStart": 258.98,
+    "viEnd": 263.1
   },
   {
     "start": 385.0,
     "end": 391.98,
     "text": "It was not always so; when I lived with my first master I always went a good regular trot, but then he was not in such a hurry.",
     "translation": "Trước kia mình đâu có thế; hồi sống với ông chủ đầu tiên, mình luôn chạy nước kiệu rất đều đặn, bởi ông ấy chẳng bao giờ vội vã như vậy.",
-    "para": 14
+    "para": 14,
+    "viStart": 263.4,
+    "viEnd": 268.4
   },
   {
     "start": 392.56,
     "end": 396.86,
     "text": "He was a young clergyman in the country, and a good, kind master he was.",
     "translation": "Ông là một vị mục sư trẻ ở vùng quê, một ông chủ vô cùng tốt bụng và hiền hậu.",
-    "para": 14
+    "para": 14,
+    "viStart": 268.7,
+    "viEnd": 271.94
   },
   {
     "start": 397.34,
     "end": 404.14,
     "text": "He had two churches a good way apart, and a great deal of work, but he never scolded or whipped me for not going faster.",
     "translation": "Ông coi sóc hai nhà thờ cách nhau khá xa và có rất nhiều việc phải làm, nhưng chưa bao giờ ông mắng mỏ hay đánh roi mình vì không chạy nhanh hơn.",
-    "para": 14
+    "para": 14,
+    "viStart": 272.24,
+    "viEnd": 277.48
   },
   {
     "start": 404.8,
     "end": 406.52,
     "text": "He was very fond of me.",
     "translation": "Ông quý mình lắm.",
-    "para": 14
+    "para": 14,
+    "viStart": 277.78,
+    "viEnd": 278.5
   },
   {
     "start": 407.0,
     "end": 412.54,
     "text": "I only wish I was with him now; but he had to leave and go to a large town, and then I was sold to a farmer.",
     "translation": "Mình chỉ ước gì bây giờ vẫn được ở bên ông; nhưng ông phải chuyển đến một thành phố lớn, và thế là mình bị bán cho một lão nông.",
-    "para": 14
+    "para": 14,
+    "viStart": 278.8,
+    "viEnd": 283.72
   },
   {
     "start": 413.84,
     "end": 419.12,
     "text": "“Some farmers, you know, are capital masters; but I think this one was a low sort of man.",
     "translation": "“Cậu biết đấy, có những người nông dân là những ông chủ tuyệt vời; nhưng mình nghĩ lão này thuộc hạng người tầm thường.",
-    "para": 15
+    "para": 15,
+    "viStart": 284.22,
+    "viEnd": 288.26
   },
   {
     "start": 419.66,
     "end": 424.4,
     "text": "He cared nothing about good horses or good driving; he only cared for going fast.",
     "translation": "Lão chẳng quan tâm gì đến ngựa tốt hay cách đánh xe tử tế; lão chỉ quan tâm đến việc chạy cho thật nhanh.",
-    "para": 15
+    "para": 15,
+    "viStart": 288.56,
+    "viEnd": 292.68
   },
   {
     "start": 425.3,
     "end": 433.02,
     "text": "I went as fast as I could, but that would not do, and he was always whipping; so I got into this way of making a spring forward to keep up.",
     "translation": "Mình đã chạy nhanh hết sức có thể, nhưng chừng ấy vẫn chưa vừa lòng lão, và lão cứ quất roi liên hồi; thế là mình mới sinh ra cái thói nhảy chồm về phía trước để cố đuổi kịp.",
-    "para": 15
+    "para": 15,
+    "viStart": 292.98,
+    "viEnd": 299.46
   },
   {
     "start": 433.88,
     "end": 438.34,
     "text": "On market nights he used to stay very late at the inn, and then drive home at a gallop.",
     "translation": "Vào những tối phiên chợ, lão thường nán lại quán trọ rất khuya rồi mới phi nước đại về nhà.",
-    "para": 15
+    "para": 15,
+    "viStart": 299.76,
+    "viEnd": 302.96
   },
   {
     "start": 439.56,
     "end": 447.68,
     "text": "“One dark night he was galloping home as usual, when all of a sudden the wheel came against some great heavy thing in the road, and turned the gig over in a minute.",
     "translation": "“Một đêm tối trời nọ, lão đang thúc mình phi nước đại về nhà như mọi khi thì bất thình lình bánh xe va phải một vật gì đó rất to và nặng trên đường, làm chiếc xe hai bánh lật nhào ngay lập tức.",
-    "para": 16
+    "para": 16,
+    "viStart": 303.46,
+    "viEnd": 310.62
   },
   {
     "start": 448.46,
     "end": 452.02,
     "text": "He was thrown out and his arm broken, and some of his ribs, I think.",
     "translation": "Lão bị hất văng ra ngoài, gãy một cánh tay và hình như gãy cả mấy chiếc xương sườn nữa.",
-    "para": 16
+    "para": 16,
+    "viStart": 310.92,
+    "viEnd": 314.24
   },
   {
     "start": 452.72,
     "end": 456.18,
     "text": "At any rate, it was the end of my living with him, and I was not sorry.",
     "translation": "Dù sao thì chuyện đó cũng chấm dứt quãng thời gian mình phải sống với lão, và mình chẳng lấy làm tiếc chút nào.",
-    "para": 16
+    "para": 16,
+    "viStart": 314.54,
+    "viEnd": 318.22
   },
   {
     "start": 456.94,
     "end": 461.48,
     "text": "But you see it will be the same everywhere for me, if men must go so fast.",
     "translation": "Nhưng cậu thấy đấy, ở đâu với mình cũng sẽ thế thôi nếu con người cứ nhất định phải đi thật nhanh.",
-    "para": 16
+    "para": 16,
+    "viStart": 318.52,
+    "viEnd": 322.32
   },
   {
     "start": 462.1,
     "end": 464.56,
     "text": "I wish my legs were longer!”",
     "translation": "Mình ước gì chân mình dài hơn!”",
-    "para": 16
+    "para": 16,
+    "viStart": 322.62,
+    "viEnd": 323.86
   },
   {
     "start": 465.32,
     "end": 465.92,
     "text": "Poor Peggy!",
     "translation": "Peggy tội nghiệp!",
-    "para": 17
+    "para": 17,
+    "viStart": 324.36,
+    "viEnd": 325.08
   },
   {
     "start": 466.7,
     "end": 477.46,
     "text": "I was very sorry for her, and I could not comfort her, for I knew how hard it was upon slow-paced horses to be put with fast ones; all the whipping comes to their share, and they can't help it.",
     "translation": "Tôi thấy thương cô ấy vô cùng mà chẳng biết an ủi thế nào, vì tôi hiểu rõ nỗi khổ của những con ngựa bước chậm khi phải đi cặp với những con chạy nhanh; mọi lằn roi đều trút cả lên lưng chúng mà chúng chẳng thể làm gì khác được.",
-    "para": 17
+    "para": 17,
+    "viStart": 325.38,
+    "viEnd": 333.94
   },
   {
     "start": 478.58,
     "end": 490.18,
     "text": "She was often used in the phaeton, and was very much liked by some of the ladies, because she was so gentle; and some time after this she was sold to two ladies who drove themselves, and wanted a safe, good horse.",
     "translation": "Cô thường được dùng để kéo chiếc xe mui trần bốn bánh và rất được lòng một số quý bà nhờ tính tình hiền hậu; ít lâu sau đó, cô được bán cho hai quý bà tự đánh xe, những người đang muốn tìm một con ngựa ngoan ngoãn và an toàn.",
-    "para": 18
+    "para": 18,
+    "viStart": 334.44,
+    "viEnd": 342.64
   },
   {
     "start": 491.64,
     "end": 498.4,
     "text": "I met her several times out in the country, going a good steady pace, and looking as gay and contented as a horse could be.",
     "translation": "Tôi đã vài lần tình cờ gặp lại cô ở vùng quê, đang chạy với tốc độ đều đặn thoải mái, trông vui vẻ và mãn nguyện hết mức có thể.",
-    "para": 19
+    "para": 19,
+    "viStart": 343.14,
+    "viEnd": 348.34
   },
   {
     "start": 499.02,
     "end": 502.4,
     "text": "I was very glad to see her, for she deserved a good place.",
     "translation": "Tôi mừng cho cô ấy lắm, vì cô xứng đáng có được một mái nhà tốt đẹp.",
-    "para": 19
+    "para": 19,
+    "viStart": 348.64,
+    "viEnd": 351.24
   },
   {
     "start": 504.5,
     "end": 507.32,
     "text": "After she left us another horse came in her stead.",
     "translation": "Sau khi cô rời đi, một chú ngựa khác đến thế chỗ cô.",
-    "para": 20
+    "para": 20,
+    "viStart": 351.74,
+    "viEnd": 354.14
   },
   {
     "start": 507.88,
     "end": 513.44,
     "text": "He was young, and had a bad name for shying and starting, by which he had lost a good place.",
     "translation": "Chú còn trẻ, và mang tiếng xấu là hay giật mình hoảng sợ, cũng vì thế mà chú đã mất một chỗ ở rất tốt.",
-    "para": 20
+    "para": 20,
+    "viStart": 354.44,
+    "viEnd": 358.8
   },
   {
     "start": 514.04,
     "end": 515.98,
     "text": "I asked him what made him shy.",
     "translation": "Tôi hỏi chú điều gì khiến chú hay giật mình như vậy.",
-    "para": 20
+    "para": 20,
+    "viStart": 359.1,
+    "viEnd": 360.9
   },
   {
     "start": 517.48,
     "end": 519.6,
     "text": "“Well, I hardly know,” he said.",
     "translation": "“Chà, mình cũng chẳng rõ nữa,” chú nói.",
-    "para": 21
+    "para": 21,
+    "viStart": 361.4,
+    "viEnd": 363.0
   },
   {
     "start": 520.1,
     "end": 539.18,
     "text": "“I was timid when I was young, and was a good deal frightened several times, and if I saw anything strange I used to turn and look at it--you see, with our blinkers one can't see or understand what a thing is unless one looks round--and then my master always gave me a whipping, which of course made me start on, and did not make me less afraid.",
     "translation": "“Hồi còn nhỏ mình vốn nhút nhát, lại mấy lần bị dọa cho hoảng vía, nên hễ thấy vật gì lạ là mình hay quay lại nhìn cho rõ, cậu biết đấy, đeo miếng che mắt thế này thì làm sao thấy hay hiểu được vật gì nếu không quay đầu nhìn; thế nhưng ông chủ mình lúc nào cũng quất roi tới tấp, tất nhiên làm mình giật mình lao đi chứ chẳng giúp mình bớt sợ chút nào.",
-    "para": 21
+    "para": 21,
+    "viStart": 363.3,
+    "viEnd": 376.56
   },
   {
     "start": 540.28,
     "end": 550.2,
     "text": "I think if he would have let me just look at things quietly, and see that there was nothing to hurt me, it would have been all right, and I should have got used to them.",
     "translation": "Mình nghĩ nếu ông ấy cứ để mình bình tĩnh quan sát mọi vật và nhận ra chẳng có gì làm hại mình cả, thì mọi chuyện đã ổn và mình đã quen dần với chúng rồi.",
-    "para": 21
+    "para": 21,
+    "viStart": 376.86,
+    "viEnd": 382.58
   },
   {
     "start": 551.12,
     "end": 558.56,
     "text": "One day an old gentleman was riding with him, and a large piece of white paper or rag blew across just on one side of me.",
     "translation": "Một hôm có một quý ông lớn tuổi cùng đi với ông ấy, và một mảnh giấy trắng hay miếng giẻ lớn bất ngờ bay ngang ngay bên cạnh mình.",
-    "para": 21
+    "para": 21,
+    "viStart": 382.88,
+    "viEnd": 387.76
   },
   {
     "start": 558.8,
     "end": 560.26,
     "text": "I shied and started forward.",
     "translation": "Mình giật mình chồm vọt lên phía trước.",
-    "para": 21
+    "para": 21,
+    "viStart": 388.06,
+    "viEnd": 389.42
   },
   {
     "start": 560.94,
     "end": 565.96,
     "text": "My master as usual whipped me smartly, but the old man cried out, 'You're wrong!",
     "translation": "Ông chủ mình như thường lệ liền quất cho mình một roi đau điếng, nhưng ông lão kia quát lên: ‘Anh làm sai rồi!",
-    "para": 21
+    "para": 21,
+    "viStart": 389.72,
+    "viEnd": 393.56
   },
   {
     "start": 566.44,
     "end": 567.16,
     "text": "you're wrong!",
     "translation": "Anh sai rồi!",
-    "para": 21
+    "para": 21,
+    "viStart": 393.86,
+    "viEnd": 394.58
   },
   {
     "start": 567.46,
     "end": 574.22,
     "text": "You should never whip a horse for shying; he shies because he is frightened, and you only frighten him more and make the habit worse.'",
     "translation": "Không bao giờ được đánh roi một con ngựa chỉ vì nó giật mình; nó giật mình vì nó sợ, anh đánh chỉ làm nó sợ thêm và khiến thói quen ấy càng nặng hơn thôi.’",
-    "para": 21
+    "para": 21,
+    "viStart": 394.88,
+    "viEnd": 400.96
   },
   {
     "start": 575.32,
     "end": 577.48,
     "text": "So I suppose all men don't do so.",
     "translation": "Vậy nên mình đoán không phải con người nào cũng hành xử như thế.",
-    "para": 21
+    "para": 21,
+    "viStart": 401.26,
+    "viEnd": 403.66
   },
   {
     "start": 578.08,
     "end": 586.04,
     "text": "I am sure I don't want to shy for the sake of it; but how should one know what is dangerous and what is not, if one is never allowed to get used to anything?",
     "translation": "Mình chắc chắn chẳng hề muốn tự dưng giật mình làm gì; nhưng làm sao biết được thứ gì nguy hiểm, thứ gì không nếu chẳng bao giờ được phép làm quen với bất cứ thứ gì?",
-    "para": 21
+    "para": 21,
+    "viStart": 403.96,
+    "viEnd": 409.84
   },
   {
     "start": 586.7,
     "end": 588.74,
     "text": "I am never afraid of what I know.",
     "translation": "Mình chẳng bao giờ sợ những gì mình đã biết rõ.",
-    "para": 21
+    "para": 21,
+    "viStart": 410.14,
+    "viEnd": 411.86
   },
   {
     "start": 589.5,
     "end": 603.22,
     "text": "Now I was brought up in a park where there were deer; of course I knew them as well as I did a sheep or a cow, but they are not common, and I know many sensible horses who are frightened at them, and who kick up quite a shindy before they will pass a paddock where there are deer.”",
     "translation": "Như hồi nhỏ mình lớn lên trong một công viên có nuôi hươu; tất nhiên mình quen thuộc với lũ hươu chẳng khác gì cừu hay bò, nhưng loài ấy không phổ biến, nên mình biết nhiều con ngựa rất khôn ngoan vẫn hoảng sợ khi thấy chúng, và làm ầm ĩ cả lên chẳng chịu đi qua bãi rào có nuôi hươu.”",
-    "para": 21
+    "para": 21,
+    "viStart": 412.16,
+    "viEnd": 422.34
   },
   {
     "start": 604.98,
     "end": 613.04,
     "text": "I knew what my companion said was true, and I wished that every young horse had as good masters as Farmer Grey and Squire Gordon.",
     "translation": "Tôi biết những điều người bạn đồng hành của mình nói hoàn toàn đúng, và tôi thầm ước sao mọi chú ngựa non đều gặp được những ông chủ tốt như Farmer Grey và Điền chủ Gordon.",
-    "para": 22
+    "para": 22,
+    "viStart": 422.84,
+    "viEnd": 428.96
   },
   {
     "start": 615.58,
     "end": 618.52,
     "text": "Of course we sometimes came in for good driving here.",
     "translation": "Tất nhiên đôi khi ở đây chúng tôi cũng gặp được những người đánh xe rất giỏi.",
-    "para": 23
+    "para": 23,
+    "viStart": 429.46,
+    "viEnd": 432.02
   },
   {
     "start": 619.0,
     "end": 623.82,
     "text": "I remember one morning I was put into the light gig, and taken to a house in Pulteney Street.",
     "translation": "Tôi nhớ một buổi sáng nọ, tôi được thắng vào chiếc xe hai bánh nhẹ và đưa đến một ngôi nhà trên phố Pulteney Street.",
-    "para": 23
+    "para": 23,
+    "viStart": 432.32,
+    "viEnd": 436.56
   },
   {
     "start": 624.6,
     "end": 633.6,
     "text": "Two gentlemen came out; the taller of them came round to my head; he looked at the bit and bridle, and just shifted the collar with his hand, to see if it fitted comfortably.",
     "translation": "Hai quý ông bước ra; người cao hơn đi vòng tới trước đầu tôi, kiểm tra hàm thiếc và dây cương, rồi khẽ chỉnh lại vòng cổ bằng tay để xem nó có vừa vặn thoải mái không.",
-    "para": 23
+    "para": 23,
+    "viStart": 436.86,
+    "viEnd": 443.14
   },
   {
     "start": 635.08,
     "end": 637.64,
     "text": "“Do you consider this horse wants a curb?”",
     "translation": "“Anh có nghĩ con ngựa này cần đeo dây xích hàm thiếc không?”",
-    "para": 24
+    "para": 24,
+    "viStart": 443.64,
+    "viEnd": 445.72
   },
   {
     "start": 637.64,
     "end": 638.32,
     "text": "he said to the hostler.",
     "translation": "Ông hỏi người giữ ngựa.",
-    "para": 24
+    "para": 24,
+    "viStart": 446.02,
+    "viEnd": 446.94
   },
   {
     "start": 639.84,
     "end": 650.26,
     "text": "“Well,” said the man, “I should say he would go just as well without; he has an uncommon good mouth, and though he has a fine spirit he has no vice; but we generally find people like the curb.”",
     "translation": "“Thưa ông,” người giữ ngựa đáp, “tôi cho rằng không đeo nó vẫn chạy tốt như thường; miệng nó nhạy cảm tuyệt vời, và tuy có khí phách nhưng nó chẳng có tật xấu nào cả; chỉ là chúng tôi thường thấy khách thích dùng dây xích hàm thiếc thôi.”",
-    "para": 25
+    "para": 25,
+    "viStart": 447.44,
+    "viEnd": 455.78
   },
   {
     "start": 651.36,
     "end": 656.58,
     "text": "“I don't like it,” said the gentleman; “be so good as to take it off, and put the rein in at the cheek.",
     "translation": "“Tôi không thích thứ đó,” vị quý ông nói. “Phiền anh tháo nó ra và cài dây cương vào móc bên má nhé.",
-    "para": 26
+    "para": 26,
+    "viStart": 456.28,
+    "viEnd": 460.28
   },
   {
     "start": 657.1,
     "end": 660.68,
     "text": "An easy mouth is a great thing on a long journey, is it not, old fellow?”",
     "translation": "Một cái miệng thoải mái rất quan trọng trên một chặng đường dài, phải không nào, anh bạn già?”",
-    "para": 26
+    "para": 26,
+    "viStart": 460.58,
+    "viEnd": 463.94
   },
   {
     "start": 660.68,
     "end": 662.48,
     "text": "he said, patting my neck.",
     "translation": "Ông nói, tay vỗ nhẹ lên cổ tôi.",
-    "para": 26
+    "para": 26,
+    "viStart": 464.24,
+    "viEnd": 465.8
   },
   {
     "start": 664.0,
     "end": 666.66,
     "text": "Then he took the reins, and they both got up.",
     "translation": "Rồi ông cầm dây cương, và cả hai người cùng bước lên xe.",
-    "para": 27
+    "para": 27,
+    "viStart": 466.3,
+    "viEnd": 468.66
   },
   {
     "start": 667.24,
     "end": 677.0,
     "text": "I can remember now how quietly he turned me round, and then with a light feel of the rein, and drawing the whip gently across my back, we were off.",
     "translation": "Đến tận bây giờ tôi vẫn còn nhớ ông đã quay đầu xe nhẹ nhàng biết bao, rồi chỉ bằng một cảm giác khẽ khàng trên dây cương và một nét lướt êm ái của cây roi ngang lưng tôi, chúng tôi đã lên đường.",
-    "para": 27
+    "para": 27,
+    "viStart": 468.96,
+    "viEnd": 476.56
   },
   {
     "start": 678.34,
     "end": 681.24,
     "text": "I arched my neck and set off at my best pace.",
     "translation": "Tôi cong cổ duyên dáng và sải bước với dáng chạy đẹp nhất của mình.",
-    "para": 28
+    "para": 28,
+    "viStart": 477.06,
+    "viEnd": 479.42
   },
   {
     "start": 681.86,
     "end": 685.6,
     "text": "I found I had some one behind me who knew how a good horse ought to be driven.",
     "translation": "Tôi biết phía sau mình đang có một người thực sự hiểu cách điều khiển một con ngựa tốt.",
-    "para": 28
+    "para": 28,
+    "viStart": 479.72,
+    "viEnd": 482.64
   },
   {
     "start": 685.6,
     "end": 690.08,
     "text": "It seemed like old times again, and made me feel quite gay.",
     "translation": "Cảm giác ấy cứ như những ngày xưa đẹp đẽ đã quay trở lại, khiến lòng tôi vui phơi phới.",
-    "para": 28
+    "para": 28,
+    "viStart": 482.94,
+    "viEnd": 486.38
   },
   {
     "start": 691.34,
     "end": 701.86,
     "text": "This gentleman took a great liking to me, and after trying me several times with the saddle he prevailed upon my master to sell me to a friend of his, who wanted a safe, pleasant horse for riding.",
     "translation": "Vị quý ông ấy rất có cảm tình với tôi, và sau vài lần thử cưỡi tôi có yên, ông đã thuyết phục ông chủ bán tôi lại cho một người bạn của ông đang cần một con ngựa an toàn, dễ chịu để cưỡi.",
-    "para": 29
+    "para": 29,
+    "viStart": 486.88,
+    "viEnd": 494.44
   },
   {
     "start": 702.84,
     "end": 707.4,
     "text": "And so it came to pass that in the summer I was sold to Mr. Barry.",
     "translation": "Và thế là vào mùa hè năm ấy, tôi được bán cho Mr. Barry.",
-    "para": 29
+    "para": 29,
+    "viStart": 494.74,
+    "viEnd": 497.3
   }
 ]

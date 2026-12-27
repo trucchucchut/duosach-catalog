@@ -337,7 +337,9 @@
       "sentenceCount": 104,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_29_sewell_64kb.mp3",
       "durationMs": 716608,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/29_Cockneys.vi.mp3",
+      "durationMsVi": 497616
     },
     {
       "index": 30,
