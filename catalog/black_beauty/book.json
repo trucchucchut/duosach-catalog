@@ -95,7 +95,9 @@
       "sentenceCount": 64,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_07_sewell_64kb.mp3",
       "durationMs": 519889,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/07_Ginger.vi.mp3",
+      "durationMsVi": 352440
     },
     {
       "index": 8,
@@ -395,7 +397,9 @@
       "sentenceCount": 53,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_33_sewell_64kb.mp3",
       "durationMs": 468234,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/33_A_London_Cab_Horse.vi.mp3",
+      "durationMsVi": 297912
     },
     {
       "index": 34,
