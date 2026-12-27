@@ -160,7 +160,9 @@
       "sentenceCount": 58,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_12_sewell_64kb.mp3",
       "durationMs": 394315,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/12_A_Stormy_Day.vi.mp3",
+      "durationMsVi": 252576
     },
     {
       "index": 13,
@@ -171,7 +173,9 @@
       "sentenceCount": 39,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_13_sewell_64kb.mp3",
       "durationMs": 324828,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/13_The_Devil_s_Trade_Mark.vi.mp3",
+      "durationMsVi": 222000
     },
     {
       "index": 14,
@@ -457,7 +461,9 @@
       "sentenceCount": 34,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_37_sewell_64kb.mp3",
       "durationMs": 388557,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/37_The_Golden_Rule.vi.mp3",
+      "durationMsVi": 252120
     },
     {
       "index": 38,
