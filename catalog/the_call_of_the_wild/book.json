@@ -17,7 +17,9 @@
       "sentenceCount": 196,
       "audioUrl": "https://www.archive.org/download/callofthewild_tc_1010_librivox/callofthewild_1_london_64kb.mp3",
       "durationMs": 1506978,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_call_of_the_wild/01_Into_the_Primitive.vi.mp3",
+      "durationMsVi": 934224
     },
     {
       "index": 2,
