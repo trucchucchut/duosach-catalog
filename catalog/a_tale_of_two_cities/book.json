@@ -17,7 +17,9 @@
       "sentenceCount": 20,
       "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_01_dickens_64kb.mp3",
       "durationMs": 409000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_tale_of_two_cities/01_B1_The_Period.vi.mp3",
+      "durationMsVi": 235368
     },
     {
       "index": 2,
@@ -507,5 +509,6 @@
   "librivoxId": 510,
   "totalTime": "14:59:35",
   "whisperAligned": true,
-  "coverFile": "cover.jpg"
+  "coverFile": "cover.jpg",
+  "narratorVi": "Kim Thanh (VieNeu-TTS v3 Turbo · 2.0x)"
 }
