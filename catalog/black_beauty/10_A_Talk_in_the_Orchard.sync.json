@@ -4,489 +4,629 @@
     "end": 12.82,
     "text": "Chapter 10: A Talk in the Orchard",
     "translation": "Chương 10: Cuộc trò chuyện trong vườn cây ăn quả",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.76
   },
   {
     "start": 13.88,
     "end": 19.76,
     "text": "Ginger and I were not of the regular tall carriage horse breed, we had more of the racing blood in us.",
     "translation": "Ginger và tôi không thuộc giống ngựa kéo xe cao lớn thông thường, trong người chúng tôi có nhiều dòng máu ngựa đua hơn.",
-    "para": 1
+    "para": 1,
+    "viStart": 2.26,
+    "viEnd": 6.3
   },
   {
     "start": 20.4,
     "end": 38.48,
     "text": "We stood about fifteen and a half hands high; we were therefore just as good for riding as we were for driving, and our master used to say that he disliked either horse or man that could do but one thing; and as he did not want to show off in London parks, he preferred a more active and useful kind of horse.",
     "translation": "Chúng tôi cao khoảng mười lăm gang rưỡi; vì vậy chúng tôi cưỡi cũng giỏi mà kéo xe cũng cừ, và ông chủ của chúng tôi vẫn thường bảo ông không thích ngựa hay người mà chỉ biết làm mỗi một việc; vả lại vì ông không có ý định khoe khoang trong các công viên ở London, ông thích một giống ngựa lanh lợi và hữu ích hơn.",
-    "para": 1
+    "para": 1,
+    "viStart": 6.6,
+    "viEnd": 18.18
   },
   {
     "start": 39.38,
     "end": 49.26,
     "text": "As for us, our greatest pleasure was when we were saddled for a riding party; the master on Ginger, the mistress on me, and the young ladies on Sir Oliver and Merrylegs.",
     "translation": "Về phần chúng tôi, niềm vui lớn nhất là những khi được đóng yên cho một buổi cưỡi ngựa dạo chơi: ông chủ cưỡi Ginger, bà chủ cưỡi tôi, còn các cô chủ nhỏ thì cưỡi Sir Oliver và Merrylegs.",
-    "para": 1
+    "para": 1,
+    "viStart": 18.48,
+    "viEnd": 25.68
   },
   {
     "start": 50.84,
     "end": 56.22,
     "text": "It was so cheerful to be trotting and cantering all together that it always put us in high spirits.",
     "translation": "Cùng nhau chạy nước kiệu và phi nước đại nhẹ vui vẻ đến nỗi lúc nào cũng khiến tinh thần chúng tôi phấn chấn hẳn lên.",
-    "para": 1
+    "para": 1,
+    "viStart": 25.98,
+    "viEnd": 30.22
   },
   {
     "start": 57.12,
     "end": 68.46,
     "text": "I had the best of it, for I always carried the mistress; her weight was little, her voice was sweet, and her hand was so light on the rein that I was guided almost without feeling it.",
     "translation": "Tôi là đứa sướng nhất, vì tôi luôn được cõng bà chủ; người bà nhẹ bẫng, giọng bà ngọt ngào, còn bàn tay bà cầm cương thì nhẹ nhàng đến nỗi tôi hiểu hướng đi mà gần như chẳng cảm thấy lực kéo nào.",
-    "para": 1
+    "para": 1,
+    "viStart": 30.52,
+    "viEnd": 38.0
   },
   {
     "start": 69.0,
     "end": 69.3,
     "text": "Oh!",
     "translation": "Ôi!",
-    "para": 2
+    "para": 2,
+    "viStart": 38.5,
+    "viEnd": 38.82
   },
   {
     "start": 69.66,
     "end": 80.6,
     "text": "if people knew what a comfort to horses a light hand is, and how it keeps a good mouth and a good temper, they surely would not chuck, and drag, and pull at the rein as they often do.",
     "translation": "giá mà con người biết được một bàn tay cầm cương nhẹ nhàng mang lại sự dễ chịu đến nhường nào cho loài ngựa, và nó giúp giữ cho miệng ngựa nhạy bén cùng tính tình êm dịu ra sao, thì hẳn họ đã không giật, lôi và kéo mạnh dây cương như họ vẫn thường làm.",
-    "para": 2
+    "para": 2,
+    "viStart": 39.12,
+    "viEnd": 48.74
   },
   {
     "start": 81.5,
     "end": 92.1,
     "text": "Our mouths are so tender that where they have not been spoiled or hardened with bad or ignorant treatment, they feel the slightest movement of the driver's hand, and we know in an instant what is required of us.",
     "translation": "Miệng của chúng tôi vốn vô cùng nhạy cảm, đến nỗi nếu chưa bị làm hỏng hay chai sạn bởi cách đối xử thô bạo hay thiếu hiểu biết, thì chỉ cần một cử động khẽ nhất từ bàn tay người cầm cương, chúng tôi cũng cảm nhận được ngay và lập tức hiểu mình cần phải làm gì.",
-    "para": 2
+    "para": 2,
+    "viStart": 49.04,
+    "viEnd": 58.86
   },
   {
     "start": 93.0,
     "end": 100.6,
     "text": "My mouth has never been spoiled, and I believe that was why the mistress preferred me to Ginger, although her paces were certainly quite as good.",
     "translation": "Miệng tôi chưa bao giờ bị làm hỏng, và tôi tin đó là lý do bà chủ thích cưỡi tôi hơn Ginger, dù bước chạy của cô ấy chắc chắn cũng đẹp chẳng kém gì tôi.",
-    "para": 2
+    "para": 2,
+    "viStart": 59.16,
+    "viEnd": 64.88
   },
   {
     "start": 101.34,
     "end": 113.5,
     "text": "She used often to envy me, and said it was all the fault of breaking in, and the gag bit in London, that her mouth was not so perfect as mine; and then old Sir Oliver would say, “There, there!",
     "translation": "Cô ấy thường ghen tị với tôi, và bảo tất cả là tại quá trình tập luyện cùng chiếc hàm thiếc ghìm miệng ở London nên miệng cô mới không được hoàn hảo như tôi; và mỗi lần như thế, ông già Sir Oliver lại bảo: “Thôi nào, thôi nào!",
-    "para": 2
+    "para": 2,
+    "viStart": 65.18,
+    "viEnd": 73.78
   },
   {
     "start": 113.96,
     "end": 135.62,
     "text": "don't vex yourself; you have the greatest honor; a mare that can carry a tall man of our master's weight, with all your spring and sprightly action, does not need to hold her head down because she does not carry the lady; we horses must take things as they come, and always be contented and willing so long as we are kindly used.”",
     "translation": "đừng buồn phiền làm gì; cô đang nhận được vinh dự lớn nhất đấy chứ; một cô ngựa cái có thể cõng một người đàn ông cao lớn nặng cân như ông chủ chúng ta với tất cả sự dẻo dai và bước chạy linh hoạt của cô, thì chẳng việc gì phải cúi đầu tủi thân chỉ vì không cõng bà chủ; loài ngựa chúng ta cứ đón nhận mọi chuyện đến với mình, và luôn bằng lòng, vui vẻ miễn sao được đối xử tử tế.”",
-    "para": 2
+    "para": 2,
+    "viStart": 74.08,
+    "viEnd": 88.26
   },
   {
     "start": 135.62,
     "end": 151.08,
     "text": "I had often wondered how it was that Sir Oliver had such a very short tail; it really was only six or seven inches long, with a tassel of hair hanging from it; and on one of our holidays in the orchard I ventured to ask him by what accident it was that he had lost his tail.",
     "translation": "Tôi vẫn thường thắc mắc không hiểu vì sao đuôi của Sir Oliver lại ngắn ngủn đến thế; nó thực sự chỉ dài chừng sáu hay bảy phân tây, với một chùm lông rủ xuống ở đầu; và vào một ngày nghỉ ngoài vườn cây ăn quả, tôi đánh bạo hỏi ông xem tai nạn nào đã khiến ông bị mất đuôi.",
-    "para": 3
+    "para": 3,
+    "viStart": 88.76,
+    "viEnd": 99.9
   },
   {
     "start": 152.46,
     "end": 152.96,
     "text": "“Accident!”",
     "translation": "“Tai nạn ư!”",
-    "para": 3
+    "para": 3,
+    "viStart": 100.2,
+    "viEnd": 100.84
   },
   {
     "start": 153.64,
     "end": 157.08,
     "text": "he snorted with a fierce look, “it was no accident!",
     "translation": "ông khịt mũi với ánh mắt giận dữ, “chẳng phải tai nạn nào cả!",
-    "para": 3
+    "para": 3,
+    "viStart": 101.14,
+    "viEnd": 103.54
   },
   {
     "start": 157.62,
     "end": 160.7,
     "text": "it was a cruel, shameful, cold-blooded act!",
     "translation": "Đó là một hành động tàn nhẫn, đáng hổ thẹn và máu lạnh!",
-    "para": 3
+    "para": 3,
+    "viStart": 103.84,
+    "viEnd": 105.96
   },
   {
     "start": 161.64,
     "end": 177.0,
     "text": "When I was young I was taken to a place where these cruel things were done; I was tied up, and made fast so that I could not stir, and then they came and cut off my long and beautiful tail, through the flesh and through the bone, and took it away.",
     "translation": "Hồi còn trẻ, tôi bị đưa tới một nơi chuyên làm những chuyện tàn ác ấy; tôi bị trói chặt, buộc cứng đến nỗi không nhúc nhích được, rồi họ bước tới cắt phăng chiếc đuôi dài tuyệt đẹp của tôi, cắt xuyên qua thịt, qua cả xương, rồi mang nó đi mất.",
-    "para": 3
+    "para": 3,
+    "viStart": 106.26,
+    "viEnd": 115.28
   },
   {
     "start": 178.44,
     "end": 179.38,
     "text": "“How dreadful!”",
     "translation": "“Thật kinh khủng!”",
-    "para": 4
+    "para": 4,
+    "viStart": 115.78,
+    "viEnd": 116.42
   },
   {
     "start": 179.94,
     "end": 180.7,
     "text": "I exclaimed.",
     "translation": "tôi thốt lên.",
-    "para": 4
+    "para": 4,
+    "viStart": 116.72,
+    "viEnd": 117.44
   },
   {
     "start": 181.78,
     "end": 183.1,
     "text": "“Dreadful, ah!",
     "translation": "“Kinh khủng, ôi chao!",
-    "para": 5
+    "para": 5,
+    "viStart": 117.94,
+    "viEnd": 118.74
   },
   {
     "start": 183.26,
     "end": 200.52,
     "text": "it was dreadful; but it was not only the pain, though that was terrible and lasted a long time; it was not only the indignity of having my best ornament taken from me, though that was bad; but it was this, how could I ever brush the flies off my sides and my hind legs any more?",
     "translation": "Thật vô cùng kinh khủng; nhưng không chỉ có nỗi đau đớn đâu, dù nỗi đau ấy ghê gớm và kéo dài rất lâu; cũng không chỉ là nỗi tủi nhục khi bị tước mất vật trang sức đẹp nhất của mình, dù chuyện đó cũng thật tệ hại; mà chính là điều này: làm sao tôi có thể xua ruồi khỏi hai bên sườn và hai chân sau của mình được nữa?",
-    "para": 5
+    "para": 5,
+    "viStart": 119.04,
+    "viEnd": 131.06
   },
   {
     "start": 201.98,
     "end": 214.16,
     "text": "You who have tails just whisk the flies off without thinking about it, and you can't tell what a torment it is to have them settle upon you and sting and sting, and have nothing in the world to lash them off with.",
     "translation": "Các cậu có đuôi nên cứ phe phẩy đuổi ruồi một cách tự nhiên chẳng cần nghĩ ngợi, và các cậu không thể hình dung nổi sự hành hạ khủng khiếp ra sao khi lũ ruồi đậu đầy lên người mình, châm đốt hết lần này đến lần khác, mà trên đời chẳng có lấy một thứ gì để quật đuổi chúng đi.",
-    "para": 5
+    "para": 5,
+    "viStart": 131.36,
+    "viEnd": 141.9
   },
   {
     "start": 214.6,
     "end": 220.96,
     "text": "I tell you it is a lifelong wrong, and a lifelong loss; but thank heaven, they don't do it now.”",
     "translation": "Tôi nói cho các cậu biết, đó là một sự bất công cả đời và một mất mát cả đời; nhưng tạ ơn trời, ngày nay họ không còn làm chuyện đó nữa.”",
-    "para": 5
+    "para": 5,
+    "viStart": 142.2,
+    "viEnd": 147.64
   },
   {
     "start": 221.98,
     "end": 223.76,
     "text": "“What did they do it for then?”",
     "translation": "“Vậy ngày trước họ làm thế để làm gì?”",
-    "para": 6
+    "para": 6,
+    "viStart": 148.14,
+    "viEnd": 149.7
   },
   {
     "start": 223.76,
     "end": 224.74,
     "text": "said Ginger.",
     "translation": "Ginger hỏi.",
-    "para": 6
+    "para": 6,
+    "viStart": 150.0,
+    "viEnd": 150.72
   },
   {
     "start": 225.86,
     "end": 226.82,
     "text": "“For fashion!”",
     "translation": "“Vì mốt thời thượng!”",
-    "para": 7
+    "para": 7,
+    "viStart": 151.22,
+    "viEnd": 151.94
   },
   {
     "start": 226.82,
     "end": 231.26,
     "text": "said the old horse with a stamp of his foot; “for fashion!",
     "translation": "chú ngựa già nói, dậm mạnh một chân xuống đất; “vì mốt thời thượng đấy!",
-    "para": 7
+    "para": 7,
+    "viStart": 152.24,
+    "viEnd": 154.92
   },
   {
     "start": 231.98,
     "end": 243.98,
     "text": "if you know what that means; there was not a well-bred young horse in my time that had not his tail docked in that shameful way, just as if the good God that made us did not know what we wanted and what looked best.”",
     "translation": "nếu các cậu hiểu từ đó nghĩa là gì; vào thời của tôi, chẳng có con ngựa non dòng dõi quý nào mà không bị cắt cụt đuôi theo kiểu đáng hổ thẹn như thế, cứ như thể Đấng Tạo Hóa nhân từ đã sinh ra chúng ta lại không biết chúng ta cần gì và thế nào mới là đẹp nhất vậy.”",
-    "para": 7
+    "para": 7,
+    "viStart": 155.22,
+    "viEnd": 165.28
   },
   {
     "start": 245.06,
     "end": 251.68,
     "text": "“I suppose it is fashion that makes them strap our heads up with those horrid bits that I was tortured with in London,” said Ginger.",
     "translation": "“Tôi đoán cũng chính vì mốt thời thượng mà họ buộc chặt đầu chúng ta lên bằng những bộ hàm thiếc gớm ghiếc từng hành hạ tôi ở London,” Ginger nói.",
-    "para": 8
+    "para": 8,
+    "viStart": 165.78,
+    "viEnd": 170.94
   },
   {
     "start": 252.6,
     "end": 258.58,
     "text": "“Of course it is,” said he; “to my mind, fashion is one of the wickedest things in the world.",
     "translation": "“Tất nhiên rồi,” ông đáp; “theo ý tôi, mốt thời thượng là một trong những thứ độc ác nhất trên đời.",
-    "para": 9
+    "para": 9,
+    "viStart": 171.44,
+    "viEnd": 175.4
   },
   {
     "start": 259.26,
     "end": 268.56,
     "text": "Now look, for instance, at the way they serve dogs, cutting off their tails to make them look plucky, and shearing up their pretty little ears to a point to make them both look sharp, forsooth.",
     "translation": "Cứ nhìn cách họ đối xử với loài chó mà xem, cắt cụt đuôi chúng để trông cho có vẻ gan dạ, rồi xén nhọn đôi tai nhỏ xinh xắn của chúng lên để trông cho sắc sảo, thật nực cười.",
-    "para": 9
+    "para": 9,
+    "viStart": 175.7,
+    "viEnd": 182.7
   },
   {
     "start": 269.94,
     "end": 274.56,
     "text": "I had a dear friend once, a brown terrier; 'Skye' they called her.",
     "translation": "Ngày xưa tôi có một người bạn rất thân, một cô chó sục màu nâu; họ gọi nó là ‘Skye’.",
-    "para": 9
+    "para": 9,
+    "viStart": 183.0,
+    "viEnd": 186.24
   },
   {
     "start": 274.56,
     "end": 289.64,
     "text": "She was so fond of me that she never would sleep out of my stall; she made her bed under the manger, and there she had a litter of five as pretty little puppies as need be; none were drowned, for they were a valuable kind, and how pleased she was with them!",
     "translation": "Nó quý tôi đến nỗi không bao giờ chịu ngủ ngoài chuồng của tôi; nó làm ổ ngay dưới máng cỏ, và ở đó nó sinh được một lứa năm chú chó con xinh xắn hết chỗ chê; chẳng con nào bị đem dìm nước cả, vì chúng thuộc giống quý, và nó hạnh phúc với đàn con biết bao!",
-    "para": 9
+    "para": 9,
+    "viStart": 186.54,
+    "viEnd": 196.32
   },
   {
     "start": 289.92,
     "end": 300.74,
     "text": "and when they got their eyes open and crawled about, it was a real pretty sight; but one day the man came and took them all away; I thought he might be afraid I should tread upon them.",
     "translation": "đến khi lũ cún mở mắt và bò lổm ngổm khắp nơi, cảnh tượng thật đáng yêu vô cùng; thế nhưng một hôm người đàn ông kia đến và mang tất cả chúng đi; tôi cứ tưởng ông ấy sợ tôi vô tình giẫm phải chúng.",
-    "para": 9
+    "para": 9,
+    "viStart": 196.62,
+    "viEnd": 204.18
   },
   {
     "start": 301.22,
     "end": 319.54,
     "text": "But it was not so; in the evening poor Skye brought them back again, one by one in her mouth; not the happy little things that they were, but bleeding and crying pitifully; they had all had a piece of their tails cut off, and the soft flap of their pretty little ears was cut quite off.",
     "translation": "Nhưng hóa ra không phải; đến tối, cô chó Skye tội nghiệp tha từng đứa con trở về bằng miệng; không còn là những sinh linh bé bỏng vui vẻ như trước nữa, mà toàn thân bê bết máu và kêu khóc thảm thiết; tất cả chúng đều bị cắt cụt mất một đoạn đuôi, còn vành tai mềm mại xinh xắn thì bị xén phăng đi mất.",
-    "para": 9
+    "para": 9,
+    "viStart": 204.48,
+    "viEnd": 215.9
   },
   {
     "start": 320.2,
     "end": 322.96,
     "text": "How their mother licked them, and how troubled she was, poor thing!",
     "translation": "Nhìn chó mẹ liếm láp cho đàn con mà lòng nó đau đớn biết nhường nào, tội nghiệp nó!",
-    "para": 9
+    "para": 9,
+    "viStart": 216.2,
+    "viEnd": 219.36
   },
   {
     "start": 324.32,
     "end": 325.52,
     "text": "I never forgot it.",
     "translation": "Tôi không bao giờ quên được cảnh ấy.",
-    "para": 9
+    "para": 9,
+    "viStart": 219.66,
+    "viEnd": 220.94
   },
   {
     "start": 326.22,
     "end": 336.64,
     "text": "They healed in time, and they forgot the pain, but the nice soft flap, that of course was intended to protect the delicate part of their ears from dust and injury, was gone forever.",
     "translation": "Theo thời gian vết thương cũng lành, và chúng quên đi nỗi đau, nhưng vành tai mềm mại xinh đẹp kia — thứ vốn dĩ được sinh ra để che chở phần tai mỏng manh của chúng khỏi bụi bặm và tổn thương — thì đã mất đi vĩnh viễn.",
-    "para": 9
+    "para": 9,
+    "viStart": 221.24,
+    "viEnd": 229.24
   },
   {
     "start": 337.78,
     "end": 341.46,
     "text": "Why don't they cut their own children's ears into points to make them look sharp?",
     "translation": "Sao họ không cắt tai con cái họ thành hình nhọn cho trông sắc sảo đi?",
-    "para": 9
+    "para": 9,
+    "viStart": 229.54,
+    "viEnd": 231.98
   },
   {
     "start": 342.12,
     "end": 344.82,
     "text": "Why don't they cut the end off their noses to make them look plucky?",
     "translation": "Sao họ không cắt bớt chóp mũi của chúng cho trông gan dạ đi?",
-    "para": 9
+    "para": 9,
+    "viStart": 232.28,
+    "viEnd": 234.52
   },
   {
     "start": 345.7,
     "end": 347.76,
     "text": "One would be just as sensible as the other.",
     "translation": "Làm thế thì cũng hợp lý chẳng kém gì chuyện kia đâu.",
-    "para": 9
+    "para": 9,
+    "viStart": 234.82,
+    "viEnd": 236.78
   },
   {
     "start": 348.24,
     "end": 351.42,
     "text": "What right have they to torment and disfigure God's creatures?”",
     "translation": "Họ có quyền gì mà hành hạ và làm biến dạng những sinh vật của Chúa chứ?”",
-    "para": 9
+    "para": 9,
+    "viStart": 237.08,
+    "viEnd": 239.88
   },
   {
     "start": 353.48,
     "end": 366.12,
     "text": "Sir Oliver, though he was so gentle, was a fiery old fellow, and what he said was all so new to me, and so dreadful, that I found a bitter feeling toward men rise up in my mind that I never had before.",
     "translation": "Sir Oliver tuy hiền hậu nhưng lại là một ông lão rất nóng tính, và những gì ông kể hoàn toàn mới mẻ và kinh khủng đối với tôi, đến nỗi tôi cảm thấy một nỗi cay đắng đối với loài người dâng lên trong lòng mình chưa từng có trước đây.",
-    "para": 10
+    "para": 10,
+    "viStart": 240.38,
+    "viEnd": 249.28
   },
   {
     "start": 367.46,
     "end": 375.84,
     "text": "Of course Ginger was very much excited; she flung up her head with flashing eyes and distended nostrils, declaring that men were both brutes and blockheads.",
     "translation": "Tất nhiên Ginger vô cùng kích động; cô hất tung đầu lên, đôi mắt long lên sòng sọc và hai lỗ mũi phập phồng, tuyên bố rằng loài người vừa tàn bạo lại vừa ngu xuẩn.",
-    "para": 10
+    "para": 10,
+    "viStart": 249.58,
+    "viEnd": 256.02
   },
   {
     "start": 376.88,
     "end": 379.28,
     "text": "“Who talks about blockheads?”",
     "translation": "“Ai đang nói chuyện ngu xuẩn thế?”",
-    "para": 11
+    "para": 11,
+    "viStart": 256.52,
+    "viEnd": 257.64
   },
   {
     "start": 379.28,
     "end": 385.18,
     "text": "said Merrylegs, who just came up from the old apple-tree, where he had been rubbing himself against the low branch.",
     "translation": "Merrylegs cất tiếng, cậu vừa từ chỗ cây táo già đi lại, nơi cậu đang cọ mình vào cành cây thấp.",
-    "para": 11
+    "para": 11,
+    "viStart": 257.94,
+    "viEnd": 261.74
   },
   {
     "start": 385.94,
     "end": 387.22,
     "text": "“Who talks about blockheads?",
     "translation": "“Ai đang nói chuyện ngu xuẩn thế?",
-    "para": 11
+    "para": 11,
+    "viStart": 262.04,
+    "viEnd": 263.28
   },
   {
     "start": 387.72,
     "end": 389.64,
     "text": "I believe that is a bad word.”",
     "translation": "Tôi tin đó là một từ không hay đâu nhé.”",
-    "para": 11
+    "para": 11,
+    "viStart": 263.58,
+    "viEnd": 265.18
   },
   {
     "start": 390.96,
     "end": 396.76,
     "text": "“Bad words were made for bad things,” said Ginger, and she told him what Sir Oliver had said.",
     "translation": "“Lời không hay sinh ra để nói về những việc không hay,” Ginger đáp, rồi cô kể lại cho cậu nghe những gì Sir Oliver vừa nói.",
-    "para": 12
+    "para": 12,
+    "viStart": 265.68,
+    "viEnd": 270.44
   },
   {
     "start": 397.8,
     "end": 406.98,
     "text": "“It is all true,” said Merrylegs sadly, “and I've seen that about the dogs over and over again where I lived first; but we won't talk about it here.",
     "translation": "“Chuyện đó hoàn toàn có thật,” Merrylegs buồn bã nói, “và chuyện về loài chó tôi đã chứng kiến hết lần này đến lần khác ở nơi đầu tiên tôi từng sống; nhưng chúng ta đừng nói về chuyện đó ở đây nữa.",
-    "para": 13
+    "para": 13,
+    "viStart": 270.94,
+    "viEnd": 278.26
   },
   {
     "start": 407.56,
     "end": 422.02,
     "text": "You know that master, and John and James are always good to us, and talking against men in such a place as this doesn't seem fair or grateful, and you know there are good masters and good grooms beside ours, though of course ours are the best.”",
     "translation": "Các bạn biết đấy, ông chủ, John và James lúc nào cũng tốt với chúng ta, nên nói xấu con người ở một nơi như thế này có vẻ chẳng công bằng chút nào và cũng thật vô ơn, mà các bạn biết đấy, ngoài chủ và người chăm ngựa của chúng ta ra vẫn còn nhiều người chủ tốt và người chăm ngựa tốt khác, dù tất nhiên người nhà mình vẫn là tuyệt nhất.”",
-    "para": 13
+    "para": 13,
+    "viStart": 278.56,
+    "viEnd": 291.7
   },
   {
     "start": 423.46,
     "end": 437.92,
     "text": "This wise speech of good little Merrylegs, which we knew was quite true, cooled us all down, especially Sir Oliver, who was dearly fond of his master; and to turn the subject I said, “Can any one tell me the use of blinkers?”",
     "translation": "Lời nói khôn ngoan ấy của chú Merrylegs bé nhỏ tốt bụng — điều mà tất cả chúng tôi đều biết là hoàn toàn đúng — đã làm mọi người nguôi ngoai hẳn, nhất là Sir Oliver, ông vốn yêu quý ông chủ của mình thiết tha; và để chuyển đề tài, tôi bèn hỏi: “Có ai cho tôi biết tấm che mắt dùng để làm gì không?”",
-    "para": 14
+    "para": 14,
+    "viStart": 292.2,
+    "viEnd": 303.74
   },
   {
     "start": 439.58,
     "end": 440.18,
     "text": "“No!”",
     "translation": "“Không!”",
-    "para": 15
+    "para": 15,
+    "viStart": 304.24,
+    "viEnd": 304.6
   },
   {
     "start": 440.18,
     "end": 443.04,
     "text": "said Sir Oliver shortly, “because they are no use.”",
     "translation": "Sir Oliver đáp gọn lỏn, “vì chúng chẳng có ích lợi gì cả.”",
-    "para": 15
+    "para": 15,
+    "viStart": 304.9,
+    "viEnd": 307.38
   },
   {
     "start": 444.26,
     "end": 455.42,
     "text": "“They are supposed,” said Justice, the roan cob, in his calm way, “to prevent horses from shying and starting, and getting so frightened as to cause accidents.”",
     "translation": "“Người ta cho rằng,” Justice, chú ngựa lông hồng pha trắng, lên tiếng bằng giọng điềm đạm, “chúng giúp ngăn ngựa không bị giật mình, hoảng sợ và lồng lên gây ra tai nạn.”",
-    "para": 16
+    "para": 16,
+    "viStart": 307.88,
+    "viEnd": 314.08
   },
   {
     "start": 456.32,
     "end": 460.44,
     "text": "“Then what is the reason they do not put them on riding horses; especially on ladies' horses?”",
     "translation": "“Vậy lý do gì mà họ không đeo chúng cho ngựa cưỡi, nhất là ngựa dành cho các quý bà?”",
-    "para": 17
+    "para": 17,
+    "viStart": 314.58,
+    "viEnd": 317.82
   },
   {
     "start": 461.9,
     "end": 463.02,
     "text": "said I.",
     "translation": "tôi hỏi.",
-    "para": 17
+    "para": 17,
+    "viStart": 318.12,
+    "viEnd": 318.64
   },
   {
     "start": 463.94,
     "end": 481.46,
     "text": "“There is no reason at all,” said he quietly, “except the fashion; they say that a horse would be so frightened to see the wheels of his own cart or carriage coming behind him that he would be sure to run away, although of course when he is ridden he sees them all about him if the streets are crowded.",
     "translation": "“Chẳng có lý do nào cả,” cậu điềm tĩnh đáp, “ngoại trừ mốt thời thượng; họ bảo một con ngựa sẽ sợ chết khiếp khi nhìn thấy bánh xe bò hay bánh xe ngựa của chính mình lăn phía sau đến nỗi chắc chắn sẽ bỏ chạy mất, mặc dù tất nhiên khi bị cưỡi trên đường phố đông đúc thì nó vẫn nhìn thấy xe cộ vây quanh khắp nơi đấy thôi.",
-    "para": 18
+    "para": 18,
+    "viStart": 319.14,
+    "viEnd": 330.96
   },
   {
     "start": 482.62,
     "end": 501.28,
     "text": "I admit they do sometimes come too close to be pleasant, but we don't run away; we are used to it, and understand it, and if we never had blinkers put on we should never want them; we should see what was there, and know what was what, and be much less frightened than by only seeing bits of things that we can't understand.",
     "translation": "Tôi thừa nhận đôi khi chúng tiến lại quá gần khiến mình hơi khó chịu, nhưng chúng ta đâu có bỏ chạy; chúng ta đã quen rồi và hiểu rõ chuyện đó, và nếu ngay từ đầu chúng ta chưa từng bị đeo tấm che mắt thì chúng ta sẽ chẳng bao giờ cần đến chúng; chúng ta sẽ nhìn thấy rõ mọi thứ ở đó, hiểu đâu ra đấy, và bớt sợ hãi đi nhiều so với việc chỉ nhìn thấy loáng thoáng từng mảnh thứ gì đó mà mình chẳng tài nào hiểu nổi.",
-    "para": 18
+    "para": 18,
+    "viStart": 331.26,
+    "viEnd": 347.22
   },
   {
     "start": 502.46,
     "end": 511.56,
     "text": "Of course there may be some nervous horses who have been hurt or frightened when they were young, who may be the better for them; but as I never was nervous, I can't judge.”",
     "translation": "Tất nhiên có thể có vài con ngựa nhát gan từng bị đánh đau hay dọa sợ hồi nhỏ nên đeo vào thì tốt hơn; nhưng vì tôi chưa bao giờ nhát gan nên tôi không dám phán xét.”",
-    "para": 18
+    "para": 18,
+    "viStart": 347.52,
+    "viEnd": 353.96
   },
   {
     "start": 514.48,
     "end": 526.76,
     "text": "“I consider,” said Sir Oliver, “that blinkers are dangerous things in the night; we horses can see much better in the dark than men can, and many an accident would never have happened if horses might have had the full use of their eyes.",
     "translation": "“Tôi cho rằng,” Sir Oliver nói, “tấm che mắt là thứ rất nguy hiểm vào ban đêm; loài ngựa chúng ta nhìn trong bóng tối giỏi hơn con người nhiều, và biết bao tai nạn đã chẳng bao giờ xảy ra nếu ngựa được dùng trọn vẹn đôi mắt của mình.",
-    "para": 19
+    "para": 19,
+    "viStart": 354.46,
+    "viEnd": 363.2
   },
   {
     "start": 527.96,
     "end": 545.48,
     "text": "Some years ago, I remember, there was a hearse with two horses returning one dark night, and just by Farmer Sparrow's house, where the pond is close to the road, the wheels went too near the edge, and the hearse was overturned into the water; both the horses were drowned, and the driver hardly escaped.",
     "translation": "Vài năm trước, tôi còn nhớ có một cỗ xe tang hai ngựa trở về vào một đêm tối mịt, và ngay gần nhà Farmer Sparrow, chỗ có cái ao sát vệ đường, bánh xe đi quá sát mép đường khiến cỗ xe tang lật nhào xuống nước; cả hai con ngựa đều chết đuối, còn người đánh xe thì suýt nữa mới thoát chết.",
-    "para": 19
+    "para": 19,
+    "viStart": 363.5,
+    "viEnd": 374.52
   },
   {
     "start": 546.74,
     "end": 559.08,
     "text": "Of course after this accident a stout white rail was put up that might be easily seen, but if those horses had not been partly blinded, they would of themselves have kept further from the edge, and no accident would have happened.",
     "translation": "Tất nhiên sau tai nạn đó họ đã dựng một hàng rào trắng chắc chắn để dễ nhìn thấy, nhưng nếu hai con ngựa kia không bị che khuất một phần tầm nhìn, tự chúng đã tránh xa mép ao ra rồi, và chẳng có tai nạn nào xảy ra cả.",
-    "para": 19
+    "para": 19,
+    "viStart": 374.82,
+    "viEnd": 383.14
   },
   {
     "start": 560.2,
     "end": 579.46,
     "text": "When our master's carriage was overturned, before you came here, it was said that if the lamp on the left side had not gone out, John would have seen the great hole that the road-makers had left; and so he might, but if old Colin had not had blinkers on he would have seen it, lamp or no lamp, for he was far too knowing an old horse to run into danger.",
     "translation": "Khi xe ngựa của ông chủ chúng ta bị lật hồi trước khi cậu về đây, người ta bảo nếu chiếc đèn bên trái không bị tắt thì John đã nhìn thấy cái hố lớn mà đám thợ làm đường bỏ lại; có thể ông ấy sẽ thấy thật, nhưng nếu lão Colin không bị đeo tấm che mắt thì dù có đèn hay không, lão cũng đã thấy ngay, bởi lão là một con ngựa già quá tinh khôn để lao đầu vào chỗ nguy hiểm.",
-    "para": 19
+    "para": 19,
+    "viStart": 383.44,
+    "viEnd": 397.66
   },
   {
     "start": 580.42,
     "end": 586.22,
     "text": "As it was, he was very much hurt, the carriage was broken, and how John escaped nobody knew.”",
     "translation": "Rốt cuộc lão bị thương rất nặng, cỗ xe tan tành, còn vì sao John thoát nạn thì chẳng ai hiểu nổi.”",
-    "para": 19
+    "para": 19,
+    "viStart": 397.96,
+    "viEnd": 401.8
   },
   {
     "start": 587.24,
     "end": 603.84,
     "text": "“I should say,” said Ginger, curling her nostril, “that these men, who are so wise, had better give orders that in the future all foals should be born with their eyes set just in the middle of their foreheads, instead of on the side; they always think they can improve upon nature and mend what God has made.”",
     "translation": "“Tôi nghĩ,” Ginger nói, nhăn mũi lại, “mấy người đàn ông thông thái ấy tốt hơn hết nên ra lệnh cho tương lai mọi chú ngựa con sinh ra đều có mắt mọc ngay giữa trán thay vì ở hai bên; lúc nào họ cũng tưởng mình có thể cải thiện tự nhiên và sửa chữa những gì Chúa đã tạo ra.”",
-    "para": 20
+    "para": 20,
+    "viStart": 402.3,
+    "viEnd": 412.72
   },
   {
     "start": 606.22,
     "end": 617.52,
     "text": "Things were getting rather sore again, when Merrylegs held up his knowing little face and said, “I'll tell you a secret: I believe John does not approve of blinkers; I heard him talking with master about it one day.",
     "translation": "Bầu không khí đang bắt đầu căng thẳng trở lại thì Merrylegs ngẩng khuôn mặt nhỏ lanh lợi lên và nói: “Tôi bật mí cho các bạn một bí mật nhé: tôi tin là John cũng không tán thành chuyện đeo tấm che mắt đâu; một hôm tôi nghe ông ấy nói chuyện với ông chủ về việc đó.",
-    "para": 21
+    "para": 21,
+    "viStart": 413.22,
+    "viEnd": 423.28
   },
   {
     "start": 618.24,
     "end": 631.7,
     "text": "The master said that 'if horses had been used to them, it might be dangerous in some cases to leave them off'; and John said he thought it would be a good thing if all colts were broken in without blinkers, as was the case in some foreign countries.",
     "translation": "Ông chủ bảo rằng ‘nếu ngựa đã quen đeo chúng rồi, thì trong một số trường hợp tháo bỏ đi có thể gây nguy hiểm’; còn John thì nói ông nghĩ sẽ thật tốt nếu tất cả ngựa non đều được tập luyện mà không dùng tấm che mắt, như cách người ta làm ở một số nước ngoài.",
-    "para": 21
+    "para": 21,
+    "viStart": 423.58,
+    "viEnd": 433.24
   },
   {
     "start": 632.46,
     "end": 640.62,
     "text": "So let us cheer up, and have a run to the other end of the orchard; I believe the wind has blown down some apples, and we might just as well eat them as the slugs.”",
     "translation": "Thôi nào, chúng ta hãy vui vẻ lên và chạy một mạch ra tận cuối vườn cây ăn quả đi; tôi tin là gió đã thổi rụng không ít táo rồi đấy, chúng ta ăn thì cũng tốt hơn để cho lũ sên ăn chứ.”",
-    "para": 21
+    "para": 21,
+    "viStart": 433.54,
+    "viEnd": 441.1
   },
   {
     "start": 642.84,
     "end": 651.66,
     "text": "Merrylegs could not be resisted, so we broke off our long conversation, and got up our spirits by munching some very sweet apples which lay scattered on the grass.",
     "translation": "Không ai có thể cưỡng lại lời rủ rê của Merrylegs, thế là chúng tôi kết thúc cuộc trò chuyện dài và lấy lại tinh thần bằng cách nhấm nháp những trái táo thật ngọt nằm rải rác trên thảm cỏ.",
-    "para": 22
+    "para": 22,
+    "viStart": 441.6,
+    "viEnd": 448.8
   }
 ]

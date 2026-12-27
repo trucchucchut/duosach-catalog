@@ -134,7 +134,9 @@
       "sentenceCount": 70,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_10_sewell_64kb.mp3",
       "durationMs": 660323,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/10_A_Talk_in_the_Orchard.vi.mp3",
+      "durationMsVi": 449136
     },
     {
       "index": 11,
@@ -427,7 +429,9 @@
       "sentenceCount": 79,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_35_sewell_64kb.mp3",
       "durationMs": 653994,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/35_Jerry_Barker.vi.mp3",
+      "durationMsVi": 422880
     },
     {
       "index": 36,
