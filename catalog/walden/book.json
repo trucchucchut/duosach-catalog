@@ -199,7 +199,9 @@
       "sentenceCount": 77,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c10_64kb.mp3",
       "durationMs": 1339000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/walden/10_Baker_Farm.vi.mp3",
+      "durationMsVi": 660456
     },
     {
       "index": 16,
