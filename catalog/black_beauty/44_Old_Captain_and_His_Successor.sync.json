@@ -4,391 +4,503 @@
     "end": 14.46,
     "text": "Chapter 44: Old Captain and His Successor",
     "translation": "Chương 44: Captain già và người kế nhiệm",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.92
   },
   {
     "start": 16.24,
     "end": 18.08,
     "text": "Captain and I were great friends.",
     "translation": "Captain và tôi là đôi bạn rất thân thiết.",
-    "para": 1
+    "para": 1,
+    "viStart": 2.42,
+    "viEnd": 4.3
   },
   {
     "start": 18.94,
     "end": 21.66,
     "text": "He was a noble old fellow, and he was very good company.",
     "translation": "Ông ấy là một lão ngựa cao quý và là người bạn đồng hành tuyệt vời.",
-    "para": 1
+    "para": 1,
+    "viStart": 4.6,
+    "viEnd": 7.24
   },
   {
     "start": 22.32,
     "end": 28.58,
     "text": "I never thought that he would have to leave his home and go down the hill; but his turn came, and this was how it happened.",
     "translation": "Tôi chưa bao giờ nghĩ rằng ông ấy sẽ phải rời khỏi mái ấm của mình để bước vào chặng đường xế bóng; nhưng rồi lượt của ông ấy cũng đến, và mọi chuyện đã xảy ra như thế này.",
-    "para": 1
+    "para": 1,
+    "viStart": 7.54,
+    "viEnd": 13.94
   },
   {
     "start": 28.58,
     "end": 33.54,
     "text": "I was not there, but I heard all about it.",
     "translation": "Lúc ấy tôi không có mặt ở đó, nhưng tôi đã nghe kể lại tường tận mọi chuyện.",
-    "para": 1
+    "para": 1,
+    "viStart": 14.24,
+    "viEnd": 17.12
   },
   {
     "start": 33.54,
     "end": 45.68,
     "text": "He and Jerry had taken a party to the great railway station over London Bridge, and were coming back, somewhere between the bridge and the monument, when Jerry saw a brewer's empty dray coming along, drawn by two powerful horses.",
     "translation": "Ông ấy cùng Jerry vừa đưa một nhóm khách tới nhà ga lớn bên kia cầu London và đang trên đường quay về, ở quãng giữa cây cầu và đài tưởng niệm, thì Jerry trông thấy một chiếc xe chở bia không hàng đang lao tới, do hai con ngựa lực lưỡng kéo.",
-    "para": 2
+    "para": 2,
+    "viStart": 17.62,
+    "viEnd": 26.28
   },
   {
     "start": 46.42,
     "end": 55.86,
     "text": "The drayman was lashing his horses with his heavy whip; the dray was light, and they started off at a furious rate; the man had no control over them, and the street was full of traffic.",
     "translation": "Gã đánh xe đang quất tới tấp lên lũ ngựa bằng chiếc roi nặng; chiếc xe nhẹ tênh nên chúng chồm lên phóng như điên; gã ta chẳng còn kiểm soát nổi chúng nữa, trong khi đường phố thì đông nghẹt xe cộ.",
-    "para": 2
+    "para": 2,
+    "viStart": 26.58,
+    "viEnd": 33.78
   },
   {
     "start": 57.14,
     "end": 66.02,
     "text": "One young girl was knocked down and run over, and the next moment they dashed up against our cab; both the wheels were torn off and the cab was thrown over.",
     "translation": "Một cô gái trẻ bị tông ngã và cán qua, rồi ngay khoảnh khắc tiếp theo, chúng lao sầm vào chiếc xe ngựa của chúng tôi; cả hai bánh xe bị xé toạc và cỗ xe lật nhào.",
-    "para": 3
+    "para": 3,
+    "viStart": 34.28,
+    "viEnd": 40.24
   },
   {
     "start": 67.04,
     "end": 72.06,
     "text": "Captain was dragged down, the shafts splintered, and one of them ran into his side.",
     "translation": "Captain bị kéo ngã xuống đất, hai càng xe gãy vụn, và một mảnh đâm sâu vào bên hông ông ấy.",
-    "para": 3
+    "para": 3,
+    "viStart": 40.54,
+    "viEnd": 44.14
   },
   {
     "start": 72.86,
     "end": 79.1,
     "text": "Jerry, too, was thrown, but was only bruised; nobody could tell how he escaped; he always said 'twas a miracle.",
     "translation": "Jerry cũng bị hất văng ra, nhưng may mắn chỉ bị bầm tím; chẳng ai hiểu nổi làm sao anh thoát nạn được; anh vẫn luôn bảo đó là một phép màu.",
-    "para": 3
+    "para": 3,
+    "viStart": 44.44,
+    "viEnd": 49.68
   },
   {
     "start": 80.88,
     "end": 85.74,
     "text": "When poor Captain was got up he was found to be very much cut and knocked about.",
     "translation": "Khi người ta đỡ được Captain tội nghiệp đứng dậy, khắp mình ông đầy những vết rách và thương tích.",
-    "para": 3
+    "para": 3,
+    "viStart": 49.98,
+    "viEnd": 53.34
   },
   {
     "start": 87.0,
     "end": 94.9,
     "text": "Jerry led him home gently, and a sad sight it was to see the blood soaking into his white coat and dropping from his side and shoulder.",
     "translation": "Jerry nhẹ nhàng dắt ông về nhà, và thật xót xa khi nhìn máu thấm đẫm bộ lông trắng của ông, nhỏ giọt từ bên hông và vai xuống đất.",
-    "para": 3
+    "para": 3,
+    "viStart": 53.64,
+    "viEnd": 58.8
   },
   {
     "start": 96.18,
     "end": 104.48,
     "text": "The drayman was proved to be very drunk, and was fined, and the brewer had to pay damages to our master; but there was no one to pay damages to poor Captain.",
     "translation": "Gã đánh xe chở bia bị xác định là say rượu nặng và bị phạt tiền, còn hãng bia phải bồi thường thiệt hại cho chủ chúng tôi; nhưng chẳng có ai bồi thường nỗi đau cho Captain tội nghiệp cả.",
-    "para": 3
+    "para": 3,
+    "viStart": 59.1,
+    "viEnd": 66.1
   },
   {
     "start": 105.72,
     "end": 110.54,
     "text": "The farrier and Jerry did the best they could to ease his pain and make him comfortable.",
     "translation": "Bác sĩ thú y và Jerry đã làm hết sức mình để giúp ông dịu bớt cơn đau và được thoải mái.",
-    "para": 4
+    "para": 4,
+    "viStart": 66.6,
+    "viEnd": 70.04
   },
   {
     "start": 111.5,
     "end": 116.18,
     "text": "The fly had to be mended, and for several days I did not go out, and Jerry earned nothing.",
     "translation": "Chiếc xe ngựa phải đem đi sửa, thế nên suốt mấy ngày liền tôi không ra ngoài, còn Jerry cũng chẳng kiếm được đồng nào.",
-    "para": 4
+    "para": 4,
+    "viStart": 70.34,
+    "viEnd": 74.58
   },
   {
     "start": 117.64,
     "end": 123.18,
     "text": "The first time we went to the stand after the accident the governor came up to hear how Captain was.",
     "translation": "Lần đầu tiên chúng tôi quay lại bến xe sau vụ tai nạn, bác quản bến tiến lại hỏi thăm tình hình của Captain.",
-    "para": 4
+    "para": 4,
+    "viStart": 74.88,
+    "viEnd": 78.8
   },
   {
     "start": 124.12,
     "end": 129.24,
     "text": "“He'll never get over it,” said Jerry, “at least not for my work, so the farrier said this morning.",
     "translation": "\"Ông ấy sẽ không bao giờ bình phục hoàn toàn được nữa,\" Jerry buồn bã nói, \"ít nhất là không thể tiếp tục công việc của tôi, sáng nay bác sĩ thú y vừa bảo thế.",
-    "para": 5
+    "para": 5,
+    "viStart": 79.3,
+    "viEnd": 85.38
   },
   {
     "start": 129.24,
     "end": 132.7,
     "text": "He says he may do for carting, and that sort of work.",
     "translation": "Ông ấy nói Captain có thể chỉ còn làm được việc kéo xe hàng và những việc đại loại thế thôi.",
-    "para": 5
+    "para": 5,
+    "viStart": 85.68,
+    "viEnd": 89.4
   },
   {
     "start": 133.12,
     "end": 134.7,
     "text": "It has put me out very much.",
     "translation": "Chuyện đó làm tôi buồn lòng quá.",
-    "para": 5
+    "para": 5,
+    "viStart": 89.7,
+    "viEnd": 90.98
   },
   {
     "start": 135.2,
     "end": 136.12,
     "text": "Carting, indeed!",
     "translation": "Kéo xe hàng ư, thật nực cười!",
-    "para": 5
+    "para": 5,
+    "viStart": 91.28,
+    "viEnd": 92.6
   },
   {
     "start": 136.56,
     "end": 139.22,
     "text": "I've seen what horses come to at that work round London.",
     "translation": "Tôi đã quá rõ số phận của những con ngựa phải làm công việc ấy quanh London rồi.",
-    "para": 5
+    "para": 5,
+    "viStart": 92.9,
+    "viEnd": 95.82
   },
   {
     "start": 139.76,
     "end": 144.7,
     "text": "I only wish all the drunkards could be put in a lunatic asylum instead of being allowed to run foul of sober people.",
     "translation": "Tôi chỉ ước gì tất cả lũ sâu rượu đều bị tống hết vào nhà thương điên thay vì để chúng tự do gây họa cho người tỉnh táo.",
-    "para": 5
+    "para": 5,
+    "viStart": 96.12,
+    "viEnd": 100.6
   },
   {
     "start": 145.28,
     "end": 158.14,
     "text": "If they would break their own bones, and smash their own carts, and lame their own horses, that would be their own affair, and we might let them alone, but it seems to me that the innocent always suffer; and then they talk about compensation!",
     "translation": "Nếu chúng tự làm gãy xương mình, đập nát xe mình, làm què ngựa của mình, thì đó là chuyện của chúng, ta cũng mặc kệ; nhưng dường như lúc nào người vô tội cũng phải gánh chịu; rồi sau đó họ lại bàn đến chuyện bồi thường!",
-    "para": 5
+    "para": 5,
+    "viStart": 100.9,
+    "viEnd": 108.9
   },
   {
     "start": 158.88,
     "end": 169.94,
     "text": "You can't make compensation; there's all the trouble, and vexation, and loss of time, besides losing a good horse that's like an old friend--it's nonsense talking of compensation!",
     "translation": "Làm sao mà bồi thường cho nổi; bao nhiêu là rắc rối, phiền muộn, mất thời gian, lại còn mất đi một con ngựa tốt như một người bạn già nữa... nói chuyện bồi thường thật là vô nghĩa!",
-    "para": 5
+    "para": 5,
+    "viStart": 109.2,
+    "viEnd": 116.12
   },
   {
     "start": 170.78,
     "end": 175.62,
     "text": "If there's one devil that I should like to see in the bottomless pit more than another, it's the drink devil.”",
     "translation": "Nếu có một con quỷ nào mà tôi muốn thấy bị đày xuống vực thẳm không đáy hơn tất cả những con quỷ khác, thì đó chính là con quỷ men rượu.\"",
-    "para": 5
+    "para": 5,
+    "viStart": 116.42,
+    "viEnd": 121.98
   },
   {
     "start": 177.26,
     "end": 185.18,
     "text": "“I say, Jerry,” said the governor, “you are treading pretty hard on my toes, you know; I'm not so good as you are, more shame to me; I wish I was.”",
     "translation": "\"Này, Jerry,\" bác quản bến nói, \"cậu đang chạm đúng chỗ đau của tôi đấy nhé; tôi không được tốt như cậu đâu, thật xấu hổ cho tôi quá; tôi ước gì mình cũng làm được như cậu.\"",
-    "para": 6
+    "para": 6,
+    "viStart": 122.48,
+    "viEnd": 129.24
   },
   {
     "start": 186.48,
     "end": 189.14,
     "text": "“Well,” said Jerry, “why don't you cut with it, governor?",
     "translation": "\"Thế thì,\" Jerry đáp, \"sao bác không dứt hẳn với nó đi, bác quản bến?",
-    "para": 7
+    "para": 7,
+    "viStart": 129.74,
+    "viEnd": 132.74
   },
   {
     "start": 189.6,
     "end": 191.92,
     "text": "You are too good a man to be the slave of such a thing.”",
     "translation": "Bác là người quá đỗi tốt bụng để phải làm nô lệ cho thứ ấy.\"",
-    "para": 7
+    "para": 7,
+    "viStart": 133.04,
+    "viEnd": 135.36
   },
   {
     "start": 193.16,
     "end": 199.18,
     "text": "“I'm a great fool, Jerry, but I tried once for two days, and I thought I should have died; how did you do?”",
     "translation": "\"Tôi đúng là một lão già ngốc nghếch, Jerry ạ, nhưng có lần tôi đã thử bỏ trong hai ngày, và tôi cứ tưởng mình sắp chết đến nơi; cậu đã làm cách nào vậy?\"",
-    "para": 8
+    "para": 8,
+    "viStart": 135.86,
+    "viEnd": 141.98
   },
   {
     "start": 200.44,
     "end": 209.88,
     "text": "“I had hard work at it for several weeks; you see I never did get drunk, but I found that I was not my own master, and that when the craving came on it was hard work to say 'no'.",
     "translation": "\"Tôi cũng phải vật lộn vất vả suốt mấy tuần liền đấy; bác biết đấy, tôi chưa từng say xỉn, nhưng tôi nhận ra mình không còn làm chủ được bản thân nữa, và mỗi khi cơn thèm ập đến thì thật khó mà nói tiếng 'không'.",
-    "para": 9
+    "para": 9,
+    "viStart": 142.48,
+    "viEnd": 150.36
   },
   {
     "start": 210.64,
     "end": 241.62,
     "text": "I saw that one of us must knock under, the drink devil or Jerry Barker, and I said that it should not be Jerry Barker, God helping me; but it was a struggle, and I wanted all the help I could get, for till I tried to break the habit I did not know how strong it was; but then Polly took such pains that I should have good food, and when the craving came on I used to get a cup of coffee, or some peppermint, or read a bit in my book, and that was a help to me; sometimes I had to say over and over to myself, 'Give up the drink or lose your soul!",
     "translation": "Tôi hiểu rằng một trong hai bên phải khuất phục, hoặc là con quỷ men rượu, hoặc là Jerry Barker, và tôi tự nhủ kẻ thua cuộc sẽ không phải là Jerry Barker, nhờ ơn Chúa phù hộ; nhưng đó là một cuộc chiến thực sự, và tôi cần mọi sự trợ giúp có thể, bởi mãi đến khi thử bỏ thói quen ấy tôi mới biết nó ghê gớm đến nhường nào; may sao Polly hết lòng chăm chút để tôi có những bữa ăn ngon, và mỗi lúc cơn thèm nổi lên tôi lại uống một tách cà phê, ngậm chút kẹo bạc hà, hay đọc đôi trang sách, những thứ ấy đã giúp tôi rất nhiều; có những lúc tôi phải tự nhủ đi nhủ lại với chính mình: 'Bỏ rượu đi, hoặc là đánh mất linh hồn mày!",
-    "para": 9
+    "para": 9,
+    "viStart": 150.66,
+    "viEnd": 175.04
   },
   {
     "start": 242.04,
     "end": 244.06,
     "text": "Give up the drink or break Polly's heart!'",
     "translation": "Bỏ rượu đi, hoặc là làm tan nát trái tim Polly!'",
-    "para": 9
+    "para": 9,
+    "viStart": 175.34,
+    "viEnd": 177.34
   },
   {
     "start": 244.92,
     "end": 253.02,
     "text": "But thanks be to God, and my dear wife, my chains were broken, and now for ten years I have not tasted a drop, and never wish for it.”",
     "translation": "Nhưng tạ ơn Chúa, và cảm ơn người vợ yêu quý của tôi, xiềng xích của tôi đã được phá bỏ, và suốt mười năm nay tôi chưa hề nếm lấy một giọt nào, cũng chẳng bao giờ thèm nữa.\"",
-    "para": 9
+    "para": 9,
+    "viStart": 177.64,
+    "viEnd": 184.36
   },
   {
     "start": 255.04,
     "end": 260.06,
     "text": "“I've a great mind to try at it,” said Grant, “for 'tis a poor thing not to be one's own master.”",
     "translation": "\"Tôi rất muốn thử làm theo cậu,\" ông Grant nói, \"bởi thật đáng thương khi một người không làm chủ được chính mình.\"",
-    "para": 10
+    "para": 10,
+    "viStart": 184.86,
+    "viEnd": 188.86
   },
   {
     "start": 261.5,
     "end": 268.26,
     "text": "“Do, governor, do, you'll never repent it, and what a help it would be to some of the poor fellows in our rank if they saw you do without it.",
     "translation": "\"Hãy làm đi, bác quản bến, làm đi bác, bác sẽ không bao giờ hối hận đâu, và điều đó sẽ tiếp thêm sức mạnh biết bao cho mấy anh em tội nghiệp trong bến mình khi thấy bác sống mà chẳng cần đến rượu.",
-    "para": 11
+    "para": 11,
+    "viStart": 189.36,
+    "viEnd": 196.92
   },
   {
     "start": 268.64,
     "end": 272.1,
     "text": "I know there's two or three would like to keep out of that tavern if they could.”",
     "translation": "Tôi biết có hai ba người cũng muốn tránh xa cái quán rượu ấy lắm nếu họ làm được.\"",
-    "para": 11
+    "para": 11,
+    "viStart": 197.22,
+    "viEnd": 200.22
   },
   {
     "start": 274.64,
     "end": 287.38,
     "text": "At first Captain seemed to do well, but he was a very old horse, and it was only his wonderful constitution, and Jerry's care, that had kept him up at the cab work so long; now he broke down very much.",
     "translation": "Ban đầu Captain có vẻ khá lên, nhưng ông đã quá già rồi, và trước giờ chỉ nhờ thể chất tuyệt vời cùng sự chăm sóc của Jerry nên ông mới trụ được với công việc kéo xe lâu đến thế; giờ đây sức khỏe ông suy sụp hẳn.",
-    "para": 12
+    "para": 12,
+    "viStart": 200.72,
+    "viEnd": 209.08
   },
   {
     "start": 288.54,
     "end": 293.32,
     "text": "The farrier said he might mend up enough to sell for a few pounds, but Jerry said, no!",
     "translation": "Bác sĩ thú y bảo ông có thể bình phục đôi chút đủ để bán lấy vài bảng Anh, nhưng Jerry kiên quyết nói không!",
-    "para": 12
+    "para": 12,
+    "viStart": 209.38,
+    "viEnd": 213.66
   },
   {
     "start": 293.46,
     "end": 310.18,
     "text": "a few pounds got by selling a good old servant into hard work and misery would canker all the rest of his money, and he thought the kindest thing he could do for the fine old fellow would be to put a sure bullet through his head, and then he would never suffer more; for he did not know where to find a kind master for the rest of his days.",
     "translation": "vài đồng bảng kiếm được từ việc bán một người đầy tớ già tận tụy vào cảnh lao dịch khổ sở sẽ làm ô uế tất cả số tiền còn lại của anh, và anh nghĩ điều nhân từ nhất mình có thể làm cho lão bạn tốt ấy là một phát đạn êm ái dứt khoát, để ông không bao giờ phải chịu đau đớn thêm nữa; bởi anh chẳng biết tìm đâu ra một người chủ tốt bụng cho những ngày cuối đời của ông.",
-    "para": 12
+    "para": 12,
+    "viStart": 213.96,
+    "viEnd": 227.4
   },
   {
     "start": 312.34,
     "end": 319.64,
     "text": "The day after this was decided Harry took me to the forge for some new shoes; when I returned Captain was gone.",
     "translation": "Ngày hôm sau khi quyết định đó được đưa ra, Harry dắt tôi tới lò rèn để đóng móng mới; đến khi tôi quay về thì Captain đã đi rồi.",
-    "para": 13
+    "para": 13,
+    "viStart": 227.9,
+    "viEnd": 233.3
   },
   {
     "start": 320.74,
     "end": 323.62,
     "text": "I and the family all felt it very much.",
     "translation": "Cả tôi lẫn gia đình chủ đều vô cùng thương tiếc ông.",
-    "para": 13
+    "para": 13,
+    "viStart": 233.6,
+    "viEnd": 235.48
   },
   {
     "start": 326.5,
     "end": 333.18,
     "text": "Jerry had now to look out for another horse, and he soon heard of one through an acquaintance who was under-groom in a nobleman's stables.",
     "translation": "Giờ đây Jerry phải tìm một con ngựa khác, và chẳng mấy chốc anh nghe tin về một con qua một người quen làm phụ giữ ngựa trong chuồng của một vị quý tộc.",
-    "para": 14
+    "para": 14,
+    "viStart": 235.98,
+    "viEnd": 241.1
   },
   {
     "start": 334.32,
     "end": 349.04,
     "text": "He was a valuable young horse, but he had run away, smashed into another carriage, flung his lordship out, and so cut and blemished himself that he was no longer fit for a gentleman's stables, and the coachman had orders to look round, and sell him as well as he could.",
     "translation": "Đó là một con ngựa trẻ đắt giá, nhưng nó đã lồng lên bỏ chạy, đâm sầm vào một cỗ xe khác, hất văng ngài quý tộc xuống đường, và tự làm mình trầy xước, mang sẹo đến mức không còn xứng ở trong chuồng ngựa của giới thượng lưu nữa, nên người đánh xe được lệnh tìm mối bán nó đi càng sớm càng tốt.",
-    "para": 14
+    "para": 14,
+    "viStart": 241.4,
+    "viEnd": 251.98
   },
   {
     "start": 350.26,
     "end": 354.38,
     "text": "“I can do with high spirits,” said Jerry, “if a horse is not vicious or hard-mouthed.”",
     "translation": "\"Ngựa hăng máu thì tôi xoay xở được,\" Jerry nói, \"miễn là nó không có tính xấu hay cứng miệng.\"",
-    "para": 15
+    "para": 15,
+    "viStart": 252.48,
+    "viEnd": 255.88
   },
   {
     "start": 356.24,
     "end": 371.96,
     "text": "“There is not a bit of vice in him,” said the man; “his mouth is very tender, and I think myself that was the cause of the accident; you see he had just been clipped, and the weather was bad, and he had not had exercise enough, and when he did go out he was as full of spring as a balloon.",
     "translation": "\"Nó chẳng có lấy một chút tính xấu nào đâu,\" người kia đáp, \"miệng nó rất nhạy cảm, và chính tôi cũng nghĩ đó là nguyên nhân gây ra vụ tai nạn; anh xem, nó vừa mới được cắt lông, trời lại xấu nên không được vận động đủ, đến lúc ra đường nó căng tràn sức sống cứ như quả bóng bay vậy.",
-    "para": 16
+    "para": 16,
+    "viStart": 256.38,
+    "viEnd": 266.92
   },
   {
     "start": 373.84,
     "end": 383.22,
     "text": "Our governor (the coachman, I mean) had him harnessed in as tight and strong as he could, with the martingale, and the check-rein, a very sharp curb, and the reins put in at the bottom bar.",
     "translation": "Lão sếp của tôi, ý tôi là tay đánh xe ấy, lại thắng cương cho nó chặt và cứng hết mức có thể, đủ cả dây ghìm đầu, dây cương phụ, hàm thiếc cực sắc, lại còn móc dây cương vào thanh dưới cùng.",
-    "para": 16
+    "para": 16,
+    "viStart": 267.22,
+    "viEnd": 274.58
   },
   {
     "start": 383.86,
     "end": 388.38,
     "text": "It is my belief that it made the horse mad, being tender in the mouth and so full of spirit.”",
     "translation": "Tôi tin chắc chính điều đó đã khiến con ngựa phát điên, một con ngựa vừa mềm miệng lại vừa đầy khí phách như thế.\"",
-    "para": 16
+    "para": 16,
+    "viStart": 274.88,
+    "viEnd": 278.64
   },
   {
     "start": 390.08,
     "end": 393.38,
     "text": "“Likely enough; I'll come and see him,” said Jerry.",
     "translation": "\"Rất có thể là vậy; tôi sẽ đến xem nó,\" Jerry nói.",
-    "para": 17
+    "para": 17,
+    "viStart": 279.14,
+    "viEnd": 281.54
   },
   {
     "start": 395.66,
     "end": 407.24,
     "text": "The next day Hotspur, that was his name, came home; he was a fine brown horse, without a white hair in him, as tall as Captain, with a very handsome head, and only five years old.",
     "translation": "Ngày hôm sau, Hotspur, đó là tên của nó, được đưa về nhà; nó là một con ngựa màu nâu tuyệt đẹp, không một sợi lông trắng, cao ngang ngửa Captain, với cái đầu rất tuấn tú, và mới chỉ năm tuổi.",
-    "para": 18
+    "para": 18,
+    "viStart": 282.04,
+    "viEnd": 289.88
   },
   {
     "start": 408.4,
     "end": 413.18,
     "text": "I gave him a friendly greeting by way of good fellowship, but did not ask him any questions.",
     "translation": "Tôi chào hỏi nó một cách thân thiện theo phép xã giao của bạn bè, nhưng không gặng hỏi nó điều gì cả.",
-    "para": 18
+    "para": 18,
+    "viStart": 290.18,
+    "viEnd": 293.82
   },
   {
     "start": 414.46,
     "end": 416.24,
     "text": "The first night he was very restless.",
     "translation": "Đêm đầu tiên nó tỏ ra rất bồn chồn.",
-    "para": 18
+    "para": 18,
+    "viStart": 294.12,
+    "viEnd": 295.6
   },
   {
     "start": 417.1,
     "end": 425.12,
     "text": "Instead of lying down, he kept jerking his halter rope up and down through the ring, and knocking the block about against the manger till I could not sleep.",
     "translation": "Thay vì nằm xuống nghỉ, nó cứ giật dây buộc lên xuống qua vòng sắt, làm cục gỗ nặng đập lộc cộc liên hồi vào máng ăn khiến tôi chẳng tài nào chợp mắt được.",
-    "para": 18
+    "para": 18,
+    "viStart": 295.9,
+    "viEnd": 301.66
   },
   {
     "start": 426.08,
     "end": 431.94,
     "text": "However, the next day, after five or six hours in the cab, he came in quiet and sensible.",
     "translation": "Tuy nhiên, sang ngày hôm sau, sau năm sáu tiếng kéo xe, nó trở về chuồng với vẻ điềm tĩnh và biết điều hơn hẳn.",
-    "para": 18
+    "para": 18,
+    "viStart": 301.96,
+    "viEnd": 306.32
   },
   {
     "start": 432.84,
     "end": 450.98,
     "text": "Jerry patted and talked to him a good deal, and very soon they understood each other, and Jerry said that with an easy bit and plenty of work he would be as gentle as a lamb; and that it was an ill wind that blew nobody good, for if his lordship had lost a hundred-guinea favorite, the cabman had gained a good horse with all his strength in him.",
     "translation": "Jerry vỗ về và trò chuyện với nó rất nhiều, chẳng mấy chốc hai thầy trò đã hiểu ý nhau, và Jerry bảo rằng chỉ cần một chiếc hàm thiếc êm ái cùng công việc đều đặn, nó sẽ hiền lành như một chú cừu non; đúng là trong cái rủi lại có cái may, bởi nếu ngài quý tộc kia đã mất đi một con ngựa cưng trị giá trăm đồng guinea, thì anh đánh xe thuê lại có được một con ngựa tốt đang độ sung sức nhất.",
-    "para": 18
+    "para": 18,
+    "viStart": 306.62,
+    "viEnd": 321.76
   },
   {
     "start": 453.22,
     "end": 470.9,
     "text": "Hotspur thought it a great come-down to be a cab-horse, and was disgusted at standing in the rank, but he confessed to me at the end of the week that an easy mouth and a free head made up for a great deal, and after all, the work was not so degrading as having one's head and tail fastened to each other at the saddle.",
     "translation": "Hotspur ban đầu thấy việc làm ngựa kéo xe thuê thật là một bước sa sút lớn, và tỏ ra chán ghét cảnh đứng chờ ở bến xe, nhưng đến cuối tuần nó đã thú nhận với tôi rằng một cái miệng thoải mái và cái đầu được tự do cũng bù đắp được rất nhiều, và suy cho cùng, công việc này vẫn đỡ tủi nhục hơn nhiều so với cảnh đầu và đuôi bị buộc chặt vào nhau trên yên ngựa.",
-    "para": 19
+    "para": 19,
+    "viStart": 322.26,
+    "viEnd": 336.02
   },
   {
     "start": 471.86,
     "end": 477.44,
     "text": "In fact, he settled in well, and Jerry liked him very much.",
     "translation": "Thực tế là nó đã hòa nhập rất tốt, và Jerry cũng quý mến nó lắm.",
-    "para": 19
+    "para": 19,
+    "viStart": 336.32,
+    "viEnd": 339.04
   }
 ]

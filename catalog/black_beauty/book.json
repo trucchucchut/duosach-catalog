@@ -238,7 +238,9 @@
       "sentenceCount": 71,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_18_sewell_64kb.mp3",
       "durationMs": 453944,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/18_Going_for_the_Doctor.vi.mp3",
+      "durationMsVi": 300240
     },
     {
       "index": 19,
@@ -249,7 +251,9 @@
       "sentenceCount": 40,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_19_sewell_64kb.mp3",
       "durationMs": 267256,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/19_Only_Ignorance.vi.mp3",
+      "durationMsVi": 173304
     },
     {
       "index": 20,
@@ -560,7 +564,9 @@
       "sentenceCount": 56,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_44_sewell_64kb.mp3",
       "durationMs": 484780,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/44_Old_Captain_and_His_Successor.vi.mp3",
+      "durationMsVi": 339360
     },
     {
       "index": 45,
