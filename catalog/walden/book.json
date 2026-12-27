@@ -225,7 +225,9 @@
       "sentenceCount": 194,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c12_64kb.mp3",
       "durationMs": 2211000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/walden/12_Brute_Neighbors.vi.mp3",
+      "durationMsVi": 1149312
     },
     {
       "index": 18,
