@@ -565,7 +565,9 @@
       "sentenceCount": 144,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_45_dickens_64kb.mp3",
       "durationMs": 1180395,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/45_Chapter_XLV.vi.mp3",
+      "durationMsVi": 710688
     },
     {
       "index": 46,
