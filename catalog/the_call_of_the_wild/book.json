@@ -30,7 +30,9 @@
       "sentenceCount": 169,
       "audioUrl": "https://www.archive.org/download/callofthewild_tc_1010_librivox/callofthewild_2_london_64kb.mp3",
       "durationMs": 1361181,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_call_of_the_wild/02_The_Law_of_Club_and_Fang.vi.mp3",
+      "durationMsVi": 840504
     },
     {
       "index": 3,
