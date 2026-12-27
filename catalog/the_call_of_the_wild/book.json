@@ -50,7 +50,9 @@
       "sentenceCount": 185,
       "audioUrl": "https://www.archive.org/download/callofthewild_tc_1010_librivox/callofthewild_4_london_64kb.mp3",
       "durationMs": 1331274,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/the_call_of_the_wild/04_Who_Has_Won_to_Mastership.vi.mp3",
+      "durationMsVi": 786432
     },
     {
       "index": 5,
