@@ -183,6 +183,19 @@
       "sentenceCount": 1707,
       "totalDurationMs": 12846135,
       "coverFile": "cover.jpg"
+    },
+    {
+      "id": "black_beauty",
+      "titleEn": "Black Beauty",
+      "titleVi": "Ngựa Ô Yêu Dấu",
+      "author": "Anna Sewell",
+      "year": 1877,
+      "category": "Classic Fiction",
+      "level": "A2",
+      "chapterCount": 49,
+      "sentenceCount": 2615,
+      "totalDurationMs": 20578429,
+      "coverFile": "cover.jpg"
     }
   ]
 }
