@@ -290,7 +290,9 @@
       "sentenceCount": 287,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_22_dickens_64kb.mp3",
       "durationMs": 1961221,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/22_Chapter_XXII.vi.mp3",
+      "durationMsVi": 1231176
     },
     {
       "index": 23,
@@ -636,7 +638,9 @@
       "sentenceCount": 100,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_50_dickens_64kb.mp3",
       "durationMs": 638720,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/50_Chapter_L.vi.mp3",
+      "durationMsVi": 381120
     },
     {
       "index": 51,
