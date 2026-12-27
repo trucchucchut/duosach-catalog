@@ -160,7 +160,9 @@
       "sentenceCount": 221,
       "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_12_dickens_64kb.mp3",
       "durationMs": 1580000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_tale_of_two_cities/12_B2_Hundreds_of_People.vi.mp3",
+      "durationMsVi": 1133544
     },
     {
       "index": 13,
