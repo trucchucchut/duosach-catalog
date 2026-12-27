@@ -264,7 +264,9 @@
       "sentenceCount": 101,
       "audioUrl": "https://archive.org/download/walden_librivox/walden_c15_64kb.mp3",
       "durationMs": 1624000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/walden/15_Winter_Animals.vi.mp3",
+      "durationMsVi": 842160
     },
     {
       "index": 21,
