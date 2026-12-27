@@ -474,7 +474,9 @@
       "sentenceCount": 50,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_38_sewell_64kb.mp3",
       "durationMs": 463405,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/38_Dolly_and_a_Real_Gentleman.vi.mp3",
+      "durationMsVi": 294480
     },
     {
       "index": 39,
