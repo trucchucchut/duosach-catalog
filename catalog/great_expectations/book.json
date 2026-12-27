@@ -342,7 +342,9 @@
       "sentenceCount": 139,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_26_dickens_64kb.mp3",
       "durationMs": 1055007,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/26_Chapter_XXVI.vi.mp3",
+      "durationMsVi": 691368
     },
     {
       "index": 27,
@@ -683,7 +685,9 @@
       "sentenceCount": 270,
       "audioUrl": "https://www.archive.org/download/great_expectations_mfs_0812_librivox/greatexpectations_53_dickens_64kb.mp3",
       "durationMs": 1947898,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/great_expectations/53_Chapter_LIII.vi.mp3",
+      "durationMsVi": 1207008
     },
     {
       "index": 54,
