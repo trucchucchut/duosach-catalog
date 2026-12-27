@@ -4,391 +4,503 @@
     "end": 14.0,
     "text": "Chapter 17: John Manly's Talk",
     "translation": "Chương 17: Câu Chuyện Của John Manly",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.72
   },
   {
     "start": 14.88,
     "end": 21.1,
     "text": "The rest of our journey was very easy, and a little after sunset we reached the house of my master's friend.",
     "translation": "Phần còn lại của chuyến đi diễn ra rất êm ả, và sau lúc mặt trời lặn một chút, chúng tôi đã đến nhà người bạn của ông chủ.",
-    "para": 1
+    "para": 1,
+    "viStart": 2.22,
+    "viEnd": 6.9
   },
   {
     "start": 22.06,
     "end": 31.2,
     "text": "We were taken into a clean, snug stable; there was a kind coachman, who made us very comfortable, and who seemed to think a good deal of James when he heard about the fire.",
     "translation": "Chúng tôi được đưa vào một chuồng ngựa sạch sẽ, ấm cúng; ở đó có một bác đánh xe tốt bụng chăm sóc chúng tôi rất chu đáo, và bác ấy dường như rất khâm phục James khi nghe kể về vụ hỏa hoạn.",
-    "para": 1
+    "para": 1,
+    "viStart": 7.2,
+    "viEnd": 14.48
   },
   {
     "start": 31.8,
     "end": 43.76,
     "text": "“There is one thing quite clear, young man,” he said, “your horses know who they can trust; it is one of the hardest things in the world to get horses out of a stable when there is either fire or flood.",
     "translation": "“Có một điều rất rõ ràng, chàng trai trẻ ạ,” bác nói, “lũ ngựa của cậu biết chúng có thể tin tưởng ai; một trong những việc khó nhất trên đời là đưa ngựa ra khỏi chuồng khi có hỏa hoạn hay lũ lụt.",
-    "para": 2
+    "para": 2,
+    "viStart": 14.98,
+    "viEnd": 22.42
   },
   {
     "start": 44.56,
     "end": 49.2,
     "text": "I don't know why they won't come out, but they won't--not one in twenty.”",
     "translation": "Tôi không hiểu tại sao chúng không chịu ra, nhưng chúng nhất định không ra đâu — hai mươi con chẳng được lấy một con.”",
-    "para": 2
+    "para": 2,
+    "viStart": 22.72,
+    "viEnd": 26.88
   },
   {
     "start": 50.92,
     "end": 54.84,
     "text": "We stopped two or three days at this place and then returned home.",
     "translation": "Chúng tôi ở lại đó hai ba ngày rồi quay trở về nhà.",
-    "para": 3
+    "para": 3,
+    "viStart": 27.38,
+    "viEnd": 29.54
   },
   {
     "start": 55.62,
     "end": 62.12,
     "text": "All went well on the journey; we were glad to be in our own stable again, and John was equally glad to see us.",
     "translation": "Mọi việc trên đường về đều suôn sẻ; chúng tôi mừng rỡ khi được trở lại chuồng ngựa thân quen của mình, và John cũng vui mừng chẳng kém khi gặp lại chúng tôi.",
-    "para": 3
+    "para": 3,
+    "viStart": 29.84,
+    "viEnd": 35.72
   },
   {
     "start": 63.2,
     "end": 69.12,
     "text": "Before he and James left us for the night James said, “I wonder who is coming in my place.”",
     "translation": "Trước khi anh và James rời chuồng để nghỉ đêm, James hỏi: “Em tự hỏi không biết ai sẽ đến thay vị trí của em.”",
-    "para": 4
+    "para": 4,
+    "viStart": 36.22,
+    "viEnd": 40.46
   },
   {
     "start": 70.38,
     "end": 72.84,
     "text": "“Little Joe Green at the lodge,” said John.",
     "translation": "“Cậu bé Joe Green ở nhà cổng ấy,” John đáp.",
-    "para": 5
+    "para": 5,
+    "viStart": 40.96,
+    "viEnd": 42.8
   },
   {
     "start": 73.6,
     "end": 74.72,
     "text": "“Little Joe Green!",
     "translation": "“Cậu bé Joe Green ư!",
-    "para": 6
+    "para": 6,
+    "viStart": 43.3,
+    "viEnd": 44.3
   },
   {
     "start": 75.02,
     "end": 76.06,
     "text": "why, he's a child!”",
     "translation": "Trời ơi, nó vẫn còn là một đứa trẻ con mà!”",
-    "para": 6
+    "para": 6,
+    "viStart": 44.6,
+    "viEnd": 46.52
   },
   {
     "start": 77.08,
     "end": 79.4,
     "text": "“He is fourteen and a half,” said John.",
     "translation": "“Thằng bé đã mười bốn tuổi rưỡi rồi,” John nói.",
-    "para": 7
+    "para": 7,
+    "viStart": 47.02,
+    "viEnd": 48.86
   },
   {
     "start": 80.06,
     "end": 81.72,
     "text": "“But he is such a little chap!”",
     "translation": "“Nhưng nó nhỏ con quá!”",
-    "para": 8
+    "para": 8,
+    "viStart": 49.36,
+    "viEnd": 50.32
   },
   {
     "start": 82.54,
     "end": 92.82,
     "text": "“Yes, he is small, but he is quick and willing, and kind-hearted, too, and then he wishes very much to come, and his father would like it; and I know the master would like to give him the chance.",
     "translation": "“Ừ, nó nhỏ người thật, nhưng nó nhanh nhẹn, siêng năng và cũng tốt bụng lắm, hơn nữa nó rất mong muốn được vào làm, bố nó cũng thích vậy; và anh biết ông chủ muốn trao cho nó một cơ hội.",
-    "para": 9
+    "para": 9,
+    "viStart": 50.82,
+    "viEnd": 57.78
   },
   {
     "start": 93.48,
     "end": 100.0,
     "text": "He said if I thought he would not do he would look out for a bigger boy; but I said I was quite agreeable to try him for six weeks.”",
     "translation": "Ông bảo nếu anh thấy nó không làm được thì ông sẽ tìm một cậu lớn hơn; nhưng anh nói anh hoàn toàn đồng ý thử việc cho nó trong sáu tuần.”",
-    "para": 9
+    "para": 9,
+    "viStart": 58.08,
+    "viEnd": 63.08
   },
   {
     "start": 101.06,
     "end": 101.9,
     "text": "“Six weeks!”",
     "translation": "“Sáu tuần cơ à!”",
-    "para": 10
+    "para": 10,
+    "viStart": 63.58,
+    "viEnd": 64.46
   },
   {
     "start": 102.28,
     "end": 106.82,
     "text": "said James; “why, it will be six months before he can be of much use!",
     "translation": "James thốt lên; “chà, phải mất đến sáu tháng nó mới giúp được nhiều việc ấy chứ!",
-    "para": 10
+    "para": 10,
+    "viStart": 64.76,
+    "viEnd": 67.8
   },
   {
     "start": 107.08,
     "end": 109.52,
     "text": "It will make you a deal of work, John.”",
     "translation": "Như thế sẽ làm anh vất vả thêm bao nhiêu việc, anh John ạ.”",
-    "para": 10
+    "para": 10,
+    "viStart": 68.1,
+    "viEnd": 70.34
   },
   {
     "start": 110.64,
     "end": 116.44,
     "text": "“Well,” said John with a laugh, “work and I are very good friends; I never was afraid of work yet.”",
     "translation": "“Chà,” John bật cười nói, “công việc với anh là bạn rất thân; từ trước đến giờ anh chưa bao giờ ngại việc cả.”",
-    "para": 11
+    "para": 11,
+    "viStart": 70.84,
+    "viEnd": 74.96
   },
   {
     "start": 117.58,
     "end": 119.56,
     "text": "“You are a very good man,” said James.",
     "translation": "“Anh đúng là một người rất tốt,” James nói.",
-    "para": 12
+    "para": 12,
+    "viStart": 75.46,
+    "viEnd": 77.02
   },
   {
     "start": 120.02,
     "end": 122.1,
     "text": "“I wish I may ever be like you.”",
     "translation": "“Em ước gì sau này mình cũng được như anh.”",
-    "para": 12
+    "para": 12,
+    "viStart": 77.32,
+    "viEnd": 78.88
   },
   {
     "start": 122.94,
     "end": 131.64,
     "text": "“I don't often speak of myself,” said John, “but as you are going away from us out into the world to shift for yourself I'll just tell you how I look on these things.",
     "translation": "“Anh ít khi nói về bản thân mình,” John đáp, “nhưng vì em sắp rời khỏi chúng tôi để bước ra đời tự lập, anh sẽ kể cho em nghe cách anh nhìn nhận những chuyện này.",
-    "para": 13
+    "para": 13,
+    "viStart": 79.38,
+    "viEnd": 85.14
   },
   {
     "start": 132.4,
     "end": 143.38,
     "text": "I was just as old as Joseph when my father and mother died of the fever within ten days of each other, and left me and my cripple sister Nelly alone in the world, without a relation that we could look to for help.",
     "translation": "Anh bằng đúng tuổi Joseph bây giờ khi cha mẹ anh qua đời vì bệnh sốt chỉ cách nhau có mười ngày, bỏ lại anh và em gái Nelly bị tật nguyền bơ vơ trên đời, chẳng có người thân thích nào để trông cậy.",
-    "para": 13
+    "para": 13,
+    "viStart": 85.44,
+    "viEnd": 93.28
   },
   {
     "start": 144.04,
     "end": 155.94,
     "text": "I was a farmer's boy, not earning enough to keep myself, much less both of us, and she must have gone to the workhouse but for our mistress (Nelly calls her her angel, and she has good right to do so).",
     "translation": "Hồi đó anh chỉ là một cậu bé làm công cho nông trại, kiếm chẳng đủ nuôi thân, huống chi nuôi cả hai anh em, và Nelly chắc chắn đã phải vào nhà tế bần nếu không có bà chủ chúng ta (Nelly gọi bà là thiên thần của em ấy, và em ấy có đầy đủ lý do để gọi như thế).",
-    "para": 13
+    "para": 13,
+    "viStart": 93.58,
+    "viEnd": 104.48
   },
   {
     "start": 156.78,
     "end": 168.46,
     "text": "She went and hired a room for her with old Widow Mallet, and she gave her knitting and needlework when she was able to do it; and when she was ill she sent her dinners and many nice, comfortable things, and was like a mother to her.",
     "translation": "Bà đã đi thuê cho em ấy một căn phòng ở nhà bà góa Mallet, giao việc đan lát và khâu vá cho em ấy mỗi khi em khỏe; còn khi em ốm, bà gửi bữa tối cùng bao nhiêu thứ ngon lành, ấm áp, chăm sóc em như một người mẹ vậy.",
-    "para": 13
+    "para": 13,
+    "viStart": 104.78,
+    "viEnd": 113.54
   },
   {
     "start": 169.12,
     "end": 173.64,
     "text": "Then the master he took me into the stable under old Norman, the coachman that was then.",
     "translation": "Rồi ông chủ nhận anh vào chuồng ngựa làm việc dưới quyền bác Norman già, người đánh xe hồi đó.",
-    "para": 13
+    "para": 13,
+    "viStart": 113.84,
+    "viEnd": 117.16
   },
   {
     "start": 174.22,
     "end": 179.76,
     "text": "I had my food at the house and my bed in the loft, and a suit of clothes, and three shillings a week, so that I could help Nelly.",
     "translation": "Anh được ăn cơm tại nhà chủ, có chỗ ngủ trên gác xép, một bộ quần áo và ba đồng shilling mỗi tuần để có thể phụ giúp Nelly.",
-    "para": 13
+    "para": 13,
+    "viStart": 117.46,
+    "viEnd": 122.58
   },
   {
     "start": 180.9,
     "end": 191.6,
     "text": "Then there was Norman; he might have turned round and said at his age he could not be troubled with a raw boy from the plow-tail, but he was like a father to me, and took no end of pains with me.",
     "translation": "Lại nói đến bác Norman; ở tuổi của bác, bác hoàn toàn có thể quay đi và bảo bác chẳng rảnh đâu mà chịu phiền phức với một thằng nhóc quê mùa mới rời tay cày, nhưng bác đã đối xử với anh như một người cha, và tận tâm chỉ dạy anh không quản ngại công sức.",
-    "para": 13
+    "para": 13,
+    "viStart": 122.88,
+    "viEnd": 132.86
   },
   {
     "start": 192.28,
     "end": 203.68,
     "text": "When the old man died some years after I stepped into his place, and now of course I have top wages, and can lay by for a rainy day or a sunny day, as it may happen, and Nelly is as happy as a bird.",
     "translation": "Vài năm sau khi bác già qua đời, anh được thay vào chỗ của bác, và giờ đây dĩ nhiên anh hưởng mức lương cao nhất, có thể để dành phòng khi mưa nắng bất chợt, còn Nelly thì vui vẻ như một chú chim.",
-    "para": 13
+    "para": 13,
+    "viStart": 133.16,
+    "viEnd": 140.84
   },
   {
     "start": 204.58,
     "end": 210.3,
     "text": "So you see, James, I am not the man that should turn up his nose at a little boy and vex a good, kind master.",
     "translation": "Thế nên em thấy đấy, James, anh không phải là người có quyền khinh khỉnh với một cậu bé nhỏ tuổi và làm phật lòng một ông chủ nhân hậu, tốt bụng.",
-    "para": 13
+    "para": 13,
+    "viStart": 141.14,
+    "viEnd": 146.78
   },
   {
     "start": 211.16,
     "end": 211.9,
     "text": "No, no!",
     "translation": "Không, không bao giờ!",
-    "para": 13
+    "para": 13,
+    "viStart": 147.08,
+    "viEnd": 148.0
   },
   {
     "start": 212.22,
     "end": 220.76,
     "text": "I shall miss you very much, James, but we shall pull through, and there's nothing like doing a kindness when 'tis put in your way, and I am glad I can do it.”",
     "translation": "Anh sẽ nhớ em lắm, James ạ, nhưng chúng tôi rồi sẽ xoay xở ổn thôi, chẳng có gì tuyệt vời hơn là làm một việc tử tế khi cơ hội đặt ngay trước mắt mình, và anh rất vui vì mình có thể làm điều đó.”",
-    "para": 13
+    "para": 13,
+    "viStart": 148.3,
+    "viEnd": 156.26
   },
   {
     "start": 222.62,
     "end": 229.98,
     "text": "“Then,” said James, “you don't hold with that saying, 'Everybody look after himself, and take care of number one'?”",
     "translation": "“Vậy thì,” James nói, “anh không đồng tình với câu nói 'Mỗi người tự lo cho bản thân, chỉ cần chăm lo cho cái tôi của mình thôi' phải không?”",
-    "para": 14
+    "para": 14,
+    "viStart": 156.76,
+    "viEnd": 161.96
   },
   {
     "start": 230.7,
     "end": 237.6,
     "text": "“No, indeed,” said John, “where should I and Nelly have been if master and mistress and old Norman had only taken care of number one?",
     "translation": "“Chắc chắn là không rồi,” John đáp, “anh và Nelly giờ sẽ ở đâu nếu ông chủ, bà chủ và bác Norman già chỉ biết lo cho bản thân họ?",
-    "para": 15
+    "para": 15,
+    "viStart": 162.46,
+    "viEnd": 167.94
   },
   {
     "start": 237.94,
     "end": 240.94,
     "text": "Why, she in the workhouse and I hoeing turnips!",
     "translation": "Chà, em ấy thì ở nhà tế bần còn anh thì đi cuốc củ cải chứ sao!",
-    "para": 15
+    "para": 15,
+    "viStart": 168.24,
+    "viEnd": 170.96
   },
   {
     "start": 241.98,
     "end": 245.32,
     "text": "Where would Black Beauty and Ginger have been if you had only thought of number one?",
     "translation": "Black Beauty và Ginger sẽ ra sao nếu em chỉ nghĩ đến bản thân mình?",
-    "para": 15
+    "para": 15,
+    "viStart": 171.26,
+    "viEnd": 174.22
   },
   {
     "start": 245.64,
     "end": 247.08,
     "text": "why, roasted to death!",
     "translation": "Chẳng phải đã bị thiêu chết rồi sao!",
-    "para": 15
+    "para": 15,
+    "viStart": 174.52,
+    "viEnd": 175.92
   },
   {
     "start": 247.64,
     "end": 248.84,
     "text": "No, Jim, no!",
     "translation": "Không, Jim à, không bao giờ!",
-    "para": 15
+    "para": 15,
+    "viStart": 176.22,
+    "viEnd": 177.3
   },
   {
     "start": 249.14,
     "end": 266.94,
     "text": "that is a selfish, heathenish saying, whoever uses it; and any man who thinks he has nothing to do but take care of number one, why, it's a pity but what he had been drowned like a puppy or a kitten, before he got his eyes open; that's what I think,” said John, with a very decided jerk of his head.",
     "translation": "Đó là một câu nói ích kỷ và vô đạo đức, bất kể ai là người thốt ra nó; và bất kỳ kẻ nào nghĩ rằng mình chẳng có việc gì khác ngoài việc lo cho cái thân mình, chà, thật đáng tiếc là hắn đã không bị dìm nước như chó con mèo con trước khi kịp mở mắt; anh nghĩ thế đấy,” John nói với một cái hất đầu vô cùng quả quyết.",
-    "para": 15
+    "para": 15,
+    "viStart": 177.6,
+    "viEnd": 189.94
   },
   {
     "start": 268.24,
     "end": 278.32,
     "text": "James laughed at this; but there was a thickness in his voice when he said, “You have been my best friend except my mother; I hope you won't forget me.”",
     "translation": "James bật cười trước câu nói đó; nhưng giọng cậu hơi nghẹn lại khi thốt lên: “Trừ mẹ em ra thì anh là người bạn tốt nhất của em; em mong anh sẽ không quên em.”",
-    "para": 16
+    "para": 16,
+    "viStart": 190.44,
+    "viEnd": 196.36
   },
   {
     "start": 278.32,
     "end": 279.22,
     "text": "“No, lad, no!”",
     "translation": "“Không đâu, chàng trai, không bao giờ!”",
-    "para": 17
+    "para": 17,
+    "viStart": 196.86,
+    "viEnd": 198.3
   },
   {
     "start": 279.54,
     "end": 284.24,
     "text": "said John, “and if ever I can do you a good turn I hope you won't forget me.”",
     "translation": "John đáp, “và nếu có lúc nào anh giúp được gì cho em thì anh mong em cũng đừng quên anh.”",
-    "para": 17
+    "para": 17,
+    "viStart": 198.6,
+    "viEnd": 201.96
   },
   {
     "start": 285.94,
     "end": 290.16,
     "text": "The next day Joe came to the stables to learn all he could before James left.",
     "translation": "Ngày hôm sau, Joe đến chuồng ngựa để học hỏi tất cả những gì có thể trước khi James rời đi.",
-    "para": 18
+    "para": 18,
+    "viStart": 202.46,
+    "viEnd": 206.02
   },
   {
     "start": 290.84,
     "end": 297.42,
     "text": "He learned to sweep the stable, to bring in the straw and hay; he began to clean the harness, and helped to wash the carriage.",
     "translation": "Cậu học quét dọn chuồng ngựa, mang rơm và cỏ khô vào; cậu bắt đầu lau chùi yên cương và phụ rửa xe ngựa.",
-    "para": 18
+    "para": 18,
+    "viStart": 206.32,
+    "viEnd": 210.64
   },
   {
     "start": 298.5,
     "end": 306.94,
     "text": "As he was quite too short to do anything in the way of grooming Ginger and me, James taught him upon Merrylegs, for he was to have full charge of him, under John.",
     "translation": "Vì cậu còn quá thấp nên chưa thể chải lông cho Ginger và tôi, James dạy cậu thực hành trên Merrylegs, bởi dưới sự hướng dẫn của John, cậu sẽ phụ trách chăm sóc hoàn toàn cho chú ấy.",
-    "para": 18
+    "para": 18,
+    "viStart": 210.94,
+    "viEnd": 218.06
   },
   {
     "start": 307.8,
     "end": 311.66,
     "text": "He was a nice little bright fellow, and always came whistling to his work.",
     "translation": "Cậu là một chú bé dễ thương, sáng sủa, lúc nào cũng vừa huýt sáo vừa đến làm việc.",
-    "para": 18
+    "para": 18,
+    "viStart": 218.36,
+    "viEnd": 221.44
   },
   {
     "start": 313.56,
     "end": 325.6,
     "text": "Merrylegs was a good deal put out at being “mauled about,” as he said, “by a boy who knew nothing;” but toward the end of the second week he told me confidentially that he thought the boy would turn out well.",
     "translation": "Merrylegs lúc đầu có vẻ hơi phật ý khi bị “vần vò lung tung,” như chú ấy bảo, “bởi một thằng nhóc chẳng biết gì cả”; nhưng đến cuối tuần thứ hai, chú ấy ghé tai tâm sự với tôi rằng chú nghĩ thằng bé rồi sẽ nên chuyện đấy.",
-    "para": 19
+    "para": 19,
+    "viStart": 221.94,
+    "viEnd": 230.58
   },
   {
     "start": 327.4,
     "end": 334.96,
     "text": "At last the day came when James had to leave us; cheerful as he always was, he looked quite down-hearted that morning.",
     "translation": "Cuối cùng ngày James phải rời xa chúng tôi cũng đã đến; dù vốn luôn vui vẻ, sáng hôm ấy trông cậu buồn bã hẳn đi.",
-    "para": 20
+    "para": 20,
+    "viStart": 231.08,
+    "viEnd": 235.56
   },
   {
     "start": 336.44,
     "end": 346.32,
     "text": "“You see,” he said to John, “I am leaving a great deal behind; my mother and Betsy, and you, and a good master and mistress, and then the horses, and my old Merrylegs.",
     "translation": "“Anh thấy đấy,” cậu nói với John, “em phải để lại phía sau biết bao nhiêu thứ; mẹ em và Betsy, rồi anh, ông chủ bà chủ tốt bụng, rồi cả lũ ngựa và chú Merrylegs thân yêu của em nữa.",
-    "para": 21
+    "para": 21,
+    "viStart": 236.06,
+    "viEnd": 244.06
   },
   {
     "start": 347.66,
     "end": 350.2,
     "text": "At the new place there will not be a soul that I shall know.",
     "translation": "Ở chỗ mới sẽ chẳng có lấy một bóng người quen.",
-    "para": 21
+    "para": 21,
+    "viStart": 244.36,
+    "viEnd": 246.24
   },
   {
     "start": 350.8,
     "end": 360.16,
     "text": "If it were not that I shall get a higher place, and be able to help my mother better, I don't think I should have made up my mind to it; it is a real pinch, John.”",
     "translation": "Nếu không phải vì em sẽ có vị trí cao hơn và có thể phụ giúp mẹ nhiều hơn, chắc em đã chẳng đủ quyết tâm đi đâu; thật sự khó khăn quá, anh John ạ.”",
-    "para": 21
+    "para": 21,
+    "viStart": 246.54,
+    "viEnd": 252.54
   },
   {
     "start": 360.66,
     "end": 366.76,
     "text": "“Ay, James, lad, so it is; but I should not think much of you if you could leave your home for the first time and not feel it.",
     "translation": "“Ừ, James à, đúng là như thế; nhưng anh sẽ chẳng đánh giá cao em đâu nếu em rời xa mái nhà lần đầu tiên mà lại không thấy bùi ngùi.",
-    "para": 22
+    "para": 22,
+    "viStart": 253.04,
+    "viEnd": 258.56
   },
   {
     "start": 367.26,
     "end": 377.78,
     "text": "Cheer up, you'll make friends there; and if you get on well, as I am sure you will, it will be a fine thing for your mother, and she will be proud enough that you have got into such a good place as that.”",
     "translation": "Vui lên nào, em sẽ kết bạn mới ở đó thôi; và nếu em làm việc tốt — mà anh tin chắc em sẽ làm tốt — đó sẽ là niềm hạnh phúc lớn cho mẹ em, bà sẽ tự hào biết bao khi em vào được một nơi tốt như thế.”",
-    "para": 22
+    "para": 22,
+    "viStart": 258.86,
+    "viEnd": 266.82
   },
   {
     "start": 379.02,
     "end": 388.34,
     "text": "So John cheered him up, but every one was sorry to lose James; as for Merrylegs, he pined after him for several days, and went quite off his appetite.",
     "translation": "John cứ thế động viên cậu, nhưng ai nấy đều tiếc nuối khi phải xa James; riêng Merrylegs thì buồn rầu nhớ nhung cậu suốt mấy ngày liền, chẳng thiết tha ăn uống gì.",
-    "para": 23
+    "para": 23,
+    "viStart": 267.32,
+    "viEnd": 273.04
   },
   {
     "start": 389.36,
     "end": 400.14,
     "text": "So John took him out several mornings with a leading rein, when he exercised me, and, trotting and galloping by my side, got up the little fellow's spirits again, and he was soon all right.",
     "translation": "Vì vậy suốt mấy buổi sáng, John dắt chú ấy đi cùng bằng dây dẫn khi anh cho tôi tập chạy; vừa chạy nước kiệu vừa phi nước đại bên cạnh tôi, tinh thần của chú ngựa nhỏ lại phấn chấn trở lại, và chẳng mấy chốc chú lại vui khỏe như xưa.",
-    "para": 23
+    "para": 23,
+    "viStart": 273.34,
+    "viEnd": 281.8
   },
   {
     "start": 402.22,
     "end": 411.7,
     "text": "Joe's father would often come in and give a little help, as he understood the work; and Joe took a great deal of pains to learn, and John was quite encouraged about him.",
     "translation": "Bố của Joe thường xuyên ghé vào phụ giúp một tay vì ông vốn hiểu rõ công việc; còn Joe thì hết sức chịu khó học hỏi, khiến John cảm thấy rất có hy vọng về cậu bé.",
-    "para": 24
+    "para": 24,
+    "viStart": 282.3,
+    "viEnd": 288.66
   }
 ]

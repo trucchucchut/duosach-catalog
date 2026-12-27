@@ -4,195 +4,251 @@
     "end": 13.02,
     "text": "Chapter 42: The Election",
     "translation": "Chương 42: Cuộc bầu cử",
-    "para": 0
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.28
   },
   {
     "start": 14.28,
     "end": 18.22,
     "text": "As we came into the yard one afternoon Polly came out.",
     "translation": "Một buổi chiều nọ, khi chúng tôi vừa vào sân thì Polly bước ra.",
-    "para": 1
+    "para": 1,
+    "viStart": 1.78,
+    "viEnd": 4.26
   },
   {
     "start": 18.76,
     "end": 19.1,
     "text": "“Jerry!",
     "translation": "\"Jerry à!",
-    "para": 1
+    "para": 1,
+    "viStart": 4.56,
+    "viEnd": 5.2
   },
   {
     "start": 19.66,
     "end": 26.08,
     "text": "I've had Mr. B---- here asking about your vote, and he wants to hire your cab for the election; he will call for an answer.”",
     "translation": "Ông B. vừa ghé qua đây hỏi về lá phiếu của anh, và ông ấy muốn thuê xe ngựa của anh cho ngày bầu cử; ông ấy bảo sẽ quay lại lấy câu trả lời.\"",
-    "para": 1
+    "para": 1,
+    "viStart": 5.5,
+    "viEnd": 11.14
   },
   {
     "start": 27.32,
     "end": 31.0,
     "text": "“Well, Polly, you may say that my cab will be otherwise engaged.",
     "translation": "\"Ồ, Polly này, em cứ nhắn lại rằng xe của anh đã có việc bận khác rồi.",
-    "para": 2
+    "para": 2,
+    "viStart": 11.64,
+    "viEnd": 14.72
   },
   {
     "start": 31.5,
     "end": 43.12,
     "text": "I should not like to have it pasted over with their great bills, and as to making Jack and Captain race about to the public-houses to bring up half-drunken voters, why, I think 'twould be an insult to the horses.",
     "translation": "Anh chẳng thích xe mình bị dán đầy những tờ áp phích to tướng của họ đâu, còn chuyện bắt Jack và Captain phóng đi phóng lại khắp các quán rượu để chở mấy cử tri say khướt, ừm, anh nghĩ thế là xúc phạm đến lũ ngựa.",
-    "para": 2
+    "para": 2,
+    "viStart": 15.02,
+    "viEnd": 23.38
   },
   {
     "start": 44.1,
     "end": 45.94,
     "text": "No, I shan't do it.”",
     "translation": "Không, anh sẽ không làm đâu.\"",
-    "para": 2
+    "para": 2,
+    "viStart": 23.68,
+    "viEnd": 24.96
   },
   {
     "start": 46.98,
     "end": 48.44,
     "text": "“I suppose you'll vote for the gentleman?",
     "translation": "\"Em tưởng anh sẽ bỏ phiếu cho quý ông đó chứ?",
-    "para": 3
+    "para": 3,
+    "viStart": 25.46,
+    "viEnd": 27.18
   },
   {
     "start": 49.02,
     "end": 50.42,
     "text": "He said he was of your politics.”",
     "translation": "Ông ấy bảo ông ấy cùng chính kiến với anh mà.\"",
-    "para": 3
+    "para": 3,
+    "viStart": 27.48,
+    "viEnd": 29.28
   },
   {
     "start": 51.62,
     "end": 56.56,
     "text": "“So he is in some things, but I shall not vote for him, Polly; you know what his trade is?”",
     "translation": "\"Về một vài chuyện thì đúng là thế, nhưng anh sẽ không bỏ phiếu cho ông ta đâu, Polly ạ; em biết ông ta làm nghề gì mà, phải không?\"",
-    "para": 4
+    "para": 4,
+    "viStart": 29.78,
+    "viEnd": 34.94
   },
   {
     "start": 57.36,
     "end": 57.8,
     "text": "“Yes.”",
     "translation": "\"Vâng.\"",
-    "para": 5
+    "para": 5,
+    "viStart": 35.44,
+    "viEnd": 35.8
   },
   {
     "start": 58.94,
     "end": 68.96,
     "text": "“Well, a man who gets rich by that trade may be all very well in some ways, but he is blind as to what workingmen want; I could not in my conscience send him up to make the laws.",
     "translation": "\"Đấy, một người làm giàu nhờ thứ nghề ấy có thể tốt đẹp ở nhiều mặt khác, nhưng ông ta lại mù tịt trước những gì người lao động cần; lương tâm anh không cho phép anh đưa ông ta lên làm người đặt ra luật pháp.",
-    "para": 6
+    "para": 6,
+    "viStart": 36.3,
+    "viEnd": 43.94
   },
   {
     "start": 70.18,
     "end": 75.1,
     "text": "I dare say they'll be angry, but every man must do what he thinks to be the best for his country.”",
     "translation": "Anh dám chắc họ sẽ tức giận lắm, nhưng mỗi người đàn ông đều phải làm điều mà mình tin là tốt nhất cho đất nước.\"",
-    "para": 6
+    "para": 6,
+    "viStart": 44.24,
+    "viEnd": 48.44
   },
   {
     "start": 76.96,
     "end": 88.1,
     "text": "On the morning before the election, Jerry was putting me into the shafts, when Dolly came into the yard sobbing and crying, with her little blue frock and white pinafore spattered all over with mud.",
     "translation": "Vào buổi sáng trước ngày bầu cử, khi Jerry đang thắng cương cho tôi vào càng xe thì Dolly chạy vào sân, nức nở khóc lóc, chiếc váy xanh nhỏ xinh và chiếc tạp dề trắng của cô bé lấm lem đầy bùn đất.",
-    "para": 7
+    "para": 7,
+    "viStart": 48.94,
+    "viEnd": 56.86
   },
   {
     "start": 89.44,
     "end": 90.9,
     "text": "“Why, Dolly, what is the matter?”",
     "translation": "\"Sao thế, Dolly, có chuyện gì vậy con?\"",
-    "para": 8
+    "para": 8,
+    "viStart": 57.36,
+    "viEnd": 59.08
   },
   {
     "start": 92.6,
     "end": 97.44,
     "text": "“Those naughty boys,” she sobbed, “have thrown the dirt all over me, and called me a little raga--raga--”",
     "translation": "\"Mấy đứa con trai hư hỏng ấy,\" cô bé thổn thức, \"chúng ném bùn bẩn khắp người con, rồi còn gọi con là đồ rách... rách...\"",
-    "para": 9
+    "para": 9,
+    "viStart": 59.58,
+    "viEnd": 64.22
   },
   {
     "start": 99.82,
     "end": 108.54,
     "text": "“They called her a little 'blue' ragamuffin, father,” said Harry, who ran in looking very angry; “but I have given it to them; they won't insult my sister again.",
     "translation": "\"Chúng gọi em ấy là 'con bé phe Xanh rách rưới', cha ạ,\" Harry chạy vào, mặt hừng hực giận dữ nói, \"nhưng con đã cho chúng một bài học rồi; chúng sẽ không dám xúc phạm em gái con nữa đâu.",
-    "para": 10
+    "para": 10,
+    "viStart": 64.72,
+    "viEnd": 72.2
   },
   {
     "start": 108.92,
     "end": 113.28,
     "text": "I have given them a thrashing they will remember; a set of cowardly, rascally 'orange' blackguards.”",
     "translation": "Con đã nện cho chúng một trận nhớ đời; đúng là một lũ phe Cam hèn nhát, lưu manh.\"",
-    "para": 10
+    "para": 10,
+    "viStart": 72.5,
+    "viEnd": 75.62
   },
   {
     "start": 115.68,
     "end": 123.4,
     "text": "Jerry kissed the child and said, “Run in to mother, my pet, and tell her I think you had better stay at home to-day and help her.”",
     "translation": "Jerry hôn lên má con gái rồi dỗ dành: \"Vào nhà với mẹ đi con yêu, nói với mẹ là cha nghĩ hôm nay con nên ở nhà giúp mẹ thì hơn.\"",
-    "para": 11
+    "para": 11,
+    "viStart": 76.12,
+    "viEnd": 81.64
   },
   {
     "start": 124.34,
     "end": 126.28,
     "text": "Then turning gravely to Harry:",
     "translation": "Rồi anh nghiêm nghị quay sang Harry:",
-    "para": 12
+    "para": 12,
+    "viStart": 82.14,
+    "viEnd": 83.54
   },
   {
     "start": 127.52,
     "end": 138.42,
     "text": "“My boy, I hope you will always defend your sister, and give anybody who insults her a good thrashing--that is as it should be; but mind, I won't have any election blackguarding on my premises.",
     "translation": "\"Con trai à, cha mong con sẽ luôn bảo vệ em gái mình, và cho bất cứ kẻ nào xúc phạm em một trận nên thân, điều đó là lẽ đương nhiên; nhưng nhớ lấy, cha không cho phép thói côn đồ mùa bầu cử xuất hiện trong nhà này đâu.",
-    "para": 13
+    "para": 13,
+    "viStart": 84.04,
+    "viEnd": 92.32
   },
   {
     "start": 138.86,
     "end": 147.1,
     "text": "There are as many 'blue' blackguards as there are 'orange', and as many white as there are purple, or any other color, and I won't have any of my family mixed up with it.",
     "translation": "Phe Xanh có bao nhiêu kẻ lưu manh thì phe Cam cũng có bấy nhiêu, phe Trắng hay phe Tím hay bất cứ màu sắc nào khác cũng thế cả thôi, và cha không muốn bất kỳ ai trong gia đình mình dính líu vào chuyện đó.",
-    "para": 13
+    "para": 13,
+    "viStart": 92.62,
+    "viEnd": 100.22
   },
   {
     "start": 147.74,
     "end": 153.44,
     "text": "Even women and children are ready to quarrel for the sake of a color, and not one in ten of them knows what it is about.”",
     "translation": "Ngay cả phụ nữ và trẻ con cũng sẵn sàng cãi vã chỉ vì một màu cờ, vậy mà mười người thì chưa chắc có nổi một người hiểu đầu đuôi ra sao.\"",
-    "para": 13
+    "para": 13,
+    "viStart": 100.52,
+    "viEnd": 105.92
   },
   {
     "start": 154.9,
     "end": 157.2,
     "text": "“Why, father, I thought blue was for Liberty.”",
     "translation": "\"Ơ, cha ơi, con tưởng màu xanh là tượng trưng cho Tự do chứ ạ.\"",
-    "para": 14
+    "para": 14,
+    "viStart": 106.42,
+    "viEnd": 108.98
   },
   {
     "start": 158.7,
     "end": 177.46,
     "text": "“My boy, Liberty does not come from colors, they only show party, and all the liberty you can get out of them is, liberty to get drunk at other people's expense, liberty to ride to the poll in a dirty old cab, liberty to abuse any one that does not wear your color, and to shout yourself hoarse at what you only half-understand--that's your liberty!”",
     "translation": "\"Con trai à, Tự do không đến từ mấy màu sắc đó đâu, chúng chỉ đại diện cho phe phái thôi, và tất cả thứ tự do mà con có thể nhận được từ chúng chỉ là tự do say xỉn bằng tiền của kẻ khác, tự do ngồi trên chiếc xe ngựa cũ bẩn đến phòng bỏ phiếu, tự do lăng mạ bất cứ ai không mang màu cờ giống mình, và gào rát cả cổ họng về những điều mình chỉ hiểu lơ mơ... thứ tự do của con đấy!\"",
-    "para": 15
+    "para": 15,
+    "viStart": 109.48,
+    "viEnd": 124.34
   },
   {
     "start": 178.54,
     "end": 179.8,
     "text": "“Oh, father, you are laughing.”",
     "translation": "\"Ôi, cha đang đùa con đấy à.\"",
-    "para": 16
+    "para": 16,
+    "viStart": 124.84,
+    "viEnd": 126.12
   },
   {
     "start": 181.06,
     "end": 186.48,
     "text": "“No, Harry, I am serious, and I am ashamed to see how men go on who ought to know better.",
     "translation": "\"Không đâu, Harry, cha nói nghiêm túc đấy, và cha thấy xấu hổ khi nhìn những người đáng lẽ phải hiểu biết hơn lại hành xử như thế.",
-    "para": 17
+    "para": 17,
+    "viStart": 126.62,
+    "viEnd": 131.46
   },
   {
     "start": 187.32,
     "end": 196.2,
     "text": "An election is a very serious thing; at least it ought to be, and every man ought to vote according to his conscience, and let his neighbor do the same.”",
     "translation": "Bầu cử là một việc hết sức hệ trọng; ít nhất thì nó phải như vậy, và mỗi người đều nên bỏ phiếu theo đúng lương tâm của mình, đồng thời để cho người hàng xóm cũng được làm như thế.\"",
-    "para": 17
+    "para": 17,
+    "viStart": 131.76,
+    "viEnd": 138.56
   }
 ]

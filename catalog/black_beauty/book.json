@@ -225,7 +225,9 @@
       "sentenceCount": 56,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_17_sewell_64kb.mp3",
       "durationMs": 420507,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/17_John_Manly_s_Talk.vi.mp3",
+      "durationMsVi": 288984
     },
     {
       "index": 18,
@@ -532,7 +534,9 @@
       "sentenceCount": 28,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_42_sewell_64kb.mp3",
       "durationMs": 205212,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/42_The_Election.vi.mp3",
+      "durationMsVi": 138864
     },
     {
       "index": 43,
@@ -543,7 +547,9 @@
       "sentenceCount": 69,
       "audioUrl": "https://www.archive.org/download/blackbeauty_0910_librivox/blackbeauty_43_sewell_64kb.mp3",
       "durationMs": 465461,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/black_beauty/43_A_Friend_in_Need.vi.mp3",
+      "durationMsVi": 328248
     },
     {
       "index": 44,
