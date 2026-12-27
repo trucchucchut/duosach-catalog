@@ -238,7 +238,9 @@
       "sentenceCount": 138,
       "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_18_dickens_64kb.mp3",
       "durationMs": 886000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_tale_of_two_cities/18_B2_The_Fellow_of_Delicacy.vi.mp3",
+      "durationMsVi": 666216
     },
     {
       "index": 19,
