@@ -472,7 +472,9 @@
       "sentenceCount": 108,
       "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_36_dickens_64kb.mp3",
       "durationMs": 1049000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_tale_of_two_cities/36_B3_Triumph.vi.mp3",
+      "durationMsVi": 617088
     },
     {
       "index": 37,
@@ -483,7 +485,9 @@
       "sentenceCount": 119,
       "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_37_dickens_64kb.mp3",
       "durationMs": 705000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_tale_of_two_cities/37_B3_A_Knock_at_the_Door.vi.mp3",
+      "durationMsVi": 469920
     },
     {
       "index": 38,
