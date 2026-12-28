@@ -1,0 +1,596 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.984,
+    "text": "I’M OFFICIALLY ON HOUSE ARREST.",
+    "translation": "TÔI CHÍNH THỨC BỊ QUẢN THÚC TẠI GIA.",
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.28
+  },
+  {
+    "start": 1.284,
+    "end": 6.067,
+    "text": "A humiliating blow to the last remaining ounce of dignity, not to mention mobility, that I had in this horror show of a world.",
+    "translation": "Một đòn giáng nhục nhã vào chút tự tôn ít ỏi cuối cùng, chưa kể đến khả năng đi lại, mà tôi còn sót lại trong cái thế giới kinh dị này.",
+    "para": 0,
+    "viStart": 1.58,
+    "viEnd": 6.86
+  },
+  {
+    "start": 6.367,
+    "end": 14.119,
+    "text": "A fabric rope made of three ragged towels is tied in an infinity loop around my ankles, right above my bandage, making it just barely possible for me to shuffle around the kitchen at a glacial pace.",
+    "translation": "Một sợi dây vải bện từ ba chiếc khăn rách được buộc thành hình số tám quanh cổ chân tôi, ngay phía trên lớp băng gạc, khiến tôi chỉ vừa đủ lê lết quanh bếp với tốc độ của sên bò.",
+    "para": 0,
+    "viStart": 7.16,
+    "viEnd": 13.44
+  },
+  {
+    "start": 14.419,
+    "end": 27.198,
+    "text": "Even at a creep, it’s hard to keep my balance, even harder to use my walking stick properly, and so I keep nearly falling over or gasping at the pain of my bandage rubbing against the fabric as I follow Mary’s commands: Bring me the potato basket, go get the sharper knife, carry this crock to the fire, sweep up the crumbs from the floor.",
+    "translation": "Ngay cả khi nhích từng chút một, tôi cũng khó mà giữ thăng bằng, càng khó chống gậy cho đàng hoàng, thế nên tôi cứ suýt ngã dúi dụi hoặc hít hà đau điếng mỗi khi lớp băng cọ vào vải trong lúc làm theo sai bảo của Mary: Đưa con giỏ khoai tây, đi lấy con dao sắc hơn, bưng cái nồi đất này ra bếp lửa, quét sạch vụn bánh trên sàn đi.",
+    "para": 0,
+    "viStart": 13.74,
+    "viEnd": 26.18
+  },
+  {
+    "start": 27.498,
+    "end": 31.751,
+    "text": "I can’t help but notice that she’s intentionally making me do as many trips back and forth to the kitchen as possible.",
+    "translation": "Tôi không thể không nhận ra con bé đang cố tình bắt tôi phải đi đi lại lại trong bếp càng nhiều chuyến càng tốt.",
+    "para": 0,
+    "viStart": 26.48,
+    "viEnd": 30.4
+  },
+  {
+    "start": 32.051,
+    "end": 34.844,
+    "text": "I can’t help but think she’s desperate to see me trip and fall flat on my face.",
+    "translation": "Tôi cũng không thể không nghĩ rằng nó đang khao khát được chứng kiến cảnh tôi vấp ngã sấp mặt xuống sàn.",
+    "para": 0,
+    "viStart": 30.7,
+    "viEnd": 34.22
+  },
+  {
+    "start": 35.344,
+    "end": 44.468,
+    "text": "“You know,” I say, on my tenth crawl toward the fire to retrieve a spoon that she magically forgot to ask for when I was there earlier to drop off the crock pot of venison stew, “that your life would be much easier if you were just doing this without me.",
+    "translation": "“Cô biết đấy,” tôi nói, trong chuyến lê lết thứ mười ra bếp lửa để lấy chiếc thìa mà con bé bỗng dưng quên bẵng không dặn khi tôi vừa mới ra đó đặt nồi thịt nai hầm lúc nãy, “cuộc đời cô sẽ dễ thở hơn nhiều nếu cô cứ tự làm việc này mà không có tôi.",
+    "para": 1,
+    "viStart": 34.72,
+    "viEnd": 44.24
+  },
+  {
+    "start": 44.768,
+    "end": 45.423,
+    "text": "You know that, right?”",
+    "translation": "Cô biết thừa điều đó, đúng không?”",
+    "para": 1,
+    "viStart": 44.54,
+    "viEnd": 45.82
+  },
+  {
+    "start": 45.923,
+    "end": 47.096,
+    "text": "“Of course I do. But Papa said.”",
+    "translation": "“Tất nhiên là con biết. Nhưng cha đã dặn rồi.”",
+    "para": 2,
+    "viStart": 46.32,
+    "viEnd": 48.2
+  },
+  {
+    "start": 47.596,
+    "end": 51.147,
+    "text": "Papa said. I roll my eyes and grab the spoon, then begin my pilgrimage back across the room.",
+    "translation": "Cha đã dặn rồi. Tôi đảo mắt, chộp lấy chiếc thìa, rồi bắt đầu cuộc hành hương ngược qua căn phòng.",
+    "para": 3,
+    "viStart": 48.7,
+    "viEnd": 52.34
+  },
+  {
+    "start": 51.447,
+    "end": 52.147,
+    "text": "Papa sure did say.",
+    "translation": "Cha cô đúng là có dặn thật.",
+    "para": 3,
+    "viStart": 52.64,
+    "viEnd": 53.84
+  },
+  {
+    "start": 52.447,
+    "end": 60.804,
+    "text": "In fact Papa said specifically, If you cause another problem—if you try to leave this ranch, or even worse, try to take a child with you—I’ll tie you up by the horse and see how you do overnight, you exhausting wretch of a woman.",
+    "translation": "Thậm chí ông cha ấy còn dặn rất cụ thể rằng: Nếu bà còn gây ra thêm rắc rối nào nữa — nếu bà còn định trốn khỏi trang trại này, hay tệ hơn nữa, định mang theo một đứa trẻ — thì tôi sẽ trói bà cạnh chuồng ngựa xem bà chịu đựng qua đêm thế nào, đồ đàn bà khốn khổ phiền phức.",
+    "para": 3,
+    "viStart": 54.14,
+    "viEnd": 64.62
+  },
+  {
+    "start": 61.304,
+    "end": 62.093,
+    "text": "I hand her the spoon.",
+    "translation": "Tôi đưa chiếc thìa cho con bé.",
+    "para": 4,
+    "viStart": 65.12,
+    "viEnd": 66.24
+  },
+  {
+    "start": 62.393,
+    "end": 63.498,
+    "text": "“I can barely walk as it is, you know.",
+    "translation": "“Đằng nào tôi cũng gần như chẳng đi lại nổi nữa rồi, cô biết mà.",
+    "para": 4,
+    "viStart": 66.54,
+    "viEnd": 68.98
+  },
+  {
+    "start": 63.798,
+    "end": 65.256,
+    "text": "Don’t you think this is a bit unnecessary?”",
+    "translation": "Cô không thấy làm thế này hơi thừa thãi quá sao?”",
+    "para": 4,
+    "viStart": 69.28,
+    "viEnd": 71.0
+  },
+  {
+    "start": 65.756,
+    "end": 67.724,
+    "text": "“This morning, I would’ve agreed with you,” she says breezily.",
+    "translation": "“Sáng nay thì có lẽ con sẽ đồng ý với mẹ đấy,” con bé đáp tỉnh bơ.",
+    "para": 5,
+    "viStart": 71.5,
+    "viEnd": 74.5
+  },
+  {
+    "start": 68.023,
+    "end": 69.465,
+    "text": "“And then you tried to run away on one leg.",
+    "translation": "“Thế rồi mẹ lại định bỏ trốn chỉ bằng một chân.”",
+    "para": 5,
+    "viStart": 74.8,
+    "viEnd": 76.6
+  },
+  {
+    "start": 69.765,
+    "end": 72.964,
+    "text": "She reaches for a covered bowl of milk that has been sitting on the counter by the window since morning.",
+    "translation": "Con bé với lấy bát sữa đậy nắp đã đặt trên mặt bàn gần cửa sổ từ sáng.",
+    "para": 5,
+    "viStart": 76.9,
+    "viEnd": 79.54
+  },
+  {
+    "start": 73.264,
+    "end": 77.542,
+    "text": "She takes the cover off and begins to skim the cream off the top and into another bowl. Butter. She’s making butter.",
+    "translation": "Nó mở nắp và bắt đầu vớt lớp váng kem phía trên cho sang một cái bát khác. Bơ. Con bé đang làm bơ.",
+    "para": 5,
+    "viStart": 79.84,
+    "viEnd": 83.76
+  },
+  {
+    "start": 77.842,
+    "end": 83.477,
+    "text": "As she takes the bowl of cream and pours it into an old wooden churner, I think of my electric mixer and feel a rush of yearning. Afternoon, y’all!",
+    "translation": "Nhìn nó cầm bát kem đổ vào chiếc thùng gỗ đánh bơ cũ kỹ, tôi chợt nhớ đến chiếc máy đánh trứng chạy điện của mình mà dâng lên một nỗi khao khát cồn cào. Chào buổi chiều cả nhà nhé!",
+    "para": 5,
+    "viStart": 84.06,
+    "viEnd": 90.54
+  },
+  {
+    "start": 83.777,
+    "end": 91.471,
+    "text": "Today we’re making butter from scratch—well, except for the fact that we’re using my good old KitchenAid to do the churning part, otherwise we’d be at it all day, and no one wants that! Ha! Ha ha!",
+    "translation": "Hôm nay chúng ta sẽ tự tay làm bơ từ đầu — ừm, trừ việc chúng ta dùng chiếc máy KitchenAid thân yêu của tôi cho khâu đánh kem, chứ không thì có mà đứng đánh cả ngày mất, mà chẳng ai muốn thế đâu nhỉ! Ha! Ha ha!",
+    "para": 5,
+    "viStart": 90.84,
+    "viEnd": 99.48
+  },
+  {
+    "start": 91.971,
+    "end": 92.598,
+    "text": "Ha. Ha ha ha.",
+    "translation": "Ha. Ha ha ha.",
+    "para": 6,
+    "viStart": 99.98,
+    "viEnd": 100.86
+  },
+  {
+    "start": 93.098,
+    "end": 97.253,
+    "text": "Mary starts to churn, working the cream with the wooden ladle in effortful thrusts, putting her shoulder into the movement.",
+    "translation": "Mary bắt đầu đánh bơ, dùng chiếc muôi gỗ giã mạnh vào lớp kem bằng những cú thúc đầy gắng sức, dồn cả lực vai vào từng nhịp.",
+    "para": 7,
+    "viStart": 101.36,
+    "viEnd": 106.12
+  },
+  {
+    "start": 97.553,
+    "end": 100.142,
+    "text": "Over the steady clunking, she says, “Why do you try to run away so much?”",
+    "translation": "Giữa tiếng nện lạch cạch đều đặn, con bé hỏi: “Sao mẹ cứ cố bỏ trốn mãi thế?”",
+    "para": 7,
+    "viStart": 106.42,
+    "viEnd": 109.42
+  },
+  {
+    "start": 100.642,
+    "end": 102.973,
+    "text": "She isn’t looking at me, which is perhaps why I’m able to tell the truth.",
+    "translation": "Con bé không nhìn tôi, có lẽ chính vì thế mà tôi mới có thể nói ra sự thật.",
+    "para": 8,
+    "viStart": 109.92,
+    "viEnd": 113.0
+  },
+  {
+    "start": 103.273,
+    "end": 106.383,
+    "text": "Or maybe I’m just exhausted to the point of being incapable of thinking strategically.",
+    "translation": "Hoặc có lẽ tôi chỉ đơn giản là kiệt sức đến mức chẳng còn đủ tỉnh táo để tính toán chiến lược nữa.",
+    "para": 8,
+    "viStart": 113.3,
+    "viEnd": 116.78
+  },
+  {
+    "start": 106.683,
+    "end": 109.671,
+    "text": "Or maybe I am a lunatic, stuck in a nightmare, and there is nothing left to lose.",
+    "translation": "Hoặc có lẽ tôi là một kẻ điên, mắc kẹt trong một cơn ác mộng, và chẳng còn gì để mất.",
+    "para": 8,
+    "viStart": 117.08,
+    "viEnd": 120.4
+  },
+  {
+    "start": 109.971,
+    "end": 110.706,
+    "text": "Or maybe I am dreaming.",
+    "translation": "Hoặc có lẽ tôi đang mơ.",
+    "para": 8,
+    "viStart": 120.7,
+    "viEnd": 121.74
+  },
+  {
+    "start": 111.006,
+    "end": 113.986,
+    "text": "Or maybe this whole world is going to shit and I am a victim of my own motherfucking—",
+    "translation": "Hoặc có lẽ cả cái thế giới này đang đi tong hết cả và tôi chỉ là nạn nhân của chính cái thứ khốn kiếp—",
+    "para": 8,
+    "viStart": 122.04,
+    "viEnd": 126.04
+  },
+  {
+    "start": 114.486,
+    "end": 115.962,
+    "text": "“Because I’m not supposed to be here. That’s why.”",
+    "translation": "“Bởi vì tôi không thuộc về nơi này. Lý do là thế đấy.”",
+    "para": 9,
+    "viStart": 126.54,
+    "viEnd": 128.78
+  },
+  {
+    "start": 116.462,
+    "end": 117.741,
+    "text": "She pauses mid-churn. Looks at me.",
+    "translation": "Con bé khựng lại giữa chừng. Ngước nhìn tôi.",
+    "para": 10,
+    "viStart": 129.28,
+    "viEnd": 131.04
+  },
+  {
+    "start": 118.041,
+    "end": 118.896,
+    "text": "“You’re not supposed to be here?”",
+    "translation": "“Mẹ không thuộc về nơi này ư?”",
+    "para": 10,
+    "viStart": 131.34,
+    "viEnd": 132.58
+  },
+  {
+    "start": 119.396,
+    "end": 120.009,
+    "text": "“No. I’m not.”",
+    "translation": "“Không. Tôi không thuộc về đây.”",
+    "para": 11,
+    "viStart": 133.08,
+    "viEnd": 134.24
+  },
+  {
+    "start": 120.509,
+    "end": 121.453,
+    "text": "“You are not supposed to be here?”",
+    "translation": "“Mẹ không phải ở đây sao?”",
+    "para": 12,
+    "viStart": 134.74,
+    "viEnd": 135.74
+  },
+  {
+    "start": 121.953,
+    "end": 122.301,
+    "text": "“No!”",
+    "translation": "“Không!”",
+    "para": 13,
+    "viStart": 136.24,
+    "viEnd": 136.56
+  },
+  {
+    "start": 122.801,
+    "end": 124.066,
+    "text": "“Where are you supposed to be, if not here?”",
+    "translation": "“Vậy mẹ phải ở đâu, nếu không phải ở đây?”",
+    "para": 14,
+    "viStart": 137.06,
+    "viEnd": 138.94
+  },
+  {
+    "start": 124.566,
+    "end": 125.695,
+    "text": "I gesture helplessly at nothing.",
+    "translation": "Tôi bất lực khoát tay vào khoảng không.",
+    "para": 15,
+    "viStart": 139.44,
+    "viEnd": 140.68
+  },
+  {
+    "start": 125.995,
+    "end": 127.601,
+    "text": "“I’m supposed to be here, but here should be different.”",
+    "translation": "“Tôi phải ở đây, nhưng ‘ở đây’ lẽ ra phải khác.”",
+    "para": 15,
+    "viStart": 140.98,
+    "viEnd": 142.78
+  },
+  {
+    "start": 128.101,
+    "end": 128.924,
+    "text": "“But this is what is here.",
+    "translation": "“Nhưng đây chính là những gì đang ở đây.",
+    "para": 16,
+    "viStart": 143.28,
+    "viEnd": 144.72
+  },
+  {
+    "start": 129.224,
+    "end": 130.333,
+    "text": "What else could be here, if not this?",
+    "translation": "Còn thứ gì khác có thể ở đây, nếu không phải thế này?",
+    "para": 16,
+    "viStart": 145.02,
+    "viEnd": 147.22
+  },
+  {
+    "start": 130.633,
+    "end": 131.506,
+    "text": "Who could be here if not us?”",
+    "translation": "Còn ai khác có thể ở đây, nếu không phải chúng con?”",
+    "para": 16,
+    "viStart": 147.52,
+    "viEnd": 149.52
+  },
+  {
+    "start": 132.006,
+    "end": 134.385,
+    "text": "I feel like I’m frozen in the pages of a children’s nursery rhyme.",
+    "translation": "Tôi có cảm giác mình đang bị đông cứng giữa những trang đồng dao trẻ con.",
+    "para": 17,
+    "viStart": 150.02,
+    "viEnd": 152.5
+  },
+  {
+    "start": 134.685,
+    "end": 136.397,
+    "text": "I am here, I am there, I am miserable everywhere!",
+    "translation": "Ta ở đây, ta ở kia, ở đâu ta cũng khốn khổ ê chề!",
+    "para": 17,
+    "viStart": 152.8,
+    "viEnd": 155.28
+  },
+  {
+    "start": 136.697,
+    "end": 137.416,
+    "text": "“Forget it,” I say.",
+    "translation": "“Quên đi,” tôi nói.",
+    "para": 17,
+    "viStart": 155.58,
+    "viEnd": 156.5
+  },
+  {
+    "start": 137.916,
+    "end": 138.877,
+    "text": "Mary gives me a chiding look.",
+    "translation": "Mary nhìn tôi với ánh mắt trách móc.",
+    "para": 18,
+    "viStart": 157.0,
+    "viEnd": 158.44
+  },
+  {
+    "start": 139.177,
+    "end": 142.734,
+    "text": "“Really, the way you let your mind run wild with fiction, no wonder you’re so exhausted all the time.",
+    "translation": "“Thật tình, cứ cái kiểu mẹ để tâm trí bay bổng theo mấy chuyện viển vông thế này, bảo sao lúc nào mẹ cũng kiệt sức.”",
+    "para": 18,
+    "viStart": 158.74,
+    "viEnd": 162.98
+  },
+  {
+    "start": 143.034,
+    "end": 143.865,
+    "text": "She begins to churn again.",
+    "translation": "Con bé lại tiếp tục đánh bơ.",
+    "para": 18,
+    "viStart": 163.28,
+    "viEnd": 164.48
+  },
+  {
+    "start": 144.165,
+    "end": 145.624,
+    "text": "“Anyways: you know not to go to the woods.",
+    "translation": "“Dù sao đi nữa: mẹ biết là không được vào rừng rồi đấy.",
+    "para": 18,
+    "viStart": 164.78,
+    "viEnd": 166.9
+  },
+  {
+    "start": 145.924,
+    "end": 147.239,
+    "text": "There are all manner of terrible things in there.",
+    "translation": "Trong đó có đủ thứ kinh khủng.",
+    "para": 18,
+    "viStart": 167.2,
+    "viEnd": 168.36
+  },
+  {
+    "start": 147.539,
+    "end": 149.36,
+    "text": "Wolves and Indians and other souls who are bent—”",
+    "translation": "Sói, người da đỏ và những linh hồn khác chỉ chực chờ—”",
+    "para": 18,
+    "viStart": 168.66,
+    "viEnd": 170.86
+  },
+  {
+    "start": 149.86,
+    "end": 151.599,
+    "text": "“—on our spiritual destruction,” I mutter sniffily.",
+    "translation": "“—hủy hoại phần hồn của chúng ta,” tôi lẩm bẩm đầy khinh khỉnh.",
+    "para": 19,
+    "viStart": 171.36,
+    "viEnd": 173.64
+  },
+  {
+    "start": 151.899,
+    "end": 152.519,
+    "text": "“Yeah, yeah, I know.”",
+    "translation": "“Ừ, ừ, tôi biết rồi.”",
+    "para": 19,
+    "viStart": 173.94,
+    "viEnd": 174.98
+  },
+  {
+    "start": 153.019,
+    "end": 154.745,
+    "text": "Mary stiffens. The churning increases in speed.",
+    "translation": "Mary cứng người lại. Nhịp đánh bơ tăng tốc.",
+    "para": 20,
+    "viStart": 175.48,
+    "viEnd": 177.44
+  },
+  {
+    "start": 155.045,
+    "end": 157.221,
+    "text": "“You know, there are people in the world who don’t have a family at all.",
+    "translation": "“Mẹ biết không, trên đời này có những người chẳng có lấy một gia đình nào cả.",
+    "para": 20,
+    "viStart": 177.74,
+    "viEnd": 180.58
+  },
+  {
+    "start": 157.521,
+    "end": 158.297,
+    "text": "And how would you like that?",
+    "translation": "Mẹ sẽ thấy thế nào nếu rơi vào cảnh đó?",
+    "para": 20,
+    "viStart": 180.88,
+    "viEnd": 182.56
+  },
+  {
+    "start": 158.597,
+    "end": 161.207,
+    "text": "Being all alone in the woods, no one to save you when you stumble into a trap?”",
+    "translation": "Lẻ loi một mình trong rừng, không một ai cứu khi mẹ giẫm phải bẫy thú?”",
+    "para": 20,
+    "viStart": 182.86,
+    "viEnd": 185.54
+  },
+  {
+    "start": 161.707,
+    "end": 165.112,
+    "text": "A gust of anger whips through me, strong enough to snap a neck. “You. Are. Not. My. Family.”",
+    "translation": "Một cơn thịnh nộ quét qua người tôi, dữ dội đến mức có thể bẻ gãy cổ một ai đó. “Mấy người. Không. Phải. Gia đình. Của tôi.”",
+    "para": 21,
+    "viStart": 186.04,
+    "viEnd": 190.88
+  },
+  {
+    "start": 165.612,
+    "end": 167.028,
+    "text": "Mary freezes. The room falls silent.",
+    "translation": "Mary chết lặng. Căn phòng rơi vào im phăng phắc.",
+    "para": 22,
+    "viStart": 191.38,
+    "viEnd": 193.54
+  },
+  {
+    "start": 167.328,
+    "end": 174.212,
+    "text": "“Go get more firewood,” she says quietly, and I’m suddenly transported back to my real house, my real life, as I say to Clementine: Go tell Nanny Louise to check the forecast.",
+    "translation": "“Mẹ đi lấy thêm củi đi,” con bé khẽ nói, và tôi đột ngột bị cuốn ngược về ngôi nhà thật sự của mình, cuộc sống thật sự của mình, nơi tôi từng bảo Clementine: Ra bảo Nanny Louise xem dự báo thời tiết đi con.",
+    "para": 22,
+    "viStart": 193.84,
+    "viEnd": 201.88
+  },
+  {
+    "start": 174.512,
+    "end": 177.197,
+    "text": "The kind of meaningless command designed to remind someone who’s in charge.",
+    "translation": "Cái kiểu mệnh lệnh vô nghĩa được sinh ra chỉ để nhắc cho ai đó nhớ ai mới là người nắm quyền.",
+    "para": 22,
+    "viStart": 202.18,
+    "viEnd": 205.58
+  },
+  {
+    "start": 177.497,
+    "end": 179.878,
+    "text": "Designed, also, to give you a moment to collect your shaking breath.",
+    "translation": "Và cũng được sinh ra để cho bản thân một khoảnh khắc trấn tĩnh lại hơi thở đang run rẩy.",
+    "para": 22,
+    "viStart": 205.88,
+    "viEnd": 209.24
+  },
+  {
+    "start": 180.378,
+    "end": 181.821,
+    "text": "Mary doesn’t speak to me for the rest of the night.",
+    "translation": "Mary không nói với tôi thêm lời nào suốt phần còn lại của buổi tối.",
+    "para": 23,
+    "viStart": 209.74,
+    "viEnd": 212.22
+  },
+  {
+    "start": 182.121,
+    "end": 185.419,
+    "text": "At dinner, though, she does hand me a piece of bread slathered in fresh butter. A peace offering.",
+    "translation": "Thế nhưng vào bữa tối, con bé vẫn đưa cho tôi một lát bánh mì phết đầy bơ tươi. Một cử chỉ giảng hòa.",
+    "para": 23,
+    "viStart": 212.52,
+    "viEnd": 216.56
+  },
+  {
+    "start": 185.719,
+    "end": 188.924,
+    "text": "This world, I realize, is full of them—or rather, the girl holding the buttered bread is.",
+    "translation": "Tôi nhận ra thế giới này đầy rẫy những cử chỉ như thế — hay đúng hơn, cô bé đang cầm miếng bánh mì phết bơ kia mới là người đầy rẫy chúng.",
+    "para": 23,
+    "viStart": 216.86,
+    "viEnd": 222.1
+  },
+  {
+    "start": 189.224,
+    "end": 190.395,
+    "text": "She stares at me, palm extended.",
+    "translation": "Con bé nhìn chằm chằm vào tôi, lòng bàn tay chìa ra.",
+    "para": 23,
+    "viStart": 222.4,
+    "viEnd": 224.56
+  },
+  {
+    "start": 190.895,
+    "end": 191.66,
+    "text": "The butter is delicious.",
+    "translation": "Bơ ngon tuyệt.",
+    "para": 24,
+    "viStart": 225.06,
+    "viEnd": 225.74
+  }
+]

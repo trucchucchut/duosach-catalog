@@ -1,0 +1,605 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.211,
+    "text": "WHAT WAS IT my mother used to say about those days of yore?",
+    "translation": "MẸ TÔI TỪNG NÓI GÌ về những ngày xưa cũ ấy nhỉ?",
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.92
+  },
+  {
+    "start": 2.711,
+    "end": 4.379,
+    "text": "The pioneer days were not for the faint of heart.",
+    "translation": "Thời kỳ khai hoang không dành cho những kẻ yếu tim.",
+    "para": 1,
+    "viStart": 2.42,
+    "viEnd": 4.14
+  },
+  {
+    "start": 4.679,
+    "end": 6.563,
+    "text": "Think how brave your great-great-great-grandparents had to be.",
+    "translation": "Hãy nghĩ xem các cụ cố, cụ sơ của các con đã phải dũng cảm đến nhường nào.",
+    "para": 1,
+    "viStart": 4.44,
+    "viEnd": 7.32
+  },
+  {
+    "start": 6.863,
+    "end": 9.628,
+    "text": "Imagine facing down Indians with arrows, defending your cattle from wolves—",
+    "translation": "Thử tưởng tượng cảnh đối mặt với người da đỏ cùng cung tên, bảo vệ đàn gia súc khỏi bầy sói—",
+    "para": 1,
+    "viStart": 7.62,
+    "viEnd": 10.98
+  },
+  {
+    "start": 10.128,
+    "end": 11.326,
+    "text": "No, not that part. The other part.",
+    "translation": "Không, không phải đoạn đó. Đoạn khác cơ.",
+    "para": 2,
+    "viStart": 11.48,
+    "viEnd": 13.04
+  },
+  {
+    "start": 11.626,
+    "end": 19.569,
+    "text": "The part where she’d had just a little bit too much to drink at the Christmas Eve church mixer and was pink-cheeked and misty-eyed, kicking off her boots and crawling under the covers with us, her breath sweet-sour with vermouth.",
+    "translation": "Cái đoạn khi bà đã uống hơi quá chén ở buổi giao lưu đêm Giáng sinh tại nhà thờ, hai má ửng hồng và đôi mắt mơ màng, đá phăng đôi bốt rồi chui vào chăn nằm cùng chị em tôi, hơi thở thoang thoảng mùi rượu vermouth chua ngọt.",
+    "para": 2,
+    "viStart": 13.34,
+    "viEnd": 21.82
+  },
+  {
+    "start": 20.069,
+    "end": 22.209,
+    "text": "The winters were long, girls. Very long. Long, long, long.",
+    "translation": "Những mùa đông dài lắm, các con gái ạ. Rất dài. Dài, dài, dài đằng đẵng.",
+    "para": 3,
+    "viStart": 22.32,
+    "viEnd": 25.32
+  },
+  {
+    "start": 22.509,
+    "end": 25.21,
+    "text": "The nights seemed to last forever, and the snowstorms—like you wouldn’t believe.",
+    "translation": "Đêm dường như kéo dài bất tận, còn những cơn bão tuyết thì — các con chẳng thể tưởng tượng nổi đâu.",
+    "para": 3,
+    "viStart": 25.62,
+    "viEnd": 29.26
+  },
+  {
+    "start": 25.51,
+    "end": 29.238,
+    "text": "They had to rely on the food they’d stored from the earlier seasons, and sometimes resources would become scarce.",
+    "translation": "Họ phải trông cậy vào lương thực tích trữ từ những mùa trước, và đôi khi nguồn thực phẩm trở nên khan hiếm.",
+    "para": 3,
+    "viStart": 29.56,
+    "viEnd": 33.28
+  },
+  {
+    "start": 29.738,
+    "end": 31.372,
+    "text": "My sister, at this point, would usually butt in.",
+    "translation": "Đến đoạn này, chị gái tôi thường sẽ chen vào.",
+    "para": 4,
+    "viStart": 33.78,
+    "viEnd": 35.54
+  },
+  {
+    "start": 31.672,
+    "end": 33.181,
+    "text": "“What would they do if they couldn’t find food, Mama?”",
+    "translation": "“Thế họ sẽ làm gì nếu không tìm thấy thức ăn hả mẹ?”",
+    "para": 4,
+    "viStart": 35.84,
+    "viEnd": 37.96
+  },
+  {
+    "start": 33.681,
+    "end": 35.375,
+    "text": "“They would eat their dogs,” I would say with authority.",
+    "translation": "“Họ sẽ ăn thịt chó của mình,” tôi phán đầy vẻ am hiểu.",
+    "para": 5,
+    "viStart": 38.46,
+    "viEnd": 40.78
+  },
+  {
+    "start": 35.675,
+    "end": 37.351,
+    "text": "“And if they had no dogs, they would eat each other.”",
+    "translation": "“Và nếu không còn chó, họ sẽ ăn thịt lẫn nhau.”",
+    "para": 5,
+    "viStart": 41.08,
+    "viEnd": 43.04
+  },
+  {
+    "start": 37.851,
+    "end": 39.791,
+    "text": "“Natalie! My mother would give my sister a reassuring look.",
+    "translation": "“Natalie!” Mẹ tôi sẽ nhìn chị gái tôi bằng ánh mắt trấn an.",
+    "para": 6,
+    "viStart": 43.54,
+    "viEnd": 46.02
+  },
+  {
+    "start": 40.091,
+    "end": 40.904,
+    "text": "“They never ate each other.",
+    "translation": "“Họ không bao giờ ăn thịt lẫn nhau đâu.”",
+    "para": 6,
+    "viStart": 46.32,
+    "viEnd": 47.76
+  },
+  {
+    "start": 41.204,
+    "end": 47.213,
+    "text": "And as my sister and I stuck out our tongues at each other behind her back, she would go on: No, they always found a solution before it came to something like that.",
+    "translation": "Và trong lúc hai chị em tôi lè lưỡi trêu nhau sau lưng bà, mẹ tôi lại kể tiếp: Không, họ luôn tìm ra cách giải quyết trước khi mọi chuyện đi đến mức đó.",
+    "para": 6,
+    "viStart": 48.06,
+    "viEnd": 53.9
+  },
+  {
+    "start": 47.513,
+    "end": 51.269,
+    "text": "They were so plucky and brave, and do you know what helped them stay alive, more than anything? Trust.",
+    "translation": "Họ gan dạ và dũng cảm lắm, và các con có biết điều gì đã giúp họ sống sót hơn bất cứ thứ gì không? Niềm tin.",
+    "para": 6,
+    "viStart": 54.2,
+    "viEnd": 58.64
+  },
+  {
+    "start": 51.569,
+    "end": 52.95,
+    "text": "Trust in each other, and trust in the Lord.",
+    "translation": "Tin vào nhau, và tin vào Chúa.",
+    "para": 6,
+    "viStart": 58.94,
+    "viEnd": 60.38
+  },
+  {
+    "start": 53.45,
+    "end": 57.268,
+    "text": "And then she would turn out the light, and the three of us would fall asleep in bed together, dreaming of the frontier.",
+    "translation": "Và rồi bà sẽ tắt đèn, để cả ba mẹ con cùng chìm vào giấc ngủ trên chiếc giường ấm, mơ về miền biên viễn.",
+    "para": 7,
+    "viStart": 60.88,
+    "viEnd": 64.76
+  },
+  {
+    "start": 57.768,
+    "end": 58.947,
+    "text": "“You can untie me now,” I say.",
+    "translation": "“Ông có thể cởi trói cho tôi được rồi đấy,” tôi nói.",
+    "para": 8,
+    "viStart": 65.26,
+    "viEnd": 67.22
+  },
+  {
+    "start": 59.447,
+    "end": 61.423,
+    "text": "It’s late evening. The children are gathered around the fire.",
+    "translation": "Trời đã về khuya. Lũ trẻ đang quây quần bên bếp lửa.",
+    "para": 9,
+    "viStart": 67.72,
+    "viEnd": 69.8
+  },
+  {
+    "start": 61.723,
+    "end": 71.145,
+    "text": "Abel is sharpening a knife and talking quietly about battle tactics to Noah, who is idly poking a stick around in the fire, listening thoughtfully, nodding occasionally, like a little hardened war general, the flame reflected in the whites of his eyes.",
+    "translation": "Abel đang mài dao và nói nhỏ về chiến thuật chiến đấu với Noah, thằng bé đang lơ đãng cầm que chọc vào đống lửa, chăm chú lắng nghe, thi thoảng lại gật gù như một vị tướng dạn dày trận mạc tí hon, ánh lửa phản chiếu trong lòng trắng đôi mắt nó.",
+    "para": 9,
+    "viStart": 70.1,
+    "viEnd": 78.78
+  },
+  {
+    "start": 71.445,
+    "end": 74.242,
+    "text": "If they came from higher ground, we would take up defensive positions by the barn …",
+    "translation": "Nếu chúng tràn xuống từ chỗ đất cao hơn, ta sẽ lập vị trí phòng thủ bên cạnh chuồng gia súc…",
+    "para": 9,
+    "viStart": 79.08,
+    "viEnd": 82.6
+  },
+  {
+    "start": 74.742,
+    "end": 77.391,
+    "text": "Maeve is sitting in Mary’s lap, and Mary is brushing her hair with a needle comb.",
+    "translation": "Maeve ngồi trong lòng Mary, còn Mary thì đang chải tóc cho em bằng chiếc lược răng nhọn.",
+    "para": 10,
+    "viStart": 83.1,
+    "viEnd": 86.46
+  },
+  {
+    "start": 77.691,
+    "end": 80.957,
+    "text": "Old Caleb is sitting on a chair, watching me with a look of complete and total distrust.",
+    "translation": "Caleb Già ngồi trên ghế, nhìn tôi chằm chằm với ánh mắt ngờ vực tuyệt đối.",
+    "para": 10,
+    "viStart": 86.76,
+    "viEnd": 89.48
+  },
+  {
+    "start": 81.457,
+    "end": 82.86,
+    "text": "“Please,” I say again. “Untie me.”",
+    "translation": "“Làm ơn,” tôi lặp lại. “Cởi trói cho tôi đi.”",
+    "para": 11,
+    "viStart": 89.98,
+    "viEnd": 91.94
+  },
+  {
+    "start": 83.36,
+    "end": 86.102,
+    "text": "Mary stops combing Maeve’s hair and looks to Old Caleb, who is still staring at me.",
+    "translation": "Mary ngừng chải tóc cho Maeve và nhìn sang Caleb Già, người vẫn đang nhìn tôi không chớp mắt.",
+    "para": 12,
+    "viStart": 92.44,
+    "viEnd": 95.88
+  },
+  {
+    "start": 86.402,
+    "end": 88.1,
+    "text": "He gives me a long, appraising look. Burps.",
+    "translation": "Ông ta nhìn tôi một lượt thật lâu để đánh giá. Ợ một tiếng.",
+    "para": 12,
+    "viStart": 96.18,
+    "viEnd": 98.54
+  },
+  {
+    "start": 88.4,
+    "end": 89.618,
+    "text": "Says, “You’re not going to run away?”",
+    "translation": "Rồi hỏi: “Bà không định bỏ trốn nữa chứ?”",
+    "para": 12,
+    "viStart": 98.84,
+    "viEnd": 100.48
+  },
+  {
+    "start": 90.118,
+    "end": 91.354,
+    "text": "“No. I’m not going to run away.”",
+    "translation": "“Không. Tôi sẽ không bỏ trốn nữa.”",
+    "para": 13,
+    "viStart": 100.98,
+    "viEnd": 102.42
+  },
+  {
+    "start": 91.854,
+    "end": 93.423,
+    "text": "At this point, it hardly feels like a concession.",
+    "translation": "Đến nước này, lời hứa đó chẳng còn mang cảm giác nhượng bộ nữa.",
+    "para": 14,
+    "viStart": 102.92,
+    "viEnd": 105.32
+  },
+  {
+    "start": 93.723,
+    "end": 95.408,
+    "text": "I have a foot that is literally hanging on by a thread.",
+    "translation": "Một bàn chân của tôi theo đúng nghĩa đen chỉ còn bám hờ bằng một sợi chỉ.",
+    "para": 14,
+    "viStart": 105.62,
+    "viEnd": 108.26
+  },
+  {
+    "start": 95.708,
+    "end": 101.944,
+    "text": "The rest of my body is torn and bruised and beaten, and I’m so tired that I have worried, on several occasions in the last few hours, that I might fall asleep sitting up.",
+    "translation": "Phần còn lại của cơ thể tôi thì rách nát, bầm dập và đau nhừ, còn bản thân tôi thì mệt đến mức suốt mấy tiếng qua đã mấy lần lo sợ mình có thể ngủ gục ngay khi đang ngồi.",
+    "para": 14,
+    "viStart": 108.56,
+    "viEnd": 115.48
+  },
+  {
+    "start": 102.244,
+    "end": 104.316,
+    "text": "At the same time, I am facing another night of sleeplessness.",
+    "translation": "Cùng lúc đó, tôi lại sắp phải đối mặt với thêm một đêm mất ngủ nữa.",
+    "para": 14,
+    "viStart": 115.78,
+    "viEnd": 118.3
+  },
+  {
+    "start": 104.616,
+    "end": 112.779,
+    "text": "I can feel it coming, my eyes threatening to roll back in their sockets at the promise of another long, cold night in this Hellish place, no one to keep me warm, nothing to keep me safe from my wild, roving mind.",
+    "translation": "Tôi có thể cảm nhận nó đang ập tới, đôi mắt như chực trợn ngược trong hốc trước viễn cảnh thêm một đêm dài lạnh lẽo ở chốn Địa ngục này, chẳng có ai sưởi ấm, chẳng có gì bảo vệ tôi khỏi tâm trí điên cuồng lang thang của chính mình.",
+    "para": 14,
+    "viStart": 118.6,
+    "viEnd": 127.12
+  },
+  {
+    "start": 113.079,
+    "end": 115.14,
+    "text": "At the very least, I would like to be free of these fabric chains.",
+    "translation": "Ít nhất thì tôi cũng muốn thoát khỏi mấy sợi xiềng xích bằng vải này.",
+    "para": 14,
+    "viStart": 127.42,
+    "viEnd": 129.74
+  },
+  {
+    "start": 115.64,
+    "end": 116.487,
+    "text": "Old Caleb unties me.",
+    "translation": "Caleb Già cởi trói cho tôi.",
+    "para": 15,
+    "viStart": 130.24,
+    "viEnd": 131.44
+  },
+  {
+    "start": 116.787,
+    "end": 118.784,
+    "text": "I twitch at the feel of his rough, calloused fingers on my skin.",
+    "translation": "Tôi khẽ giật mình trước cảm giác những ngón tay thô ráp, chai sạn của ông ta chạm lên da thịt.",
+    "para": 15,
+    "viStart": 131.74,
+    "viEnd": 135.22
+  },
+  {
+    "start": 119.084,
+    "end": 120.722,
+    "text": "If he notices, he doesn’t say anything about it.",
+    "translation": "Nếu ông ta có nhận ra thì cũng chẳng nói gì.",
+    "para": 15,
+    "viStart": 135.52,
+    "viEnd": 137.48
+  },
+  {
+    "start": 121.022,
+    "end": 121.86,
+    "text": "He simply says, “Mary?”",
+    "translation": "Ông ta chỉ gọi ngắn gọn: “Mary?”",
+    "para": 15,
+    "viStart": 137.78,
+    "viEnd": 139.22
+  },
+  {
+    "start": 122.36,
+    "end": 126.402,
+    "text": "Five minutes later, I’m sitting closer to the fire, massaging my one good foot, when Mary comes to me with a mug.",
+    "translation": "Năm phút sau, tôi đang ngồi xích lại gần bếp lửa, xoa bóp bàn chân lành lặn duy nhất của mình, thì Mary bước đến đưa cho tôi một chiếc cốc.",
+    "para": 16,
+    "viStart": 139.72,
+    "viEnd": 144.72
+  },
+  {
+    "start": 126.702,
+    "end": 127.37,
+    "text": "“To help you sleep.”",
+    "translation": "“Để giúp mẹ ngủ ngon hơn.”",
+    "para": 16,
+    "viStart": 145.02,
+    "viEnd": 146.06
+  },
+  {
+    "start": 127.87,
+    "end": 128.49,
+    "text": "I sniff the mug.",
+    "translation": "Tôi ghé mũi ngửi chiếc cốc.",
+    "para": 17,
+    "viStart": 146.56,
+    "viEnd": 147.44
+  },
+  {
+    "start": 128.79,
+    "end": 129.857,
+    "text": "The liquid smells cold and bitter.",
+    "translation": "Thứ nước bên trong có mùi lạnh lẽo và đắng ngắt.",
+    "para": 17,
+    "viStart": 147.74,
+    "viEnd": 149.5
+  },
+  {
+    "start": 130.157,
+    "end": 132.034,
+    "text": "Completely different from what she gave me for my fever.",
+    "translation": "Hoàn toàn khác với thứ con bé cho tôi uống khi tôi lên cơn sốt.",
+    "para": 17,
+    "viStart": 149.8,
+    "viEnd": 152.12
+  },
+  {
+    "start": 132.334,
+    "end": 132.948,
+    "text": "I look at Mary.",
+    "translation": "Tôi nhìn Mary.",
+    "para": 17,
+    "viStart": 152.42,
+    "viEnd": 153.14
+  },
+  {
+    "start": 133.248,
+    "end": 134.081,
+    "text": "Her expression is calm.",
+    "translation": "Vẻ mặt con bé điềm tĩnh.",
+    "para": 17,
+    "viStart": 153.44,
+    "viEnd": 154.56
+  },
+  {
+    "start": 134.381,
+    "end": 136.574,
+    "text": "“It will make the bad feelings go away,” she says. “Trust me.”",
+    "translation": "“Nó sẽ làm những cảm giác tồi tệ tan biến,” con bé nói. “Tin con đi.”",
+    "para": 17,
+    "viStart": 154.86,
+    "viEnd": 157.7
+  },
+  {
+    "start": 137.074,
+    "end": 137.534,
+    "text": "Trust me.",
+    "translation": "Tin con đi.",
+    "para": 18,
+    "viStart": 158.2,
+    "viEnd": 158.8
+  },
+  {
+    "start": 138.034,
+    "end": 138.701,
+    "text": "Another peace offering.",
+    "translation": "Lại một cử chỉ giảng hòa nữa.",
+    "para": 19,
+    "viStart": 159.3,
+    "viEnd": 160.58
+  },
+  {
+    "start": 139.201,
+    "end": 140.034,
+    "text": "Except I don’t trust her.",
+    "translation": "Chỉ có điều tôi không tin con bé.",
+    "para": 20,
+    "viStart": 161.08,
+    "viEnd": 162.32
+  },
+  {
+    "start": 140.334,
+    "end": 141.168,
+    "text": "Not even a little bit.",
+    "translation": "Dù chỉ một chút.",
+    "para": 20,
+    "viStart": 162.62,
+    "viEnd": 163.34
+  },
+  {
+    "start": 141.468,
+    "end": 143.46,
+    "text": "I don’t trust anyone in this house, least of all myself.",
+    "translation": "Tôi không tin bất kỳ ai trong ngôi nhà này, và ít tin nhất là chính bản thân mình.",
+    "para": 20,
+    "viStart": 163.64,
+    "viEnd": 166.64
+  },
+  {
+    "start": 143.96,
+    "end": 145.434,
+    "text": "“Go ahead,” Mary says softly. “Drink it.",
+    "translation": "“Uống đi mẹ,” Mary khẽ nói. “Uống hết đi.”",
+    "para": 21,
+    "viStart": 167.14,
+    "viEnd": 169.02
+  },
+  {
+    "start": 145.734,
+    "end": 148.821,
+    "text": "She’s looking at me now with pity, like I’m the most wretched, helpless person on the planet.",
+    "translation": "Lúc này con bé nhìn tôi đầy thương hại, như thể tôi là kẻ khốn khổ và bất lực nhất trên hành tinh này.",
+    "para": 21,
+    "viStart": 169.32,
+    "viEnd": 173.4
+  },
+  {
+    "start": 149.321,
+    "end": 159.373,
+    "text": "My gaze wanders past Mary, across the kitchen—this is my kitchen; this is not my kitchen—and then past each of the children’s sleepy firelit faces—these are my children; these are not my children—and then comes to rest on Old Caleb’s face.",
+    "translation": "Ánh mắt tôi lướt qua Mary, quét ngang căn bếp — đây là bếp của tôi; đây không phải bếp của tôi — rồi lướt qua từng gương mặt ngái ngủ hắt ánh lửa của lũ trẻ — đây là các con tôi; đây không phải các con tôi — để rồi dừng lại trên gương mặt Caleb Già.",
+    "para": 22,
+    "viStart": 173.9,
+    "viEnd": 183.58
+  },
+  {
+    "start": 159.673,
+    "end": 160.359,
+    "text": "This is my husband.",
+    "translation": "Đây là chồng tôi.",
+    "para": 22,
+    "viStart": 183.88,
+    "viEnd": 184.64
+  },
+  {
+    "start": 160.659,
+    "end": 161.497,
+    "text": "This is not my husband.",
+    "translation": "Đây không phải chồng tôi.",
+    "para": 22,
+    "viStart": 184.94,
+    "viEnd": 185.9
+  },
+  {
+    "start": 161.997,
+    "end": 165.056,
+    "text": "I feel like I have been dropped into an unfinished pencil sketch of a maze. No way out.",
+    "translation": "Tôi cảm thấy mình như bị thả rơi vào một bản phác thảo bằng bút chì dang dở của một mê cung. Không lối thoát.",
+    "para": 23,
+    "viStart": 186.4,
+    "viEnd": 190.4
+  },
+  {
+    "start": 165.356,
+    "end": 166.307,
+    "text": "Except, of course, for sleep.",
+    "translation": "Tất nhiên, ngoại trừ giấc ngủ.",
+    "para": 23,
+    "viStart": 190.7,
+    "viEnd": 191.94
+  },
+  {
+    "start": 166.607,
+    "end": 167.439,
+    "text": "The briefest of exits.",
+    "translation": "Lối thoát ngắn ngủi nhất.",
+    "para": 23,
+    "viStart": 192.24,
+    "viEnd": 193.12
+  },
+  {
+    "start": 167.939,
+    "end": 170.99,
+    "text": "I bring the cup to my lips and drink it all, quickly, gagging a little bit at the taste.",
+    "translation": "Tôi đưa cốc lên môi và uống cạn một hơi, hơi buồn nôn vì vị đắng.",
+    "para": 24,
+    "viStart": 193.62,
+    "viEnd": 196.42
+  },
+  {
+    "start": 171.29,
+    "end": 175.295,
+    "text": "Then I let Mary guide me to my bedroom, her arm hoisting me up by the armpits, taking the brunt of my weight.",
+    "translation": "Rồi tôi để Mary dìu mình về phòng ngủ, cánh tay con bé xốc nách tôi lên, gánh lấy phần lớn trọng lượng cơ thể tôi.",
+    "para": 24,
+    "viStart": 196.72,
+    "viEnd": 200.96
+  },
+  {
+    "start": 175.595,
+    "end": 178.155,
+    "text": "She tucks me into bed and stands there, silent, while I turn away from her.",
+    "translation": "Con bé đắp chăn cho tôi rồi đứng yên lặng ở đó trong lúc tôi quay mặt đi.",
+    "para": 24,
+    "viStart": 201.26,
+    "viEnd": 204.18
+  },
+  {
+    "start": 178.455,
+    "end": 179.704,
+    "text": "“There, there,” Maeve says from the doorway.",
+    "translation": "“Ngoan nào, ngoan nào,” Maeve nói vọng từ ngưỡng cửa.",
+    "para": 24,
+    "viStart": 204.48,
+    "viEnd": 206.48
+  },
+  {
+    "start": 180.004,
+    "end": 180.886,
+    "text": "“Sleepy time for Mama.”",
+    "translation": "“Đến giờ đi ngủ của mẹ rồi.”",
+    "para": 24,
+    "viStart": 206.78,
+    "viEnd": 207.94
+  },
+  {
+    "start": 181.386,
+    "end": 182.102,
+    "text": "My eyelids flutter shut.",
+    "translation": "Mí mắt tôi khẽ run lên rồi khép lại.",
+    "para": 25,
+    "viStart": 208.44,
+    "viEnd": 210.04
+  }
+]

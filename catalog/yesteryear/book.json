@@ -320,9 +320,48 @@
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/24_Chapter_20.vi.mp3",
       "durationMsVi": 640176
+    },
+    {
+      "index": 25,
+      "slug": "25_Chapter_21",
+      "titleEn": "Chapter 21",
+      "titleVi": "Chương 21",
+      "syncFile": "25_Chapter_21.sync.json",
+      "sentenceCount": 66,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/25_Chapter_21.mp3",
+      "durationMs": 191712,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/25_Chapter_21.vi.mp3",
+      "durationMsVi": 225768
+    },
+    {
+      "index": 26,
+      "slug": "26_Chapter_22",
+      "titleEn": "Chapter 22",
+      "titleVi": "Chương 22",
+      "syncFile": "26_Chapter_22.sync.json",
+      "sentenceCount": 136,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/26_Chapter_22.mp3",
+      "durationMs": 398520,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/26_Chapter_22.vi.mp3",
+      "durationMsVi": 463680
+    },
+    {
+      "index": 27,
+      "slug": "27_Chapter_23",
+      "titleEn": "Chapter 23",
+      "titleVi": "Chương 23",
+      "syncFile": "27_Chapter_23.sync.json",
+      "sentenceCount": 67,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/27_Chapter_23.mp3",
+      "durationMs": 182160,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/27_Chapter_23.vi.mp3",
+      "durationMsVi": 210072
     }
   ],
-  "totalTime": "3:11:31",
+  "totalTime": "3:24:23",
   "whisperAligned": true,
   "coverFile": "cover.jpg"
 }
