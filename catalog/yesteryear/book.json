@@ -518,6 +518,19 @@
     },
     {
       "index": 40,
+      "slug": "40_Chapter_36",
+      "titleEn": "Chapter 36",
+      "titleVi": "Chương 36",
+      "syncFile": "40_Chapter_36.sync.json",
+      "sentenceCount": 328,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/40_Chapter_36.mp3",
+      "durationMs": 940776,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/40_Chapter_36.vi.mp3",
+      "durationMsVi": 1129248
+    },
+    {
+      "index": 41,
       "slug": "41_Chapter_37",
       "titleEn": "Chapter 37",
       "titleVi": "Chương 37",
@@ -530,7 +543,20 @@
       "durationMsVi": 180648
     },
     {
-      "index": 41,
+      "index": 42,
+      "slug": "42_Chapter_38",
+      "titleEn": "Chapter 38",
+      "titleVi": "Chương 38",
+      "syncFile": "42_Chapter_38.sync.json",
+      "sentenceCount": 242,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/42_Chapter_38.mp3",
+      "durationMs": 638664,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/42_Chapter_38.vi.mp3",
+      "durationMsVi": 765216
+    },
+    {
+      "index": 43,
       "slug": "43_Chapter_39",
       "titleEn": "Chapter 39",
       "titleVi": "Chương 39",
@@ -543,7 +569,20 @@
       "durationMsVi": 79920
     },
     {
-      "index": 42,
+      "index": 44,
+      "slug": "44_Chapter_40",
+      "titleEn": "Chapter 40",
+      "titleVi": "Chương 40",
+      "syncFile": "44_Chapter_40.sync.json",
+      "sentenceCount": 215,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/44_Chapter_40.mp3",
+      "durationMs": 563400,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/44_Chapter_40.vi.mp3",
+      "durationMsVi": 680232
+    },
+    {
+      "index": 45,
       "slug": "45_Chapter_41",
       "titleEn": "Chapter 41",
       "titleVi": "Chương 41",
@@ -556,7 +595,7 @@
       "durationMsVi": 70512
     },
     {
-      "index": 43,
+      "index": 46,
       "slug": "47_Chapter_43",
       "titleEn": "Chapter 43",
       "titleVi": "Chương 43",
@@ -569,7 +608,7 @@
       "durationMsVi": 26472
     },
     {
-      "index": 44,
+      "index": 47,
       "slug": "49_Chapter_45",
       "titleEn": "Chapter 45",
       "titleVi": "Chương 45",
@@ -582,7 +621,7 @@
       "durationMsVi": 285576
     },
     {
-      "index": 45,
+      "index": 48,
       "slug": "50_Chapter_46",
       "titleEn": "Chapter 46",
       "titleVi": "Chương 46",
@@ -595,7 +634,7 @@
       "durationMsVi": 92400
     },
     {
-      "index": 46,
+      "index": 49,
       "slug": "51_Chapter_47",
       "titleEn": "Chapter 47",
       "titleVi": "Chương 47",
@@ -606,9 +645,35 @@
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/51_Chapter_47.vi.mp3",
       "durationMsVi": 171336
+    },
+    {
+      "index": 50,
+      "slug": "53_Chapter_49",
+      "titleEn": "Chapter 49",
+      "titleVi": "Chương 49",
+      "syncFile": "53_Chapter_49.sync.json",
+      "sentenceCount": 52,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/53_Chapter_49.mp3",
+      "durationMs": 127464,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/53_Chapter_49.vi.mp3",
+      "durationMsVi": 152760
+    },
+    {
+      "index": 51,
+      "slug": "54_Chapter_50",
+      "titleEn": "Chapter 50",
+      "titleVi": "Chương 50",
+      "syncFile": "54_Chapter_50.sync.json",
+      "sentenceCount": 38,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/54_Chapter_50.mp3",
+      "durationMs": 101232,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/54_Chapter_50.vi.mp3",
+      "durationMsVi": 125424
     }
   ],
-  "totalTime": "5:14:19",
+  "totalTime": "5:53:50",
   "whisperAligned": true,
   "coverFile": "cover.jpg"
 }
