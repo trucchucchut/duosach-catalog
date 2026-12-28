@@ -290,7 +290,9 @@
       "sentenceCount": 239,
       "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_22_dickens_64kb.mp3",
       "durationMs": 1834000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_tale_of_two_cities/22_B2_Still_Knitting.vi.mp3",
+      "durationMsVi": 988680
     },
     {
       "index": 23,
