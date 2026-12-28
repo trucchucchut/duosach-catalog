@@ -1,0 +1,893 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.0,
+    "text": "“I THINK WE SHOULD INVITE the neighbors for dinner,” Mary says.",
+    "translation": "“CON NGHĨ CHÚNG TA NÊN MỜI mấy người hàng xóm ở lại ăn tối,” Mary nói.",
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 2.92
+  },
+  {
+    "start": 2.3,
+    "end": 3.377,
+    "text": "“We never offer them a meal, do we?",
+    "translation": "“Chúng ta chưa bao giờ mời họ dùng bữa cả, đúng không mẹ?",
+    "para": 0,
+    "viStart": 3.22,
+    "viEnd": 5.42
+  },
+  {
+    "start": 3.677,
+    "end": 4.459,
+    "text": "It’s not very polite.”",
+    "translation": "Như thế không được lịch sự lắm.”",
+    "para": 0,
+    "viStart": 5.72,
+    "viEnd": 6.92
+  },
+  {
+    "start": 4.959,
+    "end": 6.523,
+    "text": "It’s evening. I’m folding clothing by the fire.",
+    "translation": "Trời đã về tối. Tôi đang gấp quần áo bên bếp lửa.",
+    "para": 1,
+    "viStart": 7.42,
+    "viEnd": 9.54
+  },
+  {
+    "start": 6.823,
+    "end": 8.031,
+    "text": "Mary is chopping potatoes for dinner.",
+    "translation": "Mary đang thái khoai tây cho bữa tối.",
+    "para": 1,
+    "viStart": 9.84,
+    "viEnd": 11.36
+  },
+  {
+    "start": 8.331,
+    "end": 10.352,
+    "text": "Or rather, she’s supposed to be chopping potatoes for dinner.",
+    "translation": "Hay đúng hơn, lẽ ra con bé phải đang thái khoai tây cho bữa tối.",
+    "para": 1,
+    "viStart": 11.66,
+    "viEnd": 14.26
+  },
+  {
+    "start": 10.652,
+    "end": 13.171,
+    "text": "What she’s actually doing, when I look up, is staring out the kitchen window.",
+    "translation": "Thứ nó thực sự đang làm, khi tôi ngẩng lên nhìn, là nhìn đăm đăm ra ngoài cửa sổ bếp.",
+    "para": 1,
+    "viStart": 14.56,
+    "viEnd": 17.8
+  },
+  {
+    "start": 13.471,
+    "end": 14.561,
+    "text": "Watching the men work on the fence.",
+    "translation": "Ngắm mấy người đàn ông sửa hàng rào.",
+    "para": 1,
+    "viStart": 18.1,
+    "viEnd": 19.42
+  },
+  {
+    "start": 14.861,
+    "end": 17.189,
+    "text": "Her eyes follow the taller of the two neighbors as he hammers away.",
+    "translation": "Ánh mắt con bé dõi theo người cao hơn trong hai anh hàng xóm khi anh ta mải miết đóng đinh.",
+    "para": 1,
+    "viStart": 19.72,
+    "viEnd": 23.2
+  },
+  {
+    "start": 17.489,
+    "end": 21.339,
+    "text": "Her hands are frozen mid-chop on the cutting board, index finger paused along the slender edge of the knife.",
+    "translation": "Đôi tay con bé đông cứng giữa chừng trên thớt, ngón trỏ đặt hờ dọc theo sống dao mảnh mai.",
+    "para": 1,
+    "viStart": 23.5,
+    "viEnd": 26.94
+  },
+  {
+    "start": 21.639,
+    "end": 25.602,
+    "text": "The expression on her face is not the expression of a tired, hardened houseworker, like I’m used to seeing.",
+    "translation": "Biểu cảm trên gương mặt nó không phải là vẻ mặt của một người làm việc nhà mệt mỏi, chai sạn như tôi vẫn thường thấy.",
+    "para": 1,
+    "viStart": 27.24,
+    "viEnd": 31.52
+  },
+  {
+    "start": 25.902,
+    "end": 28.031,
+    "text": "It’s the expression, I realize slowly, of a girl with a crush.",
+    "translation": "Tôi chậm rãi nhận ra đó là biểu cảm của một cô gái đang phải lòng ai đó.",
+    "para": 1,
+    "viStart": 31.82,
+    "viEnd": 34.78
+  },
+  {
+    "start": 28.531,
+    "end": 29.706,
+    "text": "Such open longing on her face.",
+    "translation": "Nỗi khát khao lộ liễu đến thế trên gương mặt nó.",
+    "para": 2,
+    "viStart": 35.28,
+    "viEnd": 37.08
+  },
+  {
+    "start": 30.006,
+    "end": 32.459,
+    "text": "And from Mary, who runs this household with the cold discipline of a nun.",
+    "translation": "Mà lại là từ Mary, người điều hành gia đình này với kỷ luật lạnh lùng như một nữ tu.",
+    "para": 2,
+    "viStart": 37.38,
+    "viEnd": 40.66
+  },
+  {
+    "start": 32.759,
+    "end": 33.822,
+    "text": "A giddy little thread runs through me.",
+    "translation": "Một sợi cảm xúc rộn ràng khe khẽ chạy qua người tôi.",
+    "para": 2,
+    "viStart": 40.96,
+    "viEnd": 43.04
+  },
+  {
+    "start": 34.122,
+    "end": 34.773,
+    "text": "Mary has a crush!",
+    "translation": "Mary đang thích thầm người ta!",
+    "para": 2,
+    "viStart": 43.34,
+    "viEnd": 44.5
+  },
+  {
+    "start": 35.273,
+    "end": 36.287,
+    "text": "In another life, I would tease her.",
+    "translation": "Ở một cuộc đời khác, tôi hẳn sẽ trêu chọc con bé.",
+    "para": 3,
+    "viStart": 45.0,
+    "viEnd": 47.12
+  },
+  {
+    "start": 36.587,
+    "end": 39.524,
+    "text": "Mary and Mr. Bearded Homesteader, sitting in a tree, K-I-S-S-I-N-G.",
+    "translation": "Mary với anh nông dân râu rậm, ngồi trên cành cây, H-Ô-N N-H-A-U.",
+    "para": 3,
+    "viStart": 47.42,
+    "viEnd": 51.82
+  },
+  {
+    "start": 39.824,
+    "end": 41.142,
+    "text": "In another life, she would blush and laugh.",
+    "translation": "Ở một cuộc đời khác, con bé hẳn sẽ đỏ mặt và bật cười.",
+    "para": 3,
+    "viStart": 52.12,
+    "viEnd": 54.44
+  },
+  {
+    "start": 41.442,
+    "end": 42.786,
+    "text": "She would say, You’re so embarrassing, Mom.",
+    "translation": "Nó sẽ bảo: Mẹ làm con xấu hổ quá đi mất.",
+    "para": 3,
+    "viStart": 54.74,
+    "viEnd": 56.7
+  },
+  {
+    "start": 43.286,
+    "end": 48.004,
+    "text": "In this life, I hear myself say gently, “You’re far too young for marriage, Mary,” and she whips her head around and looks fiercely at me.",
+    "translation": "Còn ở cuộc đời này, tôi nghe chính mình nhẹ nhàng nói: “Con còn quá nhỏ để nghĩ đến chuyện lấy chồng, Mary ạ,” và con bé lập tức quay phắt đầu lại, trừng mắt nhìn tôi dữ dội.",
+    "para": 4,
+    "viStart": 57.2,
+    "viEnd": 64.16
+  },
+  {
+    "start": 48.304,
+    "end": 49.711,
+    "text": "“Did I say marriage, or did I say dinner?”",
+    "translation": "“Con nói chuyện lấy chồng hay con nói chuyện ăn tối?”",
+    "para": 4,
+    "viStart": 64.46,
+    "viEnd": 66.5
+  },
+  {
+    "start": 50.211,
+    "end": 51.851,
+    "text": "She storms out the door before I can respond.",
+    "translation": "Nó hầm hầm bước ra khỏi cửa trước khi tôi kịp đáp lời.",
+    "para": 5,
+    "viStart": 67.0,
+    "viEnd": 69.04
+  },
+  {
+    "start": 52.151,
+    "end": 56.002,
+    "text": "I watch through the window as she walks halfway to the field, then stops, calling to them from fifty feet away.",
+    "translation": "Tôi nhìn qua cửa sổ thấy con bé đi được nửa đường ra cánh đồng rồi dừng lại, gọi vọng về phía họ từ khoảng cách năm mươi feet.",
+    "para": 5,
+    "viStart": 69.34,
+    "viEnd": 74.02
+  },
+  {
+    "start": 56.302,
+    "end": 57.136,
+    "text": "The men all hesitate.",
+    "translation": "Mấy người đàn ông đều chần chừ.",
+    "para": 5,
+    "viStart": 74.32,
+    "viEnd": 75.48
+  },
+  {
+    "start": 57.436,
+    "end": 58.487,
+    "text": "Old Caleb says something to Mary.",
+    "translation": "Caleb Già nói gì đó với Mary.",
+    "para": 5,
+    "viStart": 75.78,
+    "viEnd": 77.26
+  },
+  {
+    "start": 58.787,
+    "end": 60.507,
+    "text": "She points to the distant dark clouds by the mountains.",
+    "translation": "Con bé chỉ tay về phía những đám mây đen phía xa bên dãy núi.",
+    "para": 5,
+    "viStart": 77.56,
+    "viEnd": 79.84
+  },
+  {
+    "start": 60.807,
+    "end": 61.901,
+    "text": "She’s making a case for bad weather.",
+    "translation": "Nó đang viện cớ trời sắp chuyển xấu.",
+    "para": 5,
+    "viStart": 80.14,
+    "viEnd": 81.58
+  },
+  {
+    "start": 62.401,
+    "end": 63.051,
+    "text": "Mary has a crush.",
+    "translation": "Mary đang thích thầm người ta.",
+    "para": 6,
+    "viStart": 82.08,
+    "viEnd": 83.28
+  },
+  {
+    "start": 63.351,
+    "end": 64.401,
+    "text": "A gradual warmth fills my heart.",
+    "translation": "Một hơi ấm dần lan tỏa trong tim tôi.",
+    "para": 6,
+    "viStart": 83.58,
+    "viEnd": 85.06
+  },
+  {
+    "start": 64.701,
+    "end": 66.118,
+    "text": "Mary would make an excellent mother and wife.",
+    "translation": "Mary sẽ trở thành một người mẹ và người vợ tuyệt vời.",
+    "para": 6,
+    "viStart": 85.36,
+    "viEnd": 87.56
+  },
+  {
+    "start": 66.618,
+    "end": 74.124,
+    "text": "I’m enjoying this rare rush of organic happiness, when one safe thought—Mary is a very good woman—leads to a dangerous one: a good woman eventually marries and has a family of her own.",
+    "translation": "Tôi đang tận hưởng luồng hạnh phúc tự nhiên hiếm hoi này thì một suy nghĩ an toàn — Mary là một người phụ nữ rất tốt — lại dẫn tới một suy nghĩ nguy hiểm: một người phụ nữ tốt rồi sẽ kết hôn và có gia đình riêng.",
+    "para": 7,
+    "viStart": 88.06,
+    "viEnd": 96.42
+  },
+  {
+    "start": 74.624,
+    "end": 75.787,
+    "text": "Which means Mary might leave one day.",
+    "translation": "Điều đó có nghĩa là một ngày nào đó Mary có thể sẽ rời đi.",
+    "para": 8,
+    "viStart": 96.92,
+    "viEnd": 99.44
+  },
+  {
+    "start": 76.287,
+    "end": 77.915,
+    "text": "No—Mary will leave one day. One day soon.",
+    "translation": "Không — một ngày nào đó Mary chắc chắn sẽ rời đi. Một ngày không xa.",
+    "para": 9,
+    "viStart": 99.94,
+    "viEnd": 102.82
+  },
+  {
+    "start": 78.215,
+    "end": 79.931,
+    "text": "After all, good Christian women tend to marry young.",
+    "translation": "Suy cho cùng, những phụ nữ Cơ đốc giáo ngoan đạo thường kết hôn sớm.",
+    "para": 9,
+    "viStart": 103.12,
+    "viEnd": 105.76
+  },
+  {
+    "start": 80.431,
+    "end": 84.509,
+    "text": "We are two women living under the same roof, and yet we find ourselves in completely different labyrinthine structures.",
+    "translation": "Chúng tôi là hai người phụ nữ sống dưới cùng một mái nhà, thế nhưng chúng tôi lại mắc kẹt trong hai mê cung hoàn toàn khác nhau.",
+    "para": 10,
+    "viStart": 106.26,
+    "viEnd": 110.86
+  },
+  {
+    "start": 84.809,
+    "end": 89.114,
+    "text": "In order to please the Lord, Mary must leave this place to become the wife and mother of another household. Maeve, too.",
+    "translation": "Để làm đẹp lòng Chúa, Mary phải rời khỏi nơi này để trở thành vợ và mẹ của một gia đình khác. Maeve cũng thế.",
+    "para": 10,
+    "viStart": 111.16,
+    "viEnd": 115.8
+  },
+  {
+    "start": 89.414,
+    "end": 91.141,
+    "text": "And in order to please the Lord, I must always stay.",
+    "translation": "Còn để làm đẹp lòng Chúa, tôi phải mãi mãi ở lại.",
+    "para": 10,
+    "viStart": 116.1,
+    "viEnd": 118.18
+  },
+  {
+    "start": 91.641,
+    "end": 94.429,
+    "text": "Except I cannot imagine surviving a single day at this ranch without the girls.",
+    "translation": "Chỉ có điều tôi không thể tưởng tượng nổi mình sẽ sống sót qua nổi một ngày ở trang trại này nếu không có hai cô bé.",
+    "para": 11,
+    "viStart": 118.68,
+    "viEnd": 123.04
+  },
+  {
+    "start": 94.929,
+    "end": 95.665,
+    "text": "The door slaps open.",
+    "translation": "Cánh cửa bật mở.",
+    "para": 12,
+    "viStart": 123.54,
+    "viEnd": 124.34
+  },
+  {
+    "start": 95.965,
+    "end": 97.002,
+    "text": "“It’s decided,” Mary says.",
+    "translation": "“Quyết định rồi nhé,” Mary nói.",
+    "para": 12,
+    "viStart": 124.64,
+    "viEnd": 125.96
+  },
+  {
+    "start": 97.302,
+    "end": 98.266,
+    "text": "“The neighbors will stay for dinner.”",
+    "translation": "“Mấy anh hàng xóm sẽ ở lại ăn tối.”",
+    "para": 12,
+    "viStart": 126.26,
+    "viEnd": 127.86
+  },
+  {
+    "start": 98.766,
+    "end": 100.393,
+    "text": "The men are young and quiet, disturbingly polite.",
+    "translation": "Hai người đàn ông còn trẻ và ít nói, lịch sự đến mức đáng ngại.",
+    "para": 13,
+    "viStart": 128.36,
+    "viEnd": 130.92
+  },
+  {
+    "start": 100.693,
+    "end": 103.767,
+    "text": "They eat bent over their bowls, slurping stew quickly, not letting a drop onto the table.",
+    "translation": "Họ cúi gằm mặt xuống bát, húp món hầm thật nhanh, không để rơi một giọt nào ra bàn.",
+    "para": 13,
+    "viStart": 131.22,
+    "viEnd": 134.42
+  },
+  {
+    "start": 104.067,
+    "end": 105.31,
+    "text": "While they eat, I watch them closely.",
+    "translation": "Trong lúc họ ăn, tôi quan sát họ thật kỹ.",
+    "para": 13,
+    "viStart": 134.72,
+    "viEnd": 136.48
+  },
+  {
+    "start": 105.61,
+    "end": 108.661,
+    "text": "Most of their faces are covered by large, bushy beards, but their eyes are familiar.",
+    "translation": "Phần lớn gương mặt họ bị che khuất bởi bộ râu rậm rạp, nhưng đôi mắt họ trông rất quen.",
+    "para": 13,
+    "viStart": 136.78,
+    "viEnd": 140.1
+  },
+  {
+    "start": 108.961,
+    "end": 111.736,
+    "text": "There’s that buzzing feeling in my head; the creaking whine of an overheating engine.",
+    "translation": "Lại có cảm giác ù ù trong đầu tôi; tiếng rít kẽo kẹt của một động cơ đang quá tải.",
+    "para": 13,
+    "viStart": 140.4,
+    "viEnd": 143.76
+  },
+  {
+    "start": 112.236,
+    "end": 113.591,
+    "text": "I would really like for this dinner to be over.",
+    "translation": "Tôi thực sự chỉ mong bữa tối này mau chóng kết thúc.",
+    "para": 14,
+    "viStart": 144.26,
+    "viEnd": 146.18
+  },
+  {
+    "start": 114.091,
+    "end": 116.926,
+    "text": "The problem is that Mary, clearly, would really like for this dinner to last forever.",
+    "translation": "Vấn đề là Mary rõ ràng lại chỉ muốn bữa tối này kéo dài mãi mãi.",
+    "para": 15,
+    "viStart": 146.68,
+    "viEnd": 149.4
+  },
+  {
+    "start": 117.226,
+    "end": 125.318,
+    "text": "She has orchestrated it such that we are eating our food across multiple courses—first the biscuits, then the soup, then the pie—and seems intent on learning every detail of the ins and outs of woodworking.",
+    "translation": "Con bé sắp xếp sao cho chúng tôi ăn theo nhiều món nối tiếp nhau — đầu tiên là bánh quy nướng, rồi đến súp, rồi đến bánh nướng nhân — và có vẻ quyết tâm tìm hiểu từng chi tiết nhỏ nhất về nghề mộc.",
+    "para": 15,
+    "viStart": 149.7,
+    "viEnd": 156.94
+  },
+  {
+    "start": 125.618,
+    "end": 131.805,
+    "text": "It is, in theory, a beautiful thing to witness: a teenage girl unfurling herself like a flower, desperate to feel the warmth of a man’s attention on her face.",
+    "translation": "Về mặt lý thuyết, đó là một cảnh tượng thật đẹp: một cô gái tuổi teen đang hé nở như một bông hoa, khao khát cảm nhận hơi ấm từ sự chú ý của một người đàn ông trên gương mặt mình.",
+    "para": 15,
+    "viStart": 157.24,
+    "viEnd": 163.96
+  },
+  {
+    "start": 132.105,
+    "end": 135.767,
+    "text": "But this is not theoretical, and so I stare at my stew with a decomposing sensation in my stomach.",
+    "translation": "Nhưng chuyện này chẳng phải lý thuyết, thế nên tôi chỉ nhìn chằm chằm vào bát hầm của mình với cảm giác thối rữa trong dạ dày.",
+    "para": 15,
+    "viStart": 164.26,
+    "viEnd": 168.82
+  },
+  {
+    "start": 136.067,
+    "end": 140.278,
+    "text": "At one point, I glance up and see Old Caleb, watching Mary with an expression that mirrors how I feel. Disturbed.",
+    "translation": "Có lúc tôi ngẩng lên và bắt gặp Caleb Già đang nhìn Mary với biểu cảm phản chiếu đúng tâm trạng của tôi. Bất an.",
+    "para": 15,
+    "viStart": 169.12,
+    "viEnd": 173.76
+  },
+  {
+    "start": 140.778,
+    "end": 142.011,
+    "text": "A crescendo of fear rises in me.",
+    "translation": "Một làn sóng sợ hãi dâng trào trong tôi.",
+    "para": 16,
+    "viStart": 174.26,
+    "viEnd": 175.9
+  },
+  {
+    "start": 142.511,
+    "end": 144.731,
+    "text": "I set my fork down and look at the taller one. “How’s the soup?”",
+    "translation": "Tôi đặt nĩa xuống và nhìn người cao hơn. “Món súp thế nào?”",
+    "para": 17,
+    "viStart": 176.4,
+    "viEnd": 178.6
+  },
+  {
+    "start": 145.231,
+    "end": 146.005,
+    "text": "I feel Mary look at me.",
+    "translation": "Tôi cảm thấy Mary quay sang nhìn tôi.",
+    "para": 18,
+    "viStart": 179.1,
+    "viEnd": 180.7
+  },
+  {
+    "start": 146.305,
+    "end": 146.932,
+    "text": "I don’t look at her.",
+    "translation": "Tôi không nhìn con bé.",
+    "para": 18,
+    "viStart": 181.0,
+    "viEnd": 181.92
+  },
+  {
+    "start": 147.232,
+    "end": 149.587,
+    "text": "Nor do I look at Old Caleb, though I can feel him looking at me, too.",
+    "translation": "Tôi cũng không nhìn Caleb Già, dù tôi có thể cảm nhận ông ta cũng đang nhìn tôi.",
+    "para": 18,
+    "viStart": 182.22,
+    "viEnd": 185.3
+  },
+  {
+    "start": 149.887,
+    "end": 153.574,
+    "text": "This is the first thing I’ve said at dinner in a long time, besides please, thank you, no, thank you, yes.",
+    "translation": "Đây là câu đầu tiên tôi nói trên bàn ăn sau một thời gian dài, ngoài mấy câu làm ơn, cảm ơn, không cảm ơn, vâng.",
+    "para": 18,
+    "viStart": 185.6,
+    "viEnd": 189.96
+  },
+  {
+    "start": 154.074,
+    "end": 156.056,
+    "text": "“It’s delicious,” the taller neighbor says. “Thank you, ma’am.”",
+    "translation": "“Rất ngon ạ,” anh hàng xóm cao hơn đáp. “Cảm ơn bà.”",
+    "para": 19,
+    "viStart": 190.46,
+    "viEnd": 192.66
+  },
+  {
+    "start": 156.556,
+    "end": 157.507,
+    "text": "“Where is your farm, anyways?”",
+    "translation": "“Mà trang trại của các anh ở đâu thế?”",
+    "para": 20,
+    "viStart": 193.16,
+    "viEnd": 194.64
+  },
+  {
+    "start": 158.007,
+    "end": 160.001,
+    "text": "The taller neighbor’s eyes flash with something. “Down the hill.”",
+    "translation": "Ánh mắt anh hàng xóm cao hơn lóe lên một tia gì đó. “Dưới chân đồi ạ.”",
+    "para": 21,
+    "viStart": 195.14,
+    "viEnd": 197.9
+  },
+  {
+    "start": 160.501,
+    "end": 160.935,
+    "text": "“Which hill?”",
+    "translation": "“Chân đồi nào?”",
+    "para": 22,
+    "viStart": 198.4,
+    "viEnd": 199.04
+  },
+  {
+    "start": 161.435,
+    "end": 162.344,
+    "text": "The table is dead quiet now.",
+    "translation": "Bàn ăn lúc này im phăng phắc như tờ.",
+    "para": 23,
+    "viStart": 199.54,
+    "viEnd": 200.98
+  },
+  {
+    "start": 162.644,
+    "end": 164.939,
+    "text": "Maeve is using her spoon to push a single pea around in her bowl.",
+    "translation": "Maeve dùng thìa đẩy đi đẩy lại một hạt đậu duy nhất trong bát.",
+    "para": 23,
+    "viStart": 201.28,
+    "viEnd": 203.56
+  },
+  {
+    "start": 165.239,
+    "end": 166.557,
+    "text": "The boys are staring at their empty plates.",
+    "translation": "Mấy cậu con trai nhìn chằm chằm xuống chiếc đĩa trống không của mình.",
+    "para": 23,
+    "viStart": 203.86,
+    "viEnd": 206.38
+  },
+  {
+    "start": 166.857,
+    "end": 170.537,
+    "text": "I can’t see Mary’s expression, but in my periphery I can feel her energy, a furious vibrating.",
+    "translation": "Tôi không nhìn thấy vẻ mặt của Mary, nhưng qua khóe mắt tôi có thể cảm nhận được nguồn năng lượng từ con bé, một sự rung động đầy giận dữ.",
+    "para": 23,
+    "viStart": 206.68,
+    "viEnd": 211.64
+  },
+  {
+    "start": 171.037,
+    "end": 172.851,
+    "text": "“About an hour’s walk,” the taller neighbor says finally.",
+    "translation": "“Đi bộ khoảng một tiếng ạ,” cuối cùng anh hàng xóm cao hơn đáp.",
+    "para": 24,
+    "viStart": 212.14,
+    "viEnd": 214.46
+  },
+  {
+    "start": 173.351,
+    "end": 174.142,
+    "text": "“And what comes after that?”",
+    "translation": "“Thế sau chỗ đó là gì?”",
+    "para": 25,
+    "viStart": 214.96,
+    "viEnd": 216.0
+  },
+  {
+    "start": 174.642,
+    "end": 175.662,
+    "text": "“Rest of the world, I s’pose.",
+    "translation": "“Phần còn lại của thế giới, tôi đoán vậy.”",
+    "para": 26,
+    "viStart": 216.5,
+    "viEnd": 218.14
+  },
+  {
+    "start": 175.962,
+    "end": 176.753,
+    "text": "He gives a nervous laugh.",
+    "translation": "Anh ta bật ra một tiếng cười lo lắng.",
+    "para": 26,
+    "viStart": 218.44,
+    "viEnd": 219.88
+  },
+  {
+    "start": 177.053,
+    "end": 179.779,
+    "text": "The shorter one joins in, and I direct my gaze at him. “What’s so funny?”",
+    "translation": "Người thấp hơn cũng cười theo, và tôi hướng ánh mắt về phía anh ta. “Có gì đáng cười thế?”",
+    "para": 26,
+    "viStart": 220.18,
+    "viEnd": 223.58
+  },
+  {
+    "start": 180.279,
+    "end": 181.801,
+    "text": "The shorter one stops laughing. “Ma’am?”",
+    "translation": "Người thấp hơn ngừng cười. “Thưa bà?”",
+    "para": 27,
+    "viStart": 224.08,
+    "viEnd": 225.36
+  },
+  {
+    "start": 182.301,
+    "end": 182.914,
+    "text": "“Who are you, really?",
+    "translation": "“Các anh thực sự là ai?”",
+    "para": 28,
+    "viStart": 225.86,
+    "viEnd": 226.9
+  },
+  {
+    "start": 183.214,
+    "end": 184.604,
+    "text": "The question comes out before I can stop it.",
+    "translation": "Câu hỏi bật ra trước khi tôi kịp ngăn lại.",
+    "para": 28,
+    "viStart": 227.2,
+    "viEnd": 228.96
+  },
+  {
+    "start": 184.904,
+    "end": 187.32,
+    "text": "And suddenly it’s there, floating over the table, for all of us to see.",
+    "translation": "Và đột ngột nó lơ lửng ngay trên bàn ăn, phơi bày trước mắt tất cả chúng tôi.",
+    "para": 28,
+    "viStart": 229.26,
+    "viEnd": 232.26
+  },
+  {
+    "start": 187.62,
+    "end": 190.754,
+    "text": "That’s all it takes: four words, a single question, for a lifetime of faith to snap.",
+    "translation": "Chỉ cần có thế thôi: vài ba chữ, một câu hỏi duy nhất, cũng đủ làm cả một đời đức tin đứt phựt.",
+    "para": 28,
+    "viStart": 232.56,
+    "viEnd": 236.44
+  },
+  {
+    "start": 191.254,
+    "end": 191.609,
+    "text": "“Ma’am—”",
+    "translation": "“Thưa bà—”",
+    "para": 29,
+    "viStart": 236.94,
+    "viEnd": 237.42
+  },
+  {
+    "start": 192.109,
+    "end": 193.208,
+    "text": "“I’m being held here against my will.",
+    "translation": "“Tôi đang bị giam giữ ở đây trái với ý muốn của mình.",
+    "para": 30,
+    "viStart": 237.92,
+    "viEnd": 239.84
+  },
+  {
+    "start": 193.508,
+    "end": 194.746,
+    "text": "This man isn’t my real husband.",
+    "translation": "Người đàn ông này không phải chồng thật của tôi.",
+    "para": 30,
+    "viStart": 240.14,
+    "viEnd": 241.78
+  },
+  {
+    "start": 195.046,
+    "end": 196.981,
+    "text": "These children aren’t my real children. I was kidnapped.",
+    "translation": "Những đứa trẻ này không phải con thật của tôi. Tôi đã bị bắt cóc.",
+    "para": 30,
+    "viStart": 242.08,
+    "viEnd": 244.52
+  },
+  {
+    "start": 197.281,
+    "end": 198.404,
+    "text": "Taken from my home. Stolen.”",
+    "translation": "Bị bắt đi khỏi nhà. Bị đánh cắp.”",
+    "para": 30,
+    "viStart": 244.82,
+    "viEnd": 246.18
+  },
+  {
+    "start": 198.904,
+    "end": 199.346,
+    "text": "Silence.",
+    "translation": "Im lặng.",
+    "para": 31,
+    "viStart": 246.68,
+    "viEnd": 247.16
+  },
+  {
+    "start": 199.846,
+    "end": 202.178,
+    "text": "I look wildly around the table, though no one will meet my gaze.",
+    "translation": "Tôi đảo mắt điên cuồng khắp bàn ăn, dù chẳng ai chịu đối diện với ánh nhìn của tôi.",
+    "para": 32,
+    "viStart": 247.66,
+    "viEnd": 250.82
+  },
+  {
+    "start": 202.478,
+    "end": 203.261,
+    "text": "“Are you going to help me?",
+    "translation": "“Các anh định giúp tôi không?",
+    "para": 32,
+    "viStart": 251.12,
+    "viEnd": 252.2
+  },
+  {
+    "start": 203.561,
+    "end": 205.212,
+    "text": "Or are you part of the group who are keeping me here?”",
+    "translation": "Hay các anh cũng thuộc nhóm người đang giam giữ tôi ở đây?”",
+    "para": 32,
+    "viStart": 252.5,
+    "viEnd": 254.5
+  },
+  {
+    "start": 205.712,
+    "end": 207.023,
+    "text": "There it is, the crescendo of my life.",
+    "translation": "Nó kia rồi, cao trào của đời tôi.",
+    "para": 33,
+    "viStart": 255.0,
+    "viEnd": 256.56
+  },
+  {
+    "start": 207.323,
+    "end": 208.032,
+    "text": "Gone in an instant.",
+    "translation": "Tan biến trong tích tắc.",
+    "para": 33,
+    "viStart": 256.86,
+    "viEnd": 257.78
+  },
+  {
+    "start": 208.532,
+    "end": 212.92,
+    "text": "I expect Old Caleb to stand up and drag me, kicking and screaming, to the bedroom, and methodically beat me to death.",
+    "translation": "Tôi đã chuẩn bị tinh thần thấy Caleb Già đứng bật dậy, lôi xềnh xệch tôi vào phòng ngủ trong khi tôi giãy giụa gào thét, rồi lạnh lùng đánh tôi đến chết.",
+    "para": 34,
+    "viStart": 258.28,
+    "viEnd": 263.92
+  },
+  {
+    "start": 213.22,
+    "end": 216.526,
+    "text": "When that doesn’t happen, I expect him to slam his fists on the table and say, “That’s enough.",
+    "translation": "Khi điều đó không xảy ra, tôi lại chờ ông ta đập mạnh nắm đấm xuống bàn và quát: “Đủ rồi đấy.”",
+    "para": 34,
+    "viStart": 264.22,
+    "viEnd": 267.86
+  },
+  {
+    "start": 216.826,
+    "end": 217.477,
+    "text": "But he does neither.",
+    "translation": "Nhưng ông ta không làm điều nào trong hai điều đó.",
+    "para": 34,
+    "viStart": 268.16,
+    "viEnd": 269.96
+  },
+  {
+    "start": 217.777,
+    "end": 218.486,
+    "text": "He doesn’t do anything.",
+    "translation": "Ông ta chẳng làm gì cả.",
+    "para": 34,
+    "viStart": 270.26,
+    "viEnd": 271.34
+  },
+  {
+    "start": 218.786,
+    "end": 220.876,
+    "text": "He just stares at me with a strange expression on his face.",
+    "translation": "Ông ta chỉ nhìn chằm chằm vào tôi với một biểu cảm kỳ lạ trên khuôn mặt.",
+    "para": 34,
+    "viStart": 271.64,
+    "viEnd": 274.4
+  },
+  {
+    "start": 221.376,
+    "end": 222.498,
+    "text": "The taller neighbor looks to Old Caleb.",
+    "translation": "Anh hàng xóm cao hơn quay sang nhìn Caleb Già.",
+    "para": 35,
+    "viStart": 274.9,
+    "viEnd": 276.66
+  },
+  {
+    "start": 222.798,
+    "end": 224.619,
+    "text": "“That chicken coop is coming along nicely, don’t you think?”",
+    "translation": "“Cái chuồng gà kia sửa sang lại trông ổn lắm, ông thấy phải không?”",
+    "para": 35,
+    "viStart": 276.96,
+    "viEnd": 279.32
+  },
+  {
+    "start": 225.119,
+    "end": 226.093,
+    "text": "“It is,” Old Caleb says.",
+    "translation": "“Phải,” Caleb Già đáp.",
+    "para": 36,
+    "viStart": 279.82,
+    "viEnd": 280.82
+  },
+  {
+    "start": 226.393,
+    "end": 227.365,
+    "text": "“It’s coming along real nice.",
+    "translation": "“Trông ổn lắm rồi.”",
+    "para": 36,
+    "viStart": 281.12,
+    "viEnd": 281.92
+  },
+  {
+    "start": 227.665,
+    "end": 228.789,
+    "text": "He lets out a long, slow sigh.",
+    "translation": "Ông ta buông một tiếng thở dài chậm rãi.",
+    "para": 36,
+    "viStart": 282.22,
+    "viEnd": 283.66
+  },
+  {
+    "start": 229.089,
+    "end": 230.103,
+    "text": "“Mary, would you pass the peas?”",
+    "translation": "“Mary, chuyển cho cha đĩa đậu đi con.”",
+    "para": 36,
+    "viStart": 283.96,
+    "viEnd": 285.56
+  }
+]

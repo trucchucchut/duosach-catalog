@@ -1,0 +1,398 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.248,
+    "text": "THE LAST FEW DAYS have been very peaceful on the ranch.",
+    "translation": "VÀI NGÀY QUA ở trang trại trôi qua thật yên bình.",
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.84
+  },
+  {
+    "start": 2.548,
+    "end": 3.456,
+    "text": "Mary’s mood has improved.",
+    "translation": "Tâm trạng của Mary đã khá hơn.",
+    "para": 0,
+    "viStart": 2.14,
+    "viEnd": 3.46
+  },
+  {
+    "start": 3.756,
+    "end": 6.966,
+    "text": "Abel seemed to enjoy his trip with Old Caleb, and has left with him several times since then.",
+    "translation": "Abel có vẻ rất thích chuyến đi cùng Caleb Già, và kể từ đó đã đi theo ông thêm vài lần nữa.",
+    "para": 0,
+    "viStart": 3.76,
+    "viEnd": 7.56
+  },
+  {
+    "start": 7.266,
+    "end": 10.197,
+    "text": "On the first day, he came back grinning and told Noah, I’ll tell you when you’re old enough.",
+    "translation": "Ngày đầu tiên, thằng bé trở về với nụ cười toe toét và bảo Noah: Bao giờ em đủ lớn anh sẽ kể cho.",
+    "para": 0,
+    "viStart": 7.86,
+    "viEnd": 11.98
+  },
+  {
+    "start": 10.497,
+    "end": 14.734,
+    "text": "Now Noah walks around all day with a dazed, slightly ecstatic look in his eye, like he knows the day of his own death.",
+    "translation": "Giờ thì cả ngày Noah cứ đi loanh quanh với ánh mắt mơ màng, hơi có chút ngây ngất, như thể thằng bé biết rõ ngày chết của chính mình.",
+    "para": 0,
+    "viStart": 12.28,
+    "viEnd": 17.36
+  },
+  {
+    "start": 15.234,
+    "end": 16.614,
+    "text": "And me? I think the Lord is happy with me.",
+    "translation": "Còn tôi? Tôi nghĩ Chúa đang hài lòng với tôi.",
+    "para": 1,
+    "viStart": 17.86,
+    "viEnd": 19.74
+  },
+  {
+    "start": 16.914,
+    "end": 19.283,
+    "text": "I can feel Him all around me, stronger than I ever have in my life.",
+    "translation": "Tôi có thể cảm nhận Ngài ở khắp quanh mình, mãnh liệt hơn bất cứ lúc nào trong đời.",
+    "para": 1,
+    "viStart": 20.04,
+    "viEnd": 23.0
+  },
+  {
+    "start": 19.583,
+    "end": 25.693,
+    "text": "Sometimes, when I’m doing laundry or getting eggs from the coop, I tilt my expression to catch the cold winter sunlight, and I swear I can feel His breath on my cheek.",
+    "translation": "Đôi khi, lúc đang giặt giũ hay lấy trứng từ chuồng gà, tôi nghiêng mặt đón lấy ánh nắng mùa đông lạnh buốt, và tôi thề mình có thể cảm thấy hơi thở của Ngài phả trên má.",
+    "para": 1,
+    "viStart": 23.3,
+    "viEnd": 29.26
+  },
+  {
+    "start": 26.193,
+    "end": 29.175,
+    "text": "When I was a girl, I thought of the Lord the way other girls in my class thought of crushes.",
+    "translation": "Hồi còn là một cô bé, tôi nghĩ về Chúa giống hệt cách mấy đứa con gái khác trong lớp nghĩ về người chúng thầm thương trộm nhớ.",
+    "para": 2,
+    "viStart": 29.76,
+    "viEnd": 34.16
+  },
+  {
+    "start": 29.475,
+    "end": 31.68,
+    "text": "I imagined the lines of His face each night when I fell asleep.",
+    "translation": "Mỗi đêm trước khi chìm vào giấc ngủ, tôi đều tưởng tượng ra từng đường nét trên gương mặt Ngài.",
+    "para": 2,
+    "viStart": 34.46,
+    "viEnd": 37.62
+  },
+  {
+    "start": 31.98,
+    "end": 35.151,
+    "text": "I doodled His name in my notebook in cursive, swirling hearts in glitter gel pen pink.",
+    "translation": "Tôi viết nguệch ngoạc tên Ngài bằng chữ nghiêng trong vở, vẽ những trái tim xoắn tít bằng bút gel nhũ màu hồng.",
+    "para": 2,
+    "viStart": 37.92,
+    "viEnd": 41.68
+  },
+  {
+    "start": 35.451,
+    "end": 37.67,
+    "text": "I wondered if He thought of me as frequently as I thought of Him.",
+    "translation": "Tôi tự hỏi liệu Ngài có nghĩ về tôi nhiều như tôi nghĩ về Ngài không.",
+    "para": 2,
+    "viStart": 41.98,
+    "viEnd": 44.5
+  },
+  {
+    "start": 37.97,
+    "end": 47.414,
+    "text": "And sometimes—as a reward, I think, for such pure thoughts—He would enter my body, filling me with an unbearable pleasure, a sense of communion so deep and animal and satiating that it left me slick and panting upon its departure.",
+    "translation": "Và đôi khi — như một phần thưởng, tôi nghĩ vậy, cho những suy nghĩ trong sáng đến thế — Ngài sẽ bước vào cơ thể tôi, lấp đầy tôi bằng một khoái cảm không sao chịu thấu, một cảm giác hiệp thông sâu thẳm, hoang dại và thỏa mãn đến mức khi Ngài rời đi, tôi vẫn còn ướt át và thở hổn hển.",
+    "para": 2,
+    "viStart": 44.8,
+    "viEnd": 55.68
+  },
+  {
+    "start": 47.914,
+    "end": 49.739,
+    "text": "I stopped experiencing those moments the day I was married.",
+    "translation": "Tôi ngừng trải qua những khoảnh khắc ấy vào đúng ngày tôi kết hôn.",
+    "para": 3,
+    "viStart": 56.18,
+    "viEnd": 58.46
+  },
+  {
+    "start": 50.039,
+    "end": 52.075,
+    "text": "But now, miracle of miracles: the feeling has returned.",
+    "translation": "Nhưng giờ đây, phép màu của mọi phép màu: cảm giác đó đã trở lại.",
+    "para": 3,
+    "viStart": 58.76,
+    "viEnd": 61.56
+  },
+  {
+    "start": 52.375,
+    "end": 53.601,
+    "text": "I feel Him everywhere. In the air.",
+    "translation": "Tôi cảm nhận Ngài ở khắp mọi nơi. Trong không khí.",
+    "para": 3,
+    "viStart": 61.86,
+    "viEnd": 63.94
+  },
+  {
+    "start": 53.901,
+    "end": 54.842,
+    "text": "In the ground beneath my feet.",
+    "translation": "Trong nền đất dưới bàn chân tôi.",
+    "para": 3,
+    "viStart": 64.24,
+    "viEnd": 65.44
+  },
+  {
+    "start": 55.142,
+    "end": 59.249,
+    "text": "I feel Him, too, on the evenings Old Caleb reaches for my hips beneath the quilt. Pleasure beyond imagining.",
+    "translation": "Tôi cũng cảm nhận Ngài vào những buổi tối Caleb Già vươn tay ôm lấy hông tôi dưới lớp chăn chần bông. Một khoái cảm vượt ngoài sức tưởng tượng.",
+    "para": 3,
+    "viStart": 65.74,
+    "viEnd": 70.82
+  },
+  {
+    "start": 59.549,
+    "end": 60.937,
+    "text": "Like I am in a constant state of ascending.",
+    "translation": "Như thể tôi đang ở trong một trạng thái thăng thiên bất tận.",
+    "para": 3,
+    "viStart": 71.12,
+    "viEnd": 73.16
+  },
+  {
+    "start": 61.437,
+    "end": 63.871,
+    "text": "For the first time in my life, I am being properly satisfied by a man.",
+    "translation": "Lần đầu tiên trong đời, tôi đang được một người đàn ông thỏa mãn đúng nghĩa.",
+    "para": 4,
+    "viStart": 73.66,
+    "viEnd": 76.26
+  },
+  {
+    "start": 64.371,
+    "end": 67.102,
+    "text": "I’m not alone. I’m not stuck, not lost, not forgotten, not punished.",
+    "translation": "Tôi không hề đơn độc. Tôi không bị mắc kẹt, không lạc lối, không bị lãng quên, không bị trừng phạt.",
+    "para": 5,
+    "viStart": 76.76,
+    "viEnd": 80.48
+  },
+  {
+    "start": 67.402,
+    "end": 71.808,
+    "text": "I am here, a chosen one, with Him, and I will remain here, wherever here is, until He decides to take me elsewhere.",
+    "translation": "Tôi ở đây, một kẻ được chọn, ở bên Ngài, và tôi sẽ ở lại nơi này — dù nơi này là đâu đi nữa — cho đến khi Ngài quyết định đưa tôi đến một chốn khác.",
+    "para": 5,
+    "viStart": 80.78,
+    "viEnd": 86.74
+  },
+  {
+    "start": 72.308,
+    "end": 76.478,
+    "text": "Sometimes, when I have a moment to myself, I drop to my knees and let the gratitude hum out of me in waves.",
+    "translation": "Đôi khi, lúc có một khoảnh khắc cho riêng mình, tôi quỳ sụp xuống và để lòng biết ơn ngân vang trào ra khỏi lồng ngực thành từng đợt sóng.",
+    "para": 6,
+    "viStart": 87.24,
+    "viEnd": 92.32
+  },
+  {
+    "start": 76.778,
+    "end": 79.528,
+    "text": "I cry hysterically, overcome by the magnitude of His power and His glory.",
+    "translation": "Tôi khóc nức nở đến mất kiểm soát, choáng ngợp trước sự vĩ đại của quyền năng và vinh quang của Ngài.",
+    "para": 6,
+    "viStart": 92.62,
+    "viEnd": 96.3
+  },
+  {
+    "start": 80.028,
+    "end": 82.969,
+    "text": "Imagine how you would feel if the Lord created a whole universe just for you.",
+    "translation": "Hãy tưởng tượng xem bạn sẽ cảm thấy thế nào nếu Chúa tạo ra cả một vũ trụ chỉ dành riêng cho bạn.",
+    "para": 7,
+    "viStart": 96.8,
+    "viEnd": 100.76
+  },
+  {
+    "start": 83.269,
+    "end": 85.33,
+    "text": "A customized parable; a new biblical story in the making.",
+    "translation": "Một dụ ngôn được thiết kế riêng; một câu chuyện Kinh Thánh mới đang thành hình.",
+    "para": 7,
+    "viStart": 101.06,
+    "viEnd": 103.74
+  },
+  {
+    "start": 85.63,
+    "end": 88.273,
+    "text": "Maybe one day, even, they’ll talk about me in Sunday School. Saint Natalie.",
+    "translation": "Biết đâu một ngày nào đó, người ta thậm chí sẽ nhắc đến tôi trong lớp giáo lý ngày Chủ nhật. Thánh Natalie.",
+    "para": 7,
+    "viStart": 104.04,
+    "viEnd": 107.92
+  },
+  {
+    "start": 88.573,
+    "end": 89.364,
+    "text": "I like the ring of that.",
+    "translation": "Tôi thích âm hưởng của cái tên đó.",
+    "para": 7,
+    "viStart": 108.22,
+    "viEnd": 109.5
+  },
+  {
+    "start": 89.864,
+    "end": 90.818,
+    "text": "The days slip away from me.",
+    "translation": "Ngày tháng cứ thế trôi tuột khỏi tay tôi.",
+    "para": 8,
+    "viStart": 110.0,
+    "viEnd": 111.56
+  },
+  {
+    "start": 91.118,
+    "end": 92.074,
+    "text": "A blur of divine exhaustion.",
+    "translation": "Một chuỗi mờ nhòe của sự kiệt quệ thiêng liêng.",
+    "para": 8,
+    "viStart": 111.86,
+    "viEnd": 113.54
+  },
+  {
+    "start": 92.374,
+    "end": 93.585,
+    "text": "Another week passes, and then another.",
+    "translation": "Một tuần nữa trôi qua, rồi thêm một tuần nữa.",
+    "para": 8,
+    "viStart": 113.84,
+    "viEnd": 115.64
+  },
+  {
+    "start": 93.885,
+    "end": 95.563,
+    "text": "The temperature drops further. Dinner comes earlier.",
+    "translation": "Nhiệt độ tiếp tục hạ sâu. Bữa tối đến sớm hơn.",
+    "para": 8,
+    "viStart": 115.94,
+    "viEnd": 117.94
+  },
+  {
+    "start": 95.863,
+    "end": 97.723,
+    "text": "We are crowded around the fire by midevening each night.",
+    "translation": "Đêm nào cũng vậy, mới giữa buổi tối cả nhà đã quây quần bên bếp lửa.",
+    "para": 8,
+    "viStart": 118.24,
+    "viEnd": 120.92
+  },
+  {
+    "start": 98.023,
+    "end": 106.626,
+    "text": "Mary takes Old Caleb’s most worn-out pairs of socks, the ones that have become so thin at the toes that no amount of restitching will save them, and she turns them into a new pair of sock puppets for Maeve, with mismatched button eyes.",
+    "translation": "Mary lấy những đôi tất sờn rách nhất của Caleb Già — những đôi đã mỏng tang ở đầu ngón chân đến mức khâu vá bao nhiêu cũng không cứu nổi — rồi biến chúng thành một cặp rối tất mới cho Maeve, với đôi mắt làm từ những chiếc cúc áo cọc cạch.",
+    "para": 8,
+    "viStart": 121.22,
+    "viEnd": 130.06
+  },
+  {
+    "start": 106.926,
+    "end": 107.885,
+    "text": "Maeve has two puppets already.",
+    "translation": "Maeve vốn đã có hai con rối rồi.",
+    "para": 8,
+    "viStart": 130.36,
+    "viEnd": 131.72
+  },
+  {
+    "start": 108.185,
+    "end": 109.772,
+    "text": "She’s been begging Mary for a third pair of puppets.",
+    "translation": "Con bé cứ nài nỉ Mary làm thêm cặp rối thứ ba.",
+    "para": 8,
+    "viStart": 132.02,
+    "viEnd": 134.02
+  },
+  {
+    "start": 110.072,
+    "end": 118.63,
+    "text": "Mary tells her to be patient, and Maeve, a good little girl, usually manages to quiet herself for a good thirty minutes before she comes sidling back up to the table, eyeing Mary’s handiwork with an interest verging on desperation.",
+    "translation": "Mary bảo con bé phải kiên nhẫn, và Maeve — một cô bé ngoan ngoãn — thường giữ im lặng được chừng ba mươi phút trước khi lại rón rén lân la tới bàn, dõi theo đôi tay khéo léo của Mary với vẻ thích thú gần như tuyệt vọng.",
+    "para": 8,
+    "viStart": 134.32,
+    "viEnd": 142.84
+  },
+  {
+    "start": 118.93,
+    "end": 124.796,
+    "text": "Finally Mary finishes and gives Maeve the third pair, and Maeve is so excited by the gift that she becomes overwhelmed and cries fat little-girl tears.",
+    "translation": "Cuối cùng Mary cũng làm xong và đưa cho Maeve cặp thứ ba, và Maeve phấn khích trước món quà đến mức choáng ngợp rồi bật khóc thành những giọt nước mắt trẻ con to tướng.",
+    "para": 8,
+    "viStart": 143.14,
+    "viEnd": 149.06
+  },
+  {
+    "start": 125.096,
+    "end": 130.125,
+    "text": "It’s such a startlingly adorable scene that I begin to laugh, and amid all the joy I think to myself, Yes, I can bear this life.",
+    "translation": "Cảnh tượng ấy đáng yêu đến sững sờ khiến tôi bật cười, và giữa tất cả niềm vui ấy tôi tự nhủ: Phải, mình có thể chịu đựng được cuộc sống này.",
+    "para": 8,
+    "viStart": 149.36,
+    "viEnd": 154.84
+  },
+  {
+    "start": 130.425,
+    "end": 131.432,
+    "text": "I can even sometimes enjoy it.",
+    "translation": "Thậm chí đôi lúc mình còn có thể tận hưởng nó nữa.",
+    "para": 8,
+    "viStart": 155.14,
+    "viEnd": 157.02
+  },
+  {
+    "start": 131.932,
+    "end": 138.065,
+    "text": "And then, just as quickly, I’m thinking of my other children—the ones who are out there, somewhere, in this life, in another life— and the laughter dies in my chest.",
+    "translation": "Và rồi, cũng nhanh y như vậy, tôi lại nghĩ đến những đứa con khác của mình — những đứa trẻ đang ở ngoài kia, ở một nơi nào đó, trong kiếp sống này, trong một kiếp sống khác — và tiếng cười tắt lịm trong lồng ngực tôi.",
+    "para": 9,
+    "viStart": 157.52,
+    "viEnd": 165.36
+  },
+  {
+    "start": 138.365,
+    "end": 140.638,
+    "text": "The girls notice the change in temperature and back away immediately.",
+    "translation": "Mấy cô bé nhận ra sự thay đổi nhiệt độ và lập tức lùi lại.",
+    "para": 9,
+    "viStart": 165.66,
+    "viEnd": 168.06
+  },
+  {
+    "start": 140.938,
+    "end": 144.632,
+    "text": "The boys eye me warily from across the room, and I spend the rest of the night staring moodily at nothing.",
+    "translation": "Mấy cậu con trai dè chừng nhìn tôi từ bên kia căn phòng, còn tôi dành suốt phần còn lại của buổi tối nhìn chằm chằm đầy u uất vào khoảng không.",
+    "para": 9,
+    "viStart": 168.36,
+    "viEnd": 173.56
+  },
+  {
+    "start": 145.132,
+    "end": 151.858,
+    "text": "Then one morning, I wake up and realize two things simultaneously: it’s been almost two months since Old Caleb slapped me that cold dark morning, and I haven’t gotten my period.",
+    "translation": "Rồi một buổi sáng nọ, tôi thức dậy và nhận ra hai điều cùng một lúc: đã gần hai tháng kể từ buổi sáng tối tăm lạnh lẽo Caleb Già tát tôi, và tôi vẫn chưa có kinh nguyệt.",
+    "para": 10,
+    "viStart": 174.06,
+    "viEnd": 180.62
+  }
+]

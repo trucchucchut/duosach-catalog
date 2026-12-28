@@ -1,0 +1,479 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.189,
+    "text": "“WE NEED TO TALK,” Mary says.",
+    "translation": "“CHÚNG TA CẦN NÓI CHUYỆN,” Mary lên tiếng.",
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.6
+  },
+  {
+    "start": 1.689,
+    "end": 2.663,
+    "text": "She’s standing by my bedside.",
+    "translation": "Cô bé đang đứng cạnh giường tôi.",
+    "para": 1,
+    "viStart": 2.1,
+    "viEnd": 3.26
+  },
+  {
+    "start": 2.963,
+    "end": 4.709,
+    "text": "I groan and pull the quilt higher over my shoulders.",
+    "translation": "Tôi rên khẽ và kéo tấm chăn chần bông cao hơn qua vai.",
+    "para": 1,
+    "viStart": 3.56,
+    "viEnd": 5.84
+  },
+  {
+    "start": 5.009,
+    "end": 10.958,
+    "text": "You would think the benefit of being stuck on a ranch in the middle of nowhere would be a little bit of peace and quiet, but no. A child is a child is a child.",
+    "translation": "Người ta cứ tưởng cái lợi của việc bị mắc kẹt ở một trang trại giữa chốn đồng không mông quạnh là sẽ có được chút bình yên tĩnh lặng, nhưng không. Con cái thì vẫn mãi là con cái.",
+    "para": 1,
+    "viStart": 6.14,
+    "viEnd": 12.54
+  },
+  {
+    "start": 11.258,
+    "end": 13.8,
+    "text": "In every world, in every possible scenario, they are programmed to drain you.",
+    "translation": "Ở bất kỳ thế giới nào, trong bất kỳ kịch bản nào có thể tưởng tượng ra, chúng đều được lập trình để vắt kiệt sức bạn.",
+    "para": 1,
+    "viStart": 12.84,
+    "viEnd": 17.16
+  },
+  {
+    "start": 14.3,
+    "end": 16.441,
+    "text": "Unfortunately for Mary, I’m not in the mood to be drained today.",
+    "translation": "Không may cho Mary là hôm nay tôi chẳng có tâm trạng để bị vắt kiệt.",
+    "para": 2,
+    "viStart": 17.66,
+    "viEnd": 20.42
+  },
+  {
+    "start": 16.741,
+    "end": 21.881,
+    "text": "Yesterday was terrible, one of the worst days in recent memory: something got into the chicken coop and killed all but one of the chickens.",
+    "translation": "Hôm qua thật kinh khủng, một trong những ngày tồi tệ nhất trong ký ức gần đây: có con thú gì đó đã lẻn vào chuồng gà và giết sạch cả đàn, chỉ trừ đúng một con.",
+    "para": 2,
+    "viStart": 20.72,
+    "viEnd": 26.84
+  },
+  {
+    "start": 22.181,
+    "end": 23.137,
+    "text": "Abel thinks it was a fox.",
+    "translation": "Abel nghĩ là cáo.",
+    "para": 2,
+    "viStart": 27.14,
+    "viEnd": 28.02
+  },
+  {
+    "start": 23.437,
+    "end": 24.346,
+    "text": "Noah thinks it was a wolf.",
+    "translation": "Noah nghĩ là sói.",
+    "para": 2,
+    "viStart": 28.32,
+    "viEnd": 29.28
+  },
+  {
+    "start": 24.646,
+    "end": 26.349,
+    "text": "Regardless: Captain Eggerton was the lone survivor.",
+    "translation": "Dù là gì đi nữa: Đại úy Eggerton là kẻ sống sót duy nhất.",
+    "para": 2,
+    "viStart": 29.58,
+    "viEnd": 32.3
+  },
+  {
+    "start": 26.649,
+    "end": 31.867,
+    "text": "When Maeve and I arrived in the morning to collect eggs, the sad little chicken squawk-waddled straight into Maeve’s arms. Poor terrified thing.",
+    "translation": "Khi tôi và Maeve ra chuồng gà vào buổi sáng để nhặt trứng, con gà nhỏ tội nghiệp vừa kêu quàng quạc vừa lạch bạch chạy thẳng vào vòng tay Maeve. Sinh vật bé nhỏ đáng thương sợ chết khiếp.",
+    "para": 2,
+    "viStart": 32.6,
+    "viEnd": 39.04
+  },
+  {
+    "start": 32.167,
+    "end": 40.666,
+    "text": "And Maeve—the way she looked around the mangy coop, the shivering bird in her arms, all the blood and the feathers and bits of guts and muscle reflected in the whites of her eyes—and the scraps of fabric from the custom hats—",
+    "translation": "Còn Maeve — cái cách con bé nhìn quanh chuồng gà xơ xác, ôm chặt con gà đang run rẩy trong tay, tất cả máu me, lông vũ cùng những mẩu ruột gan thịt thà phản chiếu trong tròng trắng mắt con bé — và cả những mảnh vải vụn từ mấy chiếc mũ tự may nữa—",
+    "para": 2,
+    "viStart": 39.34,
+    "viEnd": 48.78
+  },
+  {
+    "start": 41.166,
+    "end": 42.99,
+    "text": "I don’t think I’ll forget that look for the rest of my life.",
+    "translation": "Tôi không nghĩ suốt phần đời còn lại mình có thể quên được ánh mắt ấy.",
+    "para": 3,
+    "viStart": 49.28,
+    "viEnd": 51.64
+  },
+  {
+    "start": 43.29,
+    "end": 45.088,
+    "text": "Little girls should not be required to be so brave.",
+    "translation": "Những bé gái không nên bị ép phải dũng cảm đến nhường ấy.",
+    "para": 3,
+    "viStart": 51.94,
+    "viEnd": 53.98
+  },
+  {
+    "start": 45.588,
+    "end": 50.928,
+    "text": "Between that, and the dinner with the neighbors, and the realization that Mary is on the precipice of departure: I’ve decided I’m going on strike.",
+    "translation": "Giữa chuyện đó, cộng thêm bữa tối với hàng xóm, và nhận thức rằng Mary đang đứng bên bờ vực của việc ra đi: tôi quyết định mình sẽ đình công.",
+    "para": 4,
+    "viStart": 54.48,
+    "viEnd": 59.96
+  },
+  {
+    "start": 51.228,
+    "end": 52.584,
+    "text": "Forming a one-woman union with myself.",
+    "translation": "Tự thành lập một nghiệp đoàn gồm đúng một người phụ nữ là chính tôi.",
+    "para": 4,
+    "viStart": 60.26,
+    "viEnd": 62.66
+  },
+  {
+    "start": 52.884,
+    "end": 54.344,
+    "text": "Not leaving bed until prospects improve.",
+    "translation": "Không bước chân xuống giường cho đến khi tình hình khá khẩm hơn.",
+    "para": 4,
+    "viStart": 62.96,
+    "viEnd": 65.04
+  },
+  {
+    "start": 54.644,
+    "end": 63.368,
+    "text": "I think I have a very good chance of getting my demands met—the demands in question: to be left alone—and I think I can do so without getting the shit kicked out of me, since Old Caleb is so busy rebuilding the chicken coop right now.",
+    "translation": "Tôi nghĩ mình có cơ hội rất lớn đạt được yêu sách — yêu sách ở đây là: để tôi yên — và tôi nghĩ mình có thể làm được điều đó mà không bị đánh cho nhừ tử, bởi lúc này Caleb Già đang bận tối mắt sửa lại chuồng gà.",
+    "para": 4,
+    "viStart": 65.34,
+    "viEnd": 73.54
+  },
+  {
+    "start": 63.868,
+    "end": 64.93,
+    "text": "“Maeve is sick,” Mary says now.",
+    "translation": "“Maeve bị ốm rồi,” lúc này Mary nói.",
+    "para": 5,
+    "viStart": 74.04,
+    "viEnd": 75.8
+  },
+  {
+    "start": 65.43,
+    "end": 67.326,
+    "text": "“She’s not sick,” I say patiently. “She’s mourning.",
+    "translation": "“Con bé không ốm,” tôi kiên nhẫn đáp. “Con bé đang để tang thôi.",
+    "para": 6,
+    "viStart": 76.3,
+    "viEnd": 78.9
+  },
+  {
+    "start": 67.626,
+    "end": 68.567,
+    "text": "All her friends are dead, Mary.",
+    "translation": "Tất cả bạn bè của nó đều chết hết rồi, Mary.",
+    "para": 6,
+    "viStart": 79.2,
+    "viEnd": 81.24
+  },
+  {
+    "start": 68.867,
+    "end": 69.637,
+    "text": "Have a little respect.”",
+    "translation": "Tỏ ra chút tôn trọng đi chứ.”",
+    "para": 6,
+    "viStart": 81.54,
+    "viEnd": 82.7
+  },
+  {
+    "start": 70.137,
+    "end": 71.198,
+    "text": "“She’s been coughing nonstop!”",
+    "translation": "“Con bé ho không ngừng từ nãy đến giờ!”",
+    "para": 7,
+    "viStart": 83.2,
+    "viEnd": 84.72
+  },
+  {
+    "start": 71.698,
+    "end": 73.196,
+    "text": "“Give her one of your strange little tonics, then.”",
+    "translation": "“Vậy thì cho nó uống một trong mấy thứ thuốc bổ kỳ quái của con đi.”",
+    "para": 8,
+    "viStart": 85.22,
+    "viEnd": 87.66
+  },
+  {
+    "start": 73.696,
+    "end": 76.225,
+    "text": "“They’re not working. What if she got some sort of infection from the chickens?",
+    "translation": "“Thuốc không có tác dụng. Nhỡ đâu con bé bị nhiễm trùng gì đó từ lũ gà thì sao?",
+    "para": 9,
+    "viStart": 88.16,
+    "viEnd": 91.28
+  },
+  {
+    "start": 76.525,
+    "end": 77.289,
+    "text": "From all that … blood?”",
+    "translation": "Từ tất cả đống… máu đó?”",
+    "para": 9,
+    "viStart": 91.58,
+    "viEnd": 92.7
+  },
+  {
+    "start": 77.789,
+    "end": 80.422,
+    "text": "“That’s not a thing,” I say, though I have no clue if it is or is not a thing.",
+    "translation": "“Chẳng có chuyện đó đâu,” tôi nói, dù tôi chẳng biết quái gì chuyện đó có thật hay không.",
+    "para": 10,
+    "viStart": 93.2,
+    "viEnd": 96.48
+  },
+  {
+    "start": 80.722,
+    "end": 86.647,
+    "text": "This bed is fundamentally incompatible with the notion of coziness, but I find if I keep myself warm enough and still enough, I can imagine I’m somewhere else.",
+    "translation": "Chiếc giường này về cơ bản là hoàn toàn đối nghịch với khái niệm ấm cúng, nhưng tôi phát hiện ra nếu mình giữ đủ ấm và nằm đủ yên, tôi có thể tưởng tượng mình đang ở một nơi khác.",
+    "para": 10,
+    "viStart": 96.78,
+    "viEnd": 103.38
+  },
+  {
+    "start": 86.947,
+    "end": 89.032,
+    "text": "Buried beneath down comforters at a five-star glamping resort.",
+    "translation": "Chìm sâu dưới lớp chăn lông vũ ở một khu nghỉ dưỡng cắm trại sang trọng năm sao.",
+    "para": 10,
+    "viStart": 103.68,
+    "viEnd": 106.72
+  },
+  {
+    "start": 89.332,
+    "end": 90.149,
+    "text": "Yes, that’s where I am.",
+    "translation": "Phải rồi, tôi đang ở đó đấy.",
+    "para": 10,
+    "viStart": 107.02,
+    "viEnd": 108.34
+  },
+  {
+    "start": 90.449,
+    "end": 96.495,
+    "text": "Dozing away at some Ritz-Carlton in Montana, not engaging in a conversation about the relative infection rate of poultry blood on a decrepit homestead.",
+    "translation": "Đang thiu thiu ngủ tại một khách sạn Ritz-Carlton nào đó ở Montana, chứ không phải tham gia vào một cuộc thảo luận về tỷ lệ lây nhiễm tương đối của máu gia cầm trong một ngôi nhà gỗ tồi tàn.",
+    "para": 10,
+    "viStart": 108.64,
+    "viEnd": 115.92
+  },
+  {
+    "start": 96.995,
+    "end": 98.441,
+    "text": "Mary’s voice takes on a note of suspicion.",
+    "translation": "Giọng Mary mang theo vẻ ngờ vực.",
+    "para": 11,
+    "viStart": 116.42,
+    "viEnd": 117.7
+  },
+  {
+    "start": 98.741,
+    "end": 99.319,
+    "text": "“What’s wrong with you?",
+    "translation": "“Mẹ bị làm sao thế?",
+    "para": 11,
+    "viStart": 118.0,
+    "viEnd": 118.88
+  },
+  {
+    "start": 99.619,
+    "end": 100.237,
+    "text": "Are you sick, too?”",
+    "translation": "Mẹ cũng bị ốm à?”",
+    "para": 11,
+    "viStart": 119.18,
+    "viEnd": 120.06
+  },
+  {
+    "start": 100.737,
+    "end": 101.729,
+    "text": "“I’m fine,” is all I say.",
+    "translation": "“Mẹ ổn,” tôi chỉ đáp ngắn gọn.",
+    "para": 12,
+    "viStart": 120.56,
+    "viEnd": 121.8
+  },
+  {
+    "start": 102.029,
+    "end": 105.591,
+    "text": "What I am not going to say to Mary: In a few weeks, it will be deep winter, and I will be stuck here.",
+    "translation": "Điều tôi sẽ không nói với Mary: Vài tuần nữa thôi trời sẽ vào giữa đông, và tôi sẽ bị kẹt cứng ở đây.",
+    "para": 12,
+    "viStart": 122.1,
+    "viEnd": 126.26
+  },
+  {
+    "start": 105.891,
+    "end": 109.662,
+    "text": "Stuck on this ranch while my belly grows, and grows, and grows, until it’s impossible to hide anymore.",
+    "translation": "Kẹt cứng ở cái trang trại này trong khi bụng tôi cứ lớn dần, lớn dần, lớn dần cho đến khi không tài nào giấu được nữa.",
+    "para": 12,
+    "viStart": 126.56,
+    "viEnd": 131.16
+  },
+  {
+    "start": 109.962,
+    "end": 110.858,
+    "text": "Which means it’s time to go.",
+    "translation": "Điều đó có nghĩa là đã đến lúc phải đi rồi.",
+    "para": 12,
+    "viStart": 131.46,
+    "viEnd": 133.18
+  },
+  {
+    "start": 111.358,
+    "end": 113.675,
+    "text": "Sorry, Lord, I tried my best, but I can’t do it any longer.",
+    "translation": "Xin lỗi Chúa, con đã cố hết sức rồi, nhưng con không chịu nổi thêm nữa.",
+    "para": 13,
+    "viStart": 133.68,
+    "viEnd": 136.52
+  },
+  {
+    "start": 114.175,
+    "end": 116.523,
+    "text": "Yes. Instead of Mary leaving and me staying, I will jump the gun.",
+    "translation": "Phải rồi. Thay vì để Mary bỏ đi còn tôi ở lại, tôi sẽ ra tay trước.",
+    "para": 14,
+    "viStart": 137.02,
+    "viEnd": 140.14
+  },
+  {
+    "start": 116.823,
+    "end": 118.397,
+    "text": "It will be me who leaves, and she who will stay.",
+    "translation": "Người rời đi sẽ là tôi, còn người ở lại sẽ là con bé.",
+    "para": 14,
+    "viStart": 140.44,
+    "viEnd": 142.68
+  },
+  {
+    "start": 118.897,
+    "end": 122.319,
+    "text": "That’s the real goal of my little bed strike, if you want to know the truth: I’m shoring up energy.",
+    "translation": "Đó mới là mục đích thực sự của cuộc đình công nằm lì trên giường của tôi, nếu bạn muốn biết sự thật: tôi đang tích trữ năng lượng.",
+    "para": 15,
+    "viStart": 143.18,
+    "viEnd": 147.66
+  },
+  {
+    "start": 122.619,
+    "end": 123.528,
+    "text": "Thinking through my strategy.",
+    "translation": "Suy tính kỹ chiến lược.",
+    "para": 15,
+    "viStart": 147.96,
+    "viEnd": 148.92
+  },
+  {
+    "start": 123.828,
+    "end": 125.528,
+    "text": "Gearing up for one last great magnificent escape.",
+    "translation": "Chuẩn bị cho một cuộc đào tẩu vĩ đại ngoạn mục cuối cùng.",
+    "para": 15,
+    "viStart": 149.22,
+    "viEnd": 151.3
+  },
+  {
+    "start": 125.828,
+    "end": 126.605,
+    "text": "My ankle is stronger now.",
+    "translation": "Mắt cá chân tôi giờ đã khỏe hơn rồi.",
+    "para": 15,
+    "viStart": 151.6,
+    "viEnd": 153.04
+  },
+  {
+    "start": 126.905,
+    "end": 127.755,
+    "text": "The skin is mostly healed.",
+    "translation": "Lớp da gần như đã lành hẳn.",
+    "para": 15,
+    "viStart": 153.34,
+    "viEnd": 154.62
+  },
+  {
+    "start": 128.055,
+    "end": 130.069,
+    "text": "The scarring has marbled into soft, raised veins of pink.",
+    "translation": "Vết sẹo đã đan xen thành những đường gân màu hồng mềm mại nổi nhẹ trên da.",
+    "para": 15,
+    "viStart": 154.92,
+    "viEnd": 157.56
+  },
+  {
+    "start": 130.569,
+    "end": 131.724,
+    "text": "“She’s going to be fine,” I say.",
+    "translation": "“Con bé sẽ ổn thôi,” tôi nói.",
+    "para": 16,
+    "viStart": 158.06,
+    "viEnd": 159.42
+  },
+  {
+    "start": 132.024,
+    "end": 132.926,
+    "text": "“You take excellent care of her.",
+    "translation": "“Con chăm sóc em rất tốt mà.",
+    "para": 16,
+    "viStart": 159.72,
+    "viEnd": 161.0
+  },
+  {
+    "start": 133.226,
+    "end": 134.24,
+    "text": "You don’t need my help one bit.",
+    "translation": "Con chẳng cần mẹ giúp một chút nào đâu.",
+    "para": 16,
+    "viStart": 161.3,
+    "viEnd": 162.86
+  },
+  {
+    "start": 134.54,
+    "end": 135.504,
+    "text": "You’ll do just fine without me.”",
+    "translation": "Không có mẹ, con vẫn xoay xở tốt thôi.”",
+    "para": 16,
+    "viStart": 163.16,
+    "viEnd": 164.8
+  },
+  {
+    "start": 136.004,
+    "end": 138.441,
+    "text": "I roll onto my side and close my eyes, waiting for her to leave.",
+    "translation": "Tôi xoay người nằm nghiêng và nhắm mắt lại, chờ cô bé rời đi.",
+    "para": 17,
+    "viStart": 165.3,
+    "viEnd": 167.54
+  },
+  {
+    "start": 138.941,
+    "end": 140.682,
+    "text": "All of you will do just fine without me when I’m gone.",
+    "translation": "Không có tôi, tất cả các người rồi cũng sẽ xoay xở tốt thôi khi tôi đi khỏi đây.",
+    "para": 18,
+    "viStart": 168.04,
+    "viEnd": 171.32
+  }
+]
