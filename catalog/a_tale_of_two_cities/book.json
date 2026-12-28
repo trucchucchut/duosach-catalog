@@ -381,7 +381,9 @@
       "sentenceCount": 115,
       "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_29_dickens_64kb.mp3",
       "durationMs": 1191000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_tale_of_two_cities/29_B2_Fire_Rises.vi.mp3",
+      "durationMsVi": 636600
     },
     {
       "index": 30,
