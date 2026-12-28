@@ -498,7 +498,9 @@
       "sentenceCount": 302,
       "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_38_dickens_64kb.mp3",
       "durationMs": 1826000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_tale_of_two_cities/38_B3_A_Hand_at_Cards.vi.mp3",
+      "durationMsVi": 1204800
     },
     {
       "index": 39,
