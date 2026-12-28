@@ -446,7 +446,9 @@
       "sentenceCount": 61,
       "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_34_dickens_64kb.mp3",
       "durationMs": 902000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_tale_of_two_cities/34_B3_Calm_in_Storm.vi.mp3",
+      "durationMsVi": 508632
     },
     {
       "index": 35,
@@ -457,7 +459,9 @@
       "sentenceCount": 151,
       "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_35_dickens_64kb.mp3",
       "durationMs": 1003000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_tale_of_two_cities/35_B3_The_Wood_Sawyer.vi.mp3",
+      "durationMsVi": 606264
     },
     {
       "index": 36,
