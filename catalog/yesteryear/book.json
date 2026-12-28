@@ -229,9 +229,61 @@
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/17_Chapter_13.vi.mp3",
       "durationMsVi": 531648
+    },
+    {
+      "index": 18,
+      "slug": "18_Chapter_14",
+      "titleEn": "Chapter 14",
+      "titleVi": "Chương 14",
+      "syncFile": "18_Chapter_14.sync.json",
+      "sentenceCount": 169,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/18_Chapter_14.mp3",
+      "durationMs": 489744,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/18_Chapter_14.vi.mp3",
+      "durationMsVi": 562944
+    },
+    {
+      "index": 19,
+      "slug": "19_Chapter_15",
+      "titleEn": "Chapter 15",
+      "titleVi": "Chương 15",
+      "syncFile": "19_Chapter_15.sync.json",
+      "sentenceCount": 76,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/19_Chapter_15.mp3",
+      "durationMs": 274848,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/19_Chapter_15.vi.mp3",
+      "durationMsVi": 309672
+    },
+    {
+      "index": 20,
+      "slug": "20_Chapter_16",
+      "titleEn": "Chapter 16",
+      "titleVi": "Chương 16",
+      "syncFile": "20_Chapter_16.sync.json",
+      "sentenceCount": 190,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/20_Chapter_16.mp3",
+      "durationMs": 627432,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/20_Chapter_16.vi.mp3",
+      "durationMsVi": 730848
+    },
+    {
+      "index": 21,
+      "slug": "21_Chapter_17",
+      "titleEn": "Chapter 17",
+      "titleVi": "Chương 17",
+      "syncFile": "21_Chapter_17.sync.json",
+      "sentenceCount": 62,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/21_Chapter_17.mp3",
+      "durationMs": 180360,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/21_Chapter_17.vi.mp3",
+      "durationMsVi": 205752
     }
   ],
-  "totalTime": "2:21:37",
+  "totalTime": "2:47:50",
   "whisperAligned": true,
   "coverFile": "cover.jpg"
 }

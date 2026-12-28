@@ -1,0 +1,560 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.506,
+    "text": "MAEVE AND I bring the basket of eggs inside.",
+    "translation": "MAEVE VÀ TÔI mang giỏ trứng vào trong nhà.",
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 2.2
+  },
+  {
+    "start": 1.806,
+    "end": 6.23,
+    "text": "I stand, holding the basket, while she marches around the kitchen, getting a bowl and then guiding me to the kitchen table.",
+    "translation": "Tôi đứng ôm giỏ, trong khi con bé rảo bước quanh bếp, lấy một chiếc tô rồi dẫn tôi lại bàn ăn.",
+    "para": 0,
+    "viStart": 2.5,
+    "viEnd": 6.34
+  },
+  {
+    "start": 6.53,
+    "end": 9.498,
+    "text": "She climbs onto a chair and then cracks the eggs one by one and begins to stir.",
+    "translation": "Con bé trèo lên ghế, đập từng quả trứng một rồi bắt đầu khuấy.",
+    "para": 0,
+    "viStart": 6.64,
+    "viEnd": 9.12
+  },
+  {
+    "start": 9.798,
+    "end": 16.889,
+    "text": "Mary is by the fire, carefully pushing a covered pot into the coals, positioning it until it’s surrounded by embers, but not actually touching flames. Biscuits. My stomach growls.",
+    "translation": "Mary đứng bên bếp lửa, cẩn thận đẩy một chiếc nồi đậy nắp vào lớp than hồng, căn chỉnh sao cho nó nằm gọn giữa đống than nhưng không thực sự chạm vào ngọn lửa. Bánh quy nướng. Bụng tôi sôi lên ùng ục.",
+    "para": 0,
+    "viStart": 9.42,
+    "viEnd": 16.78
+  },
+  {
+    "start": 17.189,
+    "end": 19.728,
+    "text": "For pretty much the entirety of my twenties, I never thought about food.",
+    "translation": "Gần như suốt những năm đôi mươi, tôi chưa bao giờ nghĩ đến chuyện ăn uống.",
+    "para": 0,
+    "viStart": 17.08,
+    "viEnd": 19.72
+  },
+  {
+    "start": 20.028,
+    "end": 21.544,
+    "text": "I was a woman of discipline, not cravings.",
+    "translation": "Tôi là người phụ nữ của kỷ luật, chứ không phải của những cơn thèm ăn.",
+    "para": 0,
+    "viStart": 20.02,
+    "viEnd": 22.62
+  },
+  {
+    "start": 21.844,
+    "end": 23.146,
+    "text": "Now I’m constantly hungry in this world.",
+    "translation": "Vậy mà giờ đây, trong thế giới này, tôi lúc nào cũng thấy đói.",
+    "para": 0,
+    "viStart": 22.92,
+    "viEnd": 25.56
+  },
+  {
+    "start": 23.646,
+    "end": 27.228,
+    "text": "While Maeve carries the bowl of scrambled eggs to Mary, I sit down at the kitchen table, exhausted.",
+    "translation": "Trong lúc Maeve bưng tô trứng đánh đến cho Mary, tôi ngồi phịch xuống chiếc bàn bếp, kiệt sức.",
+    "para": 1,
+    "viStart": 26.06,
+    "viEnd": 29.3
+  },
+  {
+    "start": 27.728,
+    "end": 29.81,
+    "text": "“We need the frying pan,” Mary says to Maeve. “I’ll get it.",
+    "translation": "“Chúng ta cần cái chảo rán,” Mary bảo Maeve. “Để chị đi lấy.”",
+    "para": 2,
+    "viStart": 29.8,
+    "viEnd": 32.12
+  },
+  {
+    "start": 30.11,
+    "end": 32.253,
+    "text": "She crosses the room, throwing me a dirty look as she passes.",
+    "translation": "Con bé băng qua căn phòng, lườm tôi một cái sắc lẻm khi đi ngang qua.",
+    "para": 2,
+    "viStart": 32.42,
+    "viEnd": 35.22
+  },
+  {
+    "start": 32.553,
+    "end": 33.513,
+    "text": "“Well, don’t you look cozy.”",
+    "translation": "“Chà, trông mẹ có vẻ thư thái nhỉ.”",
+    "para": 2,
+    "viStart": 35.52,
+    "viEnd": 37.04
+  },
+  {
+    "start": 34.013,
+    "end": 35.354,
+    "text": "“What? Isn’t breakfast about to start?”",
+    "translation": "“Sao cơ? Không phải sắp ăn sáng rồi à?”",
+    "para": 3,
+    "viStart": 37.54,
+    "viEnd": 39.02
+  },
+  {
+    "start": 35.854,
+    "end": 36.984,
+    "text": "“Breakfast won’t be for another hour.",
+    "translation": "“Phải một tiếng nữa mới ăn sáng.”",
+    "para": 4,
+    "viStart": 39.52,
+    "viEnd": 40.76
+  },
+  {
+    "start": 37.284,
+    "end": 39.904,
+    "text": "She grabs the frying pan from the counter and returns to the fireplace.",
+    "translation": "Con bé chộp lấy chiếc chảo rán trên kệ rồi quay lại lò sưởi.",
+    "para": 4,
+    "viStart": 41.06,
+    "viEnd": 43.58
+  },
+  {
+    "start": 40.404,
+    "end": 41.253,
+    "text": "“What should I do until then?”",
+    "translation": "“Vậy từ giờ đến lúc đó mẹ phải làm gì?”",
+    "para": 5,
+    "viStart": 44.08,
+    "viEnd": 45.76
+  },
+  {
+    "start": 41.753,
+    "end": 43.427,
+    "text": "Mary looks back at me with an unnerving maturity.",
+    "translation": "Mary ngoái lại nhìn tôi với vẻ chững chạc đến rợn người.",
+    "para": 6,
+    "viStart": 46.26,
+    "viEnd": 48.38
+  },
+  {
+    "start": 43.727,
+    "end": 44.719,
+    "text": "Fifteen, going on fifty.",
+    "translation": "Mười lăm tuổi mà cứ như năm mươi.",
+    "para": 6,
+    "viStart": 48.68,
+    "viEnd": 49.96
+  },
+  {
+    "start": 45.019,
+    "end": 45.733,
+    "text": "“You should get to work.”",
+    "translation": "“Mẹ nên bắt tay vào làm việc đi.”",
+    "para": 6,
+    "viStart": 50.26,
+    "viEnd": 51.54
+  },
+  {
+    "start": 46.233,
+    "end": 49.977,
+    "text": "I look around the kitchen, my gaze coming to rest upon a half-full container of flour on the kitchen shelf.",
+    "translation": "Tôi đưa mắt nhìn quanh căn bếp, ánh nhìn dừng lại ở hũ bột mì còn lưng nửa đặt trên kệ.",
+    "para": 7,
+    "viStart": 52.04,
+    "viEnd": 55.48
+  },
+  {
+    "start": 50.277,
+    "end": 50.94,
+    "text": "“Do we need bread?”",
+    "translation": "“Nhà mình có cần bánh mì không?”",
+    "para": 7,
+    "viStart": 55.78,
+    "viEnd": 57.02
+  },
+  {
+    "start": 51.44,
+    "end": 53.231,
+    "text": "Flour, salt, water. A jar of sourdough starter.",
+    "translation": "Bột mì, muối, nước. Một hũ men cái sourdough.",
+    "para": 8,
+    "viStart": 57.52,
+    "viEnd": 59.72
+  },
+  {
+    "start": 53.531,
+    "end": 58.431,
+    "text": "At the sight of those simple ingredients lined up in a row on the countertop, I feel an unfamiliar pressure building behind my eyes.",
+    "translation": "Nhìn những nguyên liệu mộc mạc ấy xếp thành một hàng ngay ngắn trên mặt bàn bếp, tôi cảm thấy một sức ép lạ lẫm dâng lên sau khóe mắt.",
+    "para": 8,
+    "viStart": 60.02,
+    "viEnd": 64.7
+  },
+  {
+    "start": 58.731,
+    "end": 60.443,
+    "text": "I’ve never been one to cry, but right now, I could.",
+    "translation": "Tôi vốn chưa bao giờ là người dễ khóc, nhưng lúc này đây, tôi thực sự có thể bật khóc.",
+    "para": 8,
+    "viStart": 65.0,
+    "viEnd": 68.2
+  },
+  {
+    "start": 60.943,
+    "end": 61.696,
+    "text": "Hello, old friends.",
+    "translation": "Chào nhé, những người bạn cũ.",
+    "para": 9,
+    "viStart": 68.7,
+    "viEnd": 69.98
+  },
+  {
+    "start": 62.196,
+    "end": 63.792,
+    "text": "The jar of starter is surprisingly well-kept.",
+    "translation": "Hũ men cái được chăm sóc kỹ lưỡng đến đáng ngạc nhiên.",
+    "para": 10,
+    "viStart": 70.48,
+    "viEnd": 72.52
+  },
+  {
+    "start": 64.092,
+    "end": 69.628,
+    "text": "No crust around the rim, and the starter itself looks bright and airy, not the dark color of jaundice that happens with even a week of neglect.",
+    "translation": "Không hề có cặn khô bám quanh miệng hũ, và bản thân phần men trông tươi sáng, xốp nhẹ, chứ không chuyển sang thứ màu vàng ố xỉn đục như khi bị bỏ bê dù chỉ một tuần.",
+    "para": 10,
+    "viStart": 72.82,
+    "viEnd": 79.5
+  },
+  {
+    "start": 69.928,
+    "end": 72.53,
+    "text": "Not surprising, I suppose, given how militant Mary is with housekeeping.",
+    "translation": "Cũng chẳng có gì lạ, tôi nghĩ, xét đến thái độ nghiêm ngặt như quân đội của Mary trong chuyện bếp núc nhà cửa.",
+    "para": 10,
+    "viStart": 79.8,
+    "viEnd": 83.96
+  },
+  {
+    "start": 72.83,
+    "end": 75.964,
+    "text": "She must be keeping an eye on this little yeast ball, along with everything else in this house.",
+    "translation": "Chắc hẳn con bé đã để mắt chăm chút cho khối men nhỏ bé này, cùng với mọi thứ khác trong ngôi nhà này.",
+    "para": 10,
+    "viStart": 84.26,
+    "viEnd": 88.1
+  },
+  {
+    "start": 76.264,
+    "end": 78.677,
+    "text": "I wouldn’t be surprised if the girl does chores while the rest of us sleep.",
+    "translation": "Tôi cũng sẽ chẳng ngạc nhiên nếu con bé tranh thủ làm việc nhà trong lúc cả lũ chúng tôi đang ngủ.",
+    "para": 10,
+    "viStart": 88.4,
+    "viEnd": 91.96
+  },
+  {
+    "start": 79.177,
+    "end": 81.748,
+    "text": "As soon as I dive my fingers into the wet jar, a calm falls over me.",
+    "translation": "Ngay khi những ngón tay tôi chạm sâu vào chiếc hũ ẩm ướt ấy, một cảm giác bình yên liền phủ xuống.",
+    "para": 11,
+    "viStart": 92.46,
+    "viEnd": 96.14
+  },
+  {
+    "start": 82.048,
+    "end": 84.86,
+    "text": "I scrape as much of the bubbling starter out as I can, then drop it into the bowl.",
+    "translation": "Tôi vét thật nhiều phần men đang sủi bọt hết mức có thể, rồi trút vào tô.",
+    "para": 11,
+    "viStart": 96.44,
+    "viEnd": 99.24
+  },
+  {
+    "start": 85.16,
+    "end": 87.554,
+    "text": "I pour three cups of flour on top, then add a sprinkling of sea salt.",
+    "translation": "Tôi đổ ba cốc bột mì lên trên, rồi rắc thêm một nhúm muối biển.",
+    "para": 11,
+    "viStart": 99.54,
+    "viEnd": 102.06
+  },
+  {
+    "start": 87.854,
+    "end": 91.001,
+    "text": "Then I begin to knead, my fingers digging deep into the dough in a quick, restless pattern.",
+    "translation": "Sau đó tôi bắt đầu nhào bột, những ngón tay ấn sâu vào khối bột theo một nhịp điệu nhanh và bồn chồn.",
+    "para": 11,
+    "viStart": 102.36,
+    "viEnd": 106.12
+  },
+  {
+    "start": 91.501,
+    "end": 93.451,
+    "text": "The trick to baking a good loaf of bread is to build tension.",
+    "translation": "Bí quyết để nướng được một ổ bánh mì ngon là phải tạo được độ căng.",
+    "para": 12,
+    "viStart": 106.62,
+    "viEnd": 109.06
+  },
+  {
+    "start": 93.751,
+    "end": 97.253,
+    "text": "You have to fold and press the dough in on itself, just enough to lock air within the layers of flour.",
+    "translation": "Bạn phải gấp và ép khối bột vào chính nó, vừa đủ để khóa không khí lại giữa các lớp bột.",
+    "para": 12,
+    "viStart": 109.36,
+    "viEnd": 112.72
+  },
+  {
+    "start": 97.553,
+    "end": 98.925,
+    "text": "Too much kneading, and it becomes a rock.",
+    "translation": "Nhào quá kỹ, bánh sẽ cứng như đá.",
+    "para": 12,
+    "viStart": 113.02,
+    "viEnd": 114.54
+  },
+  {
+    "start": 99.225,
+    "end": 100.633,
+    "text": "Not enough kneading, and it comes out mealy.",
+    "translation": "Nhào chưa đủ, bánh sẽ bở bục.",
+    "para": 12,
+    "viStart": 114.84,
+    "viEnd": 116.12
+  },
+  {
+    "start": 100.933,
+    "end": 104.325,
+    "text": "As I work the dough into a tight, springy ball, I remind myself that I am being watched.",
+    "translation": "Trong lúc nắn khối bột thành một quả cầu săn chắc, đàn hồi, tôi tự nhủ rằng mình đang bị theo dõi.",
+    "para": 12,
+    "viStart": 116.42,
+    "viEnd": 120.26
+  },
+  {
+    "start": 104.625,
+    "end": 111.403,
+    "text": "I lovingly pat the ball of dough, then place it into a bowl and spread a towel over it to let it rise, right as Old Caleb steps inside and hands Mary a large steel bucket.",
+    "translation": "Tôi vỗ nhẹ đầy âu yếm lên khối bột, đặt nó vào tô rồi phủ một chiếc khăn lên trên để ủ nở, đúng lúc Caleb Già bước vào trong và đưa cho Mary một chiếc xô thép lớn.",
+    "para": 12,
+    "viStart": 120.56,
+    "viEnd": 127.12
+  },
+  {
+    "start": 111.703,
+    "end": 113.029,
+    "text": "She takes it carefully. It looks heavy.",
+    "translation": "Con bé đón lấy thật cẩn thận. Trông nó có vẻ nặng.",
+    "para": 12,
+    "viStart": 127.42,
+    "viEnd": 129.54
+  },
+  {
+    "start": 113.329,
+    "end": 118.037,
+    "text": "As she walks over to the kitchen sink, taking care not to slosh the liquid inside, I peek into the bucket. It’s raw milk.",
+    "translation": "Khi con bé bước tới bồn rửa, giữ chừng để chất lỏng bên trong không sóng sánh trào ra, tôi ghé mắt nhìn vào trong xô. Là sữa tươi chưa tiệt trùng.",
+    "para": 12,
+    "viStart": 129.84,
+    "viEnd": 135.2
+  },
+  {
+    "start": 118.337,
+    "end": 123.811,
+    "text": "A delicacy, I used to tell my followers, a medical marvel, capable of curing any known ailment, except this bucket is smeared with cow shit.",
+    "translation": "Một thức quà hảo hạng, tôi vẫn thường rao giảng với người theo dõi của mình như thế, một kỳ quan y học có khả năng chữa bách bệnh — chỉ có điều cái xô này lại dính đầy phân bò.",
+    "para": 12,
+    "viStart": 135.5,
+    "viEnd": 141.94
+  },
+  {
+    "start": 124.111,
+    "end": 130.653,
+    "text": "Mary takes out a gray rag and wipes down the sides of the bucket in a businesslike fashion, then takes the bucket and carefully begins pouring it into two pitcher-like containers.",
+    "translation": "Mary lấy ra một chiếc giẻ màu xám, lau sạch thành xô một cách thành thục, rồi nhấc xô lên cẩn thận rót sữa vào hai chiếc bình lớn.",
+    "para": 12,
+    "viStart": 142.24,
+    "viEnd": 147.4
+  },
+  {
+    "start": 130.953,
+    "end": 131.646,
+    "text": "Then she turns to me.",
+    "translation": "Rồi con bé quay sang tôi.",
+    "para": 12,
+    "viStart": 147.7,
+    "viEnd": 148.78
+  },
+  {
+    "start": 131.946,
+    "end": 133.08,
+    "text": "“I think we should change your dressing.”",
+    "translation": "“Con nghĩ mình nên thay băng cho mẹ.”",
+    "para": 12,
+    "viStart": 149.08,
+    "viEnd": 150.36
+  },
+  {
+    "start": 133.58,
+    "end": 134.598,
+    "text": "I feel the blood leave my face.",
+    "translation": "Tôi cảm thấy máu rút sạch khỏi mặt.",
+    "para": 13,
+    "viStart": 150.86,
+    "viEnd": 152.26
+  },
+  {
+    "start": 134.898,
+    "end": 136.115,
+    "text": "“No, thank you, I think I’m fine—”",
+    "translation": "“Thôi, cảm ơn con, mẹ thấy mình ổn rồi—”",
+    "para": 13,
+    "viStart": 152.56,
+    "viEnd": 154.4
+  },
+  {
+    "start": 136.615,
+    "end": 143.702,
+    "text": "Two minutes later, I’m sitting in a kitchen chair, my foot in Mary’s lap while she carefully unwraps the bandage, revealing something that looks more like a pickled chicken foot than any leg I’ve ever seen.",
+    "translation": "Hai phút sau, tôi đã ngồi trên chiếc ghế bếp, bàn chân gác lên đùi Mary trong lúc con bé cẩn thận tháo lớp băng gạc, để lộ ra thứ gì đó trông giống một cái chân gà ngâm giấm hơn là bất kỳ cẳng chân người nào tôi từng thấy.",
+    "para": 14,
+    "viStart": 154.9,
+    "viEnd": 163.06
+  },
+  {
+    "start": 144.002,
+    "end": 152.389,
+    "text": "The skin is yellow and wrinkled and streaked with dry blood, and the stitching looks like a beginner’s crochet project gone awry, and—my God, the little flecks of hardened muscle that got caught on the wrong side of the seams—",
+    "translation": "Lớp da vàng vọt, nhăn nheo và loang lổ vệt máu khô, còn đường khâu trông cứ như tác phẩm móc len hỏng bét của kẻ mới tập tành, và — lạy Chúa tôi, mấy mẩu cơ cứng đờ bị khâu lộn ra ngoài đường chỉ—",
+    "para": 14,
+    "viStart": 163.36,
+    "viEnd": 170.72
+  },
+  {
+    "start": 152.889,
+    "end": 154.062,
+    "text": "I cast my gaze quickly to the ceiling.",
+    "translation": "Tôi vội ngoảnh mắt nhìn lên trần nhà.",
+    "para": 15,
+    "viStart": 171.22,
+    "viEnd": 172.54
+  },
+  {
+    "start": 154.562,
+    "end": 156.306,
+    "text": "Frankenstein’s monster. That is what I feel like.",
+    "translation": "Quái vật của Frankenstein. Đó chính là cảm giác của tôi lúc này.",
+    "para": 16,
+    "viStart": 173.04,
+    "viEnd": 175.8
+  },
+  {
+    "start": 156.606,
+    "end": 158.486,
+    "text": "I close my eyes as Mary begins to apply the ointment.",
+    "translation": "Tôi nhắm nghiền mắt lại khi Mary bắt đầu bôi thuốc mỡ.",
+    "para": 16,
+    "viStart": 176.1,
+    "viEnd": 177.98
+  },
+  {
+    "start": 158.786,
+    "end": 161.233,
+    "text": "I twitch at her touch, and she says, “Oh, stop being such a baby.",
+    "translation": "Tôi giật mình trước cái chạm của con bé, và nó liền bảo: “Ôi dào, đừng có nhõng nhẽo như trẻ con thế.",
+    "para": 16,
+    "viStart": 178.28,
+    "viEnd": 182.12
+  },
+  {
+    "start": 161.533,
+    "end": 162.651,
+    "text": "Look how it’s already begun to heal!”",
+    "translation": "Nhìn xem, nó đã bắt đầu lành lại rồi kìa!”",
+    "para": 16,
+    "viStart": 182.42,
+    "viEnd": 184.3
+  },
+  {
+    "start": 163.151,
+    "end": 165.576,
+    "text": "No, thank you. I’m all finished with the looking part of this assignment.",
+    "translation": "Không, xin cảm ơn. Tôi đã quá đủ với phần nhìn ngắm trong bài tập này rồi.",
+    "para": 17,
+    "viStart": 184.8,
+    "viEnd": 187.84
+  },
+  {
+    "start": 165.876,
+    "end": 170.796,
+    "text": "Instead, I keep my gaze trained on the kitchen window, which, from where I’m sitting, offers a portal into a clean square of blue sky.",
+    "translation": "Thay vào đó, tôi dán chặt ánh nhìn vào ô cửa sổ bếp — nơi mà từ chỗ tôi ngồi, mở ra một khung trời xanh vuông vức, trong trẻo.",
+    "para": 17,
+    "viStart": 188.14,
+    "viEnd": 193.02
+  },
+  {
+    "start": 171.296,
+    "end": 172.448,
+    "text": "My foot jerks uncontrollably again.",
+    "translation": "Bàn chân tôi lại giật nảy lên không tài nào kiểm soát nổi.",
+    "para": 18,
+    "viStart": 193.52,
+    "viEnd": 195.72
+  },
+  {
+    "start": 172.948,
+    "end": 173.509,
+    "text": "“Stop moving!”",
+    "translation": "“Đừng cử động nữa!”",
+    "para": 19,
+    "viStart": 196.22,
+    "viEnd": 197.02
+  },
+  {
+    "start": 174.009,
+    "end": 176.586,
+    "text": "I find the little microphone in my pocket and hold it tightly in my grip.",
+    "translation": "Tôi lần tìm chiếc micro nhỏ trong túi áo và nắm chặt nó trong lòng bàn tay.",
+    "para": 20,
+    "viStart": 197.52,
+    "viEnd": 200.44
+  },
+  {
+    "start": 177.086,
+    "end": 177.704,
+    "text": "Hello, America.",
+    "translation": "Xin chào nước Mỹ.",
+    "para": 21,
+    "viStart": 200.94,
+    "viEnd": 201.78
+  },
+  {
+    "start": 178.204,
+    "end": 179.135,
+    "text": "Are you watching me, right now?",
+    "translation": "Các người có đang xem tôi không, ngay lúc này?",
+    "para": 22,
+    "viStart": 202.28,
+    "viEnd": 204.08
+  },
+  {
+    "start": 179.635,
+    "end": 180.309,
+    "text": "Are you entertained?",
+    "translation": "Các người có thấy hả hê không?",
+    "para": 23,
+    "viStart": 204.58,
+    "viEnd": 205.74
+  }
+]
