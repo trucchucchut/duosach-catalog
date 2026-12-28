@@ -359,9 +359,61 @@
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/27_Chapter_23.vi.mp3",
       "durationMsVi": 210072
+    },
+    {
+      "index": 28,
+      "slug": "28_Chapter_24",
+      "titleEn": "Chapter 24",
+      "titleVi": "Chương 24",
+      "syncFile": "28_Chapter_24.sync.json",
+      "sentenceCount": 268,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/28_Chapter_24.mp3",
+      "durationMs": 745272,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/28_Chapter_24.vi.mp3",
+      "durationMsVi": 868728
+    },
+    {
+      "index": 29,
+      "slug": "29_Chapter_25",
+      "titleEn": "Chapter 25",
+      "titleVi": "Chương 25",
+      "syncFile": "29_Chapter_25.sync.json",
+      "sentenceCount": 122,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/29_Chapter_25.mp3",
+      "durationMs": 355488,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/29_Chapter_25.vi.mp3",
+      "durationMsVi": 413280
+    },
+    {
+      "index": 30,
+      "slug": "30_Chapter_26",
+      "titleEn": "Chapter 26",
+      "titleVi": "Chương 26",
+      "syncFile": "30_Chapter_26.sync.json",
+      "sentenceCount": 204,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/30_Chapter_26.mp3",
+      "durationMs": 725160,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/30_Chapter_26.vi.mp3",
+      "durationMsVi": 818040
+    },
+    {
+      "index": 31,
+      "slug": "31_Chapter_27",
+      "titleEn": "Chapter 27",
+      "titleVi": "Chương 27",
+      "syncFile": "31_Chapter_27.sync.json",
+      "sentenceCount": 102,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/31_Chapter_27.mp3",
+      "durationMs": 368568,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/31_Chapter_27.vi.mp3",
+      "durationMsVi": 429480
     }
   ],
-  "totalTime": "3:24:23",
+  "totalTime": "4:00:57",
   "whisperAligned": true,
   "coverFile": "cover.jpg"
 }

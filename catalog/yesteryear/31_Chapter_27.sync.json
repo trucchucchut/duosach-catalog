@@ -1,0 +1,920 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.495,
+    "text": "IN YESTERYEAR, time passes in a slur of good days and bad days.",
+    "translation": "Ở YESTERYEAR, thời gian trôi đi trong một mớ nhòe nhoẹt những ngày tốt và ngày xấu.",
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 4.04
+  },
+  {
+    "start": 2.995,
+    "end": 5.659,
+    "text": "On good days, I wake up feeling rested. Determined. Optimistic.",
+    "translation": "Vào những ngày tốt, tôi thức dậy thấy mình đã được nghỉ ngơi. Quyết tâm. Lạc quan.",
+    "para": 1,
+    "viStart": 4.54,
+    "viEnd": 7.5
+  },
+  {
+    "start": 5.96,
+    "end": 7.225,
+    "text": "Confident I can win over the world.",
+    "translation": "Tự tin rằng mình có thể chinh phục cả thế giới.",
+    "para": 1,
+    "viStart": 7.8,
+    "viEnd": 9.72
+  },
+  {
+    "start": 7.525,
+    "end": 11.822,
+    "text": "And so I move through the hours as the best possible version of myself, the most obedient wife, the most loving mother.",
+    "translation": "Và thế là tôi bước qua từng giờ trong ngày với tư cách phiên bản tốt nhất có thể của chính mình, người vợ ngoan ngoãn nhất, người mẹ yêu thương nhất.",
+    "para": 1,
+    "viStart": 10.02,
+    "viEnd": 15.02
+  },
+  {
+    "start": 12.122,
+    "end": 16.285,
+    "text": "When Maeve appears in my doorway, I’m already wide awake and smiling, arms outstretched. Good morning, darling.",
+    "translation": "Khi Maeve xuất hiện ở khung cửa, tôi đã tỉnh táo hẳn và mỉm cười, dang rộng vòng tay. Chào buổi sáng, con yêu.",
+    "para": 1,
+    "viStart": 15.32,
+    "viEnd": 19.56
+  },
+  {
+    "start": 16.585,
+    "end": 20.542,
+    "text": "Together, we pick out my outfit for the day (The same gray, stained, catastrophe of a dress as yesterday?",
+    "translation": "Hai mẹ con cùng chọn bộ đồ cho tôi mặc hôm nay (Vẫn cái váy màu xám lấm lem, thảm họa y như hôm qua sao?",
+    "para": 1,
+    "viStart": 19.86,
+    "viEnd": 24.02
+  },
+  {
+    "start": 20.842,
+    "end": 24.601,
+    "text": "Fabulous!), and then I limp outside to retrieve the stupid fucking eggs from the stupid fucking chickens.",
+    "translation": "Tuyệt vời!), rồi tôi tập tễnh ra ngoài đi nhặt mấy quả trứng chết tiệt từ lũ gà chết tiệt.",
+    "para": 1,
+    "viStart": 24.32,
+    "viEnd": 27.64
+  },
+  {
+    "start": 24.901,
+    "end": 29.704,
+    "text": "At this point, I usually need to pause to have a quick, hard sob, before I wipe the tears off my face and say, “Hello, ladies!”",
+    "translation": "Đến lúc này, tôi thường phải dừng lại để nức nở một trận ngắn ngủi nhưng dữ dội, trước khi lau khô nước mắt trên mặt và nói: “Chào các quý cô!”",
+    "para": 1,
+    "viStart": 27.94,
+    "viEnd": 33.22
+  },
+  {
+    "start": 30.204,
+    "end": 31.1,
+    "text": "Then I help make breakfast.",
+    "translation": "Rồi tôi phụ làm bữa sáng.",
+    "para": 2,
+    "viStart": 33.72,
+    "viEnd": 34.72
+  },
+  {
+    "start": 31.4,
+    "end": 35.666,
+    "text": "I crack the eggs into the frying pan and sit by the fire, nudging the pan around the coals so they cook evenly.",
+    "translation": "Tôi đập trứng vào chảo rán rồi ngồi bên bếp lửa, đẩy chảo quanh đống than hồng cho trứng chín đều.",
+    "para": 2,
+    "viStart": 35.02,
+    "viEnd": 38.58
+  },
+  {
+    "start": 35.966,
+    "end": 40.398,
+    "text": "When I bring the pan to the table and set it down proudly, showcasing my perfectly scrambled eggs, no one is impressed.",
+    "translation": "Khi tôi bưng chảo ra bàn và tự hào đặt xuống, khoe mẻ trứng bác hoàn hảo của mình, chẳng ai tỏ ra ấn tượng cả.",
+    "para": 2,
+    "viStart": 38.88,
+    "viEnd": 42.84
+  },
+  {
+    "start": 40.698,
+    "end": 41.576,
+    "text": "No one even says thank you.",
+    "translation": "Thậm chí chẳng ai nói lấy một câu cảm ơn.",
+    "para": 2,
+    "viStart": 43.14,
+    "viEnd": 44.7
+  },
+  {
+    "start": 41.876,
+    "end": 42.576,
+    "text": "But I don’t mind!",
+    "translation": "Nhưng tôi không phiền đâu!",
+    "para": 2,
+    "viStart": 45.0,
+    "viEnd": 45.92
+  },
+  {
+    "start": 42.876,
+    "end": 43.742,
+    "text": "Of course I don’t mind!",
+    "translation": "Tất nhiên là tôi không phiền rồi!",
+    "para": 2,
+    "viStart": 46.22,
+    "viEnd": 47.46
+  },
+  {
+    "start": 44.042,
+    "end": 44.875,
+    "text": "A good wife never minds!",
+    "translation": "Một người vợ đảm chẳng bao giờ phiền lòng cả!",
+    "para": 2,
+    "viStart": 47.76,
+    "viEnd": 49.48
+  },
+  {
+    "start": 45.375,
+    "end": 50.451,
+    "text": "Instead, I think, with the blunt cerebral force of a spaceship hurtling through the atmosphere, How lucky am I? This life! Such a blessing.",
+    "translation": "Thay vào đó, tôi tự nhủ, với lực đẩy trí não cùn mòn như một con tàu vũ trụ đang lao vút qua bầu khí quyển: Mình may mắn biết bao? Cuộc sống này! Thật là một phước lành.",
+    "para": 3,
+    "viStart": 49.98,
+    "viEnd": 56.62
+  },
+  {
+    "start": 50.951,
+    "end": 52.759,
+    "text": "On good days, I amaze myself at my own bravery.",
+    "translation": "Vào những ngày tốt, tôi tự kinh ngạc trước lòng dũng cảm của chính mình.",
+    "para": 4,
+    "viStart": 57.12,
+    "viEnd": 59.68
+  },
+  {
+    "start": 53.059,
+    "end": 56.433,
+    "text": "I take on each new chore and assignment with the obedient pluck of a picture-book pioneer woman.",
+    "translation": "Tôi đón nhận từng công việc và nhiệm vụ mới với tinh thần ngoan ngoãn quả cảm của một người phụ nữ khai hoang trong sách tranh.",
+    "para": 4,
+    "viStart": 59.98,
+    "viEnd": 64.34
+  },
+  {
+    "start": 56.733,
+    "end": 60.862,
+    "text": "Ironing and sewing and mopping and wood tending and udder cleaning and potato peeling, la di da, what a life!",
+    "translation": "Là ủi, khâu vá, lau nhà, trông bếp củi, rửa bầu vú bò rồi gọt khoai tây, la di da, thật là một cuộc đời!",
+    "para": 4,
+    "viStart": 64.64,
+    "viEnd": 69.12
+  },
+  {
+    "start": 61.162,
+    "end": 65.269,
+    "text": "I ignore the fact that our meals are tasteless and beige and usually consist of two or fewer food groups.",
+    "translation": "Tôi phớt lờ sự thật rằng các bữa ăn của chúng tôi đều nhạt nhẽo, mang một màu be ảm đạm và thường chỉ gồm tối đa hai nhóm thực phẩm.",
+    "para": 4,
+    "viStart": 69.42,
+    "viEnd": 74.18
+  },
+  {
+    "start": 65.569,
+    "end": 67.226,
+    "text": "I ignore about half the thoughts that pop into my head.",
+    "translation": "Tôi phớt lờ khoảng một nửa số suy nghĩ bật lên trong đầu mình.",
+    "para": 4,
+    "viStart": 74.48,
+    "viEnd": 76.68
+  },
+  {
+    "start": 67.526,
+    "end": 69.926,
+    "text": "Instead, I focus on being a tender mother and a cheerful wife.",
+    "translation": "Thay vào đó, tôi tập trung làm một người mẹ dịu dàng và một người vợ tươi vui.",
+    "para": 4,
+    "viStart": 76.98,
+    "viEnd": 79.9
+  },
+  {
+    "start": 70.226,
+    "end": 77.482,
+    "text": "I never let them see me cry, especially not Maeve, whom I’ve nicknamed my little shadow, a metaphor that works on the visual level but falls flat on the auditory level. Shadows are quiet.",
+    "translation": "Tôi không bao giờ để họ thấy mình khóc, đặc biệt là Maeve, đứa trẻ tôi đặt biệt danh là cái bóng nhỏ của mình, một phép ẩn dụ đúng về mặt thị giác nhưng lại thất bại hoàn toàn về mặt thính giác. Những cái bóng thì im lặng.",
+    "para": 4,
+    "viStart": 80.2,
+    "viEnd": 88.28
+  },
+  {
+    "start": 77.782,
+    "end": 79.816,
+    "text": "Shadows trail behind you and never remind you that they’re there.",
+    "translation": "Những cái bóng lẽo đẽo theo sau bạn và chẳng bao giờ nhắc cho bạn nhớ sự hiện diện của chúng.",
+    "para": 4,
+    "viStart": 88.58,
+    "viEnd": 91.94
+  },
+  {
+    "start": 80.116,
+    "end": 81.705,
+    "text": "Maeve, on the other hand, never stops talking.",
+    "translation": "Maeve, ngược lại, chẳng bao giờ ngừng nói.",
+    "para": 4,
+    "viStart": 92.24,
+    "viEnd": 94.0
+  },
+  {
+    "start": 82.005,
+    "end": 85.619,
+    "text": "She always has some new observation to share, some new reason to tug on my dress and say, “Mama?",
+    "translation": "Con bé lúc nào cũng có một nhận xét mới để chia sẻ, một lý do mới để giật giật vạt váy tôi và gọi: “Mẹ ơi?",
+    "para": 4,
+    "viStart": 94.3,
+    "viEnd": 98.94
+  },
+  {
+    "start": 85.919,
+    "end": 87.093,
+    "text": "Mama,” with genuine insistence.",
+    "translation": "Mẹ ơi,” với sự khẩn khoản chân thành.",
+    "para": 4,
+    "viStart": 99.24,
+    "viEnd": 100.84
+  },
+  {
+    "start": 87.593,
+    "end": 88.539,
+    "text": "Do you see that cloud, Mama?",
+    "translation": "Mẹ có thấy đám mây kia không, mẹ ơi?",
+    "para": 5,
+    "viStart": 101.34,
+    "viEnd": 102.9
+  },
+  {
+    "start": 89.039,
+    "end": 90.188,
+    "text": "You missed a spot on that shirt, Mama.",
+    "translation": "Mẹ bỏ sót một chỗ trên chiếc áo kia rồi, mẹ ơi.",
+    "para": 6,
+    "viStart": 103.4,
+    "viEnd": 105.52
+  },
+  {
+    "start": 90.688,
+    "end": 92.323,
+    "text": "Mama? Are you hungry, Mama? Want a snack?",
+    "translation": "Mẹ ơi? Mẹ có đói không, mẹ ơi? Mẹ ăn chút gì nhé?",
+    "para": 7,
+    "viStart": 106.02,
+    "viEnd": 108.54
+  },
+  {
+    "start": 92.823,
+    "end": 94.705,
+    "text": "On good days, Maeve’s sweet little voice is a comfort.",
+    "translation": "Vào những ngày tốt, giọng nói nhỏ bé ngọt ngào của Maeve là một niềm an ủi.",
+    "para": 8,
+    "viStart": 109.04,
+    "viEnd": 111.92
+  },
+  {
+    "start": 95.005,
+    "end": 95.856,
+    "text": "A soundtrack to my cheer.",
+    "translation": "Một bản nhạc nền cho sự vui vẻ của tôi.",
+    "para": 8,
+    "viStart": 112.22,
+    "viEnd": 113.9
+  },
+  {
+    "start": 96.156,
+    "end": 104.754,
+    "text": "Together we say hello to all of it, the clouds and the sky and the fields and the trees, Old Caleb and the boys and Mary, the cow and the chickens and the horse and the muck and the grime and the rain and the soot and the shit.",
+    "translation": "Hai mẹ con cùng chào hỏi tất cả mọi thứ, những đám mây và bầu trời, cánh đồng và cây cối, Caleb Già cùng hai thằng con trai và Mary, con bò, lũ gà, con ngựa, bùn lầy, cáu bẩn, mưa gió, bồ hóng và cả phân nữa.",
+    "para": 8,
+    "viStart": 114.2,
+    "viEnd": 122.76
+  },
+  {
+    "start": 105.254,
+    "end": 109.832,
+    "text": "On bad days, I don’t wake up so much as I lie there, staring wordlessly up at the ceiling, while night bleeds away into morning.",
+    "translation": "Vào những ngày xấu, tôi chẳng hẳn là thức dậy mà chỉ nằm đó, trân trân nhìn lên trần nhà không nói một lời, trong khi màn đêm rỉ máu tan dần vào buổi sáng.",
+    "para": 9,
+    "viStart": 123.26,
+    "viEnd": 129.82
+  },
+  {
+    "start": 110.132,
+    "end": 117.818,
+    "text": "On bad days, hope is a four-letter word that floats limply in my thoughts, and life on this ranch feels less like a life and more like a nightmare, a contrived stage performance, a scene that never ends.",
+    "translation": "Vào những ngày xấu, hy vọng chỉ là một từ vô lực trôi dạt bèo bọt trong tâm trí tôi, và cuộc sống ở trang trại này chẳng giống một cuộc đời mà giống một cơn ác mộng hơn, một màn trình diễn sân khấu gượng ép, một phân cảnh không bao giờ kết thúc.",
+    "para": 9,
+    "viStart": 130.12,
+    "viEnd": 139.36
+  },
+  {
+    "start": 118.318,
+    "end": 120.514,
+    "text": "On bad days, my thoughts swirl in eddies of relentless panic:",
+    "translation": "Vào những ngày xấu, suy nghĩ của tôi cuộn xoáy trong những vòng xoáy hoảng loạn không ngừng nghỉ:",
+    "para": 10,
+    "viStart": 139.86,
+    "viEnd": 143.22
+  },
+  {
+    "start": 121.014,
+    "end": 121.625,
+    "text": "I have to leave.",
+    "translation": "Tôi phải rời khỏi đây.",
+    "para": 11,
+    "viStart": 143.72,
+    "viEnd": 144.72
+  },
+  {
+    "start": 122.125,
+    "end": 122.724,
+    "text": "I cannot leave.",
+    "translation": "Tôi không thể rời khỏi đây.",
+    "para": 12,
+    "viStart": 145.22,
+    "viEnd": 146.3
+  },
+  {
+    "start": 123.224,
+    "end": 124.024,
+    "text": "I think he might kill me.",
+    "translation": "Tôi nghĩ ông ta có thể sẽ giết tôi.",
+    "para": 13,
+    "viStart": 146.8,
+    "viEnd": 148.2
+  },
+  {
+    "start": 124.524,
+    "end": 125.335,
+    "text": "I think I might kill him.",
+    "translation": "Tôi nghĩ tôi có thể sẽ giết ông ta.",
+    "para": 14,
+    "viStart": 148.7,
+    "viEnd": 150.14
+  },
+  {
+    "start": 125.835,
+    "end": 126.69,
+    "text": "I know someone is watching.",
+    "translation": "Tôi biết có ai đó đang theo dõi.",
+    "para": 15,
+    "viStart": 150.64,
+    "viEnd": 152.04
+  },
+  {
+    "start": 127.19,
+    "end": 128.086,
+    "text": "I know no one is watching.",
+    "translation": "Tôi biết chẳng có ai đang theo dõi cả.",
+    "para": 16,
+    "viStart": 152.54,
+    "viEnd": 153.98
+  },
+  {
+    "start": 128.586,
+    "end": 129.36,
+    "text": "I’m worried I’ll die here.",
+    "translation": "Tôi lo mình sẽ chết ở đây.",
+    "para": 17,
+    "viStart": 154.48,
+    "viEnd": 155.64
+  },
+  {
+    "start": 129.86,
+    "end": 130.527,
+    "text": "I cannot die here.",
+    "translation": "Tôi không thể chết ở đây.",
+    "para": 18,
+    "viStart": 156.14,
+    "viEnd": 157.14
+  },
+  {
+    "start": 131.027,
+    "end": 131.977,
+    "text": "I think I would rather be dead.",
+    "translation": "Tôi nghĩ thà mình chết đi còn hơn.",
+    "para": 19,
+    "viStart": 157.64,
+    "viEnd": 159.0
+  },
+  {
+    "start": 132.477,
+    "end": 133.291,
+    "text": "And then I get up anyway.",
+    "translation": "Và rồi đằng nào tôi cũng vẫn phải ngồi dậy.",
+    "para": 20,
+    "viStart": 159.5,
+    "viEnd": 161.26
+  },
+  {
+    "start": 133.591,
+    "end": 137.852,
+    "text": "I drag myself out of bed and limp self-pityingly through those swirling thoughts and into the horror of another day.",
+    "translation": "Tôi lết mình ra khỏi giường và tập tễnh đầy tự thương hại xuyên qua những dòng suy nghĩ cuộn xoáy ấy để bước vào nỗi kinh hoàng của một ngày mới.",
+    "para": 20,
+    "viStart": 161.56,
+    "viEnd": 166.6
+  },
+  {
+    "start": 138.152,
+    "end": 143.404,
+    "text": "I grin fiercely at the children, I give a deep curtsy to Old Caleb, and then my face melts into a frigid glare as soon as they’ve gone past.",
+    "translation": "Tôi nhe răng cười tươi hết cỡ với lũ trẻ, nhún gối chào thật sâu trước Caleb Già, rồi khuôn mặt tôi lập tức tan chảy thành cái lườm lạnh lẽo ngay khi họ vừa đi khuất.",
+    "para": 20,
+    "viStart": 166.9,
+    "viEnd": 173.06
+  },
+  {
+    "start": 143.904,
+    "end": 146.005,
+    "text": "A single bad day feels like nine good days packed into one.",
+    "translation": "Một ngày xấu duy nhất có cảm giác dài như chín ngày tốt nén lại làm một.",
+    "para": 21,
+    "viStart": 173.56,
+    "viEnd": 176.24
+  },
+  {
+    "start": 146.305,
+    "end": 151.655,
+    "text": "Time moves so slowly that I often worry the clock in this world might break altogether, leaving me frozen in a single sepia-toned moment.",
+    "translation": "Thời gian trôi chậm đến mức tôi thường lo chiếc đồng hồ trong thế giới này sẽ hỏng hẳn, bỏ mặc tôi đông cứng trong một khoảnh khắc mang tông màu nâu đỏ duy nhất.",
+    "para": 21,
+    "viStart": 176.54,
+    "viEnd": 182.22
+  },
+  {
+    "start": 151.955,
+    "end": 165.635,
+    "text": "On bad days, I wake up in a panic—I cannot stay here—and so to calm myself down, I tell myself that today must be the last day; today must be the day some celebrity runs up the driveway, interrupting me in the middle of one of my terrible chores, laughing hysterically at my anguish, a man with a massive video camera on his shoulder recording the whole thing.",
+    "translation": "Vào những ngày xấu, tôi thức dậy trong cơn hoảng loạn—Tôi không thể ở lại đây—và để tự trấn an mình, tôi tự nhủ rằng hôm nay chắc chắn phải là ngày cuối cùng; hôm nay chắc chắn phải là ngày một người nổi tiếng nào đó chạy lên lối xe vào, cắt ngang tôi ngay giữa một trong những công việc nhà kinh khủng ấy, cười điên dại trước nỗi thống khổ của tôi, còn một gã vác chiếc máy quay khổng lồ trên vai thì ghi hình toàn bộ mọi chuyện.",
+    "para": 21,
+    "viStart": 182.52,
+    "viEnd": 198.2
+  },
+  {
+    "start": 165.935,
+    "end": 168.769,
+    "text": "Tomorrow, I will return to a house that smells of lemon-scented cleaning supplies.",
+    "translation": "Ngày mai, tôi sẽ trở về một ngôi nhà thơm mùi nước lau dọn hương chanh.",
+    "para": 21,
+    "viStart": 198.5,
+    "viEnd": 201.14
+  },
+  {
+    "start": 169.069,
+    "end": 172.462,
+    "text": "Tomorrow, I will wake up to a round pregnant belly and the sound of the nannies making breakfast.",
+    "translation": "Ngày mai, tôi sẽ thức dậy với cái bụng bầu tròn trịa và tiếng mấy cô bảo mẫu đang làm bữa sáng.",
+    "para": 21,
+    "viStart": 201.44,
+    "viEnd": 205.04
+  },
+  {
+    "start": 172.762,
+    "end": 174.865,
+    "text": "Tomorrow, I will not have to shit in a rickety old shed outside.",
+    "translation": "Ngày mai, tôi sẽ không phải đi ỉa trong cái nhà xí gỗ ọp ẹp cũ nát ngoài trời nữa.",
+    "para": 21,
+    "viStart": 205.34,
+    "viEnd": 208.7
+  },
+  {
+    "start": 175.365,
+    "end": 196.847,
+    "text": "And then the day passes in the same dreary rotation as the day before—chicken coop; hello, ladies; breakfast boule baked to the opposite of perfection; chores; chores; chores; hemming; ironing; sweeping; dinner prep; dinner; stare exhaustedly into the fire until I’m about to fall asleep on my chair—and then the day is over and I walk slowly back to my bedroom, stunned with exhaustion, my clothing pounds heavier from all the sweat and dirt, and I get into bed before I remember, for the millionth time: It didn’t happen today. Nothing changed.",
+    "translation": "Và rồi ngày hôm đó lại trôi qua theo đúng vòng quay ảm đạm y hệt ngày hôm trước—chuồng gà; chào các quý cô; ổ bánh mì tròn cho bữa sáng được nướng đạt đến cảnh giới đối lập của sự hoàn hảo; việc nhà; việc nhà; việc nhà; lên gấu váy; là quần áo; quét nhà; chuẩn bị bữa tối; ăn tối; nhìn trân trân đầy kiệt quệ vào bếp lửa cho đến khi sắp ngủ gục ngay trên ghế—và rồi một ngày kết thúc, tôi lê bước chậm rãi về phòng ngủ, choáng váng vì mệt lả, quần áo nặng thêm cả mấy cân vì mồ hôi và bụi đất, và tôi chui vào giường trước khi chợt nhớ ra, lần thứ một triệu: Hôm nay chuyện đó đã không xảy ra. Chẳng có gì thay đổi cả.",
+    "para": 22,
+    "viStart": 209.2,
+    "viEnd": 234.955
+  },
+  {
+    "start": 197.347,
+    "end": 198.726,
+    "text": "Language fails to describe how this feels.",
+    "translation": "Ngôn từ bất lực trước việc mô tả cảm giác này.",
+    "para": 23,
+    "viStart": 235.455,
+    "viEnd": 237.215
+  },
+  {
+    "start": 199.026,
+    "end": 201.861,
+    "text": "Depression, the very concept of it, falls flat in the face of this experience.",
+    "translation": "Trầm cảm, ngay cả khái niệm về nó cũng trở nên nhạt nhòa trước trải nghiệm này.",
+    "para": 23,
+    "viStart": 237.515,
+    "viEnd": 240.355
+  },
+  {
+    "start": 202.161,
+    "end": 204.916,
+    "text": "The best word I can come up with is purgatory, and even that feels a bit too tame.",
+    "translation": "Từ sát nghĩa nhất tôi nghĩ ra được là luyện ngục, mà ngay cả từ đó nghe cũng còn hơi quá nhẹ nhàng.",
+    "para": 23,
+    "viStart": 240.655,
+    "viEnd": 244.455
+  },
+  {
+    "start": 205.416,
+    "end": 207.377,
+    "text": "On good nights, Mary brings me tonic to help me sleep.",
+    "translation": "Vào những đêm tốt, Mary mang thuốc bổ vào giúp tôi ngủ.",
+    "para": 24,
+    "viStart": 244.955,
+    "viEnd": 246.995
+  },
+  {
+    "start": 207.677,
+    "end": 212.285,
+    "text": "On bad nights, she barely even looks at me, and the darkness of the night, the darkness of this life, threatens to swallow me whole.",
+    "translation": "Vào những đêm xấu, nó thậm chí chẳng buồn liếc nhìn tôi lấy một cái, và bóng tối của màn đêm, bóng tối của cuộc đời này, chực chờ nuốt chửng tôi trọn vẹn.",
+    "para": 24,
+    "viStart": 247.295,
+    "viEnd": 253.175
+  },
+  {
+    "start": 212.785,
+    "end": 213.751,
+    "text": "Which brings me to the laundry.",
+    "translation": "Điều đó dẫn tôi đến chuyện giặt giũ.",
+    "para": 25,
+    "viStart": 253.675,
+    "viEnd": 255.155
+  },
+  {
+    "start": 214.251,
+    "end": 214.845,
+    "text": "Oh, the laundry.",
+    "translation": "Ôi, chuyện giặt giũ.",
+    "para": 26,
+    "viStart": 255.655,
+    "viEnd": 256.655
+  },
+  {
+    "start": 215.345,
+    "end": 215.783,
+    "text": "The laundry!",
+    "translation": "Chuyện giặt giũ!",
+    "para": 27,
+    "viStart": 257.155,
+    "viEnd": 257.795
+  },
+  {
+    "start": 216.283,
+    "end": 218.201,
+    "text": "Even on a good day, the laundry threatens to drown me.",
+    "translation": "Ngay cả vào một ngày tốt, đống đồ giặt cũng chực chờ nhấn chìm tôi.",
+    "para": 28,
+    "viStart": 258.295,
+    "viEnd": 260.815
+  },
+  {
+    "start": 218.501,
+    "end": 226.691,
+    "text": "If a person had told me, before I ended up here, that the simple act of washing clothes could take you hours, that it could cause your fingers to crack and bleed from the cold, I would’ve laughed and said they must be doing something wrong.",
+    "translation": "Nếu trước khi lạc vào đây có ai đó bảo với tôi rằng hành động giặt quần áo đơn giản có thể ngốn của bạn hàng tiếng đồng hồ, rằng nó có thể khiến các ngón tay bạn nứt toác và chảy máu vì lạnh, hẳn tôi sẽ bật cười và bảo chắc họ làm sai cách rồi.",
+    "para": 28,
+    "viStart": 261.115,
+    "viEnd": 270.515
+  },
+  {
+    "start": 226.991,
+    "end": 229.709,
+    "text": "I would’ve said that I would find a way to do it in half the time, and do you know what?",
+    "translation": "Hẳn tôi sẽ nói rằng tôi sẽ tìm ra cách làm xong chỉ trong một nửa thời gian đó, và bạn biết gì không?",
+    "para": 28,
+    "viStart": 270.815,
+    "viEnd": 274.735
+  },
+  {
+    "start": 230.009,
+    "end": 230.878,
+    "text": "I would’ve been fucking wrong.",
+    "translation": "Tôi đã sai lòi ra rồi.",
+    "para": 28,
+    "viStart": 275.035,
+    "viEnd": 276.195
+  },
+  {
+    "start": 231.378,
+    "end": 238.129,
+    "text": "Every few days, good or bad, rain or shine or frigid goddamn cold in the early afternoon, Mary positions me outside in front of three large aluminum tins of water.",
+    "translation": "Cứ vài ngày một lần, dù ngày tốt hay ngày xấu, dù mưa hay nắng hay cái lạnh thấu xương chết tiệt vào đầu giờ chiều, Mary lại sắp xếp cho tôi ngồi ngoài trời trước ba chậu nhôm lớn đựng nước.",
+    "para": 29,
+    "viStart": 276.695,
+    "viEnd": 283.655
+  },
+  {
+    "start": 238.429,
+    "end": 242.787,
+    "text": "She hands me a broom, one of her homemade bars of soap, and a pile of laundry large enough to defy the senses.",
+    "translation": "Nó đưa cho tôi một cây chổi, một trong những bánh xà phòng tự làm của nó, và một đống quần áo bẩn khổng lồ đến mức thách thức mọi giác quan.",
+    "para": 29,
+    "viStart": 283.955,
+    "viEnd": 288.955
+  },
+  {
+    "start": 243.087,
+    "end": 245.79,
+    "text": "The soap is made with lye; my fingers begin to sizzle within minutes of use.",
+    "translation": "Xà phòng được nấu bằng dung dịch kiềm; chỉ dùng vài phút là các ngón tay tôi bắt đầu xèo xèo bỏng rát.",
+    "para": 29,
+    "viStart": 289.255,
+    "viEnd": 293.015
+  },
+  {
+    "start": 246.09,
+    "end": 254.307,
+    "text": "First, I drop the laundry into the first tin, and then I scrub, scrub, scrub—sizzle, sizzle, sizzle—and then I use the broom to lift the hulking pile of soaked clothes into the next tin to wash the soap off.",
+    "translation": "Đầu tiên, tôi thả quần áo vào chậu thứ nhất, rồi chà, chà, chà—xèo, xèo, xèo—rồi dùng cán chổi nhấc cả khối quần áo sũng nước nặng trịch sang chậu kế tiếp để xả sạch xà phòng.",
+    "para": 29,
+    "viStart": 293.315,
+    "viEnd": 300.915
+  },
+  {
+    "start": 254.607,
+    "end": 256.829,
+    "text": "If I didn’t hate the clothing here enough before, I hate it doubly now.",
+    "translation": "Nếu trước kia tôi chưa đủ ghét quần áo ở đây, thì giờ tôi ghét chúng gấp đôi.",
+    "para": 29,
+    "viStart": 301.215,
+    "viEnd": 303.975
+  },
+  {
+    "start": 257.129,
+    "end": 264.931,
+    "text": "And so I have to sit all afternoon long and scrub, scrub, scrub, until my fingers become so burned and numb that they lose the ability to grip the washboard tightly, or until the clothes are clean.",
+    "translation": "Và thế là tôi phải ngồi suốt cả buổi chiều mà chà, chà, chà, cho đến khi các ngón tay tôi bỏng rát và tê cứng đến mức không còn cầm chặt nổi bàn giặt nữa, hoặc cho đến khi quần áo sạch.",
+    "para": 29,
+    "viStart": 304.275,
+    "viEnd": 311.555
+  },
+  {
+    "start": 265.231,
+    "end": 268.476,
+    "text": "I have yet to finish the chore due to the latter reason; so far, it’s always been the former.",
+    "translation": "Tôi chưa bao giờ hoàn thành công việc này vì lý do thứ hai; cho đến giờ, lúc nào cũng là vì lý do thứ nhất.",
+    "para": 29,
+    "viStart": 311.855,
+    "viEnd": 316.135
+  },
+  {
+    "start": 268.776,
+    "end": 271.985,
+    "text": "I am waging a daily battle against the inherent dirtiness of this farm, and I am losing.",
+    "translation": "Tôi đang tiến hành một cuộc chiến hàng ngày chống lại sự bẩn thỉu cố hữu của cái trang trại này, và tôi đang thua thảm hại.",
+    "para": 29,
+    "viStart": 316.435,
+    "viEnd": 320.835
+  },
+  {
+    "start": 272.285,
+    "end": 279.354,
+    "text": "The worst part (besides the bleeding fingers and the freezing water and the screaming pain in my lower back and the blinding fury I feel within fifteen minutes of getting started) is the location.",
+    "translation": "Phần tệ nhất (bên cạnh những ngón tay chảy máu, làn nước lạnh buốt, cơn đau thắt lưng gào thét và cơn thịnh nộ mù quáng bùng lên chỉ mười lăm phút sau khi bắt đầu) chính là vị trí.",
+    "para": 29,
+    "viStart": 321.135,
+    "viEnd": 328.095
+  },
+  {
+    "start": 279.654,
+    "end": 290.014,
+    "text": "By which I mean: the spot by the front porch where I do the laundry allows me a perfect view of Caleb and the boys whenever they’re working in the nearby fields, which means that I get to watch those fuckers in real time as they grow dirtier and dirtier throughout the day.",
+    "translation": "Ý tôi là: cái góc cạnh hiên trước nơi tôi ngồi giặt giũ cho tôi một tầm nhìn hoàn hảo ra chỗ Caleb và hai thằng con trai mỗi khi họ làm việc ngoài cánh đồng gần đó, nghĩa là tôi được xem trực tiếp lũ khốn đó càng lúc càng lấm lem bẩn thỉu theo từng giờ trong ngày.",
+    "para": 29,
+    "viStart": 328.395,
+    "viEnd": 338.395
+  },
+  {
+    "start": 290.314,
+    "end": 301.298,
+    "text": "I sit there and watch—with an outrage that froths and bubbles in all the ways that my sourdough starter now refuses to—as the boys wrestle one another to the ground, rolling around gleefully in the mud until their father picks them up by the scruffs of their collars and sets them back on their feet.",
+    "translation": "Tôi ngồi đó nhìn—với cơn phẫn nộ sủi bọt trào dâng theo đủ mọi cách mà hũ men cái bánh mì chua của tôi giờ từ chối làm—khi hai thằng nhóc vật nhau ngã nhào xuống đất, lăn lộn đầy khoái trá trong bùn lầy cho đến khi bố chúng túm cổ áo nhấc bổng chúng đứng dậy trở lại.",
+    "para": 29,
+    "viStart": 338.695,
+    "viEnd": 348.855
+  },
+  {
+    "start": 301.798,
+    "end": 303.147,
+    "text": "The long dresses I wear are heavy and thick.",
+    "translation": "Những chiếc váy dài tôi mặc vừa nặng vừa dày.",
+    "para": 30,
+    "viStart": 349.355,
+    "viEnd": 351.235
+  },
+  {
+    "start": 303.447,
+    "end": 304.581,
+    "text": "Poorly sewn and covered in stains.",
+    "translation": "May vá cẩu thả và loang lổ vết bẩn.",
+    "para": 30,
+    "viStart": 351.535,
+    "viEnd": 353.055
+  },
+  {
+    "start": 304.881,
+    "end": 307.283,
+    "text": "They make me clumsy; I trip and swear each time I step outside.",
+    "translation": "Chúng khiến tôi trở nên vụng về; mỗi lần bước ra ngoài tôi lại vấp ngã và văng tục.",
+    "para": 30,
+    "viStart": 353.355,
+    "viEnd": 356.275
+  },
+  {
+    "start": 307.583,
+    "end": 309.737,
+    "text": "I stub the toe on my bad foot and scream like I’ve been shot.",
+    "translation": "Tôi đá phải ngón chân ở bàn chân đau và hét toáng lên như bị bắn trúng.",
+    "para": 30,
+    "viStart": 356.575,
+    "viEnd": 359.375
+  },
+  {
+    "start": 310.037,
+    "end": 311.34,
+    "text": "I find myself caked in dirt by midday.",
+    "translation": "Chưa đến giữa trưa người tôi đã cáu đầy đất cát.",
+    "para": 30,
+    "viStart": 359.675,
+    "viEnd": 361.315
+  },
+  {
+    "start": 311.64,
+    "end": 316.316,
+    "text": "The only remotely nice part of the day is evening time, when dinner is over and I get to sit by the fire with Mary and Maeve.",
+    "translation": "Khoảng thời gian duy nhất tạm gọi là dễ chịu trong ngày là buổi tối, khi bữa tối đã xong xuôi và tôi được ngồi bên bếp lửa cùng Mary và Maeve.",
+    "para": 30,
+    "viStart": 361.615,
+    "viEnd": 366.975
+  },
+  {
+    "start": 316.616,
+    "end": 322.53,
+    "text": "I’m still required to be doing work, to be clear—but stitching up rips in clothing is a walk in the park compared to plunging my fingers into the frigid cold.",
+    "translation": "Nói cho rõ là tôi vẫn bị bắt phải làm việc—nhưng ngồi vá những vết rách trên quần áo đúng là nhẹ tựa lông hồng so với việc nhúng tay vào nước lạnh cóng.",
+    "para": 30,
+    "viStart": 367.275,
+    "viEnd": 373.115
+  },
+  {
+    "start": 323.03,
+    "end": 324.795,
+    "text": "While they talk, I focus on the stitching in my lap.",
+    "translation": "Trong lúc chúng trò chuyện, tôi tập trung vào đường kim mũi chỉ trên đùi mình.",
+    "para": 31,
+    "viStart": 373.615,
+    "viEnd": 376.335
+  },
+  {
+    "start": 325.095,
+    "end": 326.353,
+    "text": "The topics they cover are sweetly inane.",
+    "translation": "Những chủ đề chúng nói tới đều ngớ ngẩn một cách ngọt ngào.",
+    "para": 31,
+    "viStart": 376.635,
+    "viEnd": 378.715
+  },
+  {
+    "start": 326.653,
+    "end": 331.927,
+    "text": "Maeve will ask Mary about her dreams, for example, and Mary will very obviously fabricate the kind of dream scenario that a child would enjoy.",
+    "translation": "Chẳng hạn, Maeve sẽ hỏi Mary về giấc mơ của chị, và Mary sẽ bịa ra một cách hết sức lộ liễu kiểu kịch bản giấc mơ mà một đứa trẻ sẽ thích.",
+    "para": 31,
+    "viStart": 379.015,
+    "viEnd": 384.575
+  },
+  {
+    "start": 332.227,
+    "end": 334.532,
+    "text": "I fell into an ocean of pancakes and then syrup fell like rain.",
+    "translation": "Chị rơi xuống một đại dương bánh kếp rồi si-rô trút xuống như mưa.",
+    "para": 31,
+    "viStart": 384.875,
+    "viEnd": 387.515
+  },
+  {
+    "start": 334.832,
+    "end": 339.621,
+    "text": "When they reach the bounds of their own impossibly limited imaginations, they talk about chores and weather and barnyard animals.",
+    "translation": "Khi chúng chạm đến giới hạn trí tưởng tượng nhỏ bé đến khó tin của mình, chúng chuyển sang nói về việc nhà, thời tiết và lũ vật nuôi ngoài chuồng.",
+    "para": 31,
+    "viStart": 387.815,
+    "viEnd": 393.095
+  },
+  {
+    "start": 339.921,
+    "end": 341.446,
+    "text": "I can feel myself getting stupider by the day.",
+    "translation": "Tôi có thể cảm nhận rõ bản thân mình đang ngu đi từng ngày.",
+    "para": 31,
+    "viStart": 393.395,
+    "viEnd": 395.635
+  },
+  {
+    "start": 341.946,
+    "end": 342.928,
+    "text": "Regardless, I stay silent.",
+    "translation": "Dẫu vậy, tôi vẫn giữ im lặng.",
+    "para": 32,
+    "viStart": 396.135,
+    "viEnd": 397.535
+  },
+  {
+    "start": 343.228,
+    "end": 346.783,
+    "text": "I sit in my chair and focus on my stitching and try to take solace in the warmth of the fire.",
+    "translation": "Tôi ngồi trên ghế, tập trung khâu vá và cố tìm chút khuây khỏa từ hơi ấm của bếp lửa.",
+    "para": 32,
+    "viStart": 397.835,
+    "viEnd": 401.155
+  },
+  {
+    "start": 347.083,
+    "end": 349.465,
+    "text": "I think, but don’t say, This life is an exercise in insanity.",
+    "translation": "Tôi nghĩ trong đầu nhưng không nói ra: Cuộc sống này là một bài thực hành về sự điên rồ.",
+    "para": 32,
+    "viStart": 401.455,
+    "viEnd": 404.735
+  },
+  {
+    "start": 349.965,
+    "end": 352.935,
+    "text": "I’m being watched, I remind myself, on good days and bad days, again and again.",
+    "translation": "Tôi đang bị theo dõi, tôi tự nhắc mình như vậy, vào cả những ngày tốt lẫn ngày xấu, hết lần này đến lần khác.",
+    "para": 33,
+    "viStart": 405.235,
+    "viEnd": 409.395
+  },
+  {
+    "start": 353.235,
+    "end": 355.558,
+    "text": "Like a mantra: someone, somewhere, has to be watching me right now.",
+    "translation": "Như một câu thần chú: ai đó, ở đâu đó, nhất định phải đang theo dõi tôi ngay lúc này.",
+    "para": 33,
+    "viStart": 409.695,
+    "viEnd": 413.215
+  },
+  {
+    "start": 355.858,
+    "end": 356.409,
+    "text": "They have to be.",
+    "translation": "Họ bắt buộc phải thế.",
+    "para": 33,
+    "viStart": 413.515,
+    "viEnd": 414.395
+  },
+  {
+    "start": 356.709,
+    "end": 357.907,
+    "text": "There’s no other option I can accept.",
+    "translation": "Không có lựa chọn nào khác mà tôi có thể chấp nhận.",
+    "para": 33,
+    "viStart": 414.695,
+    "viEnd": 416.735
+  },
+  {
+    "start": 358.207,
+    "end": 359.083,
+    "text": "And whoever’s watching me?",
+    "translation": "Và dù kẻ đang theo dõi tôi là ai đi chăng nữa?",
+    "para": 33,
+    "viStart": 417.035,
+    "viEnd": 419.115
+  },
+  {
+    "start": 359.383,
+    "end": 360.643,
+    "text": "I want them to see how helpless I am.",
+    "translation": "Tôi muốn họ thấy tôi bất lực đến nhường nào.",
+    "para": 33,
+    "viStart": 419.415,
+    "viEnd": 421.095
+  },
+  {
+    "start": 360.943,
+    "end": 363.367,
+    "text": "How beautiful I can be, even in the ugliest-possible situation.",
+    "translation": "Tôi có thể xinh đẹp đến nhường nào, ngay cả trong hoàn cảnh xấu xí nhất có thể.",
+    "para": 33,
+    "viStart": 421.395,
+    "viEnd": 424.395
+  },
+  {
+    "start": 363.667,
+    "end": 368.502,
+    "text": "It’s always the helpless and beautiful ones who are kidnapped, sure—but it’s also the helpless and beautiful ones who are saved.",
+    "translation": "Luôn là những kẻ bất lực và xinh đẹp bị bắt cóc, đúng thế—nhưng cũng chính những kẻ bất lực và xinh đẹp mới là người được giải cứu.",
+    "para": 33,
+    "viStart": 424.695,
+    "viEnd": 429.455
+  }
+]
