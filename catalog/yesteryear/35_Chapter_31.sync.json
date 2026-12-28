@@ -1,0 +1,884 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.948,
+    "text": "TODAY MAEVE AND I spent all day long sewing little hats for the chickens, our ladies.",
+    "translation": "HÔM NAY MAEVE VÀ TÔI đã dành cả ngày dài để khâu những chiếc mũ nhỏ xíu cho đàn gà, mấy quý cô của chúng tôi.",
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 4.84
+  },
+  {
+    "start": 3.248,
+    "end": 4.725,
+    "text": "It’s the most fun I’ve had in who knows how long.",
+    "translation": "Đây là khoảng thời gian vui vẻ nhất tôi từng có trong suốt chẳng biết bao lâu rồi.",
+    "para": 0,
+    "viStart": 5.14,
+    "viEnd": 8.14
+  },
+  {
+    "start": 5.025,
+    "end": 5.851,
+    "text": "Truly a very good day.",
+    "translation": "Thực sự là một ngày rất tuyệt.",
+    "para": 0,
+    "viStart": 8.44,
+    "viEnd": 9.6
+  },
+  {
+    "start": 6.351,
+    "end": 10.342,
+    "text": "The morning started simply enough: Maeve, posing a question to my back while I picked out my outfit for the day.",
+    "translation": "Buổi sáng bắt đầu đơn giản thôi: Maeve đặt một câu hỏi với tấm lưng của tôi trong lúc tôi đang chọn quần áo mặc cho hôm nay.",
+    "para": 1,
+    "viStart": 10.1,
+    "viEnd": 14.5
+  },
+  {
+    "start": 10.642,
+    "end": 12.347,
+    "text": "“Do you think the ladies get cold in the winter, Mama?”",
+    "translation": "“Mẹ ơi, mẹ có nghĩ mấy quý cô bị lạnh vào mùa đông không?”",
+    "para": 1,
+    "viStart": 14.8,
+    "viEnd": 17.12
+  },
+  {
+    "start": 12.847,
+    "end": 14.867,
+    "text": "Ever since the first snowfall, she’s been asking this question.",
+    "translation": "Kể từ trận tuyết rơi đầu tiên, con bé cứ hỏi đi hỏi lại câu này.",
+    "para": 2,
+    "viStart": 17.62,
+    "viEnd": 20.3
+  },
+  {
+    "start": 15.167,
+    "end": 21.083,
+    "text": "She noticed how the cow and the horse are protected in their stalls at night, insulated by hay, and then she asked why the chickens don’t sleep inside their coop.",
+    "translation": "Con bé nhận ra con bò và con ngựa đều được che chắn trong chuồng vào ban đêm, ủ ấm bằng rơm khô, rồi nó hỏi tại sao đàn gà không chịu ngủ bên trong chuồng gà.",
+    "para": 2,
+    "viStart": 20.6,
+    "viEnd": 26.6
+  },
+  {
+    "start": 21.383,
+    "end": 27.04,
+    "text": "I told her quite plainly that the chickens are stupid, they should be keeping warm inside the coop, and if they die, they have no one to blame but themselves.",
+    "translation": "Tôi nói thẳng với con bé rằng lũ gà vốn ngu ngốc, đáng lẽ chúng phải tự biết chui vào trong chuồng mà sưởi ấm, còn nếu chúng chết cóng thì chẳng trách được ai ngoài chính bản thân chúng.",
+    "para": 2,
+    "viStart": 26.9,
+    "viEnd": 33.62
+  },
+  {
+    "start": 27.34,
+    "end": 32.25,
+    "text": "But still, she kept asking and worrying and fretting over their comfort, and so finally I said, “Why don’t we ask them what they want?”",
+    "translation": "Thế nhưng con bé vẫn cứ hỏi mãi, lo lắng và bồn chồn cho sự thoải mái của chúng, nên cuối cùng tôi bảo: “Sao mẹ con mình không ra hỏi xem chúng muốn gì nhỉ?”",
+    "para": 2,
+    "viStart": 33.92,
+    "viEnd": 40.04
+  },
+  {
+    "start": 32.75,
+    "end": 36.224,
+    "text": "And so we trudged through the snow to the chicken coop and asked the little brainless animals what they thought.",
+    "translation": "Và thế là hai mẹ con lội bì bõm qua lớp tuyết ra chuồng gà để hỏi lũ động vật không não bé nhỏ ấy xem chúng nghĩ gì.",
+    "para": 3,
+    "viStart": 40.54,
+    "viEnd": 45.3
+  },
+  {
+    "start": 36.524,
+    "end": 40.832,
+    "text": "Maeve, an adept translator of chicken-speak, confirmed soberly to me that the ladies were a bit chilly in the cold weather.",
+    "translation": "Maeve, một thông dịch viên thành thạo tiếng gà, trịnh trọng xác nhận với tôi rằng mấy quý cô cảm thấy hơi lạnh trong thời tiết giá rét này.",
+    "para": 3,
+    "viStart": 45.6,
+    "viEnd": 50.64
+  },
+  {
+    "start": 41.332,
+    "end": 42.599,
+    "text": "“Well,” I said, just as seriously.",
+    "translation": "“Chà,” tôi đáp, vẻ mặt cũng nghiêm túc không kém.",
+    "para": 4,
+    "viStart": 51.14,
+    "viEnd": 53.18
+  },
+  {
+    "start": 42.899,
+    "end": 44.343,
+    "text": "“It looks like we have a mission to accomplish.”",
+    "translation": "“Xem ra mẹ con mình có một nhiệm vụ cần phải hoàn thành rồi.”",
+    "para": 4,
+    "viStart": 53.48,
+    "viEnd": 55.68
+  },
+  {
+    "start": 44.843,
+    "end": 51.188,
+    "text": "Half an hour later, at breakfast, Mary said she would be gone for a few hours collecting saffron in the woods, and I told her about our very important plans for the chickens.",
+    "translation": "Nửa tiếng sau, vào bữa sáng, Mary bảo con bé sẽ ra ngoài vài tiếng để hái hoa nghệ tây trong rừng, và tôi kể cho nó nghe về kế hoạch cực kỳ quan trọng của chúng tôi dành cho đàn gà.",
+    "para": 5,
+    "viStart": 56.18,
+    "viEnd": 63.1
+  },
+  {
+    "start": 51.688,
+    "end": 53.012,
+    "text": "“You’ll do this after your chores are done, right?",
+    "translation": "“Mẹ sẽ làm việc này sau khi làm xong việc nhà, đúng không?”",
+    "para": 6,
+    "viStart": 63.6,
+    "viEnd": 65.92
+  },
+  {
+    "start": 53.312,
+    "end": 54.61,
+    "text": "She looked sternly between the two of us.",
+    "translation": "Con bé nhìn nghiêm khắc qua lại giữa hai mẹ con tôi.",
+    "para": 6,
+    "viStart": 66.22,
+    "viEnd": 68.18
+  },
+  {
+    "start": 54.91,
+    "end": 56.584,
+    "text": "“Don’t take forever on this, and don’t be wasteful.”",
+    "translation": "“Đừng tốn cả đời vào chuyện này, và đừng có lãng phí đấy.”",
+    "para": 6,
+    "viStart": 68.48,
+    "viEnd": 70.72
+  },
+  {
+    "start": 57.084,
+    "end": 64.756,
+    "text": "And so Maeve and I stood on the porch, her little hand held tightly in mine, while we watched Mary walk down the road and disappear around the bend, leaving behind a clean trail of footsteps in the snow.",
+    "translation": "Và thế là Maeve và tôi đứng trên hiên nhà, bàn tay nhỏ xíu của con bé nắm chặt trong tay tôi, dõi theo Mary bước xuống con đường rồi khuất dạng sau khúc quanh, để lại một hàng dấu chân gọn gàng trên nền tuyết.",
+    "para": 7,
+    "viStart": 71.22,
+    "viEnd": 79.22
+  },
+  {
+    "start": 65.056,
+    "end": 66.526,
+    "text": "For a moment my throat felt painfully tight.",
+    "translation": "Trong một thoáng, cổ họng tôi thắt lại đau nhói.",
+    "para": 7,
+    "viStart": 79.52,
+    "viEnd": 81.24
+  },
+  {
+    "start": 66.826,
+    "end": 68.481,
+    "text": "Why does she get to walk away from the ranch so easily?",
+    "translation": "Tại sao con bé lại có thể rời khỏi trang trại dễ dàng đến thế?",
+    "para": 7,
+    "viStart": 81.54,
+    "viEnd": 83.98
+  },
+  {
+    "start": 68.781,
+    "end": 72.524,
+    "text": "And then I remembered the Lord, and the divine right of His planning, and I bowed my head in apology.",
+    "translation": "Rồi tôi sực nhớ đến Chúa, đến quyền năng thiêng liêng trong sự sắp đặt của Ngài, và tôi cúi đầu tạ lỗi.",
+    "para": 7,
+    "viStart": 84.28,
+    "viEnd": 88.24
+  },
+  {
+    "start": 73.024,
+    "end": 74.636,
+    "text": "I squeezed Maeve’s hand, raised my eyebrows.",
+    "translation": "Tôi siết nhẹ tay Maeve, nhướng mày.",
+    "para": 8,
+    "viStart": 88.74,
+    "viEnd": 90.14
+  },
+  {
+    "start": 74.936,
+    "end": 76.733,
+    "text": "“What do you say we front-load the fun today, Maevie?”",
+    "translation": "“Hôm nay mẹ con mình chơi trước làm sau nhé, Maevie?”",
+    "para": 8,
+    "viStart": 90.44,
+    "viEnd": 92.64
+  },
+  {
+    "start": 77.233,
+    "end": 78.113,
+    "text": "Coats proved too difficult.",
+    "translation": "Áo khoác hóa ra quá khó may.",
+    "para": 9,
+    "viStart": 93.14,
+    "viEnd": 94.38
+  },
+  {
+    "start": 78.413,
+    "end": 93.991,
+    "text": "The birds hated when Maeve tried to extend their wings to measure for the armholes, so hats it was, and now we are here, sitting at the kitchen table in the late afternoon, putting the finishing touches on these winter caps, which look like a drab combination of a fedora and a beret, when Mary walks back in through the front door, kicking snow off her boots, and says, “Oh, please tell me you haven’t been working on those all day.”",
+    "translation": "Lũ gà ghét cay ghét đắng mỗi khi Maeve cố kéo giãn cánh chúng ra để đo lỗ tay áo, nên cuối cùng chuyển sang may mũ, và giờ đây chúng tôi đang ngồi ở bàn bếp vào cuối buổi chiều, hoàn thiện những mũi khâu cuối cùng cho mấy chiếc mũ mùa đông — trông như sự lai tạp xám xịt giữa mũ phớt và mũ nồi — thì Mary đẩy cửa trước bước vào, giậm tuyết khỏi ủng và nói: “Ôi, làm ơn nói với con là hai người không ngồi làm mấy thứ đó cả ngày nay đi.”",
+    "para": 9,
+    "viStart": 94.68,
+    "viEnd": 112.08
+  },
+  {
+    "start": 94.491,
+    "end": 96.584,
+    "text": "“Okay! I say. “We haven’t been working on these all day.",
+    "translation": "“Được thôi!” tôi đáp. “Mẹ con mình không làm mấy thứ này cả ngày nay đâu.”",
+    "para": 10,
+    "viStart": 112.58,
+    "viEnd": 115.42
+  },
+  {
+    "start": 96.884,
+    "end": 98.448,
+    "text": "I wink at Maeve, and she laughs and laughs.",
+    "translation": "Tôi nháy mắt với Maeve, và con bé cười khanh khách mãi không thôi.",
+    "para": 10,
+    "viStart": 115.72,
+    "viEnd": 118.12
+  },
+  {
+    "start": 98.948,
+    "end": 101.633,
+    "text": "Mary sighs, seems on the verge of saying something sharp, and then: nothing.",
+    "translation": "Mary thở dài, trông như sắp buông ra một câu gì đó sắc cạnh, nhưng rồi lại thôi: im bặt.",
+    "para": 11,
+    "viStart": 118.62,
+    "viEnd": 122.18
+  },
+  {
+    "start": 102.133,
+    "end": 103.908,
+    "text": "“Almost done with this one, Mama,” Maeve says cheerily.",
+    "translation": "“Chiếc này sắp xong rồi, Mẹ ơi,” Maeve reo lên vui vẻ.",
+    "para": 12,
+    "viStart": 122.68,
+    "viEnd": 125.04
+  },
+  {
+    "start": 104.208,
+    "end": 105.572,
+    "text": "She holds up a mess of destroyed fabric.",
+    "translation": "Con bé giơ lên một mớ vải bị cắt nát bươm.",
+    "para": 12,
+    "viStart": 125.34,
+    "viEnd": 127.06
+  },
+  {
+    "start": 106.072,
+    "end": 108.71,
+    "text": "I glance over my shoulder at Mary, who is standing strangely by the counter.",
+    "translation": "Tôi ngoái lại nhìn Mary, thấy con bé đang đứng một cách kỳ lạ bên kệ bếp.",
+    "para": 13,
+    "viStart": 127.56,
+    "viEnd": 130.48
+  },
+  {
+    "start": 109.01,
+    "end": 110.249,
+    "text": "Staring out the kitchen window at nothing.",
+    "translation": "Ánh mắt nhìn trân trân ra ngoài cửa sổ bếp vào khoảng không vô định.",
+    "para": 13,
+    "viStart": 130.78,
+    "viEnd": 133.34
+  },
+  {
+    "start": 110.549,
+    "end": 111.395,
+    "text": "How long has she been gone?",
+    "translation": "Con bé đã đi bao lâu rồi nhỉ?",
+    "para": 13,
+    "viStart": 133.64,
+    "viEnd": 134.96
+  },
+  {
+    "start": 111.695,
+    "end": 112.725,
+    "text": "Much longer than a few hours.",
+    "translation": "Lâu hơn vài tiếng rất nhiều.",
+    "para": 13,
+    "viStart": 135.26,
+    "viEnd": 136.38
+  },
+  {
+    "start": 113.025,
+    "end": 113.851,
+    "text": "The whole day, practically.",
+    "translation": "Gần như cả ngày trời rồi.",
+    "para": 13,
+    "viStart": 136.68,
+    "viEnd": 137.76
+  },
+  {
+    "start": 114.151,
+    "end": 115.688,
+    "text": "“Have you been collecting saffron this whole time, Mary?”",
+    "translation": "“Con đi hái hoa nghệ tây suốt từng ấy thời gian sao, Mary?”",
+    "para": 13,
+    "viStart": 138.06,
+    "viEnd": 140.38
+  },
+  {
+    "start": 116.188,
+    "end": 117.81,
+    "text": "For a moment, it sounds like she doesn’t hear me.",
+    "translation": "Trong một khoảnh khắc, trông như con bé chẳng nghe thấy tôi nói gì.",
+    "para": 14,
+    "viStart": 140.88,
+    "viEnd": 143.32
+  },
+  {
+    "start": 118.11,
+    "end": 120.147,
+    "text": "She just keeps staring out the window, like she’s in a trance.",
+    "translation": "Nó vẫn cứ nhìn chằm chằm ra cửa sổ, như thể đang bị thôi miên.",
+    "para": 14,
+    "viStart": 143.62,
+    "viEnd": 146.1
+  },
+  {
+    "start": 120.447,
+    "end": 121.974,
+    "text": "“I found mushrooms, too,” she says finally.",
+    "translation": "“Con còn tìm thấy nấm nữa,” cuối cùng con bé lên tiếng.",
+    "para": 14,
+    "viStart": 146.4,
+    "viEnd": 148.4
+  },
+  {
+    "start": 122.274,
+    "end": 124.737,
+    "text": "She turns for her bag, then pauses, noticing something by her foot.",
+    "translation": "Nó quay lại lấy chiếc túi của mình, rồi khựng lại, chú ý thấy thứ gì đó dưới chân.",
+    "para": 14,
+    "viStart": 148.7,
+    "viEnd": 151.78
+  },
+  {
+    "start": 125.037,
+    "end": 125.717,
+    "text": "A scrap of fabric.",
+    "translation": "Một mẩu vải vụn.",
+    "para": 14,
+    "viStart": 152.08,
+    "viEnd": 152.92
+  },
+  {
+    "start": 126.017,
+    "end": 126.593,
+    "text": "She picks it up.",
+    "translation": "Con bé nhặt nó lên.",
+    "para": 14,
+    "viStart": 153.22,
+    "viEnd": 154.14
+  },
+  {
+    "start": 126.893,
+    "end": 128.02,
+    "text": "“Is this one of your sweaters, Maeve?”",
+    "translation": "“Đây có phải là một trong những chiếc áo len của em không, Maeve?”",
+    "para": 14,
+    "viStart": 154.44,
+    "viEnd": 156.64
+  },
+  {
+    "start": 128.52,
+    "end": 129.724,
+    "text": "“It’s one of mine,” I say quickly.",
+    "translation": "“Là áo của mẹ đấy,” tôi vội đáp.",
+    "para": 15,
+    "viStart": 157.14,
+    "viEnd": 158.54
+  },
+  {
+    "start": 130.024,
+    "end": 130.608,
+    "text": "“One I never wear.”",
+    "translation": "“Cái áo mẹ chẳng bao giờ mặc ấy.”",
+    "para": 15,
+    "viStart": 158.84,
+    "viEnd": 160.16
+  },
+  {
+    "start": 131.108,
+    "end": 132.39,
+    "text": "“She never wears it! Maeve echoes.",
+    "translation": "“Mẹ không bao giờ mặc nó đâu!” Maeve hùa theo.",
+    "para": 16,
+    "viStart": 160.66,
+    "viEnd": 162.62
+  },
+  {
+    "start": 132.69,
+    "end": 133.513,
+    "text": "“Really, Mary, we swear!”",
+    "translation": "“Thật đấy, chị Mary, tụi em thề luôn!”",
+    "para": 16,
+    "viStart": 162.92,
+    "viEnd": 164.52
+  },
+  {
+    "start": 134.013,
+    "end": 137.594,
+    "text": "Mary nods slowly, then tucks the scrap in with the folded pile of clean rags in the kitchen corner.",
+    "translation": "Mary chậm rãi gật đầu, rồi nhét mẩu vải vào chồng giẻ sạch gấp gọn ở góc bếp.",
+    "para": 17,
+    "viStart": 165.02,
+    "viEnd": 168.06
+  },
+  {
+    "start": 137.894,
+    "end": 145.105,
+    "text": "I know what she wants to say—This is wasteful, how careless of you to cut it up into scraps for a farm animal—which is why it’s so strange when she says to Maeve, “It’s okay, little chicken.",
+    "translation": "Tôi biết thừa con bé muốn nói gì — Thật lãng phí, sao mẹ lại bất cẩn cắt nó thành giẻ rách cho gia súc như thế — chính vì vậy tôi mới thấy lạ lùng vô cùng khi con bé quay sang Maeve nói: “Không sao đâu, gà con ạ.",
+    "para": 17,
+    "viStart": 168.36,
+    "viEnd": 176.88
+  },
+  {
+    "start": 145.405,
+    "end": 148.136,
+    "text": "I’ll get dinner ready, and you can finish your work on these hats. Very important.”",
+    "translation": "Chị sẽ chuẩn bị bữa tối, còn em cứ làm nốt mấy chiếc mũ này đi. Rất quan trọng đấy.”",
+    "para": 17,
+    "viStart": 177.18,
+    "viEnd": 180.7
+  },
+  {
+    "start": 148.636,
+    "end": 150.637,
+    "text": "Then she turns away from us to busy herself with dinner work.",
+    "translation": "Rồi con bé quay lưng lại với chúng tôi, bận rộn chuẩn bị bữa tối.",
+    "para": 18,
+    "viStart": 181.2,
+    "viEnd": 183.84
+  },
+  {
+    "start": 150.937,
+    "end": 153.449,
+    "text": "From where I sit, I can see just the shape of her hands. They’re shaking.",
+    "translation": "Từ chỗ tôi ngồi, tôi vẫn kịp nhìn thấy đôi bàn tay nó. Chúng đang run rẩy.",
+    "para": 18,
+    "viStart": 184.14,
+    "viEnd": 187.22
+  },
+  {
+    "start": 153.749,
+    "end": 156.035,
+    "text": "She curls them into fists and presses them hard against the counter.",
+    "translation": "Nó nắm chặt hai tay thành nắm đấm rồi ấn mạnh xuống mặt bàn bếp.",
+    "para": 18,
+    "viStart": 187.52,
+    "viEnd": 190.08
+  },
+  {
+    "start": 156.535,
+    "end": 157.131,
+    "text": "Something is wrong.",
+    "translation": "Có chuyện gì đó không ổn rồi.",
+    "para": 19,
+    "viStart": 190.58,
+    "viEnd": 191.78
+  },
+  {
+    "start": 157.631,
+    "end": 158.274,
+    "text": "I turn to Maeve.",
+    "translation": "Tôi quay sang Maeve.",
+    "para": 20,
+    "viStart": 192.28,
+    "viEnd": 193.04
+  },
+  {
+    "start": 158.574,
+    "end": 160.434,
+    "text": "“I’m going to help Mary with the mushrooms for a few minutes.",
+    "translation": "“Mẹ ra phụ chị Mary nhặt nấm vài phút nhé.”",
+    "para": 20,
+    "viStart": 193.34,
+    "viEnd": 195.02
+  },
+  {
+    "start": 160.734,
+    "end": 162.985,
+    "text": "I leave Maeve at the table and approach Mary. “So,” I say.",
+    "translation": "Tôi rời Maeve ở bàn ăn và bước lại gần Mary. “Thế nào,” tôi bắt chuyện.",
+    "para": 20,
+    "viStart": 195.32,
+    "viEnd": 198.28
+  },
+  {
+    "start": 163.285,
+    "end": 163.936,
+    "text": "“How was your walk?”",
+    "translation": "“Chuyến đi dạo của con thế nào?”",
+    "para": 20,
+    "viStart": 198.58,
+    "viEnd": 199.7
+  },
+  {
+    "start": 164.436,
+    "end": 167.378,
+    "text": "“Fine. She’s pulling mushrooms out of her bag, sending little clumps of dirt flying.",
+    "translation": "“Ổn ạ.” Con bé đang lôi nấm từ trong túi ra, làm văng tung tóe những cục đất nhỏ.",
+    "para": 21,
+    "viStart": 200.2,
+    "viEnd": 203.64
+  },
+  {
+    "start": 167.878,
+    "end": 169.092,
+    "text": "“Your face, Mary,” I say quietly.",
+    "translation": "“Sắc mặt con kìa, Mary,” tôi khẽ nói.",
+    "para": 22,
+    "viStart": 204.14,
+    "viEnd": 205.94
+  },
+  {
+    "start": 169.392,
+    "end": 170.447,
+    "text": "“You look like you’ve seen a ghost.”",
+    "translation": "“Trông con cứ như vừa gặp ma vậy.”",
+    "para": 22,
+    "viStart": 206.24,
+    "viEnd": 207.56
+  },
+  {
+    "start": 170.947,
+    "end": 172.848,
+    "text": "“And you’ve been sewing hats for chickens,” she spits back.",
+    "translation": "“Còn mẹ thì ngồi khâu mũ cho gà,” con bé đáp trả cay nghiệt.",
+    "para": 23,
+    "viStart": 208.06,
+    "viEnd": 210.54
+  },
+  {
+    "start": 173.148,
+    "end": 174.374,
+    "text": "“Looks like we’ve both had a strange day.”",
+    "translation": "“Xem ra cả hai chúng ta đều có một ngày kỳ quặc nhỉ.”",
+    "para": 23,
+    "viStart": 210.84,
+    "viEnd": 212.92
+  },
+  {
+    "start": 174.874,
+    "end": 175.61,
+    "text": "“I’m just trying to—”",
+    "translation": "“Mẹ chỉ đang cố—”",
+    "para": 24,
+    "viStart": 213.42,
+    "viEnd": 214.14
+  },
+  {
+    "start": 176.11,
+    "end": 178.508,
+    "text": "“Maeve,” she calls over her shoulder, “will you go get a pail of water?",
+    "translation": "“Maeve,” con bé gọi với qua vai, “em ra lấy một xô nước được không?",
+    "para": 25,
+    "viStart": 214.64,
+    "viEnd": 217.44
+  },
+  {
+    "start": 178.808,
+    "end": 179.998,
+    "text": "We need to scrub these mushrooms clean.”",
+    "translation": "Chị cần rửa sạch chỗ nấm này.”",
+    "para": 25,
+    "viStart": 217.74,
+    "viEnd": 219.02
+  },
+  {
+    "start": 180.498,
+    "end": 183.569,
+    "text": "Maeve hops off her chair and trots away on her errand, and soon Mary and I are alone.",
+    "translation": "Maeve nhảy xuống khỏi ghế rồi lon ton chạy đi làm việc sai vặt, và chẳng mấy chốc chỉ còn lại mình tôi và Mary.",
+    "para": 26,
+    "viStart": 219.52,
+    "viEnd": 224.04
+  },
+  {
+    "start": 183.869,
+    "end": 184.62,
+    "text": "She turns to face me.",
+    "translation": "Con bé quay lại đối diện với tôi.",
+    "para": 26,
+    "viStart": 224.34,
+    "viEnd": 225.7
+  },
+  {
+    "start": 184.92,
+    "end": 186.716,
+    "text": "She’s breathing hard, unable to look me in the face.",
+    "translation": "Nó thở dốc, không thể nhìn thẳng vào mặt tôi.",
+    "para": 26,
+    "viStart": 226.0,
+    "viEnd": 227.76
+  },
+  {
+    "start": 187.016,
+    "end": 188.646,
+    "text": "“I came across an animal, okay? In a trap.",
+    "translation": "“Con bắt gặp một con vật, được chưa? Bị dính bẫy.",
+    "para": 26,
+    "viStart": 228.06,
+    "viEnd": 230.14
+  },
+  {
+    "start": 188.946,
+    "end": 190.362,
+    "text": "A mink, I think. It was—struggling. In pain.”",
+    "translation": "Một con chồn, con nghĩ thế. Nó đang — vùng vẫy. Đau đớn lắm.”",
+    "para": 26,
+    "viStart": 230.44,
+    "viEnd": 233.08
+  },
+  {
+    "start": 190.862,
+    "end": 191.477,
+    "text": "“Did you save it?”",
+    "translation": "“Con có cứu nó không?”",
+    "para": 27,
+    "viStart": 233.58,
+    "viEnd": 234.42
+  },
+  {
+    "start": 191.977,
+    "end": 192.99,
+    "text": "“Of course not,” she mutters.",
+    "translation": "“Tất nhiên là không,” con bé lầm bầm.",
+    "para": 28,
+    "viStart": 234.92,
+    "viEnd": 236.48
+  },
+  {
+    "start": 193.29,
+    "end": 194.036,
+    "text": "“It was practically dead.",
+    "translation": "“Nó gần như chết rồi.",
+    "para": 28,
+    "viStart": 236.78,
+    "viEnd": 237.7
+  },
+  {
+    "start": 194.336,
+    "end": 195.786,
+    "text": "If the trap doesn’t kill it, the temperature will.",
+    "translation": "Nếu cái bẫy không giết chết nó, thì cái lạnh cũng sẽ giết nó.”",
+    "para": 28,
+    "viStart": 238.0,
+    "viEnd": 240.52
+  },
+  {
+    "start": 196.086,
+    "end": 199.313,
+    "text": "A tear rolls down her cheek, and she wipes it roughly away. “It was upsetting. That’s all.”",
+    "translation": "Một giọt nước mắt lăn dài trên má con bé, và nó vội quệt đi thật mạnh. “Cảnh đó khó coi quá. Chỉ thế thôi.”",
+    "para": 28,
+    "viStart": 240.82,
+    "viEnd": 245.1
+  },
+  {
+    "start": 199.813,
+    "end": 201.906,
+    "text": "She looks the picture of an overwhelmed, tired, teenage girl.",
+    "translation": "Trông con bé đúng hệt hình ảnh một cô gái tuổi teen kiệt sức, quá tải.",
+    "para": 29,
+    "viStart": 245.6,
+    "viEnd": 248.32
+  },
+  {
+    "start": 202.206,
+    "end": 203.679,
+    "text": "I feel the dim flicker of a maternal urge.",
+    "translation": "Tôi cảm thấy một tia bản năng làm mẹ le lói trong lòng.",
+    "para": 29,
+    "viStart": 248.62,
+    "viEnd": 250.82
+  },
+  {
+    "start": 203.979,
+    "end": 204.537,
+    "text": "I should hold her.",
+    "translation": "Tôi nên ôm lấy nó.",
+    "para": 29,
+    "viStart": 251.12,
+    "viEnd": 252.08
+  },
+  {
+    "start": 204.837,
+    "end": 207.649,
+    "text": "I should pull her head beneath my own chin and stroke her hair and say, There, there.",
+    "translation": "Tôi nên kéo đầu nó tựa vào dưới cằm mình, vuốt tóc nó và bảo: Ngoan nào, không sao rồi.",
+    "para": 29,
+    "viStart": 252.38,
+    "viEnd": 256.02
+  },
+  {
+    "start": 208.149,
+    "end": 210.366,
+    "text": "Then I remember: Mary is the one who stitched my leg back together.",
+    "translation": "Rồi tôi sực nhớ ra: chính Mary là đứa đã tự tay khâu lại chân cho tôi.",
+    "para": 30,
+    "viStart": 256.52,
+    "viEnd": 259.4
+  },
+  {
+    "start": 210.666,
+    "end": 212.343,
+    "text": "The girl has an iron stomach. Nerves of steel.",
+    "translation": "Con bé này có gan thép. Thần kinh bằng sắt.",
+    "para": 30,
+    "viStart": 259.7,
+    "viEnd": 261.58
+  },
+  {
+    "start": 212.643,
+    "end": 215.76,
+    "text": "And I’m to believe she would become a puddle of tears over some mangled woodland creature?",
+    "translation": "Vậy mà tôi phải tin rằng nó lại khóc lóc sướt mướt chỉ vì một con thú rừng bị thương sao?",
+    "para": 30,
+    "viStart": 261.88,
+    "viEnd": 265.08
+  },
+  {
+    "start": 216.26,
+    "end": 218.481,
+    "text": "I say carefully, almost experimentally: “I don’t believe you.”",
+    "translation": "Tôi nói thật cẩn thận, gần như thăm dò: “Mẹ không tin con.”",
+    "para": 31,
+    "viStart": 265.58,
+    "viEnd": 267.86
+  },
+  {
+    "start": 218.981,
+    "end": 219.859,
+    "text": "Mary’s breathing grows still.",
+    "translation": "Hơi thở của Mary ngưng bặt.",
+    "para": 32,
+    "viStart": 268.36,
+    "viEnd": 269.52
+  },
+  {
+    "start": 220.359,
+    "end": 221.349,
+    "text": "“You’re lying to me. Aren’t you?”",
+    "translation": "“Con đang nói dối mẹ. Đúng không?”",
+    "para": 33,
+    "viStart": 270.02,
+    "viEnd": 271.34
+  },
+  {
+    "start": 221.849,
+    "end": 222.421,
+    "text": "She says nothing.",
+    "translation": "Con bé không nói một lời.",
+    "para": 34,
+    "viStart": 271.84,
+    "viEnd": 272.92
+  },
+  {
+    "start": 222.921,
+    "end": 224.136,
+    "text": "“Mary. What happened in those woods?”",
+    "translation": "“Mary. Chuyện gì đã xảy ra trong khu rừng đó?”",
+    "para": 35,
+    "viStart": 273.42,
+    "viEnd": 275.26
+  },
+  {
+    "start": 224.636,
+    "end": 229.058,
+    "text": "At that moment, Maeve walks through the door, carrying a full pail of water to us, sloshing a little on the floor in the process.",
+    "translation": "Đúng lúc ấy, Maeve bước qua khung cửa, khệ nệ xách theo một xô nước đầy đến chỗ chúng tôi, làm sánh vài giọt ra sàn.",
+    "para": 36,
+    "viStart": 275.76,
+    "viEnd": 280.28
+  },
+  {
+    "start": 229.358,
+    "end": 230.455,
+    "text": "“Thank you, Maevie,” Mary says.",
+    "translation": "“Cảm ơn em, Maevie,” Mary nói.",
+    "para": 36,
+    "viStart": 280.58,
+    "viEnd": 282.22
+  },
+  {
+    "start": 230.755,
+    "end": 232.278,
+    "text": "She takes the pail and sets it on the counter.",
+    "translation": "Con bé đón lấy xô nước rồi đặt lên kệ bếp.",
+    "para": 36,
+    "viStart": 282.52,
+    "viEnd": 284.32
+  },
+  {
+    "start": 232.578,
+    "end": 233.567,
+    "text": "Begins to wash the mushrooms.",
+    "translation": "Bắt đầu rửa nấm.",
+    "para": 36,
+    "viStart": 284.62,
+    "viEnd": 285.38
+  },
+  {
+    "start": 234.067,
+    "end": 237.667,
+    "text": "“Mary,” I try again, but she shrugs me away and snaps, “Can you please get out of my way, Natalie?”",
+    "translation": "“Mary,” tôi cố hỏi lại, nhưng con bé gạt phắt tôi ra và gắt lên: “Làm ơn tránh ra khỏi đường tôi đi được không, Natalie?”",
+    "para": 37,
+    "viStart": 285.88,
+    "viEnd": 290.72
+  },
+  {
+    "start": 238.167,
+    "end": 239.245,
+    "text": "I step back, and then back again.",
+    "translation": "Tôi lùi lại một bước, rồi thêm một bước nữa.",
+    "para": 38,
+    "viStart": 291.22,
+    "viEnd": 292.94
+  },
+  {
+    "start": 239.545,
+    "end": 240.71,
+    "text": "She’s never called me Natalie before.",
+    "translation": "Con bé chưa bao giờ gọi tôi là Natalie trước đây.",
+    "para": 38,
+    "viStart": 293.24,
+    "viEnd": 295.28
+  },
+  {
+    "start": 241.01,
+    "end": 242.764,
+    "text": "For a moment, we look at each other, a mirror of fear.",
+    "translation": "Trong một khoảnh khắc, hai chúng tôi nhìn nhau chằm chằm, như hai tấm gương phản chiếu nỗi sợ hãi.",
+    "para": 38,
+    "viStart": 295.58,
+    "viEnd": 299.22
+  },
+  {
+    "start": 243.264,
+    "end": 254.8,
+    "text": "Then the boys barrel through the front door and a commotion ensues—Noah shouting about imaginary battles, pow pow pow, Abel telling him the grip on his imaginary shotgun is all off, Old Caleb setting his hat onto the hook and asking what’s for dinner—and Mary slips away into the chaos.",
+    "translation": "Rồi hai thằng con trai ầm ầm xông qua cửa trước và cả một cơn hỗn loạn ập đến — Noah hét vang về những trận chiến tưởng tượng, pằng pằng pằng, Abel chê tư thế cầm khẩu súng săn tưởng tượng của em sai bét, Caleb Già treo mũ lên móc rồi hỏi tối nay ăn gì — và Mary lặng lẽ lẩn vào giữa đám ồn ào ấy.",
+    "para": 39,
+    "viStart": 299.72,
+    "viEnd": 311.6
+  },
+  {
+    "start": 255.1,
+    "end": 256.479,
+    "text": "She doesn’t look at me for the rest of the night.",
+    "translation": "Suốt phần còn lại của buổi tối, con bé không nhìn tôi thêm một lần nào nữa.",
+    "para": 39,
+    "viStart": 311.9,
+    "viEnd": 314.66
+  }
+]

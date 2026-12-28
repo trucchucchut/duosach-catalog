@@ -1,0 +1,569 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.105,
+    "text": "TODAY IS ABEL’S THIRTEENTH BIRTHDAY.",
+    "translation": "HÔM NAY LÀ SINH NHẬT LẦN THỨ MƯỜI BA CỦA ABEL.",
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.8
+  },
+  {
+    "start": 1.405,
+    "end": 2.297,
+    "text": "The day he becomes a man.",
+    "translation": "Ngày thằng bé trở thành một người đàn ông.",
+    "para": 0,
+    "viStart": 2.1,
+    "viEnd": 3.7
+  },
+  {
+    "start": 2.597,
+    "end": 3.927,
+    "text": "We sit around the table and sing to him.",
+    "translation": "Chúng tôi ngồi quanh bàn và hát chúc mừng nó.",
+    "para": 0,
+    "viStart": 4.0,
+    "viEnd": 5.68
+  },
+  {
+    "start": 4.227,
+    "end": 5.171,
+    "text": "He doesn’t receive any gifts.",
+    "translation": "Nó chẳng nhận được món quà nào.",
+    "para": 0,
+    "viStart": 5.98,
+    "viEnd": 7.34
+  },
+  {
+    "start": 5.471,
+    "end": 6.807,
+    "text": "He looks properly shy from all the attention.",
+    "translation": "Trông nó ngượng ngùng ra trò trước sự chú ý của cả nhà.",
+    "para": 0,
+    "viStart": 7.64,
+    "viEnd": 9.68
+  },
+  {
+    "start": 7.107,
+    "end": 9.297,
+    "text": "“You’re a man now,” Old Caleb says, but he isn’t, not really.",
+    "translation": "“Con giờ là đàn ông rồi,” Caleb Già nói, nhưng thằng bé đâu đã phải, thực sự chưa phải.",
+    "para": 0,
+    "viStart": 9.98,
+    "viEnd": 13.66
+  },
+  {
+    "start": 9.597,
+    "end": 10.535,
+    "text": "His voice has yet to crack.",
+    "translation": "Giọng nó còn chưa vỡ.",
+    "para": 0,
+    "viStart": 13.96,
+    "viEnd": 14.92
+  },
+  {
+    "start": 10.835,
+    "end": 11.822,
+    "text": "I’m still taller than him by a foot.",
+    "translation": "Tôi vẫn cao hơn nó cả một gang tay lớn.",
+    "para": 0,
+    "viStart": 15.22,
+    "viEnd": 16.86
+  },
+  {
+    "start": 12.322,
+    "end": 16.645,
+    "text": "Together, we eat our eggs and biscuits, and the children guess what kind of man Abel will be. “Brave! Noah says.",
+    "translation": "Cả nhà cùng ăn trứng và bánh quy nướng, còn lũ trẻ đoán xem Abel sẽ trở thành kiểu đàn ông nào. “Dũng cảm!” Noah nói.",
+    "para": 1,
+    "viStart": 17.36,
+    "viEnd": 22.08
+  },
+  {
+    "start": 17.145,
+    "end": 18.104,
+    "text": "“Gentle,” Mary corrects.",
+    "translation": "“Dịu dàng,” Mary sửa lại.",
+    "para": 2,
+    "viStart": 22.58,
+    "viEnd": 23.78
+  },
+  {
+    "start": 18.604,
+    "end": 19.999,
+    "text": "“HUGE! Maeve shouts. We all laugh at that.",
+    "translation": "“TO LỚN!” Maeve hét lên. Tất cả chúng tôi đều bật cười trước câu đó.",
+    "para": 3,
+    "viStart": 24.28,
+    "viEnd": 26.92
+  },
+  {
+    "start": 20.499,
+    "end": 22.236,
+    "text": "After breakfast is over, Old Caleb looks at Abel.",
+    "translation": "Sau khi ăn sáng xong, Caleb Già nhìn Abel.",
+    "para": 4,
+    "viStart": 27.42,
+    "viEnd": 29.38
+  },
+  {
+    "start": 22.536,
+    "end": 23.451,
+    "text": "“Are you ready?” he says.",
+    "translation": "“Sẵn sàng chưa?” ông ta hỏi.",
+    "para": 4,
+    "viStart": 29.68,
+    "viEnd": 31.0
+  },
+  {
+    "start": 23.951,
+    "end": 25.723,
+    "text": "Abel looks terrified. He swallows and nods.",
+    "translation": "Trông Abel sợ đến phát khiếp. Thằng bé nuốt nước bọt rồi gật đầu.",
+    "para": 5,
+    "viStart": 31.5,
+    "viEnd": 34.02
+  },
+  {
+    "start": 26.223,
+    "end": 30.525,
+    "text": "Mary, Maeve, Noah, and I stand on the porch, watching silently as Abel and Caleb walk slowly down the hill.",
+    "translation": "Mary, Maeve, Noah và tôi đứng trên hiên nhà, lặng lẽ dõi theo Abel và Caleb chầm chậm bước xuống đồi.",
+    "para": 6,
+    "viStart": 34.52,
+    "viEnd": 38.96
+  },
+  {
+    "start": 30.825,
+    "end": 31.923,
+    "text": "Abel is old enough, now—for what?",
+    "translation": "Abel giờ đã đủ lớn — nhưng đủ lớn để làm gì cơ chứ?",
+    "para": 6,
+    "viStart": 39.26,
+    "viEnd": 41.38
+  },
+  {
+    "start": 32.223,
+    "end": 33.039,
+    "text": "Only Old Caleb knows.",
+    "translation": "Chỉ có Caleb Già biết.",
+    "para": 6,
+    "viStart": 41.68,
+    "viEnd": 42.64
+  },
+  {
+    "start": 33.339,
+    "end": 35.274,
+    "text": "The rest of the children simply parrot what he has told him.",
+    "translation": "Những đứa trẻ còn lại chỉ đơn giản là lặp lại như vẹt những gì ông ta đã nói với nó.",
+    "para": 6,
+    "viStart": 42.94,
+    "viEnd": 46.3
+  },
+  {
+    "start": 35.574,
+    "end": 37.225,
+    "text": "They’re off to the far woods. They’re going everywhere.",
+    "translation": "Họ sắp đi vào rừng sâu. Họ sắp đi khắp mọi nơi.",
+    "para": 6,
+    "viStart": 46.6,
+    "viEnd": 48.84
+  },
+  {
+    "start": 37.725,
+    "end": 40.5,
+    "text": "What I am thinking: It’s easy to go everywhere when you’re the one who sets the traps.",
+    "translation": "Điều tôi đang nghĩ: Dễ dàng đi khắp mọi nơi lắm, khi chính ông là kẻ đặt bẫy.",
+    "para": 7,
+    "viStart": 49.34,
+    "viEnd": 52.34
+  },
+  {
+    "start": 41.0,
+    "end": 43.236,
+    "text": "“Good luck,” Noah shouts to his brother when they’re almost out of sight.",
+    "translation": "“Chúc may mắn nhé,” Noah hét với theo anh trai khi hai người gần khuất bóng.",
+    "para": 8,
+    "viStart": 52.84,
+    "viEnd": 55.6
+  },
+  {
+    "start": 43.536,
+    "end": 51.178,
+    "text": "Abel turns halfway to shout something back, but then Old Caleb puts his arm around Abel’s shoulders, steering him forward, and soon the two of them are away, out of sight, off to a place only men can go.",
+    "translation": "Abel quay nửa người lại định hét đáp lời gì đó, nhưng rồi Caleb Già choàng tay qua vai Abel, đẩy thằng bé đi tiếp, và chẳng mấy chốc cả hai đã khuất dạng, biến mất về phía một nơi chỉ có đàn ông mới được đặt chân đến.",
+    "para": 8,
+    "viStart": 55.9,
+    "viEnd": 64.02
+  },
+  {
+    "start": 51.678,
+    "end": 52.996,
+    "text": "Trust in the Lord, I remind myself.",
+    "translation": "Hãy tin tưởng vào Chúa, tôi tự nhắc nhở mình.",
+    "para": 9,
+    "viStart": 64.52,
+    "viEnd": 66.44
+  },
+  {
+    "start": 53.296,
+    "end": 54.178,
+    "text": "Outwardly, I am smiling.",
+    "translation": "Bề ngoài, tôi đang mỉm cười.",
+    "para": 9,
+    "viStart": 66.74,
+    "viEnd": 67.98
+  },
+  {
+    "start": 54.478,
+    "end": 57.855,
+    "text": "Inwardly, I feel like how Noah looks right now: desperately sad for having been left behind.",
+    "translation": "Bên trong, tôi cảm thấy hệt như vẻ mặt của Noah lúc này: buồn bã đến tuyệt vọng vì bị bỏ lại phía sau.",
+    "para": 9,
+    "viStart": 68.28,
+    "viEnd": 72.4
+  },
+  {
+    "start": 58.355,
+    "end": 59.955,
+    "text": "“Well,” Mary says. “What an exciting morning.",
+    "translation": "“Chà,” Mary lên tiếng. “Quả là một buổi sáng hào hứng.”",
+    "para": 10,
+    "viStart": 72.9,
+    "viEnd": 74.86
+  },
+  {
+    "start": 60.255,
+    "end": 62.812,
+    "text": "She turns to Noah and says softly, “It’ll be your turn before you know it.”",
+    "translation": "Con bé quay sang Noah và khẽ nói: “Chẳng mấy chốc sẽ đến lượt em thôi.”",
+    "para": 10,
+    "viStart": 75.16,
+    "viEnd": 78.16
+  },
+  {
+    "start": 63.312,
+    "end": 64.176,
+    "text": "“No it won’t,” he says.",
+    "translation": "“Còn lâu,” thằng bé đáp.",
+    "para": 11,
+    "viStart": 78.66,
+    "viEnd": 79.7
+  },
+  {
+    "start": 64.476,
+    "end": 65.386,
+    "text": "“It’ll be years and years.”",
+    "translation": "“Phải mấy năm trời nữa cơ.”",
+    "para": 11,
+    "viStart": 80.0,
+    "viEnd": 81.04
+  },
+  {
+    "start": 65.886,
+    "end": 67.294,
+    "text": "“When will it be my turn? Maeve asks.",
+    "translation": "“Bao giờ thì đến lượt em?” Maeve hỏi.",
+    "para": 12,
+    "viStart": 81.54,
+    "viEnd": 83.1
+  },
+  {
+    "start": 67.794,
+    "end": 70.16,
+    "text": "“Never,” Noah mutters irritably, and now Maeve’s face has fallen, too.",
+    "translation": "“Không bao giờ,” Noah cáu kỉnh lầm bầm, và thế là mặt Maeve cũng xịu xuống theo.",
+    "para": 13,
+    "viStart": 83.6,
+    "viEnd": 86.72
+  },
+  {
+    "start": 70.66,
+    "end": 71.402,
+    "text": "I turn to the children.",
+    "translation": "Tôi quay sang lũ trẻ.",
+    "para": 14,
+    "viStart": 87.22,
+    "viEnd": 88.14
+  },
+  {
+    "start": 71.702,
+    "end": 72.986,
+    "text": "“Say, why don’t we have some fun today?",
+    "translation": "“Này, sao hôm nay chúng ta không làm gì đó vui vui nhỉ?",
+    "para": 14,
+    "viStart": 88.44,
+    "viEnd": 90.6
+  },
+  {
+    "start": 73.286,
+    "end": 76.929,
+    "text": "We could go pick some flowers, or play cowboys and Indians, or—” I look around for inspiration.",
+    "translation": "Chúng ta có thể đi hái hoa, hoặc chơi trò cao bồi với người da đỏ, hay là—” Tôi nhìn quanh tìm cảm hứng.",
+    "para": 14,
+    "viStart": 90.9,
+    "viEnd": 94.82
+  },
+  {
+    "start": 77.229,
+    "end": 78.476,
+    "text": "What do pioneer children do for fun?",
+    "translation": "Lũ trẻ thời khai hoang chơi trò gì cho vui nhỉ?",
+    "para": 14,
+    "viStart": 95.12,
+    "viEnd": 96.88
+  },
+  {
+    "start": 78.776,
+    "end": 81.035,
+    "text": "My gaze lands on the horse, standing in the far shadows of the paddock.",
+    "translation": "Ánh mắt tôi dừng lại ở con ngựa đang đứng trong bóng râm phía xa của bãi rào.",
+    "para": 14,
+    "viStart": 97.18,
+    "viEnd": 99.9
+  },
+  {
+    "start": 81.335,
+    "end": 82.051,
+    "text": "“What about the horse?",
+    "translation": "“Còn con ngựa thì sao?",
+    "para": 14,
+    "viStart": 100.2,
+    "viEnd": 101.12
+  },
+  {
+    "start": 82.351,
+    "end": 83.759,
+    "text": "Why don’t you take turns riding the horse?”",
+    "translation": "Sao các con không thay phiên nhau cưỡi ngựa nhỉ?”",
+    "para": 14,
+    "viStart": 101.42,
+    "viEnd": 103.1
+  },
+  {
+    "start": 84.259,
+    "end": 87.95,
+    "text": "“Flower picking is for little girls, and horses aren’t meant to be ridden,” Noah says exasperatedly.",
+    "translation": "“Hái hoa là trò của mấy đứa con gái bé tí, còn ngựa thì không phải để cưỡi,” Noah nói đầy bực dọc.",
+    "para": 15,
+    "viStart": 103.6,
+    "viEnd": 107.56
+  },
+  {
+    "start": 88.25,
+    "end": 89.11,
+    "text": "“Do you understand anything?”",
+    "translation": "“Mẹ có hiểu cái gì không thế?”",
+    "para": 15,
+    "viStart": 107.86,
+    "viEnd": 108.98
+  },
+  {
+    "start": 89.61,
+    "end": 92.063,
+    "text": "I laugh confusedly. “What do you mean, horses aren’t meant to be—”",
+    "translation": "Tôi bật cười bối rối. “Ý con là sao, ngựa không phải để—”",
+    "para": 16,
+    "viStart": 109.48,
+    "viEnd": 111.68
+  },
+  {
+    "start": 92.563,
+    "end": 93.338,
+    "text": "He bellows in return.",
+    "translation": "Thằng bé gào lên đáp trả.",
+    "para": 17,
+    "viStart": 112.18,
+    "viEnd": 113.26
+  },
+  {
+    "start": 93.638,
+    "end": 94.556,
+    "text": "“You don’t understand anything!”",
+    "translation": "“Mẹ chẳng hiểu cái quái gì cả!”",
+    "para": 17,
+    "viStart": 113.56,
+    "viEnd": 114.72
+  },
+  {
+    "start": 95.056,
+    "end": 96.93,
+    "text": "“Noah,” Mary says sharply before I can respond.",
+    "translation": "“Noah,” Mary quát sắc lẻm trước khi tôi kịp phản ứng.",
+    "para": 18,
+    "viStart": 115.22,
+    "viEnd": 117.3
+  },
+  {
+    "start": 97.23,
+    "end": 98.345,
+    "text": "“You don’t speak to your mother like that.”",
+    "translation": "“Em không được nói chuyện với mẹ như thế.”",
+    "para": 18,
+    "viStart": 117.6,
+    "viEnd": 119.08
+  },
+  {
+    "start": 98.845,
+    "end": 99.914,
+    "text": "“But she’s useless,” he cries.",
+    "translation": "“Nhưng mẹ vô dụng lắm,” thằng bé khóc òa lên.",
+    "para": 19,
+    "viStart": 119.58,
+    "viEnd": 121.38
+  },
+  {
+    "start": 100.214,
+    "end": 101.856,
+    "text": "His face is all red now. He looks despondent.",
+    "translation": "Lúc này mặt nó đỏ bừng. Trông nó chán nản đến tột độ.",
+    "para": 19,
+    "viStart": 121.68,
+    "viEnd": 123.92
+  },
+  {
+    "start": 102.156,
+    "end": 103.165,
+    "text": "“She’s so bad at being a mother!”",
+    "translation": "“Mẹ làm mẹ tệ kinh khủng!”",
+    "para": 19,
+    "viStart": 124.22,
+    "viEnd": 125.26
+  },
+  {
+    "start": 103.665,
+    "end": 105.868,
+    "text": "“Noah. Enough! Mary looks like she’s on the verge of slapping him.",
+    "translation": "“Noah. Đủ rồi đấy!” Trông Mary như chỉ chực tát thằng bé một cái.",
+    "para": 20,
+    "viStart": 125.76,
+    "viEnd": 128.32
+  },
+  {
+    "start": 106.368,
+    "end": 108.344,
+    "text": "I touch her shoulder and say, “Really, it’s fine. I’m fine.",
+    "translation": "Tôi đặt tay lên vai Mary và nói: “Thật đấy, không sao đâu. Mẹ ổn.”",
+    "para": 21,
+    "viStart": 128.82,
+    "viEnd": 131.82
+  },
+  {
+    "start": 108.644,
+    "end": 110.963,
+    "text": "To Noah, I say gently, “Do you want to help me bake some bread?”",
+    "translation": "Quay sang Noah, tôi nhẹ nhàng hỏi: “Con có muốn giúp mẹ nướng bánh mì không?”",
+    "para": 21,
+    "viStart": 132.12,
+    "viEnd": 135.04
+  },
+  {
+    "start": 111.463,
+    "end": 112.9,
+    "text": "“No!” he cries. “That’s women’s work!”",
+    "translation": "“Không!” thằng bé gào lên. “Đó là việc của phụ nữ!”",
+    "para": 22,
+    "viStart": 135.54,
+    "viEnd": 137.7
+  },
+  {
+    "start": 113.4,
+    "end": 117.118,
+    "text": "Mary steps toward Noah, either to reproach him or offer comfort, but he backs away from her reach.",
+    "translation": "Mary bước về phía Noah, chẳng rõ là để trách mắng hay an ủi, nhưng thằng bé lùi lại tránh khỏi tầm tay chị.",
+    "para": 23,
+    "viStart": 138.2,
+    "viEnd": 142.6
+  },
+  {
+    "start": 117.418,
+    "end": 118.24,
+    "text": "He’s even more upset now.",
+    "translation": "Nó càng kích động hơn.",
+    "para": 23,
+    "viStart": 142.9,
+    "viEnd": 143.9
+  },
+  {
+    "start": 118.54,
+    "end": 119.623,
+    "text": "Tears are falling down his face.",
+    "translation": "Nước mắt lăn dài trên má nó.",
+    "para": 23,
+    "viStart": 144.2,
+    "viEnd": 145.4
+  },
+  {
+    "start": 119.923,
+    "end": 123.457,
+    "text": "“You’re all stupid women!” he shouts, and then he runs down the porch stairs and down to the barn.",
+    "translation": "“Tất cả mấy người đều là lũ đàn bà ngu ngốc!” nó hét lên, rồi chạy ào xuống bậc thềm hiên nhà và lao thẳng xuống chuồng gia súc.",
+    "para": 23,
+    "viStart": 145.7,
+    "viEnd": 150.66
+  },
+  {
+    "start": 123.957,
+    "end": 124.966,
+    "text": "“Let him be,” Mary says.",
+    "translation": "“Cứ mặc kệ nó đi mẹ,” Mary nói.",
+    "para": 24,
+    "viStart": 151.16,
+    "viEnd": 152.6
+  },
+  {
+    "start": 125.466,
+    "end": 127.661,
+    "text": "Hours later, when dinner is ready, Mary walks down to the barn.",
+    "translation": "Nhiều giờ sau, khi bữa tối đã sẵn sàng, Mary đi xuống chuồng gia súc.",
+    "para": 25,
+    "viStart": 153.1,
+    "viEnd": 155.86
+  },
+  {
+    "start": 127.961,
+    "end": 131.533,
+    "text": "She reemerges with Noah in her arms, curled up so that he looks much smaller than he actually is.",
+    "translation": "Con bé bước trở ra với Noah trong vòng tay, thằng bé cuộn tròn lại trông nhỏ bé hơn hẳn tuổi thật.",
+    "para": 25,
+    "viStart": 156.16,
+    "viEnd": 159.88
+  },
+  {
+    "start": 131.833,
+    "end": 133.027,
+    "text": "He’s covered in hay and fast asleep.",
+    "translation": "Người nó dính đầy rơm rạ và đang ngủ say như chết.",
+    "para": 25,
+    "viStart": 160.18,
+    "viEnd": 162.14
+  },
+  {
+    "start": 133.327,
+    "end": 136.738,
+    "text": "I stand by the kitchen sink, watching through the window as she slowly carries him up to the house.",
+    "translation": "Tôi đứng bên bồn rửa bát trong bếp, nhìn qua khung cửa sổ khi Mary chầm chậm bế em lên nhà.",
+    "para": 25,
+    "viStart": 162.44,
+    "viEnd": 165.88
+  },
+  {
+    "start": 137.238,
+    "end": 137.846,
+    "text": "The sun is setting.",
+    "translation": "Mặt trời đang lặn.",
+    "para": 26,
+    "viStart": 166.38,
+    "viEnd": 167.22
+  },
+  {
+    "start": 138.146,
+    "end": 139.126,
+    "text": "The men have not come home yet.",
+    "translation": "Những người đàn ông vẫn chưa trở về.",
+    "para": 26,
+    "viStart": 167.52,
+    "viEnd": 168.92
+  }
+]
