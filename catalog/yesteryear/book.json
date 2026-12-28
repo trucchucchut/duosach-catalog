@@ -596,6 +596,19 @@
     },
     {
       "index": 46,
+      "slug": "46_Chapter_42",
+      "titleEn": "Chapter 42",
+      "titleVi": "Chương 42",
+      "syncFile": "46_Chapter_42.sync.json",
+      "sentenceCount": 190,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/46_Chapter_42.mp3",
+      "durationMs": 506256,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/46_Chapter_42.vi.mp3",
+      "durationMsVi": 604224
+    },
+    {
+      "index": 47,
       "slug": "47_Chapter_43",
       "titleEn": "Chapter 43",
       "titleVi": "Chương 43",
@@ -608,7 +621,20 @@
       "durationMsVi": 26472
     },
     {
-      "index": 47,
+      "index": 48,
+      "slug": "48_Chapter_44",
+      "titleEn": "Chapter 44",
+      "titleVi": "Chương 44",
+      "syncFile": "48_Chapter_44.sync.json",
+      "sentenceCount": 196,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/48_Chapter_44.mp3",
+      "durationMs": 560688,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/48_Chapter_44.vi.mp3",
+      "durationMsVi": 656400
+    },
+    {
+      "index": 49,
       "slug": "49_Chapter_45",
       "titleEn": "Chapter 45",
       "titleVi": "Chương 45",
@@ -621,7 +647,7 @@
       "durationMsVi": 285576
     },
     {
-      "index": 48,
+      "index": 50,
       "slug": "50_Chapter_46",
       "titleEn": "Chapter 46",
       "titleVi": "Chương 46",
@@ -634,7 +660,7 @@
       "durationMsVi": 92400
     },
     {
-      "index": 49,
+      "index": 51,
       "slug": "51_Chapter_47",
       "titleEn": "Chapter 47",
       "titleVi": "Chương 47",
@@ -647,7 +673,7 @@
       "durationMsVi": 171336
     },
     {
-      "index": 50,
+      "index": 52,
       "slug": "53_Chapter_49",
       "titleEn": "Chapter 49",
       "titleVi": "Chương 49",
@@ -660,7 +686,7 @@
       "durationMsVi": 152760
     },
     {
-      "index": 51,
+      "index": 53,
       "slug": "54_Chapter_50",
       "titleEn": "Chapter 50",
       "titleVi": "Chương 50",
@@ -671,9 +697,22 @@
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/54_Chapter_50.vi.mp3",
       "durationMsVi": 125424
+    },
+    {
+      "index": 54,
+      "slug": "55_Chapter_51",
+      "titleEn": "Chapter 51",
+      "titleVi": "Chương 51",
+      "syncFile": "55_Chapter_51.sync.json",
+      "sentenceCount": 78,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/55_Chapter_51.mp3",
+      "durationMs": 173496,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/55_Chapter_51.vi.mp3",
+      "durationMsVi": 219264
     }
   ],
-  "totalTime": "5:53:50",
+  "totalTime": "6:14:31",
   "whisperAligned": true,
   "coverFile": "cover.jpg"
 }

@@ -1,0 +1,1766 @@
+[
+  {
+    "start": 0.0,
+    "end": 7.371,
+    "text": "THE DAY DOUG ANNOUNCED his presidential run, the atmosphere at the rally felt less like an official political event and more like a carnival, or maybe one of those costumed Elizabethan fairs.",
+    "translation": "NGÀY ÔNG DOUG TUYÊN BỐ tranh cử tổng thống, bầu không khí tại buổi mít tinh chẳng giống một sự kiện chính trị chính thức mà giống một lễ hội hóa trang, hay có lẽ giống mấy hội chợ hóa trang thời nữ hoàng Elizabeth hơn.",
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 8.72
+  },
+  {
+    "start": 7.671,
+    "end": 11.08,
+    "text": "There were vendors walking around shouting their offers of popcorn and hot dogs and crushed ice.",
+    "translation": "Có những người bán hàng rong đi lại khắp nơi rao bán bỏng ngô, xúc xích và đá bào.",
+    "para": 0,
+    "viStart": 9.02,
+    "viEnd": 12.18
+  },
+  {
+    "start": 11.38,
+    "end": 14.367,
+    "text": "A long line of pop-up souvenir shops bisected the parking lot and the event space.",
+    "translation": "Một dãy dài các gian hàng lưu niệm dựng tạm chia cắt bãi đỗ xe với khu vực sự kiện.",
+    "para": 0,
+    "viStart": 12.48,
+    "viEnd": 15.44
+  },
+  {
+    "start": 14.667,
+    "end": 20.11,
+    "text": "Every shop offered a different collectible version of my father-in-law: Christmas ornament Doug, T-shirt Doug, dinner plate Doug, bumper sticker Doug.",
+    "translation": "Mỗi gian hàng lại bày bán một phiên bản sưu tầm khác nhau của bố chồng tôi: Doug đồ trang trí Giáng sinh, Doug áo phông, Doug đĩa ăn tối, Doug miếng dán cản xe.",
+    "para": 0,
+    "viStart": 15.74,
+    "viEnd": 21.94
+  },
+  {
+    "start": 20.41,
+    "end": 26.179,
+    "text": "By the look of it, all the shops had copyrighted the same official photo of Doug, which featured him looking much tanner and younger than he did in real life.",
+    "translation": "Nhìn qua thì có vẻ tất cả các gian hàng đều dùng chung bản quyền một bức ảnh chính thức của ông Doug, bức ảnh khiến ông trông rám nắng và trẻ trung hơn ngoài đời rất nhiều.",
+    "para": 0,
+    "viStart": 22.24,
+    "viEnd": 28.16
+  },
+  {
+    "start": 26.479,
+    "end": 29.866,
+    "text": "Just beyond the souvenir stands, a long line of women and men were waiting for the porta-potties.",
+    "translation": "Ngay phía sau các quầy lưu niệm, một hàng dài đàn ông và phụ nữ đang xếp hàng chờ vào nhà vệ sinh di động.",
+    "para": 0,
+    "viStart": 28.46,
+    "viEnd": 32.5
+  },
+  {
+    "start": 30.166,
+    "end": 37.337,
+    "text": "One woman was wearing plastic sunglasses fashioned to spell out DOUG, her eyes behind the O and the U; another man wore a shirt with a message in big block letters: CIVIL WAR IS COMING.",
+    "translation": "Một người phụ nữ đeo cặp kính râm nhựa tạo hình thành chữ DOUG, đôi mắt bà ta nấp sau chữ O và chữ U; một người đàn ông khác mặc chiếc áo in dòng chữ in hoa to tướng: NỘI CHIẾN ĐANG ĐẾN.",
+    "para": 0,
+    "viStart": 32.8,
+    "viEnd": 39.64
+  },
+  {
+    "start": 37.837,
+    "end": 38.727,
+    "text": "The man’s arms were folded.",
+    "translation": "Người đàn ông khoanh tay trước ngực.",
+    "para": 1,
+    "viStart": 40.14,
+    "viEnd": 41.26
+  },
+  {
+    "start": 39.027,
+    "end": 42.09,
+    "text": "He was making jovial small talk with the DOUG-sunglasses woman in front of him in line.",
+    "translation": "Ông ta đang trò chuyện rôm rả với người phụ nữ đeo kính râm DOUG đứng trước mình trong hàng.",
+    "para": 1,
+    "viStart": 41.56,
+    "viEnd": 45.04
+  },
+  {
+    "start": 42.39,
+    "end": 52.109,
+    "text": "They both looked across the road at something, and I followed their gaze to see a man with a long beard standing on an overturned plastic milk crate, unfurling a poster with a message in all-caps Sharpie: VOTE MILLS TO SAVE THE SOUL OF AMERICA.",
+    "translation": "Cả hai cùng nhìn sang bên kia đường về phía gì đó, và tôi nhìn theo ánh mắt họ thì thấy một người đàn ông râu dài đứng trên một thùng sữa nhựa lật úp, giương cao tấm áp phích viết bằng bút dạ in hoa toàn bộ: BẦU CHO MILLS ĐỂ CỨU RỖI LINH HỒN NƯỚC MỸ.",
+    "para": 1,
+    "viStart": 45.34,
+    "viEnd": 55.02
+  },
+  {
+    "start": 52.409,
+    "end": 54.244,
+    "text": "“Repent!” he shouted to the people who walked past.",
+    "translation": "“Hãy sám hối đi!” ông ta gào lên với những người đi ngang qua.",
+    "para": 1,
+    "viStart": 55.32,
+    "viEnd": 57.8
+  },
+  {
+    "start": 54.544,
+    "end": 59.837,
+    "text": "“For He has set a day when he will judge the world with justice by the man he has appointed—and that man, ladies and gentleman, is Doug Mills!”",
+    "translation": "“Vì Ngài đã ấn định một ngày để phán xét thế gian một cách công bình qua người đàn ông Ngài đã chọn — và người đàn ông đó, thưa quý ông quý bà, chính là Doug Mills!”",
+    "para": 1,
+    "viStart": 58.1,
+    "viEnd": 63.98
+  },
+  {
+    "start": 60.337,
+    "end": 61.543,
+    "text": "The woman in the DOUG sunglasses whooped.",
+    "translation": "Người phụ nữ đeo kính râm DOUG hú lên thích thú.",
+    "para": 2,
+    "viStart": 64.48,
+    "viEnd": 66.56
+  },
+  {
+    "start": 61.843,
+    "end": 66.146,
+    "text": "A group of nearby men in matching motorcycle jackets gave a round of cheers, one man adding, “Hell yeah, brother!”",
+    "translation": "Một nhóm đàn ông mặc áo khoác mô tô giống hệt nhau gần đó hò reo hưởng ứng, một gã hét thêm: “Chuẩn luôn, anh em ơi!”",
+    "para": 2,
+    "viStart": 66.86,
+    "viEnd": 71.62
+  },
+  {
+    "start": 66.646,
+    "end": 68.735,
+    "text": "The man on the milk crate began to shout about the coming plague.",
+    "translation": "Người đàn ông đứng trên thùng sữa bắt đầu gào thét về dịch bệnh sắp ập đến.",
+    "para": 3,
+    "viStart": 72.12,
+    "viEnd": 74.88
+  },
+  {
+    "start": 69.035,
+    "end": 72.049,
+    "text": "“You will hear of wars and rumors of wars, but see to it that you are not alarmed!",
+    "translation": "“Các ngươi sẽ nghe nói về chiến tranh và tin đồn chiến tranh, nhưng hãy giữ mình đừng hoảng loạn!",
+    "para": 3,
+    "viStart": 75.18,
+    "viEnd": 78.58
+  },
+  {
+    "start": 72.349,
+    "end": 74.104,
+    "text": "Such things must happen, but the end is still to come.",
+    "translation": "Những điều ấy tất phải xảy ra, nhưng chưa phải là ngày tận thế đâu.",
+    "para": 3,
+    "viStart": 78.88,
+    "viEnd": 81.52
+  },
+  {
+    "start": 74.404,
+    "end": 76.487,
+    "text": "Nation will rise against nation, and kingdom against kingdom …",
+    "translation": "Dân tộc này sẽ nổi lên chống lại dân tộc khác, vương quốc này chống lại vương quốc khác…",
+    "para": 3,
+    "viStart": 81.82,
+    "viEnd": 85.14
+  },
+  {
+    "start": 76.787,
+    "end": 78.042,
+    "text": "All these are the beginning of birth pains!”",
+    "translation": "Tất cả những điều đó mới chỉ là khởi đầu của cơn đau chuyển dạ thôi!”",
+    "para": 3,
+    "viStart": 85.44,
+    "viEnd": 88.04
+  },
+  {
+    "start": 78.542,
+    "end": 79.521,
+    "text": "There was a tap on my shoulder.",
+    "translation": "Có tiếng vỗ nhẹ lên vai tôi.",
+    "para": 4,
+    "viStart": 88.54,
+    "viEnd": 89.78
+  },
+  {
+    "start": 79.821,
+    "end": 81.599,
+    "text": "I turned around to see Shannon. “Hey,” she said.",
+    "translation": "Tôi quay lại thấy Shannon. “Chào chị,” cô ấy nói.",
+    "para": 4,
+    "viStart": 90.08,
+    "viEnd": 92.08
+  },
+  {
+    "start": 81.899,
+    "end": 82.895,
+    "text": "“That bathroom line was crazy.",
+    "translation": "“Hàng chờ nhà vệ sinh điên rồ thật đấy.",
+    "para": 4,
+    "viStart": 92.38,
+    "viEnd": 93.94
+  },
+  {
+    "start": 83.195,
+    "end": 83.981,
+    "text": "The kids are almost done.",
+    "translation": "Lũ trẻ sắp xong rồi.”",
+    "para": 4,
+    "viStart": 94.24,
+    "viEnd": 95.24
+  },
+  {
+    "start": 84.281,
+    "end": 87.934,
+    "text": "She followed my gaze to the man with the poster, who was now shouting about heroin in the drinking water.",
+    "translation": "Cô ấy nhìn theo ánh mắt tôi về phía người đàn ông cầm áp phích, lúc này đang gào lên về chuyện có heroin trong nước uống.",
+    "para": 4,
+    "viStart": 95.54,
+    "viEnd": 99.9
+  },
+  {
+    "start": 88.234,
+    "end": 89.519,
+    "text": "“Are Doug’s rallies usually like this?”",
+    "translation": "“Các buổi mít tinh của ông Doug lúc nào cũng thế này à?”",
+    "para": 4,
+    "viStart": 100.2,
+    "viEnd": 102.24
+  },
+  {
+    "start": 90.019,
+    "end": 91.147,
+    "text": "“No,” I murmured. “This is new.”",
+    "translation": "“Không,” tôi lẩm bẩm. “Chuyện này mới đấy.”",
+    "para": 5,
+    "viStart": 102.74,
+    "viEnd": 104.42
+  },
+  {
+    "start": 91.647,
+    "end": 95.215,
+    "text": "At that moment, a young mother walked past with her teenage daughter, and I caught half of their conversation.",
+    "translation": "Đúng lúc đó, một bà mẹ trẻ đi ngang qua cùng cô con gái tuổi teen, và tôi nghe lỏm được nửa câu chuyện của họ.",
+    "para": 6,
+    "viStart": 104.92,
+    "viEnd": 109.2
+  },
+  {
+    "start": 95.515,
+    "end": 98.802,
+    "text": "“—well, and if you think about what it means to be living in a city overrun with infected rodents …”",
+    "translation": "“—chà, và nếu nghĩ đến việc phải sống trong một thành phố bị lũ chuột nhiễm bệnh tràn ngập…”",
+    "para": 6,
+    "viStart": 109.5,
+    "viEnd": 112.5
+  },
+  {
+    "start": 99.302,
+    "end": 99.581,
+    "text": "Oh.",
+    "translation": "Ồ.",
+    "para": 7,
+    "viStart": 113.0,
+    "viEnd": 113.36
+  },
+  {
+    "start": 100.081,
+    "end": 101.981,
+    "text": "I cast my gaze across the crowd with renewed awareness.",
+    "translation": "Tôi phóng tầm mắt qua đám đông với một nhận thức mới mẻ.",
+    "para": 8,
+    "viStart": 113.86,
+    "viEnd": 116.1
+  },
+  {
+    "start": 102.281,
+    "end": 107.458,
+    "text": "It felt like I was stepping carefully through the small portal of Caleb’s computer screen and into the strange, alternate universe of his chat rooms.",
+    "translation": "Tôi có cảm giác mình đang thận trọng bước xuyên qua cánh cổng nhỏ bé của màn hình máy tính nhà Caleb để tiến vào vũ trụ song song kỳ dị trong các phòng chat của anh.",
+    "para": 8,
+    "viStart": 116.4,
+    "viEnd": 122.68
+  },
+  {
+    "start": 107.758,
+    "end": 110.464,
+    "text": "So this was who my husband was talking about when he mentioned his online buddies.",
+    "translation": "Hóa ra đây chính là những người chồng tôi vẫn nhắc đến mỗi khi nói về mấy cậu bạn trên mạng của anh.",
+    "para": 8,
+    "viStart": 122.98,
+    "viEnd": 126.82
+  },
+  {
+    "start": 110.764,
+    "end": 113.451,
+    "text": "So these were the things they spoke about: locusts and frogs and rats.",
+    "translation": "Hóa ra đây chính là những thứ họ bàn tán: châu chấu, ếch nhái và chuột bọ.",
+    "para": 8,
+    "viStart": 127.12,
+    "viEnd": 130.12
+  },
+  {
+    "start": 113.751,
+    "end": 114.542,
+    "text": "A great cleansing plague.",
+    "translation": "Một đại dịch thanh tẩy vĩ đại.",
+    "para": 8,
+    "viStart": 130.42,
+    "viEnd": 131.78
+  },
+  {
+    "start": 115.042,
+    "end": 117.252,
+    "text": "It looked like Doug had finally found messaging that resonated.",
+    "translation": "Có vẻ như cuối cùng ông Doug cũng đã tìm ra thông điệp tạo được tiếng vang rồi.",
+    "para": 9,
+    "viStart": 132.28,
+    "viEnd": 135.0
+  },
+  {
+    "start": 117.752,
+    "end": 119.95,
+    "text": "Shannon said, “Did you hear what that woman just said about rats?”",
+    "translation": "Shannon hỏi: “Chị có nghe thấy người phụ nữ kia vừa nói gì về lũ chuột không?”",
+    "para": 10,
+    "viStart": 135.5,
+    "viEnd": 138.38
+  },
+  {
+    "start": 120.45,
+    "end": 123.499,
+    "text": "I breastfed Junebug in the VIP bathroom, then handed her off to Nanny Louise.",
+    "translation": "Tôi cho Junebug bú trong phòng vệ sinh VIP, rồi trao con bé lại cho Nanny Louise.",
+    "para": 11,
+    "viStart": 138.88,
+    "viEnd": 142.12
+  },
+  {
+    "start": 123.799,
+    "end": 128.657,
+    "text": "The nannies left with the children to mill around outside, and Shannon and I returned to the VIP room, which was filled to capacity.",
+    "translation": "Các cô bảo mẫu đưa lũ trẻ ra ngoài đi dạo quanh đó, còn Shannon và tôi quay lại phòng VIP, nơi đã chật kín người.",
+    "para": 11,
+    "viStart": 142.42,
+    "viEnd": 146.98
+  },
+  {
+    "start": 128.957,
+    "end": 130.823,
+    "text": "Each of Doug’s sons was here, along with their families.",
+    "translation": "Tất cả các con trai của ông Doug đều có mặt ở đây cùng gia đình họ.",
+    "para": 11,
+    "viStart": 147.28,
+    "viEnd": 149.84
+  },
+  {
+    "start": 131.123,
+    "end": 133.498,
+    "text": "Doug had his arms opened to me, and I glided into his embrace.",
+    "translation": "Ông Doug dang rộng vòng tay đón tôi, và tôi lướt vào cái ôm của ông.",
+    "para": 11,
+    "viStart": 150.14,
+    "viEnd": 152.82
+  },
+  {
+    "start": 133.798,
+    "end": 136.674,
+    "text": "He gave me a tight hug, then clapped me hard on the back, enough to make me cough.",
+    "translation": "Ông ôm tôi thật chặt rồi vỗ mạnh lên lưng tôi, mạnh đến mức khiến tôi ho sặc sụa.",
+    "para": 11,
+    "viStart": 153.12,
+    "viEnd": 156.36
+  },
+  {
+    "start": 136.974,
+    "end": 138.349,
+    "text": "I stepped back and looked at him curiously.",
+    "translation": "Tôi lùi lại và tò mò nhìn ông.",
+    "para": 11,
+    "viStart": 156.66,
+    "viEnd": 157.9
+  },
+  {
+    "start": 138.649,
+    "end": 141.159,
+    "text": "He’d gotten a facelift, it seemed, and his teeth—had Doug gotten veneers?",
+    "translation": "Trông ông có vẻ vừa đi căng da mặt, còn hàm răng — chẳng lẽ ông Doug vừa đi bọc răng sứ?",
+    "para": 11,
+    "viStart": 158.2,
+    "viEnd": 161.6
+  },
+  {
+    "start": 141.659,
+    "end": 142.984,
+    "text": "“Great to have you,” he said strangely.",
+    "translation": "“Thật tuyệt khi có các con ở đây,” ông nói với giọng kỳ lạ.",
+    "para": 12,
+    "viStart": 162.1,
+    "viEnd": 164.42
+  },
+  {
+    "start": 143.284,
+    "end": 143.9,
+    "text": "“All of you, really.",
+    "translation": "“Tất cả các con, thật đấy.”",
+    "para": 12,
+    "viStart": 164.72,
+    "viEnd": 165.92
+  },
+  {
+    "start": 144.2,
+    "end": 146.478,
+    "text": "He spun in a low circle. “Wonderful, wonderful, wonderful.",
+    "translation": "Ông xoay một vòng nhỏ. “Tuyệt vời, tuyệt vời, tuyệt vời.”",
+    "para": 12,
+    "viStart": 166.22,
+    "viEnd": 168.5
+  },
+  {
+    "start": 146.778,
+    "end": 149.064,
+    "text": "He pointed at Amelia. “You hungry, sweetheart? Need a water?”",
+    "translation": "Ông chỉ tay về phía bà Amelia. “Em có đói không, em yêu? Có cần nước không?”",
+    "para": 12,
+    "viStart": 168.8,
+    "viEnd": 172.32
+  },
+  {
+    "start": 149.564,
+    "end": 153.313,
+    "text": "Amelia was sitting in a folding chair in a tangerine-colored pantsuit that looked two sizes too big.",
+    "translation": "Bà Amelia đang ngồi trên một chiếc ghế gấp, mặc bộ vest quần màu cam quýt trông rộng hơn người hai cỡ.",
+    "para": 13,
+    "viStart": 172.82,
+    "viEnd": 176.74
+  },
+  {
+    "start": 153.613,
+    "end": 154.885,
+    "text": "She looked like a shriveled-up piece of fruit.",
+    "translation": "Bà trông như một quả trái cây héo quắt.",
+    "para": 13,
+    "viStart": 177.04,
+    "viEnd": 178.36
+  },
+  {
+    "start": 155.185,
+    "end": 156.155,
+    "text": "Puckered and collapsing inward.",
+    "translation": "Nhăn nheo và co rúm vào trong.",
+    "para": 13,
+    "viStart": 178.66,
+    "viEnd": 179.9
+  },
+  {
+    "start": 156.455,
+    "end": 157.351,
+    "text": "“I’m fine,” she rasped.",
+    "translation": "“Em ổn,” bà khàn giọng đáp.",
+    "para": 13,
+    "viStart": 180.2,
+    "viEnd": 181.24
+  },
+  {
+    "start": 157.651,
+    "end": 161.109,
+    "text": "For a moment I saw not a face but a skull, a pile of bones beneath a worn canvas of skin.",
+    "translation": "Trong một khoảnh khắc, tôi không thấy một khuôn mặt mà thấy một hộp sọ, một đống xương bên dưới tấm vải da sờn cũ.",
+    "para": 13,
+    "viStart": 181.54,
+    "viEnd": 185.54
+  },
+  {
+    "start": 161.409,
+    "end": 165.346,
+    "text": "She looked like she was starving to death; like she was weeks into a hunger strike, but her warden had yet to notice.",
+    "translation": "Bà trông như đang chết đói; như thể bà đã tuyệt thực nhiều tuần liền mà cai ngục vẫn chưa hề hay biết.",
+    "para": 13,
+    "viStart": 185.84,
+    "viEnd": 189.64
+  },
+  {
+    "start": 165.846,
+    "end": 168.176,
+    "text": "“Jonathan,” Doug called to one of the security guards by the door.",
+    "translation": "“Jonathan,” ông Doug gọi một nhân viên an ninh đứng cạnh cửa.",
+    "para": 14,
+    "viStart": 190.14,
+    "viEnd": 192.34
+  },
+  {
+    "start": 168.476,
+    "end": 169.263,
+    "text": "“Get Amelia some water.”",
+    "translation": "“Lấy cho bà Amelia chút nước.”",
+    "para": 14,
+    "viStart": 192.64,
+    "viEnd": 193.88
+  },
+  {
+    "start": 169.763,
+    "end": 172.304,
+    "text": "I’d never seen Doug like this. So nervous. So—anticipatory.",
+    "translation": "Tôi chưa từng thấy ông Doug như thế này bao giờ. Quá căng thẳng. Quá — hồi hộp chờ đợi.",
+    "para": 15,
+    "viStart": 194.38,
+    "viEnd": 197.74
+  },
+  {
+    "start": 172.604,
+    "end": 173.571,
+    "text": "Not that I didn’t understand.",
+    "translation": "Không phải là tôi không hiểu.",
+    "para": 15,
+    "viStart": 198.04,
+    "viEnd": 199.12
+  },
+  {
+    "start": 173.871,
+    "end": 180.845,
+    "text": "After years of preparation, Doug was about to step into the skin of another person, and he was going to have to hold that costume together—not just for the rest of the night, but for the next year.",
+    "translation": "Sau nhiều năm chuẩn bị, ông Doug sắp bước vào lớp da của một con người khác, và ông sẽ phải giữ cho bộ trang phục đó không tuột ra — không chỉ suốt phần còn lại của đêm nay, mà suốt cả năm tới.",
+    "para": 15,
+    "viStart": 199.42,
+    "viEnd": 206.46
+  },
+  {
+    "start": 181.145,
+    "end": 182.172,
+    "text": "The next five years, if he won.",
+    "translation": "Năm năm tới, nếu ông đắc cử.",
+    "para": 15,
+    "viStart": 206.76,
+    "viEnd": 208.16
+  },
+  {
+    "start": 182.472,
+    "end": 184.109,
+    "text": "The next nine, if you factored in a second term.",
+    "translation": "Chín năm tới, nếu tính thêm nhiệm kỳ thứ hai.",
+    "para": 15,
+    "viStart": 208.46,
+    "viEnd": 210.3
+  },
+  {
+    "start": 184.409,
+    "end": 188.112,
+    "text": "It occurred to me that I might be the only person in the room who understood that feeling as acutely as Doug did.",
+    "translation": "Tôi chợt nhận ra mình có lẽ là người duy nhất trong căn phòng này thấu hiểu cảm giác đó sâu sắc ngang bằng ông Doug.",
+    "para": 15,
+    "viStart": 210.6,
+    "viEnd": 214.92
+  },
+  {
+    "start": 188.412,
+    "end": 191.348,
+    "text": "I wondered if he would survive the ordeal or die of exhaustion from the effort.",
+    "translation": "Tôi tự hỏi liệu ông sẽ sống sót qua thử thách này hay sẽ chết vì kiệt sức trước nỗ lực ấy.",
+    "para": 15,
+    "viStart": 215.22,
+    "viEnd": 218.82
+  },
+  {
+    "start": 191.848,
+    "end": 194.19,
+    "text": "“It’s a big day, Dad,” one of the brothers said. “An exciting day.”",
+    "translation": "“Hôm nay là một ngày trọng đại, bố ạ,” một trong mấy người anh trai lên tiếng. “Một ngày đầy hứng khởi.”",
+    "para": 16,
+    "viStart": 219.32,
+    "viEnd": 223.24
+  },
+  {
+    "start": 194.69,
+    "end": 196.679,
+    "text": "“The beginning of a great adventure,” one of the wives added.",
+    "translation": "“Khởi đầu của một chuyến phiêu lưu vĩ đại,” một trong mấy cô con dâu nói thêm.",
+    "para": 17,
+    "viStart": 223.74,
+    "viEnd": 226.66
+  },
+  {
+    "start": 197.179,
+    "end": 199.747,
+    "text": "Doug nodded slowly at his boys, his face frozen in a joyless grin.",
+    "translation": "Ông Doug chậm rãi gật đầu với các con trai, gương mặt đông cứng trong nụ cười nhăn nhở không chút niềm vui.",
+    "para": 18,
+    "viStart": 227.16,
+    "viEnd": 230.8
+  },
+  {
+    "start": 200.047,
+    "end": 201.605,
+    "text": "“Big day,” he repeated. “Absolutely.",
+    "translation": "“Ngày trọng đại,” ông lặp lại. “Hoàn toàn đúng.",
+    "para": 18,
+    "viStart": 231.1,
+    "viEnd": 232.94
+  },
+  {
+    "start": 201.905,
+    "end": 205.613,
+    "text": "And you know: we’ve done it all, the testing and the surveys and the studies, and we know it’s the right time.",
+    "translation": "Và các con biết đấy: chúng ta đã làm đủ mọi thứ rồi, thử nghiệm, khảo sát, nghiên cứu, và chúng ta biết đây là thời điểm thích hợp.”",
+    "para": 18,
+    "viStart": 233.24,
+    "viEnd": 238.44
+  },
+  {
+    "start": 205.913,
+    "end": 206.685,
+    "text": "His lips stretched wider.",
+    "translation": "Đôi môi ông kéo giãn rộng hơn.",
+    "para": 18,
+    "viStart": 238.74,
+    "viEnd": 239.98
+  },
+  {
+    "start": 206.985,
+    "end": 207.582,
+    "text": "“And if it isn’t—”",
+    "translation": "“Còn nếu không phải—”",
+    "para": 18,
+    "viStart": 240.28,
+    "viEnd": 241.08
+  },
+  {
+    "start": 208.082,
+    "end": 209.815,
+    "text": "“Don’t say that, Dad,” two brothers said at once.",
+    "translation": "“Đừng nói thế, bố,” hai người anh trai đồng thanh ngắt lời.",
+    "para": 19,
+    "viStart": 241.58,
+    "viEnd": 243.86
+  },
+  {
+    "start": 210.315,
+    "end": 211.514,
+    "text": "But Doug seemed not to have heard them.",
+    "translation": "Nhưng ông Doug dường như chẳng nghe thấy họ nói gì.",
+    "para": 20,
+    "viStart": 244.36,
+    "viEnd": 246.36
+  },
+  {
+    "start": 211.814,
+    "end": 212.638,
+    "text": "He sat down with a groan.",
+    "translation": "Ông rên lên một tiếng rồi ngồi phịch xuống.",
+    "para": 20,
+    "viStart": 246.66,
+    "viEnd": 248.14
+  },
+  {
+    "start": 212.938,
+    "end": 214.278,
+    "text": "He looked suddenly like he might throw up.",
+    "translation": "Trông ông đột nhiên như sắp nôn thốc nôn tháo.",
+    "para": 20,
+    "viStart": 248.44,
+    "viEnd": 250.24
+  },
+  {
+    "start": 214.778,
+    "end": 215.376,
+    "text": "The room was still.",
+    "translation": "Căn phòng lặng phắc.",
+    "para": 21,
+    "viStart": 250.74,
+    "viEnd": 251.5
+  },
+  {
+    "start": 215.876,
+    "end": 218.391,
+    "text": "“Really,” Doug said suddenly, “it doesn’t matter if I win or I lose.",
+    "translation": "“Thật ra,” ông Doug đột ngột lên tiếng, “bố thắng hay thua cũng chẳng quan trọng.",
+    "para": 22,
+    "viStart": 252.0,
+    "viEnd": 254.96
+  },
+  {
+    "start": 218.691,
+    "end": 220.462,
+    "text": "Same organizations funding everyone. Creeps.",
+    "translation": "Vẫn là mấy tổ chức đó tài trợ cho tất cả mọi người thôi. Lũ gớm ghiếc.",
+    "para": 22,
+    "viStart": 255.26,
+    "viEnd": 258.02
+  },
+  {
+    "start": 220.762,
+    "end": 224.065,
+    "text": "I told them, if you want to see me win, give me all the money, but that’s not how they work.",
+    "translation": "Bố đã bảo chúng, nếu muốn thấy tôi thắng thì đưa hết tiền cho tôi, nhưng chúng không vận hành kiểu đó.",
+    "para": 22,
+    "viStart": 258.32,
+    "viEnd": 261.96
+  },
+  {
+    "start": 224.365,
+    "end": 225.492,
+    "text": "They hedge their bets. He sniffed.",
+    "translation": "Chúng chia trứng vào nhiều giỏ.” Ông khịt mũi.",
+    "para": 22,
+    "viStart": 262.26,
+    "viEnd": 263.94
+  },
+  {
+    "start": 225.792,
+    "end": 226.776,
+    "text": "“I’ll get what I want, either way.",
+    "translation": "“Dù thế nào bố cũng sẽ có được thứ mình muốn.",
+    "para": 22,
+    "viStart": 264.24,
+    "viEnd": 266.0
+  },
+  {
+    "start": 227.076,
+    "end": 228.746,
+    "text": "The only difference is if I win, I’ll get the credit.”",
+    "translation": "Khác biệt duy nhất là nếu thắng, bố sẽ được hưởng công trạng.”",
+    "para": 22,
+    "viStart": 266.3,
+    "viEnd": 268.54
+  },
+  {
+    "start": 229.246,
+    "end": 230.465,
+    "text": "“Dad, you’re going to win,” Caleb said.",
+    "translation": "“Bố, bố chắc chắn sẽ thắng mà,” Caleb nói.",
+    "para": 23,
+    "viStart": 269.04,
+    "viEnd": 271.04
+  },
+  {
+    "start": 230.965,
+    "end": 232.969,
+    "text": "Doug looked up, about to say something, and then he froze.",
+    "translation": "Ông Doug ngước lên, định nói gì đó, rồi khựng lại.",
+    "para": 24,
+    "viStart": 271.54,
+    "viEnd": 273.54
+  },
+  {
+    "start": 233.269,
+    "end": 233.923,
+    "text": "He was looking at me.",
+    "translation": "Ông đang nhìn tôi.",
+    "para": 24,
+    "viStart": 273.84,
+    "viEnd": 274.6
+  },
+  {
+    "start": 234.223,
+    "end": 235.261,
+    "text": "No—he was looking at Shannon.",
+    "translation": "Không — ông đang nhìn Shannon.",
+    "para": 24,
+    "viStart": 274.9,
+    "viEnd": 276.14
+  },
+  {
+    "start": 235.561,
+    "end": 236.919,
+    "text": "“Are you—are you filming me right now?”",
+    "translation": "“Cô — cô đang quay phim tôi đấy à?”",
+    "para": 24,
+    "viStart": 276.44,
+    "viEnd": 277.8
+  },
+  {
+    "start": 237.419,
+    "end": 241.538,
+    "text": "She was standing there with her arms folded, her phone tucked flat against her chest in a decidedly strange way.",
+    "translation": "Cô ấy đứng đó khoanh tay, chiếc điện thoại áp phẳng vào ngực theo một tư thế rõ ràng là kỳ quặc.",
+    "para": 25,
+    "viStart": 278.3,
+    "viEnd": 281.98
+  },
+  {
+    "start": 241.838,
+    "end": 243.126,
+    "text": "Her face went white. “Of course not.”",
+    "translation": "Mặt cô ấy tái mét. “Tất nhiên là không rồi ạ.”",
+    "para": 25,
+    "viStart": 282.28,
+    "viEnd": 284.2
+  },
+  {
+    "start": 243.626,
+    "end": 245.548,
+    "text": "“You are,” Doug said incredulously. “You’re filming me.”",
+    "translation": "“Có đấy,” ông Doug nói đầy vẻ không tin nổi. “Cô đang quay phim tôi.”",
+    "para": 26,
+    "viStart": 284.7,
+    "viEnd": 287.54
+  },
+  {
+    "start": 246.048,
+    "end": 248.577,
+    "text": "In the next moment, half a dozen bodies lunged toward Shannon, toward me.",
+    "translation": "Ngay khoảnh khắc tiếp theo, nửa tá người lao về phía Shannon, về phía tôi.",
+    "para": 27,
+    "viStart": 288.04,
+    "viEnd": 290.88
+  },
+  {
+    "start": 248.877,
+    "end": 253.919,
+    "text": "In a flash of instinct, or maybe possession, I stepped forward too, so that I was standing directly in front of Shannon, blocking the path.",
+    "translation": "Trong một tia chớp bản năng, hay có lẽ là sự nhập hồn nào đó, tôi cũng bước vọt lên trước, đứng chắn ngay trước mặt Shannon, chặn đường họ lại.",
+    "para": 27,
+    "viStart": 291.18,
+    "viEnd": 296.74
+  },
+  {
+    "start": 254.219,
+    "end": 255.276,
+    "text": "“She works for me,” I hissed.",
+    "translation": "“Cô ấy làm việc cho con,” tôi rít lên.",
+    "para": 27,
+    "viStart": 297.04,
+    "viEnd": 298.48
+  },
+  {
+    "start": 255.576,
+    "end": 256.501,
+    "text": "“She films all the time.",
+    "translation": "“Cô ấy lúc nào cũng quay phim.",
+    "para": 27,
+    "viStart": 298.78,
+    "viEnd": 299.98
+  },
+  {
+    "start": 256.801,
+    "end": 257.911,
+    "text": "The footage isn’t going anywhere.”",
+    "translation": "Đoạn phim sẽ không đi đâu cả.”",
+    "para": 27,
+    "viStart": 300.28,
+    "viEnd": 301.44
+  },
+  {
+    "start": 258.411,
+    "end": 260.729,
+    "text": "At that moment, a young man in a suit stepped into the room. “Sir?",
+    "translation": "Đúng lúc đó, một thanh niên mặc vest bước vào phòng. “Thưa ngài?",
+    "para": 28,
+    "viStart": 301.94,
+    "viEnd": 304.38
+  },
+  {
+    "start": 261.029,
+    "end": 261.984,
+    "text": "They’re announcing you in five.”",
+    "translation": "Năm phút nữa họ sẽ giới thiệu ngài ra sân khấu.”",
+    "para": 28,
+    "viStart": 304.68,
+    "viEnd": 306.64
+  },
+  {
+    "start": 262.484,
+    "end": 265.675,
+    "text": "Doug stood up. His face was set in an expression of grimly terrified determination.",
+    "translation": "Ông Doug đứng dậy. Gương mặt ông đanh lại với vẻ quyết tâm u ám đầy sợ hãi.",
+    "para": 29,
+    "viStart": 307.14,
+    "viEnd": 310.1
+  },
+  {
+    "start": 265.975,
+    "end": 267.081,
+    "text": "“All righty,” he said quietly.",
+    "translation": "“Được rồi,” ông khẽ nói.",
+    "para": 29,
+    "viStart": 310.4,
+    "viEnd": 311.52
+  },
+  {
+    "start": 267.381,
+    "end": 269.044,
+    "text": "He looked like he was preparing for the electric chair.",
+    "translation": "Trông ông hệt như đang chuẩn bị bước lên ghế điện.",
+    "para": 29,
+    "viStart": 311.82,
+    "viEnd": 313.62
+  },
+  {
+    "start": 269.544,
+    "end": 272.151,
+    "text": "As the final round of good lucks to Doug ensued, I flashed a look at Shannon.",
+    "translation": "Khi loạt lời chúc may mắn cuối cùng dành cho ông Doug vang lên, tôi liếc nhanh sang Shannon.",
+    "para": 30,
+    "viStart": 314.12,
+    "viEnd": 317.52
+  },
+  {
+    "start": 272.451,
+    "end": 273.444,
+    "text": "She mouthed to me, It’s fine.",
+    "translation": "Cô ấy mấp máy môi với tôi: Không sao đâu.",
+    "para": 30,
+    "viStart": 317.82,
+    "viEnd": 319.78
+  },
+  {
+    "start": 273.944,
+    "end": 277.226,
+    "text": "Right as Doug was leaving the room, Amelia said from the corner, “Knock ’em dead, sweetheart!",
+    "translation": "Đúng lúc ông Doug bước ra khỏi phòng, bà Amelia nói vọng ra từ góc phòng: “Hạ gục bọn họ đi, anh yêu!”",
+    "para": 31,
+    "viStart": 320.28,
+    "viEnd": 324.28
+  },
+  {
+    "start": 277.526,
+    "end": 284.932,
+    "text": "Doug threw up a hand in response, and then he was gone, and all of us were standing there, like a storage room of puppets, eyes blinking wide at one another while we waited for the sudden crush of dark.",
+    "translation": "Ông Doug giơ tay đáp lại rồi khuất bóng, bỏ lại tất cả chúng tôi đứng đó như một nhà kho chứa đầy những con rối, mắt mở to chớp chớp nhìn nhau trong lúc chờ đợi màn đêm đột ngột ập xuống.",
+    "para": 31,
+    "viStart": 324.58,
+    "viEnd": 331.54
+  },
+  {
+    "start": 285.432,
+    "end": 288.567,
+    "text": "“America! Doug roared a minute later, his voice echoing through a thousand speakers.",
+    "translation": "“Nước Mỹ ơi!” Một phút sau tiếng ông Doug gầm vang, giọng ông dội lại qua hàng nghìn chiếc loa.",
+    "para": 32,
+    "viStart": 332.04,
+    "viEnd": 335.72
+  },
+  {
+    "start": 288.867,
+    "end": 290.064,
+    "text": "“How long have we waited for a new dawn?”",
+    "translation": "“Chúng ta đã phải chờ đợi một bình minh mới suốt bao lâu rồi?”",
+    "para": 32,
+    "viStart": 336.02,
+    "viEnd": 338.26
+  },
+  {
+    "start": 290.564,
+    "end": 295.891,
+    "text": "Later that night, news panels and editorial boards alike would agree: it was the kind of flawless moment that reinvigorates a dying campaign.",
+    "translation": "Tối muộn hôm đó, cả các hội đồng bình luận tin tức lẫn các ban biên tập đều đồng tình: đó là kiểu khoảnh khắc hoàn hảo đủ sức hồi sinh một chiến dịch đang hấp hối.",
+    "para": 33,
+    "viStart": 338.76,
+    "viEnd": 345.0
+  },
+  {
+    "start": 296.191,
+    "end": 297.081,
+    "text": "Doug was a roaring triumph.",
+    "translation": "Ông Doug đã có một chiến thắng vang dội.",
+    "para": 33,
+    "viStart": 345.3,
+    "viEnd": 346.82
+  },
+  {
+    "start": 297.381,
+    "end": 299.2,
+    "text": "Exactly the kind of man to put this country back on track.",
+    "translation": "Chính xác là mẫu người đàn ông sẽ đưa đất nước này trở lại đúng quỹ đạo.",
+    "para": 33,
+    "viStart": 347.12,
+    "viEnd": 349.96
+  },
+  {
+    "start": 299.5,
+    "end": 300.656,
+    "text": "And his family—weren’t they lovely?",
+    "translation": "Còn gia đình ông — chẳng phải họ thật đáng yêu sao?",
+    "para": 33,
+    "viStart": 350.26,
+    "viEnd": 352.14
+  },
+  {
+    "start": 301.156,
+    "end": 304.079,
+    "text": "Natalie I just saw u at your dad’s campaign rally and youare so pretty in person!",
+    "translation": "Natalie em vừa thấy chị ở buổi mít tinh của bố chị ngoài đời chị xinh dã man luôn!",
+    "para": 34,
+    "viStart": 352.64,
+    "viEnd": 355.72
+  },
+  {
+    "start": 304.579,
+    "end": 305.781,
+    "text": "OBSESSED WITHTHE MILLS FAMILY OMG",
+    "translation": "MÊ GIA ĐÌNH NHÀ MILLS QUÁ ĐI TRỜI ƠI",
+    "para": 35,
+    "viStart": 356.22,
+    "viEnd": 357.78
+  },
+  {
+    "start": 306.281,
+    "end": 308.344,
+    "text": "Do u have anything to say about ur father-in-law’s speech tonight???",
+    "translation": "Chị có điều gì muốn nói về bài phát biểu tối nay của bố chồng chị không???",
+    "para": 36,
+    "viStart": 358.28,
+    "viEnd": 360.8
+  },
+  {
+    "start": 308.844,
+    "end": 309.666,
+    "text": "Wait is she a nazi lol",
+    "translation": "Khoan đã bà này là phát xít à haha",
+    "para": 37,
+    "viStart": 361.3,
+    "viEnd": 362.94
+  },
+  {
+    "start": 310.166,
+    "end": 312.556,
+    "text": "It seems like anyone can be called a nazi these days for anything!!!!",
+    "translation": "Dạo này hễ làm cái gì cũng bị gọi là phát xít được hết trơn!!!!",
+    "para": 38,
+    "viStart": 363.44,
+    "viEnd": 365.8
+  },
+  {
+    "start": 312.856,
+    "end": 316.028,
+    "text": "No one can just celebrate traditional femininity anymore without being called a nazi!!!!",
+    "translation": "Giờ chẳng ai được quyền tôn vinh nét nữ tính truyền thống nữa mà không bị chụp mũ phát xít!!!!",
+    "para": 38,
+    "viStart": 366.1,
+    "viEnd": 369.3
+  },
+  {
+    "start": 316.328,
+    "end": 320.372,
+    "text": "You cannot acknowldege the basic facts of the invazion of our borders with out sum fucking whore saying youre a—",
+    "translation": "Không thể thừa nhận sự thật cơ bản về cuộc xâm lăng biên giới mà không bị con điếm nào đó chửi là—",
+    "para": 38,
+    "viStart": 369.6,
+    "viEnd": 373.12
+  },
+  {
+    "start": 320.872,
+    "end": 328.257,
+    "text": "Two hours later, we were walking back to the car, moving in a slow march along with the crowd, people with folding chairs and soup thermoses and rolled-up Confederate flags tucked under their armpits.",
+    "translation": "Hai tiếng sau, chúng tôi đi bộ quay lại bãi xe, nhích từng bước chậm rãi hòa cùng dòng người mang theo ghế gấp, bình giữ nhiệt đựng súp và những lá cờ Liên minh miền Nam cuộn tròn kẹp dưới nách.",
+    "para": 39,
+    "viStart": 373.62,
+    "viEnd": 380.38
+  },
+  {
+    "start": 328.557,
+    "end": 330.334,
+    "text": "“That was terrifying,” Shannon said quietly next to me.",
+    "translation": "“Kinh khủng thật đấy,” Shannon khẽ nói bên cạnh tôi.",
+    "para": 39,
+    "viStart": 380.68,
+    "viEnd": 382.72
+  },
+  {
+    "start": 330.834,
+    "end": 332.1,
+    "text": "I laughed crisply. “You’re telling me.",
+    "translation": "Tôi cười giòn tan. “Cô còn phải nói.",
+    "para": 40,
+    "viStart": 383.22,
+    "viEnd": 384.74
+  },
+  {
+    "start": 332.4,
+    "end": 333.467,
+    "text": "Try being legally bound to him.”",
+    "translation": "Thử bị trói buộc về mặt pháp lý với ông ấy xem.”",
+    "para": 40,
+    "viStart": 385.04,
+    "viEnd": 386.92
+  },
+  {
+    "start": 333.967,
+    "end": 335.355,
+    "text": "“No. Natalie, that speech was terrifying.",
+    "translation": "“Không. Natalie, bài phát biểu đó thực sự kinh khủng.",
+    "para": 41,
+    "viStart": 387.42,
+    "viEnd": 389.7
+  },
+  {
+    "start": 335.655,
+    "end": 340.268,
+    "text": "I mean, I know your father-in-law is … intense, I always knew he was intense, but that was—don’t you think that was different?”",
+    "translation": "Ý em là, em biết bố chồng chị… dữ dội, em luôn biết ông ấy dữ dội, nhưng chuyện vừa rồi — chị không thấy nó khác hẳn sao?”",
+    "para": 41,
+    "viStart": 390.0,
+    "viEnd": 395.2
+  },
+  {
+    "start": 340.768,
+    "end": 341.455,
+    "text": "I looked behind me.",
+    "translation": "Tôi ngoái lại nhìn phía sau.",
+    "para": 42,
+    "viStart": 395.7,
+    "viEnd": 396.74
+  },
+  {
+    "start": 341.755,
+    "end": 346.036,
+    "text": "Caleb was walking with his brothers, the excitement of the night having afforded a brief moment of shared camaraderie with them.",
+    "translation": "Caleb đang đi cùng các anh trai, sự phấn khích của buổi tối đã mang lại một khoảnh khắc gắn kết ngắn ngủi giữa họ.",
+    "para": 42,
+    "viStart": 397.04,
+    "viEnd": 401.36
+  },
+  {
+    "start": 346.336,
+    "end": 348.354,
+    "text": "The nannies were about a hundred feet away from us with the kids.",
+    "translation": "Các cô bảo mẫu đang đi cách chúng tôi khoảng một trăm feet cùng lũ trẻ.",
+    "para": 42,
+    "viStart": 401.66,
+    "viEnd": 404.1
+  },
+  {
+    "start": 348.654,
+    "end": 350.403,
+    "text": "Clementine was getting a piggyback ride from Aimee.",
+    "translation": "Clementine đang được Aimee cõng trên lưng.",
+    "para": 42,
+    "viStart": 404.4,
+    "viEnd": 406.04
+  },
+  {
+    "start": 350.703,
+    "end": 357.508,
+    "text": "Louise had Junebug strapped to her chest and was saying something to one of the littles—I couldn’t see through the crowd—and from her expression, I could tell that the child was crying.",
+    "translation": "Louise địu Junebug trước ngực và đang nói gì đó với một trong mấy đứa nhỏ — tôi không nhìn rõ qua đám đông — nhưng qua nét mặt cô ấy, tôi đoán được đứa bé đang khóc.",
+    "para": 42,
+    "viStart": 406.34,
+    "viEnd": 412.46
+  },
+  {
+    "start": 358.008,
+    "end": 358.393,
+    "text": "“Natalie.”",
+    "translation": "“Natalie.”",
+    "para": 43,
+    "viStart": 412.96,
+    "viEnd": 413.52
+  },
+  {
+    "start": 358.893,
+    "end": 360.183,
+    "text": "I turned back to face Shannon. “What?”",
+    "translation": "Tôi quay lại đối diện với Shannon. “Gì thế?”",
+    "para": 44,
+    "viStart": 414.02,
+    "viEnd": 415.7
+  },
+  {
+    "start": 360.683,
+    "end": 361.52,
+    "text": "“Tell me what you’re thinking!",
+    "translation": "“Nói em nghe xem chị đang nghĩ gì đi!",
+    "para": 45,
+    "viStart": 416.2,
+    "viEnd": 417.88
+  },
+  {
+    "start": 361.82,
+    "end": 363.445,
+    "text": "About”—she gestured wildly here—“all of this!”",
+    "translation": "Về” — cô ấy vung tay cuống cuồng — “tất cả những chuyện này!”",
+    "para": 45,
+    "viStart": 418.18,
+    "viEnd": 420.38
+  },
+  {
+    "start": 363.945,
+    "end": 365.429,
+    "text": "I sighed. Tried to think back on the speech.",
+    "translation": "Tôi thở dài. Cố nhớ lại bài phát biểu.",
+    "para": 46,
+    "viStart": 420.88,
+    "viEnd": 422.68
+  },
+  {
+    "start": 365.729,
+    "end": 366.732,
+    "text": "Something something coastal cities.",
+    "translation": "Mấy thứ gì đó về các thành phố ven biển.",
+    "para": 46,
+    "viStart": 422.98,
+    "viEnd": 424.5
+  },
+  {
+    "start": 367.032,
+    "end": 368.333,
+    "text": "The world, so clearly losing its way.",
+    "translation": "Thế giới rõ ràng đang đánh mất phương hướng.",
+    "para": 46,
+    "viStart": 424.8,
+    "viEnd": 426.36
+  },
+  {
+    "start": 368.633,
+    "end": 379.666,
+    "text": "Nuclear families disintegrating, and the children—the children, my mother gasped in memory, the children, the children!—and the women, and certainly the men, but Doug had spoken so quickly, and the speaker system, echoing and reverberating in on itself, had warped everything so quickly.",
+    "translation": "Gia đình hạt nhân đang tan rã, và lũ trẻ — lũ trẻ, mẹ tôi thảng thốt trong ký ức, lũ trẻ, lũ trẻ! — rồi phụ nữ, và chắc chắn là cả đàn ông, nhưng ông Doug nói nhanh quá, còn hệ thống loa thì vang vọng dội ngược vào nhau, bóp méo mọi thứ quá nhanh.",
+    "para": 46,
+    "viStart": 426.66,
+    "viEnd": 436.54
+  },
+  {
+    "start": 379.966,
+    "end": 381.239,
+    "text": "America, Doug roared in my head still.",
+    "translation": "Nước Mỹ, tiếng ông Doug vẫn còn gầm vang trong đầu tôi.",
+    "para": 46,
+    "viStart": 436.84,
+    "viEnd": 439.0
+  },
+  {
+    "start": 381.539,
+    "end": 384.446,
+    "text": "America, America—how long have we—how long till we—America—oh, where are You?",
+    "translation": "Nước Mỹ, nước Mỹ — chúng ta đã bao lâu rồi — còn bao lâu nữa chúng ta mới — nước Mỹ — ôi, Ngài đang ở đâu?",
+    "para": 46,
+    "viStart": 439.3,
+    "viEnd": 443.94
+  },
+  {
+    "start": 384.946,
+    "end": 387.668,
+    "text": "It was a combination of a thousand conversations I’d heard throughout my life.",
+    "translation": "Đó là sự kết hợp của hàng nghìn cuộc trò chuyện tôi từng nghe suốt đời mình.",
+    "para": 47,
+    "viStart": 444.44,
+    "viEnd": 447.12
+  },
+  {
+    "start": 387.968,
+    "end": 391.686,
+    "text": "The only difference, in my mind, was that it had been dumbed down a bit, and maybe sharpened at the tip.",
+    "translation": "Điểm khác biệt duy nhất, trong tâm trí tôi, là nó đã được làm cho đơn giản hóa đi một chút, và có lẽ được mài sắc hơn ở phần mũi nhọn.",
+    "para": 47,
+    "viStart": 447.42,
+    "viEnd": 452.82
+  },
+  {
+    "start": 392.186,
+    "end": 394.462,
+    "text": "“He’s going to win, Natalie,” Shannon said, when I didn’t say anything.",
+    "translation": "“Ông ấy sẽ thắng đấy, Natalie,” Shannon nói khi thấy tôi không đáp.",
+    "para": 48,
+    "viStart": 453.32,
+    "viEnd": 456.24
+  },
+  {
+    "start": 394.762,
+    "end": 395.681,
+    "text": "“You do realize that, right?",
+    "translation": "“Chị nhận ra điều đó chứ?",
+    "para": 48,
+    "viStart": 456.54,
+    "viEnd": 457.46
+  },
+  {
+    "start": 395.981,
+    "end": 396.704,
+    "text": "That he’s going to win?”",
+    "translation": "Rằng ông ấy sẽ thắng cử?”",
+    "para": 48,
+    "viStart": 457.76,
+    "viEnd": 458.88
+  },
+  {
+    "start": 397.204,
+    "end": 397.889,
+    "text": "I rolled my eyes.",
+    "translation": "Tôi đảo mắt.",
+    "para": 49,
+    "viStart": 459.38,
+    "viEnd": 459.94
+  },
+  {
+    "start": 398.189,
+    "end": 400.238,
+    "text": "“It’s a performance, Shannon. It’s political theater. Not real.”",
+    "translation": "“Chỉ là một màn trình diễn thôi, Shannon. Kịch trường chính trị ấy mà. Không phải thật đâu.”",
+    "para": 49,
+    "viStart": 460.24,
+    "viEnd": 464.0
+  },
+  {
+    "start": 400.738,
+    "end": 402.027,
+    "text": "“How is a political election not real?”",
+    "translation": "“Làm sao một cuộc bầu cử chính trị lại không phải thật được?”",
+    "para": 50,
+    "viStart": 464.5,
+    "viEnd": 466.7
+  },
+  {
+    "start": 402.527,
+    "end": 406.776,
+    "text": "“I don’t mean that, I just mean”—I gestured at the crowd around us—“all of this. The showmanship. The bravado.”",
+    "translation": "“Tôi không có ý đó, ý tôi chỉ là” — tôi khoát tay về phía đám đông xung quanh — “tất cả những thứ này. Màn phô trương. Sự huênh hoang.”",
+    "para": 51,
+    "viStart": 467.2,
+    "viEnd": 472.6
+  },
+  {
+    "start": 407.276,
+    "end": 409.399,
+    "text": "“Do you honestly think there are no consequences to performance?”",
+    "translation": "“Chị thực sự nghĩ màn trình diễn không để lại hậu quả nào sao?”",
+    "para": 52,
+    "viStart": 473.1,
+    "viEnd": 475.26
+  },
+  {
+    "start": 409.899,
+    "end": 412.156,
+    "text": "“Listen. You’ve known from the very start who my father-in-law is—”",
+    "translation": "“Nghe này. Cô đã biết bố chồng tôi là ai ngay từ đầu rồi—”",
+    "para": 53,
+    "viStart": 475.76,
+    "viEnd": 478.28
+  },
+  {
+    "start": 412.656,
+    "end": 414.65,
+    "text": "“Right,” she snapped, “but the person I haven’t known is you.”",
+    "translation": "“Đúng,” cô ấy cắt ngang đầy gay gắt, “nhưng người mà em chưa biết rõ chính là chị.”",
+    "para": 54,
+    "viStart": 478.78,
+    "viEnd": 481.74
+  },
+  {
+    "start": 415.15,
+    "end": 416.02,
+    "text": "I paused. Looked at her.",
+    "translation": "Tôi khựng lại. Nhìn cô ấy.",
+    "para": 55,
+    "viStart": 482.24,
+    "viEnd": 483.36
+  },
+  {
+    "start": 416.52,
+    "end": 419.124,
+    "text": "“These people are talking about the same bullshit Caleb talks about,” Shannon said.",
+    "translation": "“Những người này đang nói đúng mấy thứ nhảm nhí mà Caleb vẫn nói,” Shannon nói.",
+    "para": 56,
+    "viStart": 483.86,
+    "viEnd": 486.9
+  },
+  {
+    "start": 419.424,
+    "end": 420.332,
+    "text": "“All that crap about rats.",
+    "translation": "“Cả đống rác rưởi về lũ chuột.",
+    "para": 56,
+    "viStart": 487.2,
+    "viEnd": 488.48
+  },
+  {
+    "start": 420.632,
+    "end": 423.276,
+    "text": "And then what Doug said onstage, about returning to the ‘days of Yesteryear.",
+    "translation": "Và cả những gì ông Doug nói trên sân khấu, về việc quay trở lại ‘những ngày xưa cũ Yesteryear’.",
+    "para": 56,
+    "viStart": 488.78,
+    "viEnd": 492.26
+  },
+  {
+    "start": 423.576,
+    "end": 425.702,
+    "text": "He was practically quoting your Instagram captions word for word.”",
+    "translation": "Ông ấy gần như trích dẫn nguyên văn từng chữ trong các dòng chú thích Instagram của chị đấy.”",
+    "para": 56,
+    "viStart": 492.56,
+    "viEnd": 495.76
+  },
+  {
+    "start": 426.202,
+    "end": 428.521,
+    "text": "“I don’t know what you’re talking about,” I said immediately, and I didn’t.",
+    "translation": "“Tôi chẳng hiểu cô đang nói cái gì cả,” tôi đáp ngay lập tức, và quả thật tôi không hiểu.",
+    "para": 57,
+    "viStart": 496.26,
+    "viEnd": 499.58
+  },
+  {
+    "start": 428.821,
+    "end": 436.294,
+    "text": "I’d noticed how Doug was changing his messaging to fit the atmosphere of Caleb’s forums, of course I’d noticed that—but I hadn’t noticed, hadn’t even considered, that he would ever be plagiarizing from me.",
+    "translation": "Tôi có nhận ra ông Doug đang thay đổi thông điệp cho hợp với bầu không khí trên mấy diễn đàn của Caleb, tất nhiên tôi có nhận ra — nhưng tôi chưa từng nhận ra, thậm chí chưa từng nghĩ tới khả năng ông ấy lại đi đạo văn của tôi.",
+    "para": 57,
+    "viStart": 499.88,
+    "viEnd": 508.32
+  },
+  {
+    "start": 436.794,
+    "end": 437.513,
+    "text": "He couldn’t possibly.",
+    "translation": "Ông ấy không thể nào làm thế được.",
+    "para": 58,
+    "viStart": 508.82,
+    "viEnd": 510.1
+  },
+  {
+    "start": 438.013,
+    "end": 440.195,
+    "text": "“I’ve never been more certain in my life about anything,” Shannon said.",
+    "translation": "“Cả đời này em chưa bao giờ chắc chắn về điều gì đến thế,” Shannon nói.",
+    "para": 59,
+    "viStart": 510.6,
+    "viEnd": 513.4
+  },
+  {
+    "start": 440.495,
+    "end": 442.159,
+    "text": "She was frustrated now, speaking more loudly.",
+    "translation": "Lúc này cô ấy đã bức xúc, giọng nói lớn hơn hẳn.",
+    "para": 59,
+    "viStart": 513.7,
+    "viEnd": 515.78
+  },
+  {
+    "start": 442.459,
+    "end": 446.939,
+    "text": "A few people nearby were starting to whisper and point in our direction as she added, “This is bad, Natalie. This is wrong.”",
+    "translation": "Vài người gần đó bắt đầu xì xầm và chỉ trỏ về phía chúng tôi khi cô ấy nói thêm: “Chuyện này tệ lắm, Natalie. Chuyện này sai trái lắm.”",
+    "para": 59,
+    "viStart": 516.08,
+    "viEnd": 521.44
+  },
+  {
+    "start": 447.439,
+    "end": 452.871,
+    "text": "Calm her down, Online Natalie intoned, de-escalate, right as a teenage girl said behind me, “Ohmigod, that’s freaking Yesteryear Ranch!”",
+    "translation": "Trấn an cô ta đi, Natalie Trên Mạng ngân lên, hạ nhiệt tình hình đi, đúng lúc một cô gái tuổi teen phía sau tôi reo lên: “Trời ơi, đó đúng là Trang trại Yesteryear kìa!”",
+    "para": 60,
+    "viStart": 521.94,
+    "viEnd": 528.9
+  },
+  {
+    "start": 453.371,
+    "end": 454.681,
+    "text": "My stomach turned. I was exhausted.",
+    "translation": "Bụng tôi cuộn lên. Tôi kiệt sức rồi.",
+    "para": 61,
+    "viStart": 529.4,
+    "viEnd": 530.84
+  },
+  {
+    "start": 454.981,
+    "end": 456.617,
+    "text": "This had already happened twenty or so times tonight.",
+    "translation": "Chuyện này đã xảy ra khoảng hai mươi lần trong tối nay rồi.",
+    "para": 61,
+    "viStart": 531.14,
+    "viEnd": 533.18
+  },
+  {
+    "start": 456.917,
+    "end": 461.348,
+    "text": "Still, I rearranged my expression, then turned around to face another fan, my sensors flashing red. Battery low.",
+    "translation": "Dù vậy, tôi vẫn sắp xếp lại nét mặt rồi quay lại đối diện với một người hâm mộ khác, các cảm biến trong tôi nhấp nháy đèn đỏ. Pin yếu.",
+    "para": 61,
+    "viStart": 533.48,
+    "viEnd": 538.56
+  },
+  {
+    "start": 461.848,
+    "end": 464.54,
+    "text": "Hello! Yes—oh, you’re too kind—thank you so much for—no, thank you for—",
+    "translation": "Chào bạn! Đúng rồi — ôi, bạn quá khen rồi — cảm ơn bạn rất nhiều vì — không, cảm ơn bạn vì—",
+    "para": 62,
+    "viStart": 539.06,
+    "viEnd": 542.74
+  },
+  {
+    "start": 465.04,
+    "end": 466.459,
+    "text": "When I turned back around, Shannon was gone.",
+    "translation": "Khi tôi quay lại, Shannon đã biến mất.",
+    "para": 63,
+    "viStart": 543.24,
+    "viEnd": 544.76
+  },
+  {
+    "start": 466.759,
+    "end": 473.856,
+    "text": "I was alone in the crowd, more and more people recognizing me, saying my name—It’s Yesteryear Ranch!—asking for a picture, touching my hands and my arms and my waist, closing in—",
+    "translation": "Tôi đứng trơ trọi giữa đám đông, ngày càng nhiều người nhận ra tôi, gọi tên tôi — Trang trại Yesteryear kìa! — xin chụp ảnh, chạm vào tay, cánh tay và eo tôi, vây kín lấy tôi—",
+    "para": 63,
+    "viStart": 545.06,
+    "viEnd": 552.02
+  },
+  {
+    "start": 474.356,
+    "end": 478.655,
+    "text": "“Excuse me,” I said brightly, my throat closing with fear, “if I could just—I really just need to find my children—”",
+    "translation": "“Xin lỗi,” tôi nói bằng giọng tươi tỉnh trong khi cổ họng nghẹn lại vì sợ, “nếu tôi có thể — tôi thực sự cần phải đi tìm các con tôi—”",
+    "para": 64,
+    "viStart": 552.52,
+    "viEnd": 557.64
+  },
+  {
+    "start": 479.155,
+    "end": 483.344,
+    "text": "A lesson it had taken me much longer to learn: sometimes the love of strangers is much more terrifying than the hate.",
+    "translation": "Một bài học tôi phải mất rất lâu mới thấm thía: đôi khi tình yêu của người lạ còn đáng sợ hơn nhiều so với sự căm ghét.",
+    "para": 65,
+    "viStart": 558.14,
+    "viEnd": 562.78
+  },
+  {
+    "start": 483.844,
+    "end": 487.327,
+    "text": "I hadn’t realized how many parking lots there were at the rally, and I got lost for fifteen minutes.",
+    "translation": "Tôi không ngờ ở buổi mít tinh lại có nhiều bãi đỗ xe đến thế, và tôi bị lạc suốt mười lăm phút.",
+    "para": 66,
+    "viStart": 563.28,
+    "viEnd": 566.72
+  },
+  {
+    "start": 487.627,
+    "end": 492.564,
+    "text": "By the time I saw the van parked halfway across the correct parking lot, I was teary-eyed from so much attention, so many grabbing hands.",
+    "translation": "Đến khi nhìn thấy chiếc xe van đỗ ở giữa đúng bãi xe cần tìm, mắt tôi đã rơm rớm nước vì quá nhiều sự chú ý, quá nhiều bàn tay níu kéo.",
+    "para": 66,
+    "viStart": 567.02,
+    "viEnd": 572.34
+  },
+  {
+    "start": 492.864,
+    "end": 493.85,
+    "text": "My body felt sore to the touch.",
+    "translation": "Cả cơ thể tôi đau nhức như thể chạm vào đâu cũng rát.",
+    "para": 66,
+    "viStart": 572.64,
+    "viEnd": 574.84
+  },
+  {
+    "start": 494.15,
+    "end": 496.313,
+    "text": "I was half-panicked and half-relieved about Shannon’s disappearance.",
+    "translation": "Tôi vừa nửa hoảng loạn vừa nửa nhẹ nhõm trước sự biến mất của Shannon.",
+    "para": 66,
+    "viStart": 575.14,
+    "viEnd": 577.58
+  },
+  {
+    "start": 496.613,
+    "end": 498.768,
+    "text": "Maybe it was for the best, the relieved half of my brain suggested.",
+    "translation": "Biết đâu thế lại hay, nửa bộ não nhẹ nhõm của tôi gợi ý.",
+    "para": 66,
+    "viStart": 577.88,
+    "viEnd": 580.4
+  },
+  {
+    "start": 499.068,
+    "end": 502.714,
+    "text": "I’d been wanting to fire her since she arrived, and surely we could find another producer of her skill level.",
+    "translation": "Tôi vốn đã muốn sa thải cô ấy từ ngày cô ấy mới đến, và chắc chắn chúng tôi có thể tìm được một nhà sản xuất khác có trình độ tương đương.",
+    "para": 66,
+    "viStart": 580.7,
+    "viEnd": 586.1
+  },
+  {
+    "start": 503.014,
+    "end": 512.159,
+    "text": "But the panicked half of me railed back: she had complete control over our content by then, not just password access to the account itself, but access to all our scheduling software, our business email, our photo-creation files.",
+    "translation": "Nhưng nửa hoảng loạn trong tôi liền gào lên phản bác: đến lúc này cô ấy nắm toàn quyền kiểm soát nội dung của chúng tôi, không chỉ mật khẩu truy cập chính tài khoản đó, mà cả quyền truy cập vào toàn bộ phần mềm lên lịch đăng bài, email công việc, các tệp dựng ảnh của chúng tôi.",
+    "para": 66,
+    "viStart": 586.4,
+    "viEnd": 596.36
+  },
+  {
+    "start": 512.459,
+    "end": 514.207,
+    "text": "She was capable of locking me out of my own account.",
+    "translation": "Cô ấy có khả năng khóa tôi ra khỏi chính tài khoản của mình.",
+    "para": 66,
+    "viStart": 596.66,
+    "viEnd": 599.06
+  },
+  {
+    "start": 514.507,
+    "end": 515.856,
+    "text": "She could post a message, or a video.",
+    "translation": "Cô ấy có thể đăng một dòng trạng thái, hoặc một video.",
+    "para": 66,
+    "viStart": 599.36,
+    "viEnd": 601.6
+  },
+  {
+    "start": 516.156,
+    "end": 517.397,
+    "text": "She could ruin my life in five seconds.",
+    "translation": "Cô ấy có thể hủy hoại cuộc đời tôi trong năm giây.",
+    "para": 66,
+    "viStart": 601.9,
+    "viEnd": 603.82
+  },
+  {
+    "start": 517.697,
+    "end": 518.431,
+    "text": "A handful of clicks.",
+    "translation": "Chỉ bằng vài cú nhấp chuột.",
+    "para": 66,
+    "viStart": 604.12,
+    "viEnd": 605.16
+  },
+  {
+    "start": 518.931,
+    "end": 519.681,
+    "text": "She would never do that.",
+    "translation": "Cô ấy sẽ không bao giờ làm thế.",
+    "para": 67,
+    "viStart": 605.66,
+    "viEnd": 606.98
+  },
+  {
+    "start": 520.181,
+    "end": 521.197,
+    "text": "But technically speaking, she could.",
+    "translation": "Nhưng về mặt kỹ thuật mà nói, cô ấy có thể.",
+    "para": 68,
+    "viStart": 607.48,
+    "viEnd": 609.28
+  },
+  {
+    "start": 521.697,
+    "end": 526.2,
+    "text": "Then I saw Shannon seated in the middle row, already buckled, arms folded while the nannies buckled the kids in all around her.",
+    "translation": "Rồi tôi thấy Shannon đang ngồi ở hàng ghế giữa, đã thắt dây an toàn, khoanh tay trong khi các cô bảo mẫu cài dây an toàn cho lũ trẻ xung quanh cô ấy.",
+    "para": 69,
+    "viStart": 609.78,
+    "viEnd": 615.5
+  },
+  {
+    "start": 526.7,
+    "end": 529.562,
+    "text": "“Shannon,” I said quietly, leaning against the open car door. “Can we talk?”",
+    "translation": "“Shannon,” tôi khẽ gọi, tựa vào cánh cửa xe đang mở. “Chúng ta nói chuyện một chút được không?”",
+    "para": 70,
+    "viStart": 616.0,
+    "viEnd": 619.68
+  },
+  {
+    "start": 530.062,
+    "end": 531.714,
+    "text": "She unbuckled herself and crouch-walked past me.",
+    "translation": "Cô ấy tháo dây an toàn rồi khom người bước qua tôi.",
+    "para": 71,
+    "viStart": 620.18,
+    "viEnd": 622.14
+  },
+  {
+    "start": 532.014,
+    "end": 533.831,
+    "text": "“Excuse me,” she muttered. “I’m feeling carsick.",
+    "translation": "“Xin phép chị,” cô ấy lầm bầm. “Em thấy hơi say xe.”",
+    "para": 71,
+    "viStart": 622.44,
+    "viEnd": 624.76
+  },
+  {
+    "start": 534.131,
+    "end": 536.827,
+    "text": "She crawled over the median and into the passenger seat, where I usually sat.",
+    "translation": "Cô ấy trèo qua bệ tì tay giữa để lên ngồi ghế phụ phía trước, chỗ tôi vẫn thường ngồi.",
+    "para": 71,
+    "viStart": 625.06,
+    "viEnd": 628.38
+  },
+  {
+    "start": 537.127,
+    "end": 539.098,
+    "text": "Caleb gave her a surprised look but didn’t say anything.",
+    "translation": "Caleb nhìn cô ấy đầy ngạc nhiên nhưng không nói gì.",
+    "para": 71,
+    "viStart": 628.68,
+    "viEnd": 630.68
+  },
+  {
+    "start": 539.598,
+    "end": 541.172,
+    "text": "“All right,” Nanny Louise said from the back seat.",
+    "translation": "“Được rồi,” Nanny Louise nói từ băng ghế sau.",
+    "para": 72,
+    "viStart": 631.18,
+    "viEnd": 633.26
+  },
+  {
+    "start": 541.472,
+    "end": 542.042,
+    "text": "“We’re good to go.”",
+    "translation": "“Chúng ta đi được rồi đấy.”",
+    "para": 72,
+    "viStart": 633.56,
+    "viEnd": 634.64
+  },
+  {
+    "start": 542.542,
+    "end": 545.793,
+    "text": "I hesitated. Should I tell Shannon to get out of my seat? No. Too confrontational.",
+    "translation": "Tôi chần chừ. Có nên bảo Shannon rời khỏi chỗ của tôi không? Không. Quá đối đầu.",
+    "para": 73,
+    "viStart": 635.14,
+    "viEnd": 638.42
+  },
+  {
+    "start": 546.093,
+    "end": 548.141,
+    "text": "I crawled into the front row of seats, next to the nannies.",
+    "translation": "Tôi trèo vào hàng ghế giữa, ngồi cạnh các cô bảo mẫu.",
+    "para": 73,
+    "viStart": 638.72,
+    "viEnd": 640.84
+  },
+  {
+    "start": 548.441,
+    "end": 553.205,
+    "text": "As Caleb started the engine, Shannon turned to look at him, her face silhouetted by the cheap yellow light of the parking lamps overhead.",
+    "translation": "Khi Caleb khởi động động cơ, Shannon quay sang nhìn anh, gương mặt cô ấy hắt bóng dưới ánh đèn vàng rẻ tiền của những cột đèn bãi đỗ xe phía trên.",
+    "para": 73,
+    "viStart": 641.14,
+    "viEnd": 646.7
+  },
+  {
+    "start": 553.505,
+    "end": 555.189,
+    "text": "“Caleb, will you tell me more about the forums?”",
+    "translation": "“Caleb, anh kể thêm cho em nghe về mấy cái diễn đàn đó được không?”",
+    "para": 73,
+    "viStart": 647.0,
+    "viEnd": 649.68
+  },
+  {
+    "start": 555.689,
+    "end": 556.853,
+    "text": "His face brightened in the darkness.",
+    "translation": "Gương mặt anh sáng bừng lên trong bóng tối.",
+    "para": 74,
+    "viStart": 650.18,
+    "viEnd": 651.78
+  },
+  {
+    "start": 557.153,
+    "end": 559.539,
+    "text": "It was the first moment all night that anyone had asked him for anything.",
+    "translation": "Đó là khoảnh khắc đầu tiên suốt cả tối nay có ai đó hỏi anh bất cứ điều gì.",
+    "para": 74,
+    "viStart": 652.08,
+    "viEnd": 655.16
+  },
+  {
+    "start": 559.839,
+    "end": 560.617,
+    "text": "“What do you want to know?”",
+    "translation": "“Em muốn biết điều gì nào?”",
+    "para": 74,
+    "viStart": 655.46,
+    "viEnd": 656.38
+  }
+]
