@@ -1,0 +1,425 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.886,
+    "text": "IN THE OLDEN DAYS, girls, do you know how people got from one place to another? They walked. Yep, that’s right.",
+    "translation": "NGÀY XƯA ẤY, các con gái, các con có biết người ta đi từ nơi này sang nơi khác bằng cách nào không? Họ đi bộ. Đúng rồi đấy.",
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 4.92
+  },
+  {
+    "start": 4.186,
+    "end": 5.743,
+    "text": "They walked for miles and miles and miles.",
+    "translation": "Họ đi bộ hàng dặm, hàng dặm, hàng dặm liền.",
+    "para": 0,
+    "viStart": 5.22,
+    "viEnd": 6.98
+  },
+  {
+    "start": 6.043,
+    "end": 9.273,
+    "text": "If they had a little money, they might have a horse, maybe even a covered wagon to pull along with it.",
+    "translation": "Nếu có chút tiền, họ có thể có một con ngựa, thậm chí có thể có thêm một chiếc xe ngựa mui bạt để kéo theo.",
+    "para": 0,
+    "viStart": 7.28,
+    "viEnd": 11.48
+  },
+  {
+    "start": 9.573,
+    "end": 10.935,
+    "text": "And if they were lucky, they might have a truck!",
+    "translation": "Và nếu may mắn, họ có thể có một chiếc xe bán tải!",
+    "para": 0,
+    "viStart": 11.78,
+    "viEnd": 13.9
+  },
+  {
+    "start": 11.435,
+    "end": 12.331,
+    "text": "Wait—that can’t be right.",
+    "translation": "Khoan đã — chuyện đó đâu có đúng.",
+    "para": 1,
+    "viStart": 14.4,
+    "viEnd": 15.76
+  },
+  {
+    "start": 12.831,
+    "end": 13.888,
+    "text": "No. That certainly can’t be right!",
+    "translation": "Không. Chuyện đó chắc chắn không thể đúng được!",
+    "para": 2,
+    "viStart": 16.26,
+    "viEnd": 17.94
+  },
+  {
+    "start": 14.388,
+    "end": 16.874,
+    "text": "I turn the doorknob, and the cabin’s front door swings silently open.",
+    "translation": "Tôi xoay nắm đấm cửa, và cánh cửa trước của căn nhà gỗ lặng lẽ mở ra.",
+    "para": 3,
+    "viStart": 18.44,
+    "viEnd": 21.28
+  },
+  {
+    "start": 17.174,
+    "end": 19.629,
+    "text": "I cross quietly over the threshold and into a small wooden kitchen.",
+    "translation": "Tôi khẽ bước qua ngưỡng cửa vào một căn bếp nhỏ bằng gỗ.",
+    "para": 3,
+    "viStart": 21.58,
+    "viEnd": 23.58
+  },
+  {
+    "start": 19.929,
+    "end": 23.13,
+    "text": "Suddenly I am staring at a framed picture of my own family, hanging on the opposite wall.",
+    "translation": "Đột nhiên tôi nhìn chằm chằm vào một bức ảnh đóng khung chụp chính gia đình tôi, treo trên bức tường đối diện.",
+    "para": 3,
+    "viStart": 23.88,
+    "viEnd": 27.8
+  },
+  {
+    "start": 23.43,
+    "end": 26.575,
+    "text": "It’s from a long time ago: me, Caleb, Clementine, Samuel, and baby Stetson.",
+    "translation": "Bức ảnh từ rất lâu rồi: tôi, Caleb, Clementine, Samuel và bé Stetson.",
+    "para": 3,
+    "viStart": 28.1,
+    "viEnd": 31.62
+  },
+  {
+    "start": 26.875,
+    "end": 32.8,
+    "text": "I don’t remember the day it was taken, but I do remember the caption that accompanied it when I shared the picture online: God is pleased when families work together.",
+    "translation": "Tôi không nhớ ngày bức ảnh ấy được chụp, nhưng tôi nhớ rõ dòng chú thích đi kèm khi tôi chia sẻ nó lên mạng: Chúa vui lòng khi cả gia đình cùng nhau làm việc.",
+    "para": 3,
+    "viStart": 31.92,
+    "viEnd": 37.6
+  },
+  {
+    "start": 33.3,
+    "end": 34.682,
+    "text": "My heart is a wet dead thing in my chest.",
+    "translation": "Trái tim tôi như một khối thịt ướt lạnh đã chết trong lồng ngực.",
+    "para": 4,
+    "viStart": 38.1,
+    "viEnd": 40.26
+  },
+  {
+    "start": 34.982,
+    "end": 36.252,
+    "text": "My gaze swings slowly across the room.",
+    "translation": "Ánh nhìn tôi chậm rãi quét quanh căn phòng.",
+    "para": 4,
+    "viStart": 40.56,
+    "viEnd": 42.08
+  },
+  {
+    "start": 36.552,
+    "end": 37.798,
+    "text": "I see a dirt-packed floor and a table.",
+    "translation": "Tôi thấy một nền đất nện và một chiếc bàn.",
+    "para": 4,
+    "viStart": 42.38,
+    "viEnd": 44.1
+  },
+  {
+    "start": 38.098,
+    "end": 39.046,
+    "text": "On the table: a hot plate.",
+    "translation": "Trên bàn: một chiếc bếp điện đơn.",
+    "para": 4,
+    "viStart": 44.4,
+    "viEnd": 45.8
+  },
+  {
+    "start": 39.346,
+    "end": 41.181,
+    "text": "Next to the hot plate: three plastic packs of ramen.",
+    "translation": "Bên cạnh bếp điện: ba gói mì ăn liền bọc nhựa.",
+    "para": 4,
+    "viStart": 46.1,
+    "viEnd": 47.98
+  },
+  {
+    "start": 41.481,
+    "end": 44.538,
+    "text": "Beneath the table: a mini-fridge with a cord that is connected to an electrical outlet.",
+    "translation": "Dưới gầm bàn: một chiếc tủ lạnh mini với sợi dây cắm vào ổ điện.",
+    "para": 4,
+    "viStart": 48.28,
+    "viEnd": 50.88
+  },
+  {
+    "start": 45.038,
+    "end": 46.642,
+    "text": "Then: a radio in the other room, flickering on.",
+    "translation": "Rồi: một chiếc đài phát thanh ở phòng bên cạnh chợt bật lên lạo xạo.",
+    "para": 5,
+    "viStart": 51.38,
+    "viEnd": 54.06
+  },
+  {
+    "start": 47.142,
+    "end": 51.355,
+    "text": "I feel it, the cold air entering and leaving me, but I can’t hear it—can’t hear my heart or my pulse or my breath.",
+    "translation": "Tôi cảm nhận thấy luồng khí lạnh ra vào cơ thể mình, nhưng không thể nghe thấy nó — không nghe thấy tiếng tim đập, tiếng mạch máu hay hơi thở của chính mình.",
+    "para": 6,
+    "viStart": 54.56,
+    "viEnd": 59.84
+  },
+  {
+    "start": 51.655,
+    "end": 66.493,
+    "text": "I can hear only the radio, which is getting louder, because I am somehow crossing the kitchen, passing the vegetables and the ramen and the picture of me, and then I am crossing through another room, this one empty except for a turned-off television and a ratty old couch and a pile of blankets in the corner—three sleeping bags, three pillows—and then I am through that room and into another, where I come to a halt.",
+    "translation": "Tôi chỉ nghe thấy duy nhất tiếng đài phát thanh ngày càng lớn dần, bởi bằng cách nào đó tôi đang băng qua căn bếp, đi ngang qua đống rau củ, mấy gói mì ăn liền và bức ảnh của chính tôi, rồi tôi băng qua một căn phòng khác — căn phòng này trống không ngoại trừ một chiếc tivi đang tắt, một chiếc ghế sofa cũ rách và một đống chăn gối trong góc: ba chiếc túi ngủ, ba chiếc gối — rồi tôi đi xuyên qua căn phòng đó sang một căn phòng nữa, nơi tôi khựng lại.",
+    "para": 6,
+    "viStart": 60.14,
+    "viEnd": 77.34
+  },
+  {
+    "start": 66.993,
+    "end": 69.036,
+    "text": "Through the far window of this room: the front fender of the truck.",
+    "translation": "Qua khung cửa sổ xa của căn phòng này: phần chắn bùn phía trước của chiếc xe bán tải.",
+    "para": 7,
+    "viStart": 77.84,
+    "viEnd": 80.92
+  },
+  {
+    "start": 69.336,
+    "end": 74.852,
+    "text": "And right in front of that window, another table, which is holding the radio, and in front of the radio, sitting on a plastic folding seat, is a man.",
+    "translation": "Và ngay trước khung cửa sổ ấy, một chiếc bàn khác đặt chiếc đài phát thanh, và ngồi trước chiếc đài trên một chiếc ghế nhựa gấp là một người đàn ông.",
+    "para": 7,
+    "viStart": 81.22,
+    "viEnd": 86.46
+  },
+  {
+    "start": 75.152,
+    "end": 78.199,
+    "text": "By his feet is a pile of vegetables overflowing out of an old plastic milk crate.",
+    "translation": "Dưới chân gã là một đống rau củ chất tràn ra khỏi một thùng đựng sữa bằng nhựa cũ kỹ.",
+    "para": 7,
+    "viStart": 86.76,
+    "viEnd": 90.12
+  },
+  {
+    "start": 78.499,
+    "end": 79.801,
+    "text": "Potatoes, carrots, celery, beets.",
+    "translation": "Khoai tây, cà rốt, cần tây, củ dền.",
+    "para": 7,
+    "viStart": 90.42,
+    "viEnd": 91.86
+  },
+  {
+    "start": 80.101,
+    "end": 82.26,
+    "text": "The kind Mary chops and dices and then drops into soup.",
+    "translation": "Đúng loại mà Mary vẫn thái hạt lựu rồi thả vào nồi súp.",
+    "para": 7,
+    "viStart": 92.16,
+    "viEnd": 94.32
+  },
+  {
+    "start": 82.56,
+    "end": 83.971,
+    "text": "There are grocery store stickers all over them.",
+    "translation": "Trên khắp đám rau củ ấy dán đầy tem mã vạch siêu thị.",
+    "para": 7,
+    "viStart": 94.62,
+    "viEnd": 96.78
+  },
+  {
+    "start": 84.471,
+    "end": 85.42,
+    "text": "Doctor, I think distantly.",
+    "translation": "Bác sĩ, tôi mơ hồ nghĩ.",
+    "para": 8,
+    "viStart": 97.28,
+    "viEnd": 98.48
+  },
+  {
+    "start": 85.72,
+    "end": 86.587,
+    "text": "You came here for a doctor.",
+    "translation": "Mày đến đây để tìm bác sĩ.",
+    "para": 8,
+    "viStart": 98.78,
+    "viEnd": 99.98
+  },
+  {
+    "start": 87.087,
+    "end": 88.092,
+    "text": "It’s the neighbor. The shorter one.",
+    "translation": "Đó là người hàng xóm. Gã thấp hơn.",
+    "para": 9,
+    "viStart": 100.48,
+    "viEnd": 101.92
+  },
+  {
+    "start": 88.392,
+    "end": 89.909,
+    "text": "He’s facing away from me, whistling softly.",
+    "translation": "Gã đang ngồi quay lưng lại phía tôi, khẽ huýt sáo.",
+    "para": 9,
+    "viStart": 102.22,
+    "viEnd": 104.1
+  },
+  {
+    "start": 90.209,
+    "end": 90.977,
+    "text": "A tune I recognize.",
+    "translation": "Một giai điệu tôi nhận ra.",
+    "para": 9,
+    "viStart": 104.4,
+    "viEnd": 105.52
+  },
+  {
+    "start": 91.277,
+    "end": 92.966,
+    "text": "Lamb of God, you take away the sins of the world …",
+    "translation": "Lạy Chiên Thiên Chúa, Đấng xóa tội trần gian…",
+    "para": 9,
+    "viStart": 105.82,
+    "viEnd": 107.62
+  },
+  {
+    "start": 93.466,
+    "end": 99.053,
+    "text": "It takes me a moment to process what he’s doing: pulling vegetables from one crate, pulling the grocery store stickers off, then dropping them into another crate.",
+    "translation": "Tôi mất một lúc mới kịp hiểu gã đang làm gì: lấy từng củ rau từ thùng này, bóc sạch tem siêu thị ra, rồi thả chúng sang một chiếc thùng khác.",
+    "para": 10,
+    "viStart": 108.12,
+    "viEnd": 113.64
+  },
+  {
+    "start": 99.553,
+    "end": 99.984,
+    "text": "Speak.",
+    "translation": "Nói đi.",
+    "para": 11,
+    "viStart": 114.14,
+    "viEnd": 114.66
+  },
+  {
+    "start": 100.484,
+    "end": 102.593,
+    "text": "An impossible feat; like trying to whistle while skydiving.",
+    "translation": "Một việc bất khả thi; cứ như cố huýt sáo trong lúc đang nhảy dù vậy.",
+    "para": 12,
+    "viStart": 115.16,
+    "viEnd": 117.76
+  },
+  {
+    "start": 102.893,
+    "end": 104.046,
+    "text": "“Help,” is what I finally manage.",
+    "translation": "“Cứu với,” cuối cùng tôi cũng thốt ra được.",
+    "para": 12,
+    "viStart": 118.06,
+    "viEnd": 119.7
+  },
+  {
+    "start": 104.546,
+    "end": 105.242,
+    "text": "The neighbor freezes.",
+    "translation": "Người hàng xóm đông cứng lại.",
+    "para": 13,
+    "viStart": 120.2,
+    "viEnd": 121.32
+  },
+  {
+    "start": 105.742,
+    "end": 107.597,
+    "text": "In the name of the Father, the Son, and the Holy Ghost—",
+    "translation": "Nhân danh Cha và Con và Thánh Thần—",
+    "para": 14,
+    "viStart": 121.82,
+    "viEnd": 123.22
+  },
+  {
+    "start": 108.097,
+    "end": 109.132,
+    "text": "The neighbor looks over his shoulder.",
+    "translation": "Người hàng xóm ngoái đầu qua vai nhìn lại.",
+    "para": 15,
+    "viStart": 123.72,
+    "viEnd": 125.16
+  },
+  {
+    "start": 109.432,
+    "end": 111.046,
+    "text": "His eyes are wide. “Mama,” he blurts.",
+    "translation": "Đôi mắt gã mở to. “Mẹ ơi,” gã buột miệng thốt lên.",
+    "para": 15,
+    "viStart": 125.46,
+    "viEnd": 127.82
+  },
+  {
+    "start": 111.546,
+    "end": 113.71,
+    "text": "I take one step back, then another. “Doctor,” I whisper.",
+    "translation": "Tôi lùi lại một bước, rồi thêm một bước nữa. “Bác sĩ,” tôi thì thầm.",
+    "para": 16,
+    "viStart": 128.32,
+    "viEnd": 131.2
+  },
+  {
+    "start": 114.21,
+    "end": 115.072,
+    "text": "“Mama,” he says again.",
+    "translation": "“Mẹ ơi,” gã lặp lại lần nữa.",
+    "para": 17,
+    "viStart": 131.7,
+    "viEnd": 132.98
+  },
+  {
+    "start": 115.371,
+    "end": 117.44,
+    "text": "His face is contorted into ecstasy, or perhaps torture.",
+    "translation": "Gương mặt gã vặn vẹo trong niềm ngây ngất, hay có lẽ là sự thống khổ.",
+    "para": 17,
+    "viStart": 133.28,
+    "viEnd": 136.12
+  },
+  {
+    "start": 117.94,
+    "end": 120.075,
+    "text": "He stands up, the chair tipping back behind him, and I scream.",
+    "translation": "Gã đứng bật dậy, chiếc ghế ngã ngửa ra sau lưng gã, và tôi hét lên.",
+    "para": 18,
+    "viStart": 136.62,
+    "viEnd": 139.38
+  },
+  {
+    "start": 120.375,
+    "end": 122.662,
+    "text": "Instinct takes over: as he lumbers toward me, I turn and run.",
+    "translation": "Bản năng chiếm lấy quyền kiểm soát: khi gã lù lù lao về phía tôi, tôi quay đầu bỏ chạy.",
+    "para": 18,
+    "viStart": 139.68,
+    "viEnd": 143.08
+  },
+  {
+    "start": 122.962,
+    "end": 126.829,
+    "text": "Through the room with the television and then the kitchen and out the door, across the clearing and into the woods.",
+    "translation": "Xuyên qua căn phòng có chiếc tivi, qua căn bếp, lao ra khỏi cửa, băng qua khoảng đất trống rồi chạy thẳng vào rừng.",
+    "para": 18,
+    "viStart": 143.38,
+    "viEnd": 147.78
+  },
+  {
+    "start": 127.129,
+    "end": 127.964,
+    "text": "This time, I don’t fall.",
+    "translation": "Lần này, tôi không hề vấp ngã.",
+    "para": 18,
+    "viStart": 148.08,
+    "viEnd": 149.44
+  }
+]

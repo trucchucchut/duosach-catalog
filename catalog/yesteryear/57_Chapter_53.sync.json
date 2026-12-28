@@ -1,0 +1,425 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.271,
+    "text": "THIS LAND IS NOT HOW I REMEMBER IT.",
+    "translation": "MẢNH ĐẤT NÀY KHÔNG GIỐNG NHƯ TÔI NHỚ.",
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 1.32
+  },
+  {
+    "start": 1.571,
+    "end": 3.101,
+    "text": "Or rather—this land is not how I imagined it.",
+    "translation": "Hay đúng hơn — mảnh đất này không giống như tôi từng tưởng tượng.",
+    "para": 0,
+    "viStart": 1.62,
+    "viEnd": 3.9
+  },
+  {
+    "start": 3.401,
+    "end": 6.729,
+    "text": "How many times did I walk through these snowy woods, in the years and years I lived on this farm?",
+    "translation": "Tôi đã từng bước qua khu rừng phủ tuyết này bao nhiêu lần, trong suốt biết bao năm trời sống ở trang trại này?",
+    "para": 0,
+    "viStart": 4.2,
+    "viEnd": 8.08
+  },
+  {
+    "start": 7.229,
+    "end": 8.724,
+    "text": "None, is the true answer. Not one time.",
+    "translation": "Không lần nào, đó mới là sự thật. Chưa một lần nào.",
+    "para": 1,
+    "viStart": 8.58,
+    "viEnd": 10.7
+  },
+  {
+    "start": 9.224,
+    "end": 9.983,
+    "text": "It goes by so fast.",
+    "translation": "Thời gian trôi nhanh quá.",
+    "para": 2,
+    "viStart": 11.2,
+    "viEnd": 12.16
+  },
+  {
+    "start": 10.283,
+    "end": 19.551,
+    "text": "That’s what you’re supposed to say when someone, or something, forces you to consider all the horrible time-management mistakes you made as a parent, all the birthdays you forgot, all the beautiful moments that you attended, yes, but weren’t really there for.",
+    "translation": "Đó là câu bạn phải nói mỗi khi ai đó, hay điều gì đó, buộc bạn phải nhìn lại tất cả những sai lầm quản lý thời gian tồi tệ mà bạn đã mắc phải trên cương vị làm cha làm mẹ, tất cả những sinh nhật bạn bỏ quên, tất cả những khoảnh khắc tuyệt đẹp mà bạn có mặt đấy, nhưng tâm trí lại chẳng thực sự ở đó.",
+    "para": 2,
+    "viStart": 12.46,
+    "viEnd": 24.46
+  },
+  {
+    "start": 20.051,
+    "end": 20.606,
+    "text": "What can I say?",
+    "translation": "Tôi biết nói gì đây?",
+    "para": 3,
+    "viStart": 24.96,
+    "viEnd": 25.84
+  },
+  {
+    "start": 20.906,
+    "end": 21.664,
+    "text": "It goes by so fast.",
+    "translation": "Thời gian trôi nhanh quá.",
+    "para": 3,
+    "viStart": 26.14,
+    "viEnd": 27.14
+  },
+  {
+    "start": 21.964,
+    "end": 23.561,
+    "text": "You blink and they’re grown, out of the house, gone.",
+    "translation": "Chớp mắt một cái chúng đã lớn khôn, rời khỏi nhà, đi mất rồi.",
+    "para": 3,
+    "viStart": 27.44,
+    "viEnd": 29.96
+  },
+  {
+    "start": 24.061,
+    "end": 25.275,
+    "text": "It’s true. I blinked and they were gone.",
+    "translation": "Đúng là thế. Tôi chỉ vừa chớp mắt và chúng đã biến mất.",
+    "para": 4,
+    "viStart": 30.46,
+    "viEnd": 32.58
+  },
+  {
+    "start": 25.775,
+    "end": 29.058,
+    "text": "Clementine, the child who made me a mother, and Samuel and Stetson, my darling young men.",
+    "translation": "Clementine, đứa trẻ đã biến tôi thành một người mẹ, cùng Samuel và Stetson, hai chàng trai nhỏ đáng yêu của tôi.",
+    "para": 5,
+    "viStart": 33.08,
+    "viEnd": 37.48
+  },
+  {
+    "start": 29.358,
+    "end": 30.739,
+    "text": "And Jessa, our resident firecracker!",
+    "translation": "Và Jessa, cục pháo hoa bé nhỏ của cả nhà!",
+    "para": 5,
+    "viStart": 37.78,
+    "viEnd": 39.7
+  },
+  {
+    "start": 31.039,
+    "end": 34.328,
+    "text": "And Junebug—well, I hadn’t spent enough time with her to find her personality shorthand.",
+    "translation": "Còn Junebug — chà, tôi thậm chí chưa dành đủ thời gian bên con bé để tìm ra vài từ tóm gọn tính cách của nó.",
+    "para": 5,
+    "viStart": 40.0,
+    "viEnd": 44.12
+  },
+  {
+    "start": 34.628,
+    "end": 36.413,
+    "text": "Each additional child fell a little further away from me.",
+    "translation": "Mỗi đứa con sinh ra sau lại trôi xa khỏi tôi thêm một chút.",
+    "para": 5,
+    "viStart": 44.42,
+    "viEnd": 46.86
+  },
+  {
+    "start": 36.713,
+    "end": 39.557,
+    "text": "When I try to conjure their faces now, it’s only Clementine’s I can see perfectly.",
+    "translation": "Giờ đây khi cố hình dung gương mặt chúng, chỉ có gương mặt Clementine là tôi nhìn thấy rõ mồn một.",
+    "para": 5,
+    "viStart": 47.16,
+    "viEnd": 50.72
+  },
+  {
+    "start": 39.857,
+    "end": 43.415,
+    "text": "If I think hard enough, I can manage the rough outlines of the boys—but Jessa and Junebug?",
+    "translation": "Nếu cố nghĩ thật kỹ, tôi có thể mường tượng ra những đường nét đại khái của hai thằng con trai — nhưng còn Jessa và Junebug?",
+    "para": 5,
+    "viStart": 51.02,
+    "viEnd": 55.74
+  },
+  {
+    "start": 43.715,
+    "end": 45.372,
+    "text": "They’re not memories so much as they are ideas.",
+    "translation": "Chúng chẳng giống những ký ức bằng những ý niệm.",
+    "para": 5,
+    "viStart": 56.04,
+    "viEnd": 57.72
+  },
+  {
+    "start": 45.672,
+    "end": 47.824,
+    "text": "Ancient hieroglyphs painted along the far walls of my mind.",
+    "translation": "Những chữ tượng hình cổ đại vẽ dọc theo những bức tường xa tít trong tâm trí tôi.",
+    "para": 5,
+    "viStart": 58.02,
+    "viEnd": 60.9
+  },
+  {
+    "start": 48.324,
+    "end": 55.467,
+    "text": "As I move through the leaves, tracing my fingers along the parchment-paper feel of birch branches and the calcified wrinkles of maple trunks, I think of all the charcoal sketches of my life.",
+    "translation": "Khi bước đi giữa đám lá rụng, lướt ngón tay dọc theo cảm giác như giấy da của những cành bạch dương và những nếp nhăn vôi hóa trên thân cây phong, tôi nghĩ đến tất cả những bản phác thảo bằng than chì của đời mình.",
+    "para": 6,
+    "viStart": 61.4,
+    "viEnd": 69.04
+  },
+  {
+    "start": 55.767,
+    "end": 56.929,
+    "text": "All the things I meant to do and didn’t.",
+    "translation": "Tất cả những điều tôi định làm mà chưa từng làm.",
+    "para": 6,
+    "viStart": 69.34,
+    "viEnd": 71.22
+  },
+  {
+    "start": 57.429,
+    "end": 58.684,
+    "text": "I meant to learn Junebug’s personality.",
+    "translation": "Tôi đã định tìm hiểu tính cách của Junebug.",
+    "para": 7,
+    "viStart": 71.72,
+    "viEnd": 73.44
+  },
+  {
+    "start": 58.984,
+    "end": 59.973,
+    "text": "I meant to walk through these woods.",
+    "translation": "Tôi đã định đi dạo qua khu rừng này.",
+    "para": 7,
+    "viStart": 73.74,
+    "viEnd": 75.06
+  },
+  {
+    "start": 60.273,
+    "end": 65.849,
+    "text": "Meant to go fishing in our river with the boys; to pocket salmon by the handful and then lie out on the sun-warmed rocks and listen to the rushing water.",
+    "translation": "Đã định đi câu cá ngoài con sông nhà mình cùng hai thằng con trai; bắt đầy từng vốc cá hồi rồi nằm dài trên những phiến đá ấm nắng lắng nghe tiếng nước chảy ào ạt.",
+    "para": 7,
+    "viStart": 75.36,
+    "viEnd": 81.28
+  },
+  {
+    "start": 66.149,
+    "end": 67.1,
+    "text": "I meant to turn off my phone.",
+    "translation": "Tôi đã định tắt điện thoại đi.",
+    "para": 7,
+    "viStart": 81.58,
+    "viEnd": 82.7
+  },
+  {
+    "start": 67.4,
+    "end": 70.896,
+    "text": "I meant to revive the old apple orchard I’d been so excited about when we first bought the property.",
+    "translation": "Tôi đã định hồi sinh vườn táo cũ mà tôi từng hào hứng biết bao khi chúng tôi mới mua mảnh đất này.",
+    "para": 7,
+    "viStart": 83.0,
+    "viEnd": 86.72
+  },
+  {
+    "start": 71.196,
+    "end": 77.477,
+    "text": "I meant to actually learn about farming, and to actually learn how to grow things, not just a child or an Instagram account but a carrot, a calf, a sapling.",
+    "translation": "Tôi đã định thực sự học về nghề nông, thực sự học cách nuôi trồng thứ gì đó — không chỉ là một đứa trẻ hay một tài khoản Instagram, mà là một củ cà rốt, một con bê, một cây non.",
+    "para": 7,
+    "viStart": 87.02,
+    "viEnd": 94.02
+  },
+  {
+    "start": 77.777,
+    "end": 78.834,
+    "text": "I meant to have a media empire.",
+    "translation": "Tôi đã định xây dựng một đế chế truyền thông.",
+    "para": 7,
+    "viStart": 94.32,
+    "viEnd": 95.96
+  },
+  {
+    "start": 79.134,
+    "end": 81.895,
+    "text": "Magazines and a television show and a big office in some faraway city.",
+    "translation": "Những tờ tạp chí, một chương trình truyền hình và một văn phòng lớn ở một thành phố xa xôi nào đó.",
+    "para": 7,
+    "viStart": 96.26,
+    "viEnd": 99.94
+  },
+  {
+    "start": 82.195,
+    "end": 84.706,
+    "text": "I meant to have sprawling gardens, acres of them, all around the ranch.",
+    "translation": "Tôi đã định trồng những khu vườn trải rộng bạt ngàn, hàng mẫu vườn bao quanh trang trại.",
+    "para": 7,
+    "viStart": 100.24,
+    "viEnd": 103.48
+  },
+  {
+    "start": 85.006,
+    "end": 86.828,
+    "text": "Meant to know the name of every wildflower native to Idaho.",
+    "translation": "Đã định học thuộc tên mọi loài hoa dại bản địa của vùng Idaho.",
+    "para": 7,
+    "viStart": 103.78,
+    "viEnd": 106.14
+  },
+  {
+    "start": 87.127,
+    "end": 89.305,
+    "text": "Meant to learn about herbal medicines, tonics, and tinctures.",
+    "translation": "Đã định tìm hiểu về thảo dược, thuốc bổ và các loại cồn thuốc.",
+    "para": 7,
+    "viStart": 106.44,
+    "viEnd": 108.64
+  },
+  {
+    "start": 89.605,
+    "end": 93.616,
+    "text": "I meant to meet more people in person—really I did, I was nearly ready—but then I blinked and I was gone.",
+    "translation": "Tôi đã định gặp gỡ nhiều người hơn ngoài đời thực — thật lòng đấy, tôi đã gần như sẵn sàng rồi — nhưng rồi tôi chớp mắt một cái và tôi đã biến mất.",
+    "para": 7,
+    "viStart": 108.94,
+    "viEnd": 114.58
+  },
+  {
+    "start": 94.116,
+    "end": 97.136,
+    "text": "Which is to say: this, right now, is the first time I have ever walked through these woods.",
+    "translation": "Nói cách khác: ngay lúc này đây là lần đầu tiên trong đời tôi đặt chân vào khu rừng này.",
+    "para": 8,
+    "viStart": 115.08,
+    "viEnd": 118.12
+  },
+  {
+    "start": 97.436,
+    "end": 102.507,
+    "text": "Nothing is recognizable to me, not the small mole-like trio of boulders I stumble past, or the sloping, wide curve of this trail.",
+    "translation": "Chẳng có gì quen thuộc với tôi cả, không phải cụm ba tảng đá nhỏ như những nốt ruồi mà tôi vừa loạng choạng bước qua, cũng không phải khúc cua rộng dốc thoai thoải của con đường mòn này.",
+    "para": 8,
+    "viStart": 118.42,
+    "viEnd": 124.7
+  },
+  {
+    "start": 102.807,
+    "end": 108.468,
+    "text": "I feel no flickering sense of déjà vu in this forest, no shutter-click of confusion, the way I do when I look at the children, the horse, the barn.",
+    "translation": "Tôi không hề thấy chút cảm giác déjà vu nào trong khu rừng này, không có tiếng tách máy ảnh đầy hoang mang nào, như cách tôi vẫn cảm thấy mỗi khi nhìn lũ trẻ, con ngựa, hay nhà kho.",
+    "para": 8,
+    "viStart": 125.0,
+    "viEnd": 131.68
+  },
+  {
+    "start": 108.968,
+    "end": 109.979,
+    "text": "This forest has never been mine.",
+    "translation": "Khu rừng này chưa bao giờ thuộc về tôi.",
+    "para": 9,
+    "viStart": 132.18,
+    "viEnd": 133.58
+  },
+  {
+    "start": 110.479,
+    "end": 111.89,
+    "text": "I walk for what feels like a very long time.",
+    "translation": "Tôi bước đi trong một khoảng thời gian tưởng chừng dài vô tận.",
+    "para": 10,
+    "viStart": 134.08,
+    "viEnd": 136.0
+  },
+  {
+    "start": 112.19,
+    "end": 114.968,
+    "text": "The snow soaks through my boots, and before long my toes are stinging with cold.",
+    "translation": "Tuyết thấm ướt xuyên qua đôi ủng, chẳng mấy chốc những ngón chân tôi đã buốt nhói vì lạnh.",
+    "para": 10,
+    "viStart": 136.3,
+    "viEnd": 139.38
+  },
+  {
+    "start": 115.268,
+    "end": 116.029,
+    "text": "Eventually I see it.",
+    "translation": "Cuối cùng tôi cũng nhìn thấy nó.",
+    "para": 10,
+    "viStart": 139.68,
+    "viEnd": 140.92
+  },
+  {
+    "start": 116.329,
+    "end": 118.816,
+    "text": "Just barely visible in the distance through the trees: a small log cabin.",
+    "translation": "Chỉ vừa đủ thấp thoáng nơi xa qua những tán cây: một căn nhà gỗ nhỏ.",
+    "para": 10,
+    "viStart": 141.22,
+    "viEnd": 144.06
+  },
+  {
+    "start": 119.117,
+    "end": 121.215,
+    "text": "Strange: the trail I’m on seems to be taking me away from it.",
+    "translation": "Lạ thật: con đường mòn tôi đang đi dường như lại dẫn tôi tránh xa khỏi nó.",
+    "para": 10,
+    "viStart": 144.36,
+    "viEnd": 147.12
+  },
+  {
+    "start": 121.515,
+    "end": 127.048,
+    "text": "Maybe it will loop me around on the other side, but suddenly I feel pressed for time, and so I cut off the trail and half walk, half trot straight toward it.",
+    "translation": "Có thể nó sẽ vòng qua phía bên kia, nhưng đột nhiên tôi cảm thấy thời gian đang cạn dần, thế nên tôi rẽ khỏi đường mòn, nửa đi nửa chạy thẳng về phía căn nhà gỗ ấy.",
+    "para": 10,
+    "viStart": 147.42,
+    "viEnd": 153.58
+  },
+  {
+    "start": 127.348,
+    "end": 136.945,
+    "text": "My feet are completely numb, and I keep stumbling and tripping on roots, and then soon I am standing in front of the cabin in the middle of a large, man-made clearing, and that is when I see it, just barely visible behind the cabin: metallic, unnatural blue.",
+    "translation": "Hai bàn chân tôi tê cứng hoàn toàn, tôi cứ vấp ngã liên tục vào rễ cây, và rồi chẳng mấy chốc tôi đã đứng trước căn nhà gỗ giữa một khoảng đất trống rộng do con người phát quang, và đúng lúc ấy tôi nhìn thấy nó, chỉ vừa đủ lấp ló phía sau căn nhà: thứ màu xanh lam ánh kim đầy nhân tạo.",
+    "para": 10,
+    "viStart": 153.88,
+    "viEnd": 164.96
+  },
+  {
+    "start": 137.445,
+    "end": 141.988,
+    "text": "I hear myself whisper—no, whimper—aloud, like I am a child, like I am just now being born again: “Truck.”",
+    "translation": "Tôi nghe chính mình thì thầm — không, rên rỉ — thành tiếng, như một đứa trẻ, như thể tôi chỉ vừa mới được sinh ra lần nữa: “Xe bán tải.”",
+    "para": 11,
+    "viStart": 165.46,
+    "viEnd": 170.5
+  },
+  {
+    "start": 142.488,
+    "end": 143.603,
+    "text": "Smoke is rising from the chimney.",
+    "translation": "Khói đang bay lên từ ống khói.",
+    "para": 12,
+    "viStart": 171.0,
+    "viEnd": 172.2
+  },
+  {
+    "start": 143.903,
+    "end": 146.492,
+    "text": "Above the front door, a word is etched into the doorframe: MANOSPHERE.",
+    "translation": "Phía trên cửa trước, một từ được khắc sâu vào khung cửa: MANOSPHERE.",
+    "para": 12,
+    "viStart": 172.5,
+    "viEnd": 176.1
+  },
+  {
+    "start": 146.992,
+    "end": 147.909,
+    "text": "So this is where the men go.",
+    "translation": "Hóa ra đây là nơi những người đàn ông lui tới.",
+    "para": 13,
+    "viStart": 176.6,
+    "viEnd": 178.44
+  }
+]
