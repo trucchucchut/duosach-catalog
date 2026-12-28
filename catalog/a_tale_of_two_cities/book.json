@@ -524,7 +524,9 @@
       "sentenceCount": 304,
       "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_40_dickens_64kb.mp3",
       "durationMs": 2149000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_tale_of_two_cities/40_B3_The_Substance_of_the_Shadow.vi.mp3",
+      "durationMsVi": 1398504
     },
     {
       "index": 41,
@@ -535,7 +537,9 @@
       "sentenceCount": 112,
       "audioUrl": "https://archive.org/download/tale_two_cities_librivox/tale_of_two_cities_41_dickens_64kb.mp3",
       "durationMs": 555000,
-      "whisperAligned": true
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/a_tale_of_two_cities/41_B3_Dusk.vi.mp3",
+      "durationMsVi": 382632
     },
     {
       "index": 42,
