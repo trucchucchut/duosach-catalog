@@ -1,0 +1,1577 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.832,
+    "text": "Caleb is about to continue, he looks ready to give a stump speech, but then Clementine holds up a hand.",
+    "translation": "Caleb sắp sửa nói tiếp, trông anh sẵn sàng tuôn ra cả một bài diễn văn tranh cử, nhưng Clementine giơ tay lên.",
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 4.52
+  },
+  {
+    "start": 4.132,
+    "end": 5.861,
+    "text": "“I want to talk to Mom,” she says. “Alone.”",
+    "translation": "“Con muốn nói chuyện với Mẹ,” con bé nói. “Riêng hai người.”",
+    "para": 0,
+    "viStart": 4.82,
+    "viEnd": 7.18
+  },
+  {
+    "start": 6.361,
+    "end": 8.866,
+    "text": "This might be, of everything, the thing she has said that shocks me the most.",
+    "translation": "Trong tất cả mọi thứ, đây có lẽ là câu nói khiến tôi sốc nhất.",
+    "para": 1,
+    "viStart": 7.68,
+    "viEnd": 10.16
+  },
+  {
+    "start": 9.366,
+    "end": 15.42,
+    "text": "Mary locks herself away with Maeve and the boys in the bedroom, and Caleb skulks outside, glancing inside at the windows every few moments while I make lunch.",
+    "translation": "Mary tự nhốt mình cùng Maeve và hai thằng nhóc trong phòng ngủ, còn Caleb thì lảng vảng bên ngoài, cứ vài giây lại liếc qua cửa sổ nhìn vào trong lúc tôi làm bữa trưa.",
+    "para": 2,
+    "viStart": 10.66,
+    "viEnd": 17.14
+  },
+  {
+    "start": 15.72,
+    "end": 17.002,
+    "text": "Clementine watches me from the table.",
+    "translation": "Clementine ngồi bên bàn quan sát tôi.",
+    "para": 2,
+    "viStart": 17.44,
+    "viEnd": 18.84
+  },
+  {
+    "start": 17.302,
+    "end": 18.425,
+    "text": "She doesn’t seem to be in any rush.",
+    "translation": "Trông con bé chẳng có vẻ gì là vội vã.",
+    "para": 2,
+    "viStart": 19.14,
+    "viEnd": 20.78
+  },
+  {
+    "start": 18.725,
+    "end": 21.677,
+    "text": "With trembling hands, I slice the loaf of bread, then spread butter across the sides.",
+    "translation": "Bằng đôi tay run rẩy, tôi cắt ổ bánh mì rồi phết bơ lên hai mặt.",
+    "para": 2,
+    "viStart": 21.08,
+    "viEnd": 23.96
+  },
+  {
+    "start": 21.977,
+    "end": 23.26,
+    "text": "I set the plate of bread down on the table.",
+    "translation": "Tôi đặt đĩa bánh mì xuống bàn.",
+    "para": 2,
+    "viStart": 24.26,
+    "viEnd": 25.38
+  },
+  {
+    "start": 23.56,
+    "end": 24.387,
+    "text": "Clementine looks at it.",
+    "translation": "Clementine nhìn đĩa bánh.",
+    "para": 2,
+    "viStart": 25.68,
+    "viEnd": 26.76
+  },
+  {
+    "start": 24.687,
+    "end": 29.815,
+    "text": "I know what she’s thinking: it’s a far cry from the elaborate meals I used to make, which always turned out ready just after she’d gone to sleep.",
+    "translation": "Tôi biết nó đang nghĩ gì: khác một trời một vực so với những bữa ăn cầu kỳ tôi từng nấu, những bữa ăn lúc nào cũng chỉ vừa kịp dọn ra ngay sau khi con bé đã đi ngủ.",
+    "para": 2,
+    "viStart": 27.06,
+    "viEnd": 33.46
+  },
+  {
+    "start": 30.315,
+    "end": 33.585,
+    "text": "She takes a bite of my buttered bread. Chews. “Jesus,” she says. “This is terrible.”",
+    "translation": "Con bé cắn một miếng bánh mì phết bơ của tôi. Nhai. “Chúa ơi,” nó nói. “Kinh khủng quá.”",
+    "para": 3,
+    "viStart": 33.96,
+    "viEnd": 37.64
+  },
+  {
+    "start": 34.085,
+    "end": 38.122,
+    "text": "Some of your children have, as adults, become passionate activists against child exploitation on social media.",
+    "translation": "Một số người con của bà, khi trưởng thành, đã trở thành những nhà hoạt động nhiệt thành chống lại nạn bóc lột trẻ em trên mạng xã hội.",
+    "para": 4,
+    "viStart": 38.14,
+    "viEnd": 42.9
+  },
+  {
+    "start": 38.422,
+    "end": 39.283,
+    "text": "How does that make you feel?",
+    "translation": "Điều đó khiến bà cảm thấy thế nào?",
+    "para": 4,
+    "viStart": 43.2,
+    "viEnd": 44.64
+  },
+  {
+    "start": 39.783,
+    "end": 42.318,
+    "text": "“Mother,” Clementine says, when she’s finished eating, “do you remember Shannon?”",
+    "translation": "“Mẹ à,” Clementine lên tiếng khi đã ăn xong, “mẹ còn nhớ Shannon không?”",
+    "para": 5,
+    "viStart": 45.14,
+    "viEnd": 48.18
+  },
+  {
+    "start": 42.818,
+    "end": 43.859,
+    "text": "I smile. “Of course I do.”",
+    "translation": "Tôi mỉm cười. “Tất nhiên là mẹ nhớ.”",
+    "para": 6,
+    "viStart": 48.68,
+    "viEnd": 50.24
+  },
+  {
+    "start": 44.359,
+    "end": 45.216,
+    "text": "Bitch fucking homewrecker cunt.",
+    "translation": "Con đĩ phá hoại gia đình khốn nạn.",
+    "para": 7,
+    "viStart": 50.74,
+    "viEnd": 52.1
+  },
+  {
+    "start": 45.716,
+    "end": 47.65,
+    "text": "“She and I have … kept in touch, let’s say, over the years.",
+    "translation": "“Chị ấy và con… vẫn giữ liên lạc, cứ nói thế đi, suốt bao năm qua.",
+    "para": 8,
+    "viStart": 52.6,
+    "viEnd": 55.48
+  },
+  {
+    "start": 47.95,
+    "end": 50.399,
+    "text": "When I told her I was going to try to see you, do you know what she said?”",
+    "translation": "Khi con bảo chị ấy là con định tìm cách tới gặp mẹ, mẹ có biết chị ấy nói gì không?”",
+    "para": 8,
+    "viStart": 55.78,
+    "viEnd": 59.06
+  },
+  {
+    "start": 50.899,
+    "end": 54.538,
+    "text": "I don’t reply. At the mention of Shannon, I am suddenly so furious I’m worried I might pass out.",
+    "translation": "Tôi không đáp. Vừa nghe nhắc đến Shannon, tôi đột nhiên giận dữ đến mức lo mình sắp ngất đi mất.",
+    "para": 9,
+    "viStart": 59.56,
+    "viEnd": 63.28
+  },
+  {
+    "start": 55.038,
+    "end": 56.156,
+    "text": "“She told me to go easy on you.",
+    "translation": "“Chị ấy bảo con hãy nhẹ nhàng với mẹ thôi.",
+    "para": 10,
+    "viStart": 63.78,
+    "viEnd": 65.62
+  },
+  {
+    "start": 56.456,
+    "end": 57.855,
+    "text": "She said it would be hard for you, seeing me.",
+    "translation": "Chị ấy bảo sẽ rất khó khăn cho mẹ khi nhìn thấy con.",
+    "para": 10,
+    "viStart": 65.92,
+    "viEnd": 68.08
+  },
+  {
+    "start": 58.155,
+    "end": 59.057,
+    "text": "Seeing how I’ve moved forward.”",
+    "translation": "Khi nhìn thấy con đã bước tiếp về phía trước như thế nào.”",
+    "para": 10,
+    "viStart": 68.38,
+    "viEnd": 70.38
+  },
+  {
+    "start": 59.557,
+    "end": 60.79,
+    "text": "I nod, but I’m not quite listening.",
+    "translation": "Tôi gật đầu, nhưng chẳng thực sự lắng nghe.",
+    "para": 11,
+    "viStart": 70.88,
+    "viEnd": 72.52
+  },
+  {
+    "start": 61.09,
+    "end": 63.325,
+    "text": "I’m stuck on Shannon—who’s in her late thirties now. Amazing.",
+    "translation": "Tôi đang kẹt cứng ở cái tên Shannon—người giờ chắc đã gần bốn mươi tuổi rồi. Kinh ngạc thật.",
+    "para": 11,
+    "viStart": 72.82,
+    "viEnd": 76.46
+  },
+  {
+    "start": 63.625,
+    "end": 69.643,
+    "text": "For the first time in almost twenty years, I realize something strange: the world didn’t stop when we left it. Clementine didn’t die. She grew up. And Shannon—",
+    "translation": "Lần đầu tiên sau gần hai mươi năm, tôi nhận ra một điều kỳ lạ: thế giới đã không ngừng quay khi chúng tôi rời bỏ nó. Clementine đã không chết. Con bé đã lớn lên. Còn Shannon—",
+    "para": 11,
+    "viStart": 76.76,
+    "viEnd": 83.84
+  },
+  {
+    "start": 70.143,
+    "end": 70.654,
+    "text": "And the world—",
+    "translation": "Còn thế giới—",
+    "para": 12,
+    "viStart": 84.34,
+    "viEnd": 85.02
+  },
+  {
+    "start": 71.154,
+    "end": 71.733,
+    "text": "I shake my head.",
+    "translation": "Tôi lắc đầu.",
+    "para": 13,
+    "viStart": 85.52,
+    "viEnd": 86.16
+  },
+  {
+    "start": 72.033,
+    "end": 74.361,
+    "text": "Clementine and Shannon and the world and Clementine and Shannon—",
+    "translation": "Clementine và Shannon và thế giới và Clementine và Shannon—",
+    "para": 13,
+    "viStart": 86.46,
+    "viEnd": 89.5
+  },
+  {
+    "start": 74.861,
+    "end": 75.358,
+    "text": "“Civil war?”",
+    "translation": "“Nội chiến đâu?”",
+    "para": 14,
+    "viStart": 90.0,
+    "viEnd": 90.72
+  },
+  {
+    "start": 75.858,
+    "end": 79.099,
+    "text": "Clementine doesn’t answer. She just looks at me, like she’s deciding how to respond.",
+    "translation": "Clementine không trả lời. Con bé chỉ nhìn tôi, như thể đang cân nhắc xem nên đáp lại thế nào.",
+    "para": 15,
+    "viStart": 91.22,
+    "viEnd": 95.42
+  },
+  {
+    "start": 79.399,
+    "end": 85.432,
+    "text": "Finally she leans forward on her elbows and says seriously, in a tone that is not unkind, “Do you know, Mother, what the hardest part of leaving you was?”",
+    "translation": "Cuối cùng nó tì khuỷu tay rướn người về phía trước và nói đầy nghiêm túc, bằng giọng điệu không hề cay nghiệt: “Mẹ có biết điều khó khăn nhất khi rời bỏ mẹ là gì không?”",
+    "para": 15,
+    "viStart": 95.72,
+    "viEnd": 101.52
+  },
+  {
+    "start": 85.932,
+    "end": 86.45,
+    "text": "I say nothing.",
+    "translation": "Tôi không nói gì.",
+    "para": 16,
+    "viStart": 102.02,
+    "viEnd": 102.86
+  },
+  {
+    "start": 86.95,
+    "end": 89.377,
+    "text": "“It wasn’t walking through the woods with the kids, or waiting for a car to stop.",
+    "translation": "“Không phải là đi bộ xuyên rừng cùng các em, hay đứng chờ một chiếc xe dừng lại.",
+    "para": 17,
+    "viStart": 103.36,
+    "viEnd": 106.16
+  },
+  {
+    "start": 89.677,
+    "end": 92.065,
+    "text": "It wasn’t moving in with Grandma, all five of us in a single bedroom.",
+    "translation": "Không phải là chuyển về sống với Bà ngoại, cả năm chị em chen chúc trong một phòng ngủ duy nhất.",
+    "para": 17,
+    "viStart": 106.46,
+    "viEnd": 109.82
+  },
+  {
+    "start": 92.365,
+    "end": 96.741,
+    "text": "It was months after I’d gotten to the other side, when I realized that every single thing you told me about the world was a lie.",
+    "translation": "Mà là nhiều tháng sau khi con sang được thế giới bên kia, khi con nhận ra rằng từng điều một mẹ từng kể với con về thế giới đều là dối trá.”",
+    "para": 17,
+    "viStart": 110.12,
+    "viEnd": 115.44
+  },
+  {
+    "start": 97.041,
+    "end": 97.811,
+    "text": "Her hands are shaking.",
+    "translation": "Đôi tay con bé đang run rẩy.",
+    "para": 17,
+    "viStart": 115.74,
+    "viEnd": 117.1
+  },
+  {
+    "start": 98.111,
+    "end": 101.647,
+    "text": "She’s staring at her own fingers as she says, “Everything was so much … better than I thought it would be.",
+    "translation": "Nó nhìn chằm chằm vào những ngón tay mình khi nói: “Mọi thứ đều… tốt đẹp hơn nhiều so với những gì con từng nghĩ.",
+    "para": 17,
+    "viStart": 117.4,
+    "viEnd": 121.8
+  },
+  {
+    "start": 101.947,
+    "end": 102.657,
+    "text": "The people were nicer.",
+    "translation": "Con người tử tế hơn.",
+    "para": 17,
+    "viStart": 122.1,
+    "viEnd": 122.94
+  },
+  {
+    "start": 102.957,
+    "end": 103.675,
+    "text": "The cities were cleaner.",
+    "translation": "Thành phố sạch sẽ hơn.",
+    "para": 17,
+    "viStart": 123.24,
+    "viEnd": 124.28
+  },
+  {
+    "start": 103.975,
+    "end": 106.574,
+    "text": "I was right: it was better living with Grandma and Abigail than it was with you.",
+    "translation": "Con đã đúng: sống với Bà ngoại và dì Abigail tốt hơn nhiều so với sống cùng mẹ.",
+    "para": 17,
+    "viStart": 124.58,
+    "viEnd": 127.9
+  },
+  {
+    "start": 106.874,
+    "end": 109.618,
+    "text": "And when they took us to see the ocean—” She stops, her breath suddenly shaky.",
+    "translation": "Và khi họ đưa chúng con đi ngắm đại dương—” Con bé khựng lại, hơi thở đột ngột run rẩy.",
+    "para": 17,
+    "viStart": 128.2,
+    "viEnd": 131.72
+  },
+  {
+    "start": 109.918,
+    "end": 111.819,
+    "text": "She inhales deeply, then exhales. Speaks again.",
+    "translation": "Nó hít vào một hơi thật sâu, rồi thở ra. Nói tiếp.",
+    "para": 17,
+    "viStart": 132.02,
+    "viEnd": 134.14
+  },
+  {
+    "start": 112.119,
+    "end": 112.839,
+    "text": "“I just didn’t get it.",
+    "translation": "“Con chỉ không tài nào hiểu nổi.",
+    "para": 17,
+    "viStart": 134.44,
+    "viEnd": 135.68
+  },
+  {
+    "start": 113.139,
+    "end": 115.147,
+    "text": "I didn’t get why my family never wanted to be a part of it.",
+    "translation": "Con không hiểu tại sao gia đình mình lại chưa bao giờ muốn trở thành một phần của thế giới ấy.”",
+    "para": 17,
+    "viStart": 135.98,
+    "viEnd": 139.3
+  },
+  {
+    "start": 115.447,
+    "end": 116.203,
+    "text": "Her eyes meet mine.",
+    "translation": "Ánh mắt con bé chạm vào mắt tôi.",
+    "para": 17,
+    "viStart": 139.6,
+    "viEnd": 140.92
+  },
+  {
+    "start": 116.503,
+    "end": 117.747,
+    "text": "“Why did you never want to be a part of it?”",
+    "translation": "“Tại sao mẹ chưa bao giờ muốn trở thành một phần của nó?”",
+    "para": 17,
+    "viStart": 141.22,
+    "viEnd": 143.18
+  },
+  {
+    "start": 118.247,
+    "end": 119.736,
+    "text": "WHY IS IT SO HARD FOR YOU TO BE KIND?",
+    "translation": "TẠI SAO ĐỐI VỚI CON VIỆC SỐNG TỬ TẾ LẠI KHÓ ĐẾN THẾ?",
+    "para": 18,
+    "viStart": 143.68,
+    "viEnd": 145.76
+  },
+  {
+    "start": 120.236,
+    "end": 121.232,
+    "text": "“Forward,” I say. “Forward?”",
+    "translation": "“Phía trước,” tôi nói. “Bước tiếp về phía trước ư?”",
+    "para": 19,
+    "viStart": 146.26,
+    "viEnd": 148.1
+  },
+  {
+    "start": 121.732,
+    "end": 123.594,
+    "text": "And just like that, her fury gives way to sadness.",
+    "translation": "Và cứ thế, cơn giận dữ của con bé nhường chỗ cho nỗi buồn.",
+    "para": 20,
+    "viStart": 148.6,
+    "viEnd": 151.0
+  },
+  {
+    "start": 123.894,
+    "end": 125.207,
+    "text": "“Time only moves in one direction, Mom.”",
+    "translation": "“Thời gian chỉ đi theo một chiều thôi, Mẹ ạ.”",
+    "para": 20,
+    "viStart": 151.3,
+    "viEnd": 153.1
+  },
+  {
+    "start": 125.707,
+    "end": 127.726,
+    "text": "Then Caleb throws open the door, startling both of us.",
+    "translation": "Đúng lúc đó Caleb đẩy tung cửa bước vào, làm cả hai mẹ con tôi giật bắn mình.",
+    "para": 21,
+    "viStart": 153.6,
+    "viEnd": 156.68
+  },
+  {
+    "start": 128.026,
+    "end": 130.233,
+    "text": "“That’s enough girl time,” he announces. He’s agitated now.",
+    "translation": "“Chuyện phụ nữ thế là đủ rồi,” anh tuyên bố. Lúc này anh đang kích động.",
+    "para": 21,
+    "viStart": 156.98,
+    "viEnd": 159.82
+  },
+  {
+    "start": 130.533,
+    "end": 135.222,
+    "text": "He’s probably been fuming outside, working himself into a froth imagining what we were talking about inside the house, without him.",
+    "translation": "Chắc nãy giờ anh đứng ngoài hầm hầm tức tối, tự đẩy mình vào cơn sục sôi khi tưởng tượng xem hai mẹ con tôi đang nói gì trong nhà mà không có anh.",
+    "para": 21,
+    "viStart": 160.12,
+    "viEnd": 165.84
+  },
+  {
+    "start": 135.522,
+    "end": 137.021,
+    "text": "Welcome to the Ladysphere: Where the Women Go!",
+    "translation": "Chào mừng đến với Ladysphere: Nơi Cánh Phụ Nữ Tìm Về!",
+    "para": 21,
+    "viStart": 166.14,
+    "viEnd": 168.5
+  },
+  {
+    "start": 137.521,
+    "end": 138.601,
+    "text": "He points a finger at Clementine.",
+    "translation": "Anh chỉ thẳng ngón tay vào Clementine.",
+    "para": 22,
+    "viStart": 169.0,
+    "viEnd": 170.48
+  },
+  {
+    "start": 138.901,
+    "end": 140.105,
+    "text": "“I think that it’s time for you to leave.”",
+    "translation": "“Bố nghĩ đã đến lúc con phải đi rồi đấy.”",
+    "para": 22,
+    "viStart": 170.78,
+    "viEnd": 172.34
+  },
+  {
+    "start": 140.605,
+    "end": 141.913,
+    "text": "Clementine looks perfectly peaceful now.",
+    "translation": "Lúc này Clementine trông lại thanh thản một cách hoàn hảo.",
+    "para": 23,
+    "viStart": 172.84,
+    "viEnd": 175.0
+  },
+  {
+    "start": 142.213,
+    "end": 143.473,
+    "text": "“I agree,” she says. She stands up.",
+    "translation": "“Con đồng ý,” con bé nói. Nó đứng dậy.",
+    "para": 23,
+    "viStart": 175.3,
+    "viEnd": 176.98
+  },
+  {
+    "start": 143.773,
+    "end": 144.394,
+    "text": "“Where are the kids?”",
+    "translation": "“Các em đâu rồi?”",
+    "para": 23,
+    "viStart": 177.28,
+    "viEnd": 178.0
+  },
+  {
+    "start": 144.894,
+    "end": 146.339,
+    "text": "Caleb and I speak at once. “The kids?”",
+    "translation": "Caleb và tôi đồng thanh hỏi: “Các em á?”",
+    "para": 24,
+    "viStart": 178.5,
+    "viEnd": 180.38
+  },
+  {
+    "start": 146.839,
+    "end": 148.645,
+    "text": "“Oh, yes. Did I forget to mention that? Silly me.",
+    "translation": "“Ồ, phải rồi. Con quên chưa nhắc đến chuyện đó sao? Con ngốc quá.",
+    "para": 25,
+    "viStart": 180.88,
+    "viEnd": 183.56
+  },
+  {
+    "start": 148.945,
+    "end": 149.826,
+    "text": "I didn’t come here for lunch.",
+    "translation": "Con không tới đây để ăn trưa.",
+    "para": 25,
+    "viStart": 183.86,
+    "viEnd": 185.1
+  },
+  {
+    "start": 150.126,
+    "end": 150.9,
+    "text": "I came here for the kids.",
+    "translation": "Con tới đây để đón các em.”",
+    "para": 25,
+    "viStart": 185.4,
+    "viEnd": 186.52
+  },
+  {
+    "start": 151.2,
+    "end": 152.945,
+    "text": "She pulls a folded-up paper out of her jacket pocket.",
+    "translation": "Con bé rút một tờ giấy gấp gọn từ túi áo khoác ra.",
+    "para": 25,
+    "viStart": 186.82,
+    "viEnd": 188.98
+  },
+  {
+    "start": 153.245,
+    "end": 154.542,
+    "text": "“I have a warrant, if you’d like to see.”",
+    "translation": "“Con có lệnh của tòa án đây, nếu hai người muốn xem.”",
+    "para": 25,
+    "viStart": 189.28,
+    "viEnd": 191.32
+  },
+  {
+    "start": 155.042,
+    "end": 155.834,
+    "text": "She hands it to Caleb.",
+    "translation": "Nó đưa tờ giấy cho Caleb.",
+    "para": 26,
+    "viStart": 191.82,
+    "viEnd": 192.98
+  },
+  {
+    "start": 156.134,
+    "end": 158.094,
+    "text": "He doesn’t read it, just shakes it and says, “What is this?”",
+    "translation": "Anh không đọc, chỉ lắc lắc nó và hỏi: “Cái gì đây?”",
+    "para": 26,
+    "viStart": 193.28,
+    "viEnd": 195.48
+  },
+  {
+    "start": 158.594,
+    "end": 165.484,
+    "text": "“Something I’ve been wanting to do for a very long time, but couldn’t until Doug ran out of money and Stetson called the officers and agreed with everything I’ve been saying for years.",
+    "translation": "“Một việc con đã muốn làm từ rất lâu rồi, nhưng không thể làm được cho đến khi ông Doug cạn sạch tiền và Stetson gọi cho cảnh sát, xác nhận mọi điều con đã nói suốt bao năm qua.”",
+    "para": 27,
+    "viStart": 195.98,
+    "viEnd": 202.78
+  },
+  {
+    "start": 165.784,
+    "end": 166.596,
+    "text": "Clementine looks at me.",
+    "translation": "Clementine nhìn tôi.",
+    "para": 27,
+    "viStart": 203.08,
+    "viEnd": 203.96
+  },
+  {
+    "start": 166.896,
+    "end": 169.432,
+    "text": "“So thank you, Mother, for reminding my brother how crazy you truly are.”",
+    "translation": "“Vậy nên cảm ơn Mẹ nhé, vì đã nhắc cho em trai con nhớ mẹ thực sự điên rồ đến mức nào.”",
+    "para": 27,
+    "viStart": 204.26,
+    "viEnd": 207.82
+  },
+  {
+    "start": 169.932,
+    "end": 172.228,
+    "text": "I open my mouth but nothing comes out. Think, Natalie, think.",
+    "translation": "Tôi há miệng nhưng không thốt ra được lời nào. Nghĩ đi, Natalie, nghĩ đi.",
+    "para": 28,
+    "viStart": 208.32,
+    "viEnd": 211.24
+  },
+  {
+    "start": 172.528,
+    "end": 174.206,
+    "text": "The kids are leaving. The kids—leaving. Which means—",
+    "translation": "Lũ trẻ sắp đi. Lũ trẻ—sắp đi. Nghĩa là—",
+    "para": 28,
+    "viStart": 211.54,
+    "viEnd": 213.62
+  },
+  {
+    "start": 174.706,
+    "end": 177.133,
+    "text": "No fucking way. I will not stay at this ranch alone with my husband.",
+    "translation": "Không đời nào. Tôi sẽ không ở lại cái trang trại này một mình với chồng tôi đâu.",
+    "para": 29,
+    "viStart": 214.12,
+    "viEnd": 217.28
+  },
+  {
+    "start": 177.633,
+    "end": 179.879,
+    "text": "“Well,” I say lightly, “a warrant is a warrant. No fighting that.",
+    "translation": "“Chà,” tôi nói giọng nhẹ tênh, “lệnh tòa thì là lệnh tòa thôi. Không chống lại được đâu.",
+    "para": 30,
+    "viStart": 217.78,
+    "viEnd": 220.94
+  },
+  {
+    "start": 180.179,
+    "end": 181.98,
+    "text": "I’ll just go pack some of my things and then we can—”",
+    "translation": "Để mẹ vào thu dọn ít đồ đạc rồi chúng ta có thể—”",
+    "para": 30,
+    "viStart": 221.24,
+    "viEnd": 223.24
+  },
+  {
+    "start": 182.48,
+    "end": 183.815,
+    "text": "“Oh no, Mother. You’re not coming with us.”",
+    "translation": "“Ồ không, Mẹ à. Mẹ không đi cùng chúng con đâu.”",
+    "para": 31,
+    "viStart": 223.74,
+    "viEnd": 225.9
+  },
+  {
+    "start": 184.315,
+    "end": 184.976,
+    "text": "My smile falters.",
+    "translation": "Nụ cười trên môi tôi tắt lịm.",
+    "para": 32,
+    "viStart": 226.4,
+    "viEnd": 227.6
+  },
+  {
+    "start": 185.476,
+    "end": 185.831,
+    "text": "“Why?”",
+    "translation": "“Tại sao?”",
+    "para": 33,
+    "viStart": 228.1,
+    "viEnd": 228.66
+  },
+  {
+    "start": 186.331,
+    "end": 188.109,
+    "text": "She shrugs. Her eyes are red, but no tears fall.",
+    "translation": "Con bé nhún vai. Mắt nó đỏ hoe, nhưng không một giọt nước mắt nào rơi xuống.",
+    "para": 34,
+    "viStart": 229.16,
+    "viEnd": 232.04
+  },
+  {
+    "start": 188.409,
+    "end": 189.035,
+    "text": "“Because I said so.”",
+    "translation": "“Vì con bảo thế.”",
+    "para": 34,
+    "viStart": 232.34,
+    "viEnd": 233.14
+  },
+  {
+    "start": 189.535,
+    "end": 192.568,
+    "text": "“You cannot leave me here,” I say quickly. “Clementine. Clementine. Listen.",
+    "translation": "“Con không thể bỏ mặc mẹ ở đây được,” tôi nói gấp gáp. “Clementine. Clementine. Nghe mẹ nói này.",
+    "para": 35,
+    "viStart": 233.64,
+    "viEnd": 237.64
+  },
+  {
+    "start": 192.868,
+    "end": 193.926,
+    "text": "You cannot leave me here, alone.",
+    "translation": "Con không thể bỏ mặc mẹ ở đây một mình được.",
+    "para": 35,
+    "viStart": 237.94,
+    "viEnd": 239.62
+  },
+  {
+    "start": 194.226,
+    "end": 195.176,
+    "text": "You cannot leave me here with him.”",
+    "translation": "Con không thể bỏ mặc mẹ ở đây với ông ấy.”",
+    "para": 35,
+    "viStart": 239.92,
+    "viEnd": 241.6
+  },
+  {
+    "start": 195.676,
+    "end": 197.954,
+    "text": "She cocks her head, and I see an ounce of sympathy in her gaze.",
+    "translation": "Con bé nghiêng đầu, và tôi thoáng thấy một chút thương hại trong ánh mắt nó.",
+    "para": 36,
+    "viStart": 242.1,
+    "viEnd": 244.78
+  },
+  {
+    "start": 198.254,
+    "end": 199.391,
+    "text": "“You’re the one who built this place, Mom.",
+    "translation": "“Chính mẹ là người đã xây nên nơi này, Mẹ ạ.",
+    "para": 36,
+    "viStart": 245.08,
+    "viEnd": 247.0
+  },
+  {
+    "start": 199.691,
+    "end": 200.938,
+    "text": "You don’t need anyone’s help to leave it.”",
+    "translation": "Mẹ đâu cần ai giúp để rời khỏi nó.”",
+    "para": 36,
+    "viStart": 247.3,
+    "viEnd": 248.82
+  },
+  {
+    "start": 201.438,
+    "end": 204.475,
+    "text": "It happens so quickly that it feels like I’m skipping along the surface of my own life.",
+    "translation": "Mọi chuyện diễn ra nhanh đến mức tôi có cảm giác như mình đang lướt trên bề mặt cuộc đời chính mình.",
+    "para": 37,
+    "viStart": 249.32,
+    "viEnd": 252.84
+  },
+  {
+    "start": 204.775,
+    "end": 207.795,
+    "text": "Clementine, down the hall, knocking on a bedroom door, telling the children to come out.",
+    "translation": "Clementine đi dọc hành lang, gõ cửa phòng ngủ, gọi lũ trẻ bước ra ngoài.",
+    "para": 37,
+    "viStart": 253.14,
+    "viEnd": 256.18
+  },
+  {
+    "start": 208.095,
+    "end": 211.547,
+    "text": "Introducing herself softly to Maeve and Abel and Noah, and then guiding them toward the car.",
+    "translation": "Nhẹ nhàng tự giới thiệu bản thân với Maeve, Abel và Noah, rồi dẫn chúng ra phía chiếc ô tô.",
+    "para": 37,
+    "viStart": 256.48,
+    "viEnd": 260.16
+  },
+  {
+    "start": 211.847,
+    "end": 214.911,
+    "text": "In minutes, they’re inside, buckling their seat belts, too stunned and terrified to fight.",
+    "translation": "Chỉ trong vài phút, tất cả đã ngồi yên trong xe, thắt dây an toàn, quá choáng váng và sợ hãi nên chẳng đứa nào chống cự.",
+    "para": 37,
+    "viStart": 260.46,
+    "viEnd": 265.38
+  },
+  {
+    "start": 215.211,
+    "end": 217.55,
+    "text": "Caleb and I stand on the sidelines, looking equally helpless.",
+    "translation": "Caleb và tôi đứng bên lề, trông bất lực ngang nhau.",
+    "para": 37,
+    "viStart": 265.68,
+    "viEnd": 267.72
+  },
+  {
+    "start": 217.85,
+    "end": 220.634,
+    "text": "It’s like the force of Clementine’s presence alone has short-circuited the whole family.",
+    "translation": "Cứ như thể chỉ riêng sức nặng từ sự hiện diện của Clementine thôi đã làm chập mạch cả gia đình này.",
+    "para": 37,
+    "viStart": 268.02,
+    "viEnd": 271.7
+  },
+  {
+    "start": 221.134,
+    "end": 224.713,
+    "text": "“You should say goodbye to your children now,” Clementine says to Caleb and me, when they’re all in the car.",
+    "translation": "“Hai người nên nói lời tạm biệt với các con ngay bây giờ đi,” Clementine bảo Caleb và tôi khi lũ trẻ đã yên vị trong xe.",
+    "para": 38,
+    "viStart": 272.2,
+    "viEnd": 276.8
+  },
+  {
+    "start": 225.013,
+    "end": 227.553,
+    "text": "“You probably won’t see them again for a very long time. Maybe not ever.”",
+    "translation": "“Có lẽ sẽ rất lâu nữa hai người mới được gặp lại chúng. Hoặc có thể là không bao giờ nữa.”",
+    "para": 38,
+    "viStart": 277.1,
+    "viEnd": 280.62
+  },
+  {
+    "start": 228.053,
+    "end": 231.897,
+    "text": "“I don’t understand,” Caleb says, but I do, and so I walk over to the car and open the back door.",
+    "translation": "“Bố không hiểu,” Caleb nói, nhưng tôi thì hiểu, thế nên tôi bước lại gần chiếc xe và mở cửa sau.",
+    "para": 39,
+    "viStart": 281.12,
+    "viEnd": 285.12
+  },
+  {
+    "start": 232.197,
+    "end": 233.591,
+    "text": "Little Maeve peers up at me. “Mama?",
+    "translation": "Bé Maeve ngước lên nhìn tôi. “Mẹ ơi?”",
+    "para": 39,
+    "viStart": 285.42,
+    "viEnd": 287.1
+  },
+  {
+    "start": 233.891,
+    "end": 236.337,
+    "text": "On her other side are the boys, limp in their seats, pale with fear.",
+    "translation": "Bên cạnh con bé là hai thằng con trai, ngồi rũ rượi trên ghế, mặt tái mét vì sợ.",
+    "para": 39,
+    "viStart": 287.4,
+    "viEnd": 290.6
+  },
+  {
+    "start": 236.637,
+    "end": 244.161,
+    "text": "They’ve spent their whole lives preparing for battle, these boys, they’ve been waiting and wishing and planning for enemy intruders, and now, in a single instant, the battle has been waged and won.",
+    "translation": "Suốt cả đời chúng đã chuẩn bị cho chiến tranh, hai cậu bé này, chúng đã chờ đợi, mong mỏi và lên kế hoạch đón đầu kẻ thù xâm nhập, vậy mà giờ đây, chỉ trong tích tắc, trận chiến đã diễn ra và ngã ngũ.",
+    "para": 39,
+    "viStart": 290.9,
+    "viEnd": 298.7
+  },
+  {
+    "start": 244.461,
+    "end": 247.123,
+    "text": "The boys have lost before they had a chance to pick up their imaginary swords.",
+    "translation": "Hai thằng bé đã thua cuộc ngay cả trước khi kịp cầm lên những thanh gươm tưởng tượng của mình.",
+    "para": 39,
+    "viStart": 299.0,
+    "viEnd": 302.04
+  },
+  {
+    "start": 247.423,
+    "end": 251.335,
+    "text": "They are prisoners to the victor, now—or maybe, I think numbly, they’re prisoners who are suddenly set free.",
+    "translation": "Giờ đây chúng là tù binh của kẻ chiến thắng—hoặc có lẽ, tôi tê dại nghĩ, chúng là những tù nhân vừa đột ngột được trả tự do.",
+    "para": 39,
+    "viStart": 302.34,
+    "viEnd": 307.34
+  },
+  {
+    "start": 251.835,
+    "end": 254.392,
+    "text": "I shake my head of those thoughts, turn away from the boys and look at Maeve.",
+    "translation": "Tôi lắc đầu xua đi những ý nghĩ đó, quay khỏi hai thằng con trai và nhìn Maeve.",
+    "para": 40,
+    "viStart": 307.84,
+    "viEnd": 310.88
+  },
+  {
+    "start": 254.692,
+    "end": 258.411,
+    "text": "It feels like a cruel trick that the last child I ever had is the first one where the love came easily.",
+    "translation": "Cảm giác như một trò đùa tàn nhẫn khi đứa con cuối cùng tôi sinh ra lại là đứa con đầu tiên mà tình yêu thương đến một cách dễ dàng.",
+    "para": 40,
+    "viStart": 311.18,
+    "viEnd": 316.38
+  },
+  {
+    "start": 258.711,
+    "end": 259.685,
+    "text": "“I love you, Maeve,” I say.",
+    "translation": "“Mẹ yêu con, Maeve,” tôi nói.",
+    "para": 40,
+    "viStart": 316.68,
+    "viEnd": 317.96
+  },
+  {
+    "start": 259.985,
+    "end": 262.919,
+    "text": "My tears fall all over Maeve’s face as I kiss her cheeks and forehead and nose.",
+    "translation": "Nước mắt tôi rơi lã chã lên khắp khuôn mặt Maeve khi tôi hôn lên má, lên trán, lên mũi con bé.",
+    "para": 40,
+    "viStart": 318.26,
+    "viEnd": 322.06
+  },
+  {
+    "start": 263.219,
+    "end": 264.866,
+    "text": "I grab at Noah next to her, but he pulls away.",
+    "translation": "Tôi với tay định ôm Noah ngồi cạnh đó, nhưng thằng bé né tránh.",
+    "para": 40,
+    "viStart": 322.36,
+    "viEnd": 324.8
+  },
+  {
+    "start": 265.166,
+    "end": 266.772,
+    "text": "“I love you, I love you, I love you,” I say to them.",
+    "translation": "“Mẹ yêu các con, mẹ yêu các con, mẹ yêu các con,” tôi nói với chúng.",
+    "para": 40,
+    "viStart": 325.1,
+    "viEnd": 327.94
+  },
+  {
+    "start": 267.072,
+    "end": 267.754,
+    "text": "“It’s not my fault.",
+    "translation": "“Không phải lỗi của mẹ.",
+    "para": 40,
+    "viStart": 328.24,
+    "viEnd": 329.2
+  },
+  {
+    "start": 268.054,
+    "end": 268.559,
+    "text": "Do you hear me?",
+    "translation": "Các con có nghe mẹ nói không?",
+    "para": 40,
+    "viStart": 329.5,
+    "viEnd": 330.66
+  },
+  {
+    "start": 268.859,
+    "end": 269.733,
+    "text": "Don’t believe what they tell you.",
+    "translation": "Đừng tin những gì họ nói với các con.",
+    "para": 40,
+    "viStart": 330.96,
+    "viEnd": 332.4
+  },
+  {
+    "start": 270.033,
+    "end": 270.781,
+    "text": "Do you hear me, Maevie?",
+    "translation": "Con có nghe mẹ nói không, Maevie?",
+    "para": 40,
+    "viStart": 332.7,
+    "viEnd": 334.22
+  },
+  {
+    "start": 271.081,
+    "end": 271.741,
+    "text": "Don’t listen to them.”",
+    "translation": "Đừng nghe lời họ.”",
+    "para": 40,
+    "viStart": 334.52,
+    "viEnd": 335.28
+  },
+  {
+    "start": 272.241,
+    "end": 274.308,
+    "text": "Maeve doesn’t reply. She won’t remember this. I know that.",
+    "translation": "Maeve không đáp. Con bé sẽ chẳng nhớ chuyện này đâu. Tôi biết điều đó.",
+    "para": 41,
+    "viStart": 335.78,
+    "viEnd": 338.74
+  },
+  {
+    "start": 274.608,
+    "end": 275.8,
+    "text": "There’s too much novelty all around her.",
+    "translation": "Xung quanh con bé lúc này có quá nhiều điều mới mẻ.",
+    "para": 41,
+    "viStart": 339.04,
+    "viEnd": 341.08
+  },
+  {
+    "start": 276.1,
+    "end": 280.67,
+    "text": "When I step back, she’s looking around the inside of the car with a blank expression, like all the emotion has been stunned out of her.",
+    "translation": "Khi tôi lùi lại, nó đang ngó nghiêng bên trong chiếc xe với vẻ mặt trống rỗng, như thể mọi cảm xúc đã bị cú sốc làm cho tê liệt.",
+    "para": 41,
+    "viStart": 341.38,
+    "viEnd": 346.42
+  },
+  {
+    "start": 280.97,
+    "end": 284.596,
+    "text": "Finally, her gaze reaches me, and she seems to realize for the first time that I’m not in the car with her.",
+    "translation": "Cuối cùng, ánh mắt nó hướng về phía tôi, và dường như lần đầu tiên nó nhận ra tôi không ngồi trong xe cùng nó.",
+    "para": 41,
+    "viStart": 346.72,
+    "viEnd": 351.12
+  },
+  {
+    "start": 284.896,
+    "end": 285.793,
+    "text": "“Mama, come,” she says.",
+    "translation": "“Mẹ ơi, lên đi,” con bé gọi.",
+    "para": 41,
+    "viStart": 351.42,
+    "viEnd": 352.98
+  },
+  {
+    "start": 286.093,
+    "end": 286.796,
+    "text": "She starts to cry.",
+    "translation": "Nó bắt đầu bật khóc.",
+    "para": 41,
+    "viStart": 353.28,
+    "viEnd": 354.12
+  },
+  {
+    "start": 287.296,
+    "end": 287.918,
+    "text": "“I love you, honey.",
+    "translation": "“Mẹ yêu con, con yêu à.",
+    "para": 42,
+    "viStart": 354.62,
+    "viEnd": 355.82
+  },
+  {
+    "start": 288.218,
+    "end": 288.722,
+    "text": "Do you hear me?",
+    "translation": "Con có nghe mẹ không?",
+    "para": 42,
+    "viStart": 356.12,
+    "viEnd": 356.96
+  },
+  {
+    "start": 289.022,
+    "end": 289.788,
+    "text": "I love you so much.”",
+    "translation": "Mẹ yêu con nhiều lắm.”",
+    "para": 42,
+    "viStart": 357.26,
+    "viEnd": 358.22
+  },
+  {
+    "start": 290.288,
+    "end": 292.804,
+    "text": "In the background, I can feel Mary and Clementine watching me, silent.",
+    "translation": "Ở phía sau, tôi có thể cảm nhận Mary và Clementine đang lặng lẽ quan sát tôi.",
+    "para": 43,
+    "viStart": 358.72,
+    "viEnd": 362.12
+  },
+  {
+    "start": 293.304,
+    "end": 294.784,
+    "text": "I shut the door, waving brightly at Maeve.",
+    "translation": "Tôi đóng sập cửa xe lại, tươi cười vẫy tay với Maeve.",
+    "para": 44,
+    "viStart": 362.62,
+    "viEnd": 364.74
+  },
+  {
+    "start": 295.084,
+    "end": 298.14,
+    "text": "Now Clementine is guiding Mary to the passenger seat of her car and helping her in.",
+    "translation": "Lúc này Clementine đang dẫn Mary ra ghế phụ phía trước và đỡ nó lên xe.",
+    "para": 44,
+    "viStart": 365.04,
+    "viEnd": 368.16
+  },
+  {
+    "start": 298.44,
+    "end": 300.061,
+    "text": "Mary’s eyes are wider than I’ve ever seen them.",
+    "translation": "Đôi mắt Mary mở to hơn bất kỳ lần nào tôi từng thấy.",
+    "para": 44,
+    "viStart": 368.46,
+    "viEnd": 370.62
+  },
+  {
+    "start": 300.361,
+    "end": 301.593,
+    "text": "Clementine shuts the passenger door.",
+    "translation": "Clementine đóng cửa ghế phụ lại.",
+    "para": 44,
+    "viStart": 370.92,
+    "viEnd": 372.24
+  },
+  {
+    "start": 301.893,
+    "end": 305.782,
+    "text": "I watch as my daughter leans forward wordlessly and traces her fingers softly along the radio buttons.",
+    "translation": "Tôi nhìn cô con gái mình lặng lẽ rướn người về phía trước và nhẹ nhàng miết những ngón tay dọc theo các nút bấm trên đài radio.",
+    "para": 44,
+    "viStart": 372.54,
+    "viEnd": 377.1
+  },
+  {
+    "start": 306.282,
+    "end": 307.777,
+    "text": "Soon all the children in the back seat are crying.",
+    "translation": "Chẳng mấy chốc tất cả lũ trẻ ở hàng ghế sau đều òa khóc.",
+    "para": 45,
+    "viStart": 377.6,
+    "viEnd": 379.96
+  },
+  {
+    "start": 308.077,
+    "end": 311.92,
+    "text": "I can hear them through the paneled glass: the boys are calling for their papa, Maeve is screaming for her mama.",
+    "translation": "Tôi có thể nghe thấy tiếng chúng xuyên qua lớp cửa kính: hai thằng con trai gọi ba, Maeve gào khóc gọi mẹ.",
+    "para": 45,
+    "viStart": 380.26,
+    "viEnd": 384.26
+  },
+  {
+    "start": 312.22,
+    "end": 314.832,
+    "text": "Mary is sitting in the passenger seat, her face as white as the winter sky.",
+    "translation": "Mary ngồi ở ghế phụ, gương mặt trắng bệch như bầu trời mùa đông.",
+    "para": 45,
+    "viStart": 384.56,
+    "viEnd": 387.04
+  },
+  {
+    "start": 315.332,
+    "end": 316.092,
+    "text": "Suddenly I feel sick.",
+    "translation": "Đột nhiên tôi thấy buồn nôn.",
+    "para": 46,
+    "viStart": 387.54,
+    "viEnd": 388.58
+  },
+  {
+    "start": 316.392,
+    "end": 322.864,
+    "text": "I tell myself Mary’s off to something better; that someday not too far from now, she will run through an outdoor shopping mall, laughing and shrieking with other girls her age.",
+    "translation": "Tôi tự nhủ Mary đang đi tới một tương lai tốt đẹp hơn; rằng một ngày nào đó chẳng bao xa nữa, con bé sẽ chạy nhảy khắp một trung tâm thương mại ngoài trời, cười vang và hét ầm ĩ cùng những cô gái cùng trang lứa.",
+    "para": 46,
+    "viStart": 388.88,
+    "viEnd": 397.0
+  },
+  {
+    "start": 323.164,
+    "end": 325.517,
+    "text": "She’ll be a normal girl, with normal problems and a normal life.",
+    "translation": "Nó sẽ là một cô gái bình thường, với những rắc rối bình thường và một cuộc sống bình thường.",
+    "para": 46,
+    "viStart": 397.3,
+    "viEnd": 400.5
+  },
+  {
+    "start": 326.017,
+    "end": 326.807,
+    "text": "This is a lie, of course.",
+    "translation": "Tất nhiên, đó là một lời nói dối.",
+    "para": 47,
+    "viStart": 401.0,
+    "viEnd": 402.44
+  },
+  {
+    "start": 327.107,
+    "end": 327.937,
+    "text": "Mary will never be normal.",
+    "translation": "Mary sẽ chẳng bao giờ bình thường được nữa.",
+    "para": 47,
+    "viStart": 402.74,
+    "viEnd": 404.3
+  },
+  {
+    "start": 328.237,
+    "end": 331.143,
+    "text": "All our children will suffer, but it is Mary, I think, who will suffer the most.",
+    "translation": "Tất cả các con chúng tôi đều sẽ phải chịu đau khổ, nhưng chính Mary, tôi nghĩ, mới là đứa chịu đau khổ nhiều nhất.",
+    "para": 47,
+    "viStart": 404.6,
+    "viEnd": 409.28
+  },
+  {
+    "start": 331.643,
+    "end": 332.382,
+    "text": "And then they are leaving.",
+    "translation": "Và rồi chúng rời đi.",
+    "para": 48,
+    "viStart": 409.78,
+    "viEnd": 410.7
+  },
+  {
+    "start": 332.882,
+    "end": 343.113,
+    "text": "In one moment, Clementine is telling me that animal control will be here shortly for the animals, and in the next minute the car is backing down the hill, Clementine looking over her shoulder to steer, Mary staring at nothing, all three younger children sobbing in the back seat.",
+    "translation": "Khoảnh khắc trước, Clementine còn đang dặn tôi rằng bên kiểm soát động vật sẽ sớm tới mang lũ gia súc đi, vậy mà khoảnh khắc sau chiếc xe đã đang lùi dần xuống đồi, Clementine ngoái đầu qua vai để đánh lái, Mary nhìn trân trân vào khoảng không, cả ba đứa nhỏ nức nở ở hàng ghế sau.",
+    "para": 49,
+    "viStart": 411.2,
+    "viEnd": 422.4
+  },
+  {
+    "start": 343.413,
+    "end": 346.833,
+    "text": "Finally, right as the car is about to drop out of sight, I realize what I’m supposed to be doing.",
+    "translation": "Cuối cùng, đúng lúc chiếc xe sắp sửa khuất hẳn khỏi tầm mắt, tôi chợt nhận ra mình phải làm gì.",
+    "para": 49,
+    "viStart": 422.7,
+    "viEnd": 426.38
+  },
+  {
+    "start": 347.133,
+    "end": 349.571,
+    "text": "I fix my expression into a smile and lift my hand into the air.",
+    "translation": "Tôi nắn lại biểu cảm thành một nụ cười và giơ tay lên không trung.",
+    "para": 49,
+    "viStart": 426.68,
+    "viEnd": 429.16
+  },
+  {
+    "start": 349.871,
+    "end": 350.722,
+    "text": "I wave at my babies.",
+    "translation": "Tôi vẫy tay chào các con tôi.",
+    "para": 49,
+    "viStart": 429.46,
+    "viEnd": 430.7
+  },
+  {
+    "start": 351.022,
+    "end": 352.001,
+    "text": "I shout lovingly, “Goodbye!”",
+    "translation": "Tôi gọi lớn đầy yêu thương: “Tạm biệt!”",
+    "para": 49,
+    "viStart": 431.0,
+    "viEnd": 432.36
+  },
+  {
+    "start": 352.501,
+    "end": 353.265,
+    "text": "And then we are alone.",
+    "translation": "Và rồi chỉ còn lại hai chúng tôi.",
+    "para": 50,
+    "viStart": 432.86,
+    "viEnd": 434.18
+  },
+  {
+    "start": 353.765,
+    "end": 356.217,
+    "text": "Caleb is standing next to me in his stupid pioneer husband outfit.",
+    "translation": "Caleb đứng bên cạnh tôi trong bộ đồ người chồng thời khai hoang ngu xuẩn của anh.",
+    "para": 51,
+    "viStart": 434.68,
+    "viEnd": 437.64
+  },
+  {
+    "start": 356.517,
+    "end": 358.04,
+    "text": "Impossibly, he looks as lost as I feel.",
+    "translation": "Thật khó tin, trông anh cũng lạc lối y hệt cảm giác trong lòng tôi.",
+    "para": 51,
+    "viStart": 437.94,
+    "viEnd": 440.46
+  },
+  {
+    "start": 358.34,
+    "end": 359.512,
+    "text": "“The children are gone,” he says.",
+    "translation": "“Lũ trẻ đi rồi,” anh nói.",
+    "para": 51,
+    "viStart": 440.76,
+    "viEnd": 441.96
+  },
+  {
+    "start": 359.812,
+    "end": 361.186,
+    "text": "“I can’t believe the children are just—gone.”",
+    "translation": "“Anh không thể tin nổi lũ trẻ cứ thế—đi mất rồi.”",
+    "para": 51,
+    "viStart": 442.26,
+    "viEnd": 444.18
+  },
+  {
+    "start": 361.686,
+    "end": 364.085,
+    "text": "I wonder: How many disappearing acts can a single family survive?",
+    "translation": "Tôi tự hỏi: Một gia đình duy nhất có thể sống sót qua bao nhiêu màn biến mất đây?",
+    "para": 52,
+    "viStart": 444.68,
+    "viEnd": 447.76
+  },
+  {
+    "start": 364.585,
+    "end": 367.892,
+    "text": "I look at my husband, who looks sorrier than I’ve ever seen him, and I think: chicken, egg.",
+    "translation": "Tôi nhìn chồng mình, lúc này trông thảm hại hơn bao giờ hết, và tôi nghĩ: con gà, quả trứng.",
+    "para": 53,
+    "viStart": 448.26,
+    "viEnd": 451.86
+  },
+  {
+    "start": 368.192,
+    "end": 370.222,
+    "text": "Lord, I’m so tired of thinking about chickens and eggs.",
+    "translation": "Lạy Chúa, con quá mệt mỏi với việc nghĩ về con gà và quả trứng rồi.",
+    "para": 53,
+    "viStart": 452.16,
+    "viEnd": 454.96
+  },
+  {
+    "start": 370.722,
+    "end": 371.918,
+    "text": "Lord. I pause. Where is the Lord?",
+    "translation": "Lạy Chúa. Tôi khựng lại. Chúa đâu rồi?",
+    "para": 54,
+    "viStart": 455.46,
+    "viEnd": 457.38
+  },
+  {
+    "start": 372.218,
+    "end": 374.122,
+    "text": "I crane my ear toward the sky and strain to listen.",
+    "translation": "Tôi vươn tai hướng lên bầu trời và căng sức lắng nghe.",
+    "para": 54,
+    "viStart": 457.68,
+    "viEnd": 459.6
+  },
+  {
+    "start": 374.622,
+    "end": 375.806,
+    "text": "Nothing. I hear nothing. Strange.",
+    "translation": "Không gì cả. Tôi chẳng nghe thấy gì cả. Lạ thật.",
+    "para": 55,
+    "viStart": 460.1,
+    "viEnd": 462.18
+  },
+  {
+    "start": 376.106,
+    "end": 378.405,
+    "text": "Now that I think about it, I can’t even remember what He sounds like.",
+    "translation": "Giờ nghĩ kỹ lại, tôi thậm chí chẳng còn nhớ giọng Ngài nghe như thế nào nữa.",
+    "para": 55,
+    "viStart": 462.48,
+    "viEnd": 465.28
+  },
+  {
+    "start": 378.905,
+    "end": 379.827,
+    "text": "“I think you were right, Caleb.”",
+    "translation": "“Em nghĩ anh đã đúng, Caleb ạ.”",
+    "para": 56,
+    "viStart": 465.78,
+    "viEnd": 466.98
+  },
+  {
+    "start": 380.327,
+    "end": 383.095,
+    "text": "He’s still staring at the bump of the hill where Clementine’s car vanished from sight.",
+    "translation": "Anh vẫn đang nhìn chằm chằm vào gò đồi nơi chiếc xe của Clementine vừa biến mất.",
+    "para": 57,
+    "viStart": 467.48,
+    "viEnd": 470.36
+  },
+  {
+    "start": 383.395,
+    "end": 385.169,
+    "text": "The dust is still floating in the air. “Right about what?”",
+    "translation": "Bụi vẫn còn lơ lửng trong không trung. “Đúng về chuyện gì cơ?”",
+    "para": 57,
+    "viStart": 470.66,
+    "viEnd": 472.94
+  },
+  {
+    "start": 385.669,
+    "end": 388.642,
+    "text": "“I think,” I say slowly, “that we should’ve gotten a divorce a very long time ago.”",
+    "translation": "“Em nghĩ,” tôi chậm rãi nói, “rằng đáng lẽ chúng ta nên ly hôn từ rất lâu rồi.”",
+    "para": 58,
+    "viStart": 473.44,
+    "viEnd": 476.84
+  },
+  {
+    "start": 389.142,
+    "end": 389.916,
+    "text": "He turns to look at me.",
+    "translation": "Anh quay sang nhìn tôi.",
+    "para": 59,
+    "viStart": 477.34,
+    "viEnd": 478.26
+  },
+  {
+    "start": 390.416,
+    "end": 391.425,
+    "text": "“I think I hate you,” I say.",
+    "translation": "“Em nghĩ em ghét anh,” tôi nói.",
+    "para": 60,
+    "viStart": 478.76,
+    "viEnd": 480.08
+  },
+  {
+    "start": 391.925,
+    "end": 395.048,
+    "text": "“I think,” he says slowly, in a stunned sort of voice, “that I might really hate you too.”",
+    "translation": "“Anh nghĩ,” anh chậm rãi đáp bằng giọng bàng hoàng, “rằng có lẽ anh cũng thực sự ghét em.”",
+    "para": 61,
+    "viStart": 480.58,
+    "viEnd": 483.82
+  },
+  {
+    "start": 395.548,
+    "end": 396.59,
+    "text": "I turn back to look at the house.",
+    "translation": "Tôi quay lại nhìn ngôi nhà.",
+    "para": 62,
+    "viStart": 484.32,
+    "viEnd": 485.36
+  },
+  {
+    "start": 396.89,
+    "end": 398.768,
+    "text": "It really does look, from this angle, like a cardboard cutout.",
+    "translation": "Từ góc độ này, trông nó thực sự giống một mô hình cắt bằng bìa cứng.",
+    "para": 62,
+    "viStart": 485.66,
+    "viEnd": 488.26
+  },
+  {
+    "start": 399.068,
+    "end": 401.041,
+    "text": "Like I could step forward and knock it over if I wanted to.",
+    "translation": "Như thể tôi có thể bước tới và xô đổ nó xuống nếu tôi muốn.",
+    "para": 62,
+    "viStart": 488.56,
+    "viEnd": 491.12
+  },
+  {
+    "start": 401.541,
+    "end": 402.917,
+    "text": "“I think we should go,” I say suddenly.",
+    "translation": "“Em nghĩ chúng ta nên đi thôi,” tôi đột ngột nói.",
+    "para": 63,
+    "viStart": 491.62,
+    "viEnd": 493.58
+  },
+  {
+    "start": 403.417,
+    "end": 403.996,
+    "text": "“Go? Go where?”",
+    "translation": "“Đi á? Đi đâu cơ?”",
+    "para": 64,
+    "viStart": 494.08,
+    "viEnd": 494.92
+  },
+  {
+    "start": 404.496,
+    "end": 406.227,
+    "text": "“Away. Yes. That is right. I nod decisively.",
+    "translation": "“Đi khỏi đây.” Phải. Đúng là thế. Tôi gật đầu dứt khoát.",
+    "para": 65,
+    "viStart": 495.42,
+    "viEnd": 497.82
+  },
+  {
+    "start": 406.527,
+    "end": 409.564,
+    "text": "“I need to get away from this ranch before I—well, before I lose my mind again.",
+    "translation": "“Em cần phải rời khỏi cái trang trại này trước khi em—chà, trước khi em lại phát điên lần nữa.”",
+    "para": 65,
+    "viStart": 498.12,
+    "viEnd": 501.48
+  },
+  {
+    "start": 409.864,
+    "end": 418.476,
+    "text": "I can feel it, the force of Clementine’s arrival, how she magnetized all my thoughts into momentary order—and I can feel it just as powerfully, how the momentary order is already shivering and straining from the effort to hold on.",
+    "translation": "Tôi có thể cảm nhận rõ ràng sức mạnh từ sự xuất hiện của Clementine, cách con bé hút toàn bộ suy nghĩ của tôi vào một trật tự tạm thời—và tôi cũng cảm nhận mạnh mẽ không kém, thứ trật tự tạm thời ấy đã bắt đầu run rẩy và căng cứng vì phải gồng mình chống đỡ.",
+    "para": 65,
+    "viStart": 501.78,
+    "viEnd": 511.66
+  },
+  {
+    "start": 418.976,
+    "end": 420.165,
+    "text": "There will be consequences if I leave.",
+    "translation": "Rời đi sẽ phải gánh chịu hậu quả.",
+    "para": 66,
+    "viStart": 512.16,
+    "viEnd": 513.48
+  },
+  {
+    "start": 420.465,
+    "end": 422.244,
+    "text": "But none so great as the consequences of staying.",
+    "translation": "Nhưng chẳng hậu quả nào lớn bằng hậu quả của việc ở lại.",
+    "para": 66,
+    "viStart": 513.78,
+    "viEnd": 515.86
+  },
+  {
+    "start": 422.744,
+    "end": 423.668,
+    "text": "“Well? I say impatiently.",
+    "translation": "“Sao hả?” tôi sốt ruột hỏi.",
+    "para": 67,
+    "viStart": 516.36,
+    "viEnd": 517.72
+  },
+  {
+    "start": 423.968,
+    "end": 425.157,
+    "text": "“Do you want to come with me or not?”",
+    "translation": "“Anh có muốn đi cùng em không?”",
+    "para": 67,
+    "viStart": 518.02,
+    "viEnd": 519.14
+  },
+  {
+    "start": 425.657,
+    "end": 426.497,
+    "text": "A long moment passes.",
+    "translation": "Một khoảnh khắc dài trôi qua.",
+    "para": 68,
+    "viStart": 519.64,
+    "viEnd": 520.8
+  },
+  {
+    "start": 426.997,
+    "end": 428.222,
+    "text": "“Yes,” he says. “I think I do.”",
+    "translation": "“Có,” anh đáp. “Anh nghĩ là có.”",
+    "para": 69,
+    "viStart": 521.3,
+    "viEnd": 522.78
+  },
+  {
+    "start": 428.722,
+    "end": 430.242,
+    "text": "I reach for his hand, and together we walk.",
+    "translation": "Tôi đưa tay nắm lấy tay anh, và hai chúng tôi cùng nhau bước đi.",
+    "para": 70,
+    "viStart": 523.28,
+    "viEnd": 525.68
+  }
+]

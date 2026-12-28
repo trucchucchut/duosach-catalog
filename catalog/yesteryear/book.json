@@ -801,9 +801,61 @@
       "whisperAligned": true,
       "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/61_Chapter_57.vi.mp3",
       "durationMsVi": 134184
+    },
+    {
+      "index": 62,
+      "slug": "62_Part_Three_Part_1",
+      "titleEn": "Part Three (Part 1/3)",
+      "titleVi": "Phần 3 (Phần 1/3)",
+      "syncFile": "62_Part_Three_Part_1.sync.json",
+      "sentenceCount": 173,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/62_Part_Three_Part_1.mp3",
+      "durationMs": 471288,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/62_Part_Three_Part_1.vi.mp3",
+      "durationMsVi": 569304
+    },
+    {
+      "index": 63,
+      "slug": "63_Part_Three_Part_2",
+      "titleEn": "Part Three (Part 2/3)",
+      "titleVi": "Phần 3 (Phần 2/3)",
+      "syncFile": "63_Part_Three_Part_2.sync.json",
+      "sentenceCount": 172,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/63_Part_Three_Part_2.mp3",
+      "durationMs": 462096,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/63_Part_Three_Part_2.vi.mp3",
+      "durationMsVi": 581040
+    },
+    {
+      "index": 64,
+      "slug": "64_Part_Three_Part_3",
+      "titleEn": "Part Three (Part 3/3)",
+      "titleVi": "Phần 3 (Phần 3/3)",
+      "syncFile": "64_Part_Three_Part_3.sync.json",
+      "sentenceCount": 175,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/64_Part_Three_Part_3.mp3",
+      "durationMs": 430296,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/64_Part_Three_Part_3.vi.mp3",
+      "durationMsVi": 525696
+    },
+    {
+      "index": 65,
+      "slug": "65_Epilogue",
+      "titleEn": "Epilogue",
+      "titleVi": "Lời kết",
+      "syncFile": "65_Epilogue.sync.json",
+      "sentenceCount": 245,
+      "audioUrl": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/65_Epilogue.mp3",
+      "durationMs": 642696,
+      "whisperAligned": true,
+      "audioUrlVi": "https://pub-a5d4c00c18184aaf8fc57dfa5662f48f.r2.dev/yesteryear/65_Epilogue.vi.mp3",
+      "durationMsVi": 773184
     }
   ],
-  "totalTime": "7:02:13",
+  "totalTime": "7:35:40",
   "whisperAligned": true,
   "coverFile": "cover.jpg"
 }

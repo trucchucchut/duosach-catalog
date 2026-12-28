@@ -1,0 +1,1559 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.376,
+    "text": "THIS IS THE LAST DAY of the life I imagined for myself.",
+    "translation": "ĐÂY LÀ NGÀY CUỐI CÙNG của cuộc đời tôi từng tưởng tượng cho chính mình.",
+    "para": 0,
+    "viStart": 0.0,
+    "viEnd": 2.32
+  },
+  {
+    "start": 2.876,
+    "end": 4.198,
+    "text": "This is a day I imagined for myself.",
+    "translation": "Đây là một ngày tôi từng tưởng tượng cho chính mình.",
+    "para": 1,
+    "viStart": 2.82,
+    "viEnd": 4.66
+  },
+  {
+    "start": 4.698,
+    "end": 5.606,
+    "text": "This is a day I imagined.",
+    "translation": "Đây là một ngày tôi từng tưởng tượng.",
+    "para": 2,
+    "viStart": 5.16,
+    "viEnd": 6.48
+  },
+  {
+    "start": 6.106,
+    "end": 6.638,
+    "text": "This is a day.",
+    "translation": "Đây là một ngày.",
+    "para": 3,
+    "viStart": 6.98,
+    "viEnd": 7.78
+  },
+  {
+    "start": 7.138,
+    "end": 7.62,
+    "text": "Imagine.",
+    "translation": "Hãy tưởng tượng xem.",
+    "para": 4,
+    "viStart": 8.28,
+    "viEnd": 9.12
+  },
+  {
+    "start": 8.12,
+    "end": 8.717,
+    "text": "This is a day I—",
+    "translation": "Đây là một ngày tôi—",
+    "para": 5,
+    "viStart": 9.62,
+    "viEnd": 10.54
+  },
+  {
+    "start": 9.217,
+    "end": 10.046,
+    "text": "“Clementine,” I say.",
+    "translation": "“Clementine,” tôi gọi.",
+    "para": 6,
+    "viStart": 11.04,
+    "viEnd": 12.0
+  },
+  {
+    "start": 10.546,
+    "end": 12.511,
+    "text": "My grown daughter doesn’t smile at the sound of her name.",
+    "translation": "Cô con gái đã trưởng thành của tôi không hề mỉm cười khi nghe thấy tên mình.",
+    "para": 7,
+    "viStart": 12.5,
+    "viEnd": 15.38
+  },
+  {
+    "start": 13.011,
+    "end": 14.272,
+    "text": "Online Natalie, Offline Natalie.",
+    "translation": "Natalie Trên Mạng, Natalie Ngoài Đời.",
+    "para": 8,
+    "viStart": 15.88,
+    "viEnd": 17.64
+  },
+  {
+    "start": 14.772,
+    "end": 15.588,
+    "text": "Good days, bad days.",
+    "translation": "Ngày tốt, ngày xấu.",
+    "para": 9,
+    "viStart": 18.14,
+    "viEnd": 19.02
+  },
+  {
+    "start": 16.088,
+    "end": 16.657,
+    "text": "Dirty, clean.",
+    "translation": "Bẩn, sạch.",
+    "para": 10,
+    "viStart": 19.52,
+    "viEnd": 20.04
+  },
+  {
+    "start": 17.157,
+    "end": 17.717,
+    "text": "Lost, found.",
+    "translation": "Lạc lối, tìm thấy.",
+    "para": 11,
+    "viStart": 20.54,
+    "viEnd": 21.58
+  },
+  {
+    "start": 18.217,
+    "end": 18.799,
+    "text": "Hello, ladies!",
+    "translation": "Chào các quý cô!",
+    "para": 12,
+    "viStart": 22.08,
+    "viEnd": 22.88
+  },
+  {
+    "start": 19.299,
+    "end": 21.783,
+    "text": "Clementine’s hair is the shortest I’ve seen since she was two years old.",
+    "translation": "Tóc Clementine ngắn nhất kể từ hồi con bé mới hai tuổi.",
+    "para": 13,
+    "viStart": 23.38,
+    "viEnd": 25.42
+  },
+  {
+    "start": 22.083,
+    "end": 23.174,
+    "text": "It’s cut into a severe little bob.",
+    "translation": "Nó cắt kiểu tóc bob ngắn sắc lẹm.",
+    "para": 13,
+    "viStart": 25.72,
+    "viEnd": 27.12
+  },
+  {
+    "start": 23.474,
+    "end": 25.953,
+    "text": "A tattoo, some sort of symbol, is inked into the soft of her wrist.",
+    "translation": "Một hình xăm, trông như biểu tượng nào đó, được xăm lên phần da mềm nơi cổ tay con bé.",
+    "para": 13,
+    "viStart": 27.42,
+    "viEnd": 30.82
+  },
+  {
+    "start": 26.253,
+    "end": 27.058,
+    "text": "She’s my height, my weight.",
+    "translation": "Nó cao bằng tôi, nặng bằng tôi.",
+    "para": 13,
+    "viStart": 31.12,
+    "viEnd": 32.52
+  },
+  {
+    "start": 27.358,
+    "end": 30.25,
+    "text": "She stands the same way I stand: straight and still, like a blade of grass.",
+    "translation": "Nó đứng theo đúng dáng đứng của tôi: thẳng tắp và bất động, như một ngọn cỏ.",
+    "para": 13,
+    "viStart": 32.82,
+    "viEnd": 35.82
+  },
+  {
+    "start": 30.55,
+    "end": 33.892,
+    "text": "She’s wearing an expensive-looking winter puffer coat, dark blue jeans, and waterproof boots.",
+    "translation": "Nó mặc một chiếc áo khoác phao mùa đông trông rất đắt tiền, quần jeans xanh đậm và bốt chống thấm nước.",
+    "para": 13,
+    "viStart": 36.12,
+    "viEnd": 39.88
+  },
+  {
+    "start": 34.192,
+    "end": 36.811,
+    "text": "At the sight of so much modern clothing, my heart gives a double-panged squeeze.",
+    "translation": "Nhìn thấy nhiều quần áo hiện đại đến thế, tim tôi thắt lại hai nhịp nhói buốt.",
+    "para": 13,
+    "viStart": 40.18,
+    "viEnd": 43.06
+  },
+  {
+    "start": 37.111,
+    "end": 39.59,
+    "text": "Then my eyes travel to my daughter’s face, and the breath leaves my body.",
+    "translation": "Rồi ánh mắt tôi di chuyển lên gương mặt con gái, và hơi thở như rời khỏi cơ thể tôi.",
+    "para": 13,
+    "viStart": 43.36,
+    "viEnd": 46.64
+  },
+  {
+    "start": 40.09,
+    "end": 41.865,
+    "text": "This is my daughter, the child who made me a mother.",
+    "translation": "Đây là con gái tôi, đứa trẻ đã biến tôi thành một người mẹ.",
+    "para": 14,
+    "viStart": 47.14,
+    "viEnd": 49.62
+  },
+  {
+    "start": 42.165,
+    "end": 42.863,
+    "text": "A fully grown woman.",
+    "translation": "Một người phụ nữ đã hoàn toàn trưởng thành.",
+    "para": 14,
+    "viStart": 49.92,
+    "viEnd": 51.52
+  },
+  {
+    "start": 43.163,
+    "end": 44.1,
+    "text": "No ring on her wedding finger.",
+    "translation": "Không có nhẫn trên ngón áp út.",
+    "para": 14,
+    "viStart": 51.82,
+    "viEnd": 52.94
+  },
+  {
+    "start": 44.4,
+    "end": 45.201,
+    "text": "She’s never given birth.",
+    "translation": "Con bé chưa bao giờ sinh con.",
+    "para": 14,
+    "viStart": 53.24,
+    "viEnd": 54.56
+  },
+  {
+    "start": 45.501,
+    "end": 47.087,
+    "text": "I can’t explain how I know that. I just do.",
+    "translation": "Tôi không thể giải thích sao mình biết điều đó. Tôi chỉ biết thôi.",
+    "para": 14,
+    "viStart": 54.86,
+    "viEnd": 57.34
+  },
+  {
+    "start": 47.387,
+    "end": 48.16,
+    "text": "A mother always knows.",
+    "translation": "Một người mẹ luôn biết.",
+    "para": 14,
+    "viStart": 57.64,
+    "viEnd": 58.48
+  },
+  {
+    "start": 48.66,
+    "end": 50.247,
+    "text": "I turn to my husband. “Well,” he says.",
+    "translation": "Tôi quay sang chồng mình. “Chà,” anh nói.",
+    "para": 15,
+    "viStart": 58.98,
+    "viEnd": 60.58
+  },
+  {
+    "start": 50.547,
+    "end": 51.462,
+    "text": "“What a wonderful surprise.”",
+    "translation": "“Thật là một bất ngờ tuyệt vời.”",
+    "para": 15,
+    "viStart": 60.88,
+    "viEnd": 62.12
+  },
+  {
+    "start": 51.962,
+    "end": 56.539,
+    "text": "Clementine cocks her head, gives her father a funny expression, one that tells me they haven’t been colluding behind my back.",
+    "translation": "Clementine nghiêng đầu, trao cho bố nó một biểu cảm kỳ lạ, biểu cảm cho tôi biết họ không hề thông đồng sau lưng tôi.",
+    "para": 16,
+    "viStart": 62.62,
+    "viEnd": 66.9
+  },
+  {
+    "start": 56.839,
+    "end": 57.737,
+    "text": "He didn’t ask her to come here.",
+    "translation": "Anh không hề gọi con bé tới đây.",
+    "para": 16,
+    "viStart": 67.2,
+    "viEnd": 68.52
+  },
+  {
+    "start": 58.037,
+    "end": 59.7,
+    "text": "He’s as surprised to see her as I am. Good.",
+    "translation": "Anh cũng bất ngờ khi thấy con bé y như tôi. Tốt.",
+    "para": 16,
+    "viStart": 68.82,
+    "viEnd": 70.54
+  },
+  {
+    "start": 60.2,
+    "end": 64.134,
+    "text": "“When you live without a telephone or internet, then everything must be a surprise,” she replies evenly.",
+    "translation": "“Khi sống không có điện thoại hay internet thì chuyện gì chẳng là bất ngờ,” con bé điềm nhiên đáp.",
+    "para": 17,
+    "viStart": 71.04,
+    "viEnd": 74.52
+  },
+  {
+    "start": 64.634,
+    "end": 65.549,
+    "text": "There’s a noise by the porch.",
+    "translation": "Có tiếng động bên hiên nhà.",
+    "para": 18,
+    "viStart": 75.02,
+    "viEnd": 76.02
+  },
+  {
+    "start": 65.849,
+    "end": 66.942,
+    "text": "All three of us turn to the house.",
+    "translation": "Cả ba chúng tôi cùng quay về phía ngôi nhà.",
+    "para": 18,
+    "viStart": 76.32,
+    "viEnd": 77.92
+  },
+  {
+    "start": 67.242,
+    "end": 68.453,
+    "text": "Mary is looking at us through the window.",
+    "translation": "Mary đang nhìn chúng tôi qua khung cửa sổ.",
+    "para": 18,
+    "viStart": 78.22,
+    "viEnd": 79.98
+  },
+  {
+    "start": 68.753,
+    "end": 70.483,
+    "text": "She sees us and disappears quickly out of frame.",
+    "translation": "Con bé thấy chúng tôi liền nhanh chóng biến mất khỏi tầm nhìn.",
+    "para": 18,
+    "viStart": 80.28,
+    "viEnd": 82.32
+  },
+  {
+    "start": 70.983,
+    "end": 74.439,
+    "text": "I turn back to face Clementine, who’s now staring at the house with a nakedly emotional face.",
+    "translation": "Tôi quay lại đối diện Clementine, lúc này đang nhìn chằm chằm vào ngôi nhà với gương mặt lộ rõ cảm xúc trần trụi.",
+    "para": 19,
+    "viStart": 82.82,
+    "viEnd": 87.02
+  },
+  {
+    "start": 74.739,
+    "end": 75.664,
+    "text": "Her first sign of distress.",
+    "translation": "Dấu hiệu đau lòng đầu tiên của nó.",
+    "para": 19,
+    "viStart": 87.32,
+    "viEnd": 88.72
+  },
+  {
+    "start": 76.164,
+    "end": 77.334,
+    "text": "Run, Natalie. Take your chance.",
+    "translation": "Chạy đi, Natalie. Nắm lấy cơ hội đi.",
+    "para": 20,
+    "viStart": 89.22,
+    "viEnd": 91.18
+  },
+  {
+    "start": 77.634,
+    "end": 80.118,
+    "text": "Push her to the ground and take the keys and get into the car and go.",
+    "translation": "Xô ngã con bé xuống đất, giật lấy chìa khóa, nhảy lên xe rồi phóng đi.",
+    "para": 20,
+    "viStart": 91.48,
+    "viEnd": 94.32
+  },
+  {
+    "start": 80.618,
+    "end": 81.704,
+    "text": "Instead, I behave courteously.",
+    "translation": "Thay vào đó, tôi cư xử thật lịch thiệp.",
+    "para": 21,
+    "viStart": 94.82,
+    "viEnd": 96.38
+  },
+  {
+    "start": 82.004,
+    "end": 82.951,
+    "text": "“Do you want to come inside?”",
+    "translation": "“Con có muốn vào nhà không?”",
+    "para": 21,
+    "viStart": 96.68,
+    "viEnd": 97.76
+  },
+  {
+    "start": 83.451,
+    "end": 85.055,
+    "text": "It’s a pleasure to meet you, Mrs. Heller Mills.",
+    "translation": "Rất hân hạnh được gặp bà, thưa bà Heller Mills.",
+    "para": 22,
+    "viStart": 98.26,
+    "viEnd": 100.06
+  },
+  {
+    "start": 85.355,
+    "end": 88.323,
+    "text": "I’m Lucy, one of the producers assigned with preparing you for the interview tomorrow.",
+    "translation": "Tôi là Lucy, một trong những nhà sản xuất được giao nhiệm vụ chuẩn bị cho buổi phỏng vấn ngày mai của bà.",
+    "para": 22,
+    "viStart": 100.36,
+    "viEnd": 104.12
+  },
+  {
+    "start": 88.623,
+    "end": 90.198,
+    "text": "Before we get started, though: Are you comfortable?",
+    "translation": "Tuy nhiên, trước khi chúng ta bắt đầu: Bà có thấy thoải mái không?",
+    "para": 22,
+    "viStart": 104.42,
+    "viEnd": 106.82
+  },
+  {
+    "start": 90.498,
+    "end": 92.379,
+    "text": "Can we get you anything? Coffee? Water? Kombucha?",
+    "translation": "Chúng tôi có thể mang gì cho bà không? Cà phê? Nước lọc? Kombucha?",
+    "para": 22,
+    "viStart": 107.12,
+    "viEnd": 110.0
+  },
+  {
+    "start": 92.879,
+    "end": 99.858,
+    "text": "And while I have you—this might be rude, please tell me if it’s rude, but I just need to know: Is it nice, having so much access to choice after so many years of living so sparsely?",
+    "translation": "Và tiện thể khi đang có mặt bà ở đây—hỏi thế này có thể hơi khiếm nhã, xin bà cứ nói nếu thấy khiếm nhã, nhưng tôi thật sự rất muốn biết: Cảm giác được tiếp cận quá nhiều lựa chọn như thế sau bao nhiêu năm sống kham khổ có thích không?",
+    "para": 23,
+    "viStart": 110.5,
+    "viEnd": 119.22
+  },
+  {
+    "start": 100.158,
+    "end": 100.944,
+    "text": "Or are you overwhelmed?",
+    "translation": "Hay là bà thấy choáng ngợp?",
+    "para": 23,
+    "viStart": 119.52,
+    "viEnd": 120.56
+  },
+  {
+    "start": 101.444,
+    "end": 102.962,
+    "text": "“So this is how you live,” Clementine says.",
+    "translation": "“Hóa ra đây là cách hai người đang sống,” Clementine nói.",
+    "para": 24,
+    "viStart": 121.06,
+    "viEnd": 123.46
+  },
+  {
+    "start": 103.262,
+    "end": 104.214,
+    "text": "She’s standing in the doorframe.",
+    "translation": "Con bé đứng ngay khung cửa.",
+    "para": 24,
+    "viStart": 123.76,
+    "viEnd": 124.92
+  },
+  {
+    "start": 104.514,
+    "end": 107.866,
+    "text": "She leans forward to get a good look around the kitchen, but her feet stay planted on the threshold.",
+    "translation": "Nó rướn người về phía trước để quan sát kỹ căn bếp, nhưng hai bàn chân vẫn cắm chặt trên ngưỡng cửa.",
+    "para": 24,
+    "viStart": 125.22,
+    "viEnd": 128.9
+  },
+  {
+    "start": 108.166,
+    "end": 114.577,
+    "text": "Like Shannon all those years ago, who seemed so obviously afraid to take a single step farther into her bedroom, lest she get sucked into the swirling vortex of this ranch.",
+    "translation": "Hệt như Shannon bao nhiêu năm về trước, người lộ rõ vẻ sợ hãi không dám bước thêm lấy một bước vào phòng ngủ của tôi, vì sợ bị hút vào vòng xoáy cuộn xiết của cái trang trại này.",
+    "para": 24,
+    "viStart": 129.2,
+    "viEnd": 135.64
+  },
+  {
+    "start": 114.877,
+    "end": 115.753,
+    "text": "Good instincts, these women.",
+    "translation": "Trực giác tốt đấy, những người phụ nữ này.",
+    "para": 24,
+    "viStart": 135.94,
+    "viEnd": 137.58
+  },
+  {
+    "start": 116.253,
+    "end": 118.735,
+    "text": "I stand by the kitchen counter, seeing the world through my daughter’s eyes.",
+    "translation": "Tôi đứng cạnh bàn bếp, nhìn thế giới qua đôi mắt của con gái mình.",
+    "para": 25,
+    "viStart": 138.08,
+    "viEnd": 140.6
+  },
+  {
+    "start": 119.035,
+    "end": 119.791,
+    "text": "This shabby little shithole.",
+    "translation": "Cái ổ chuột tồi tàn rác rưởi này.",
+    "para": 25,
+    "viStart": 140.9,
+    "viEnd": 142.3
+  },
+  {
+    "start": 120.091,
+    "end": 122.226,
+    "text": "The fire in the corner; Maeve’s sock puppets on the kitchen table.",
+    "translation": "Bếp lửa trong góc; mấy con rối bằng tất của Maeve nằm trên bàn bếp.",
+    "para": 25,
+    "viStart": 142.6,
+    "viEnd": 145.08
+  },
+  {
+    "start": 122.526,
+    "end": 124.534,
+    "text": "The cracks in the ceiling, little slivers of bright blue sky.",
+    "translation": "Những vết nứt trên trần nhà, để lộ từng khe sáng nhỏ của bầu trời xanh ngắt.",
+    "para": 25,
+    "viStart": 145.38,
+    "viEnd": 148.1
+  },
+  {
+    "start": 124.834,
+    "end": 127.879,
+    "text": "I note, in relief, that it’s not so cold today; the house feels warmer than usual.",
+    "translation": "Tôi nhẹ nhõm nhận ra hôm nay trời không quá lạnh; ngôi nhà cảm giác ấm áp hơn thường lệ.",
+    "para": 25,
+    "viStart": 148.4,
+    "viEnd": 151.8
+  },
+  {
+    "start": 128.179,
+    "end": 129.139,
+    "text": "I hope she doesn’t have to pee.",
+    "translation": "Tôi hy vọng con bé không buồn đi tiểu.",
+    "para": 25,
+    "viStart": 152.1,
+    "viEnd": 153.46
+  },
+  {
+    "start": 129.439,
+    "end": 130.715,
+    "text": "I’d hate to have to show her the outhouse.",
+    "translation": "Tôi sẽ ghét cay ghét đắng việc phải chỉ cho nó cái nhà xí ngoài trời.",
+    "para": 25,
+    "viStart": 153.76,
+    "viEnd": 156.2
+  },
+  {
+    "start": 131.215,
+    "end": 133.181,
+    "text": "Clementine shivers. She pulls her zipper up to her chin.",
+    "translation": "Clementine rùng mình. Con bé kéo khóa áo lên tận cằm.",
+    "para": 26,
+    "viStart": 156.7,
+    "viEnd": 158.94
+  },
+  {
+    "start": 133.481,
+    "end": 135.296,
+    "text": "She shakes her head in sadness, or maybe disbelief.",
+    "translation": "Nó lắc đầu buồn bã, hay có lẽ là không thể tin nổi.",
+    "para": 26,
+    "viStart": 159.24,
+    "viEnd": 161.44
+  },
+  {
+    "start": 135.596,
+    "end": 137.622,
+    "text": "Then she looks at me, and her expression twists with anger.",
+    "translation": "Rồi nó nhìn tôi, và biểu cảm của nó vặn vẹo vì giận dữ.",
+    "para": 26,
+    "viStart": 161.74,
+    "viEnd": 164.14
+  },
+  {
+    "start": 137.922,
+    "end": 140.946,
+    "text": "“My God, Mother, do you seriously still smile all the time? For what? For whom?”",
+    "translation": "“Trời đất ơi, Mẹ à, mẹ thực sự vẫn cười suốt ngày như thế sao? Vì cái gì? Vì ai cơ chứ?”",
+    "para": 26,
+    "viStart": 164.44,
+    "viEnd": 168.24
+  },
+  {
+    "start": 141.446,
+    "end": 142.328,
+    "text": "All I can do is—well.",
+    "translation": "Tất cả những gì tôi có thể làm chỉ là—chà.",
+    "para": 27,
+    "viStart": 168.74,
+    "viEnd": 170.54
+  },
+  {
+    "start": 142.828,
+    "end": 143.187,
+    "text": "You know.",
+    "translation": "Bạn biết đấy.",
+    "para": 28,
+    "viStart": 171.04,
+    "viEnd": 171.6
+  },
+  {
+    "start": 143.687,
+    "end": 144.952,
+    "text": "Producer Shannon. Nanny Louise.",
+    "translation": "Nhà sản xuất Shannon. Bảo mẫu Louise.",
+    "para": 29,
+    "viStart": 172.1,
+    "viEnd": 173.82
+  },
+  {
+    "start": 145.252,
+    "end": 146.826,
+    "text": "A good wife doesn’t speak to her husband that way.",
+    "translation": "Một người vợ đảm không nói chuyện với chồng mình kiểu đó.",
+    "para": 29,
+    "viStart": 174.12,
+    "viEnd": 175.88
+  },
+  {
+    "start": 147.126,
+    "end": 148.462,
+    "text": "Weekly Sunday school, warm pool water.",
+    "translation": "Lớp học Kinh Thánh Chủ Nhật hàng tuần, làn nước hồ bơi ấm áp.",
+    "para": 29,
+    "viStart": 176.18,
+    "viEnd": 178.5
+  },
+  {
+    "start": 148.762,
+    "end": 152.055,
+    "text": "Young Caleb, Old Caleb, Smart Caleb, Stupid Caleb (one fish, two fish, red fish, blue!).",
+    "translation": "Caleb Trẻ, Caleb Già, Caleb Thông Minh, Caleb Ngu Ngốc (một con cá, hai con cá, cá đỏ, cá xanh!).",
+    "para": 29,
+    "viStart": 178.8,
+    "viEnd": 183.2
+  },
+  {
+    "start": 152.355,
+    "end": 154.698,
+    "text": "A pantsuit, ordered online, for a court hearing I would never attend.",
+    "translation": "Một bộ vest quần, đặt mua trên mạng, cho phiên tòa mà tôi sẽ chẳng bao giờ tham dự.",
+    "para": 29,
+    "viStart": 183.5,
+    "viEnd": 186.78
+  },
+  {
+    "start": 154.998,
+    "end": 157.747,
+    "text": "Do you swear to tell the whole truth, and nothing but the truth, so help you God?",
+    "translation": "Bà có thề sẽ nói toàn bộ sự thật, và chỉ sự thật, có Chúa chứng giám không?",
+    "para": 29,
+    "viStart": 187.08,
+    "viEnd": 190.28
+  },
+  {
+    "start": 158.047,
+    "end": 162.373,
+    "text": "Baby-blue sneakers, a senatorial grin. What’s an ocean? American-flag lipstick. Holy rodeo lights.",
+    "translation": "Đôi giày thể thao màu xanh phấn, nụ cười kiểu thượng nghị sĩ. Đại dương là gì? Thỏi son cờ Mỹ. Ánh đèn trường đấu bò linh thiêng.",
+    "para": 29,
+    "viStart": 190.58,
+    "viEnd": 195.38
+  },
+  {
+    "start": 162.873,
+    "end": 164.861,
+    "text": "Shannon sued us, Shannon is suing us, Shannon will sue us.",
+    "translation": "Shannon đã kiện chúng tôi, Shannon đang kiện chúng tôi, Shannon sẽ kiện chúng tôi.",
+    "para": 30,
+    "viStart": 195.88,
+    "viEnd": 199.04
+  },
+  {
+    "start": 165.361,
+    "end": 167.423,
+    "text": "A million voices in collective reply: Apologize.",
+    "translation": "Một triệu giọng nói đồng thanh đáp lại: Xin lỗi đi.",
+    "para": 31,
+    "viStart": 199.54,
+    "viEnd": 201.66
+  },
+  {
+    "start": 167.923,
+    "end": 172.897,
+    "text": "I believe you’ve already been prepped on the talking points of this interview, so I’ll just run through a quick overview of what we plan to cover tomorrow.",
+    "translation": "Tôi tin rằng bà đã được phổ biến trước về các điểm chính của buổi phỏng vấn này rồi, nên tôi sẽ chỉ điểm qua nhanh những gì chúng tôi dự định đề cập vào ngày mai.",
+    "para": 32,
+    "viStart": 202.16,
+    "viEnd": 208.16
+  },
+  {
+    "start": 173.197,
+    "end": 176.426,
+    "text": "What we’re really curious about is what happened after your former producer accused you of assault.",
+    "translation": "Điều chúng tôi thực sự tò mò là chuyện gì đã xảy ra sau khi cựu nhà sản xuất của bà cáo buộc bà hành hung.",
+    "para": 32,
+    "viStart": 208.46,
+    "viEnd": 212.62
+  },
+  {
+    "start": 176.726,
+    "end": 178.264,
+    "text": "Your social presence really changed after that.",
+    "translation": "Sự hiện diện của bà trên mạng xã hội đã thực sự thay đổi sau đó.",
+    "para": 32,
+    "viStart": 212.92,
+    "viEnd": 215.64
+  },
+  {
+    "start": 178.564,
+    "end": 182.018,
+    "text": "It became increasingly … intense, I guess you could say, in terms of your homesteading lifestyle.",
+    "translation": "Nó ngày càng trở nên… dữ dội hơn, tôi đoán có thể nói vậy, xét về lối sống tự cung tự cấp của bà.",
+    "para": 32,
+    "viStart": 215.94,
+    "viEnd": 220.06
+  },
+  {
+    "start": 182.318,
+    "end": 186.723,
+    "text": "And then when you chose to delete your account so abruptly … well, let’s just say your followers have a lot of questions!",
+    "translation": "Và rồi khi bà chọn xóa tài khoản đột ngột đến thế… chà, cứ nói là những người theo dõi bà có rất nhiều câu hỏi đi!",
+    "para": 32,
+    "viStart": 220.36,
+    "viEnd": 224.8
+  },
+  {
+    "start": 187.023,
+    "end": 194.842,
+    "text": "We’ll spend some time today unpacking that time period, and then after that we can talk about your father-in-law’s failed presidential campaign, and then—well, you can drive that part of the conversation.",
+    "translation": "Hôm nay chúng ta sẽ dành chút thời gian bóc tách giai đoạn đó, rồi sau đó có thể nói về chiến dịch tranh cử tổng thống thất bại của bố chồng bà, và sau nữa—chà, bà có thể dẫn dắt phần đó của cuộc trò chuyện.",
+    "para": 32,
+    "viStart": 225.1,
+    "viEnd": 232.94
+  },
+  {
+    "start": 195.142,
+    "end": 195.834,
+    "text": "How does that sound?",
+    "translation": "Bà thấy như vậy ổn chứ?",
+    "para": 32,
+    "viStart": 233.24,
+    "viEnd": 234.32
+  },
+  {
+    "start": 196.334,
+    "end": 197.897,
+    "text": "“Clementine,” Caleb says, “why are you here?”",
+    "translation": "“Clementine,” Caleb lên tiếng, “sao con lại ở đây?”",
+    "para": 33,
+    "viStart": 234.82,
+    "viEnd": 237.02
+  },
+  {
+    "start": 198.397,
+    "end": 200.382,
+    "text": "Ah, I think distantly. Yes. Good question, idiot!",
+    "translation": "À, tôi xa xăm nghĩ. Phải đấy. Câu hỏi hay lắm, đồ ngốc!",
+    "para": 34,
+    "viStart": 237.52,
+    "viEnd": 239.92
+  },
+  {
+    "start": 200.882,
+    "end": 202.389,
+    "text": "“Why are you here, Dad? Clementine says.",
+    "translation": "“Sao bố lại ở đây, Bố?” Clementine hỏi lại.",
+    "para": 35,
+    "viStart": 240.42,
+    "viEnd": 242.3
+  },
+  {
+    "start": 202.689,
+    "end": 203.862,
+    "text": "“Have you ever even asked yourself that?",
+    "translation": "“Bố đã bao giờ tự hỏi mình câu đó chưa?",
+    "para": 35,
+    "viStart": 242.6,
+    "viEnd": 244.2
+  },
+  {
+    "start": 204.162,
+    "end": 205.444,
+    "text": "Why you’re still here, after all this time?”",
+    "translation": "Tại sao bố vẫn còn ở đây, sau ngần ấy thời gian?”",
+    "para": 35,
+    "viStart": 244.5,
+    "viEnd": 246.66
+  },
+  {
+    "start": 205.944,
+    "end": 208.554,
+    "text": "“We were trying to be good Christians. We really were. Trying. Good Christians.",
+    "translation": "“Bố mẹ đã cố gắng trở thành những tín đồ Thiên Chúa tốt. Bố mẹ thực sự đã cố. Cố gắng. Những tín đồ tốt.”",
+    "para": 36,
+    "viStart": 247.16,
+    "viEnd": 251.4
+  },
+  {
+    "start": 208.854,
+    "end": 214.592,
+    "text": "It’s only here when I realize I’m speaking, and so I forge onward, stumbling and stuttering like a radio channel moving in and out of frequency.",
+    "translation": "Chỉ đến lúc này tôi mới nhận ra chính mình đang nói, nên tôi cứ thế lao về phía trước, vấp váp lắp bắp như một kênh radio lúc bắt được sóng lúc mất.",
+    "para": 36,
+    "viStart": 251.7,
+    "viEnd": 257.54
+  },
+  {
+    "start": 214.892,
+    "end": 218.071,
+    "text": "Something about being a good wife, a good mother. Something about God. Something about love.",
+    "translation": "Đại loại chuyện gì đó về việc làm một người vợ tốt, một người mẹ tốt. Chuyện gì đó về Chúa. Chuyện gì đó về tình yêu.",
+    "para": 36,
+    "viStart": 257.84,
+    "viEnd": 262.44
+  },
+  {
+    "start": 218.571,
+    "end": 222.972,
+    "text": "Clementine watches me with an expression like flat soda as I trail off into silence, and then she turns to her father.",
+    "translation": "Clementine nhìn tôi với vẻ mặt nhạt nhẽo như nước ngọt bay hết ga khi giọng tôi nhỏ dần rồi tắt hẳn, sau đó con bé quay sang bố nó.",
+    "para": 37,
+    "viStart": 262.94,
+    "viEnd": 268.1
+  },
+  {
+    "start": 223.272,
+    "end": 224.139,
+    "text": "“Is she always like this now?”",
+    "translation": "“Giờ lúc nào mẹ cũng thế này à?”",
+    "para": 37,
+    "viStart": 268.4,
+    "viEnd": 269.64
+  },
+  {
+    "start": 224.639,
+    "end": 229.476,
+    "text": "He pauses, then says, in the kind of diplomatic tone that would really make his father proud, “There are good days and bad days.”",
+    "translation": "Anh ngập ngừng, rồi đáp bằng thứ giọng điệu ngoại giao hẳn sẽ khiến bố anh vô cùng tự hào: “Có ngày tốt và có ngày xấu.”",
+    "para": 38,
+    "viStart": 270.14,
+    "viEnd": 274.62
+  },
+  {
+    "start": 229.976,
+    "end": 231.225,
+    "text": "Good days, bad days, dirty, clean—",
+    "translation": "Ngày tốt, ngày xấu, bẩn, sạch—",
+    "para": 39,
+    "viStart": 275.12,
+    "viEnd": 276.44
+  },
+  {
+    "start": 231.725,
+    "end": 232.287,
+    "text": "Welcome, y’all!",
+    "translation": "Chào mừng tất cả mọi người!",
+    "para": 40,
+    "viStart": 276.94,
+    "viEnd": 278.02
+  },
+  {
+    "start": 232.787,
+    "end": 233.656,
+    "text": "On good days I am calm.",
+    "translation": "Vào những ngày tốt, tôi bình tĩnh.",
+    "para": 41,
+    "viStart": 278.52,
+    "viEnd": 279.84
+  },
+  {
+    "start": 233.956,
+    "end": 253.494,
+    "text": "I believe that if I do a good enough job, if I prove to the world that I really am living out here on the land as an honest woman, a good Christian, a traditional wife, then the Angry Women will eventually forgive me, and the momentum will swing back in my favor, and the state of Idaho will drop all its pending charges against me, the ones the lawyers warned would come before Doug paid them all off: sexual assault, aggravated assault, improper working conditions, wire fraud, animal abuse, child abuse.",
+    "translation": "Tôi tin rằng nếu tôi làm đủ tốt, nếu tôi chứng minh được cho thế giới thấy mình thực sự đang sống ngoài đây trên mảnh đất này như một người phụ nữ lương thiện, một tín đồ Thiên Chúa tốt, một người vợ truyền thống, thì cuối cùng Hội Phụ Nữ Giận Dữ sẽ tha thứ cho tôi, và gió sẽ lại xoay chiều về phía tôi, và bang Idaho sẽ hủy bỏ mọi cáo buộc đang chờ xử lý chống lại tôi, những tội danh mà các luật sư cảnh báo sẽ ập xuống trước khi ông Doug vung tiền bịt miệng tất cả: tấn công tình dục, hành hung nghiêm trọng, điều kiện lao động sai phạm, gian lận qua mạng, ngược đãi động vật, ngược đãi trẻ em.",
+    "para": 41,
+    "viStart": 280.14,
+    "viEnd": 302.7
+  },
+  {
+    "start": 253.994,
+    "end": 262.311,
+    "text": "Do you see? If I finally, actually and truly, became the thing I claimed so long to be, then no one could call me a liar anymore. A liar anymore. A liar anymore. A liar anymore. A liar anym—",
+    "translation": "Con thấy không? Nếu cuối cùng mẹ thực sự, chân thành và đích thực trở thành đúng con người mà mẹ từng tuyên bố bấy lâu nay, thì sẽ chẳng ai còn có thể gọi mẹ là kẻ dối trá được nữa. Kẻ dối trá nữa. Kẻ dối trá nữa. Kẻ dối trá nữa. Kẻ dối tr—",
+    "para": 42,
+    "viStart": 303.2,
+    "viEnd": 315.2
+  },
+  {
+    "start": 262.811,
+    "end": 263.847,
+    "text": "And then there are the bad days.",
+    "translation": "Và rồi còn có những ngày xấu.",
+    "para": 43,
+    "viStart": 315.7,
+    "viEnd": 316.86
+  },
+  {
+    "start": 264.147,
+    "end": 265.78,
+    "text": "You don’t need to know about those, Clementine.",
+    "translation": "Con không cần phải biết về những ngày đó đâu, Clementine.",
+    "para": 43,
+    "viStart": 317.16,
+    "viEnd": 319.48
+  },
+  {
+    "start": 266.08,
+    "end": 274.745,
+    "text": "You don’t need to know about the panic attacks and the conspiracy theories, the tests from the Lord, the producers in the trees, the pebbles, the microphones, the mornings I wake up and feel so spun around that I think I’ve been kidnapped.",
+    "translation": "Con không cần phải biết về những cơn hoảng loạn và mấy thuyết âm mưu, những thử thách từ Chúa, các nhà sản xuất ẩn nấp trên cây, những viên sỏi, những chiếc micro, những buổi sáng mẹ tỉnh dậy đầu óc quay cuồng đến mức tưởng mình vừa bị bắt cóc.",
+    "para": 43,
+    "viStart": 319.78,
+    "viEnd": 328.38
+  },
+  {
+    "start": 275.245,
+    "end": 276.581,
+    "text": "“We’re so happy to have you! I blurt out.",
+    "translation": "“Bố mẹ vui lắm khi có con ở đây!” tôi buột miệng nói.",
+    "para": 44,
+    "viStart": 328.88,
+    "viEnd": 331.16
+  },
+  {
+    "start": 277.081,
+    "end": 278.753,
+    "text": "Clementine’s face twitches, and my heart sinks.",
+    "translation": "Cơ mặt Clementine giật nhẹ, và tim tôi chùng xuống.",
+    "para": 45,
+    "viStart": 331.66,
+    "viEnd": 333.7
+  },
+  {
+    "start": 279.053,
+    "end": 280.458,
+    "text": "It was the wrong thing to say. Bad Natalie.",
+    "translation": "Lại nói sai nữa rồi. Natalie hư.",
+    "para": 45,
+    "viStart": 334.0,
+    "viEnd": 335.68
+  },
+  {
+    "start": 280.758,
+    "end": 282.457,
+    "text": "My Online Natalie sensors fizzle and spark.",
+    "translation": "Mấy cảm biến Natalie Trên Mạng của tôi xèo xèo tóe lửa.",
+    "para": 45,
+    "viStart": 335.98,
+    "viEnd": 338.34
+  },
+  {
+    "start": 282.957,
+    "end": 285.062,
+    "text": "“She takes pills sometimes,” Caleb says. “To calm down.”",
+    "translation": "“Thỉnh thoảng mẹ uống thuốc,” Caleb nói. “Để bình tĩnh lại.”",
+    "para": 46,
+    "viStart": 338.84,
+    "viEnd": 341.12
+  },
+  {
+    "start": 285.562,
+    "end": 286.518,
+    "text": "“Pills,” I say. “Pills?”",
+    "translation": "“Thuốc,” tôi lặp lại. “Thuốc á?”",
+    "para": 47,
+    "viStart": 341.62,
+    "viEnd": 342.94
+  },
+  {
+    "start": 287.018,
+    "end": 288.809,
+    "text": "“We crush them into a tonic,” he tells Clementine.",
+    "translation": "“Bố nghiền chúng pha vào thuốc bổ,” anh nói với Clementine.",
+    "para": 48,
+    "viStart": 343.44,
+    "viEnd": 345.68
+  },
+  {
+    "start": 289.109,
+    "end": 290.479,
+    "text": "“They help, but we’re always running out of them.",
+    "translation": "“Thuốc có tác dụng, nhưng nhà mình lúc nào cũng sắp hết.",
+    "para": 48,
+    "viStart": 345.98,
+    "viEnd": 348.1
+  },
+  {
+    "start": 290.779,
+    "end": 293.95,
+    "text": "Samuel gets them when he can, but with all the external scrutiny, we have to ration them.”",
+    "translation": "Samuel lấy thuốc giúp mỗi khi thằng bé có thể, nhưng vì bên ngoài soi mói quá nhiều nên bố phải chia khẩu phần dè sẻn.”",
+    "para": 48,
+    "viStart": 348.4,
+    "viEnd": 353.08
+  },
+  {
+    "start": 294.45,
+    "end": 298.928,
+    "text": "“So she’s constantly moving in and out of a pharmaceutical haze,” Clementine says. “Perfect. That’s just perfect.”",
+    "translation": "“Tức là mẹ cứ liên tục trôi ra trôi vào trong cơn mơ màng do dược phẩm,” Clementine nói. “Hoàn hảo. Thật quá hoàn hảo.”",
+    "para": 49,
+    "viStart": 353.58,
+    "viEnd": 358.18
+  },
+  {
+    "start": 299.428,
+    "end": 300.605,
+    "text": "“Clementine,” Caleb says again.",
+    "translation": "“Clementine,” Caleb hỏi lại.",
+    "para": 50,
+    "viStart": 358.68,
+    "viEnd": 360.12
+  },
+  {
+    "start": 300.905,
+    "end": 301.482,
+    "text": "“Why are you here?”",
+    "translation": "“Tại sao con lại ở đây?”",
+    "para": 50,
+    "viStart": 360.42,
+    "viEnd": 361.42
+  },
+  {
+    "start": 301.982,
+    "end": 302.985,
+    "text": "“Stetson called,” she says.",
+    "translation": "“Stetson đã gọi,” con bé đáp.",
+    "para": 51,
+    "viStart": 361.92,
+    "viEnd": 363.24
+  },
+  {
+    "start": 303.285,
+    "end": 307.112,
+    "text": "“He said that Mom stumbled into his house, rambling about needing a doctor, then ran off just as quickly.",
+    "translation": "“Anh ấy bảo Mẹ loạng choạng xông vào nhà anh ấy, lảm nhảm chuyện cần bác sĩ, rồi lại chạy biến đi nhanh không kém.",
+    "para": 51,
+    "viStart": 363.54,
+    "viEnd": 367.74
+  },
+  {
+    "start": 307.412,
+    "end": 308.258,
+    "text": "He was really freaked out.”",
+    "translation": "Anh ấy thực sự phát hoảng.”",
+    "para": 51,
+    "viStart": 368.04,
+    "viEnd": 369.12
+  },
+  {
+    "start": 308.758,
+    "end": 309.633,
+    "text": "“No, no, no,” I say.",
+    "translation": "“Không, không, không,” tôi nói.",
+    "para": 52,
+    "viStart": 369.62,
+    "viEnd": 370.86
+  },
+  {
+    "start": 309.933,
+    "end": 310.69,
+    "text": "“It was nothing like that.",
+    "translation": "“Chuyện hoàn toàn không phải như thế.",
+    "para": 52,
+    "viStart": 371.16,
+    "viEnd": 372.4
+  },
+  {
+    "start": 310.99,
+    "end": 312.403,
+    "text": "It was—well, it was obviously—” I pause.",
+    "translation": "Chuyện đó—chà, rõ ràng là—” Tôi khựng lại.",
+    "para": 52,
+    "viStart": 372.7,
+    "viEnd": 374.38
+  },
+  {
+    "start": 312.703,
+    "end": 313.434,
+    "text": "“Did you say Stetson?”",
+    "translation": "“Con vừa nhắc đến Stetson à?”",
+    "para": 52,
+    "viStart": 374.68,
+    "viEnd": 375.92
+  },
+  {
+    "start": 313.934,
+    "end": 316.967,
+    "text": "There is a name I haven’t allowed myself to say out loud in a very, very long time.",
+    "translation": "Có một cái tên mà suốt một thời gian rất, rất dài tôi đã không cho phép bản thân thốt ra thành lời.",
+    "para": 53,
+    "viStart": 376.42,
+    "viEnd": 380.26
+  },
+  {
+    "start": 317.467,
+    "end": 318.867,
+    "text": "But Clementine is looking past me now.",
+    "translation": "Nhưng lúc này Clementine đang nhìn xuyên qua tôi ra phía sau.",
+    "para": 54,
+    "viStart": 380.76,
+    "viEnd": 383.04
+  },
+  {
+    "start": 319.167,
+    "end": 323.61,
+    "text": "I turn to see Mary, standing by the door of her bedroom, staring at Clementine like she’s just caught a glimpse of the afterlife.",
+    "translation": "Tôi quay lại thì thấy Mary đang đứng bên cửa phòng ngủ của nó, nhìn chằm chằm Clementine như thể nó vừa thoáng thấy thế giới bên kia.",
+    "para": 54,
+    "viStart": 383.34,
+    "viEnd": 388.26
+  },
+  {
+    "start": 324.11,
+    "end": 329.432,
+    "text": "So tell me if I understand this correctly: Your father-in-law resolved Shannon’s lawsuit out of court and then paid the media to stop covering the story.",
+    "translation": "Vậy hãy nói xem tôi hiểu thế này có đúng không nhé: Bố chồng bà đã dàn xếp vụ kiện của Shannon ngoài tòa rồi trả tiền cho truyền thông ngừng đưa tin về câu chuyện.",
+    "para": 55,
+    "viStart": 388.76,
+    "viEnd": 395.04
+  },
+  {
+    "start": 329.732,
+    "end": 334.483,
+    "text": "Any person who spoke about you on social media in any speculatory fashion received a cease-and-desist order from his lawyers.",
+    "translation": "Bất kỳ ai nhắc tới bà trên mạng xã hội theo kiểu suy đoán đều nhận được lệnh ngừng và chấm dứt từ luật sư của ông ấy.",
+    "para": 55,
+    "viStart": 395.34,
+    "viEnd": 399.66
+  },
+  {
+    "start": 334.783,
+    "end": 339.104,
+    "text": "He strong-armed local law enforcement to drop the case they were building against you, and then you, Natalie, began again.",
+    "translation": "Ông ấy gây sức ép buộc cơ quan thực thi pháp luật địa phương hủy bỏ hồ sơ vụ án họ đang xây dựng chống lại bà, và rồi bà, Natalie, bắt đầu lại từ đầu.",
+    "para": 55,
+    "viStart": 399.96,
+    "viEnd": 406.04
+  },
+  {
+    "start": 339.404,
+    "end": 344.521,
+    "text": "You ripped out the hardwood floors, renovated the walls and ceiling, and removed all signs of modernity from your barn and farming areas.",
+    "translation": "Bà cậy bỏ sàn gỗ cứng, cải tạo lại tường và trần nhà, rồi dọn sạch mọi dấu vết của sự hiện đại khỏi nhà kho và khu vực canh tác.",
+    "para": 55,
+    "viStart": 406.34,
+    "viEnd": 411.42
+  },
+  {
+    "start": 344.821,
+    "end": 346.836,
+    "text": "You decided to live like the olden days—for what, though?",
+    "translation": "Bà quyết định sống như thời xưa—nhưng rốt cuộc là để làm gì cơ chứ?",
+    "para": 55,
+    "viStart": 411.72,
+    "viEnd": 414.4
+  },
+  {
+    "start": 347.136,
+    "end": 347.771,
+    "text": "To prove a point?",
+    "translation": "Để chứng minh một quan điểm sao?",
+    "para": 55,
+    "viStart": 414.7,
+    "viEnd": 415.9
+  },
+  {
+    "start": 348.071,
+    "end": 349.441,
+    "text": "To protect yourself from your legal troubles?",
+    "translation": "Để tự bảo vệ mình khỏi những rắc rối pháp lý sao?",
+    "para": 55,
+    "viStart": 416.2,
+    "viEnd": 418.2
+  },
+  {
+    "start": 349.941,
+    "end": 351.807,
+    "text": "You’re going to need to help us make sense of this, Natalie.",
+    "translation": "Bà sẽ cần giúp chúng tôi hiểu cho ra lẽ chuyện này, Natalie ạ.",
+    "para": 56,
+    "viStart": 418.7,
+    "viEnd": 421.3
+  },
+  {
+    "start": 352.107,
+    "end": 353.429,
+    "text": "You’re going to need to help us understand.",
+    "translation": "Bà sẽ cần giúp chúng tôi hiểu.",
+    "para": 56,
+    "viStart": 421.6,
+    "viEnd": 422.84
+  },
+  {
+    "start": 353.929,
+    "end": 356.977,
+    "text": "The fact that Mary and Clementine are now standing next to each other is too much for me.",
+    "translation": "Việc Mary và Clementine lúc này đang đứng cạnh nhau là quá sức chịu đựng đối với tôi.",
+    "para": 57,
+    "viStart": 423.34,
+    "viEnd": 426.86
+  },
+  {
+    "start": 357.277,
+    "end": 362.748,
+    "text": "For the first time in months, maybe ever, I see Mary with a critical eye: she’s short for her age, undernourished, her complexion grubby and sallow.",
+    "translation": "Lần đầu tiên sau nhiều tháng, có lẽ là lần đầu tiên từ trước tới nay, tôi nhìn Mary bằng con mắt xét nét: con bé thấp hơn so với tuổi, suy dinh dưỡng, nước da cáu bẩn và vàng vọt.",
+    "para": 57,
+    "viStart": 427.16,
+    "viEnd": 434.04
+  },
+  {
+    "start": 363.048,
+    "end": 364.044,
+    "text": "Her teeth are yellow and crooked.",
+    "translation": "Răng nó ố vàng và khấp khểnh.",
+    "para": 57,
+    "viStart": 434.34,
+    "viEnd": 435.58
+  },
+  {
+    "start": 364.344,
+    "end": 369.25,
+    "text": "Even the blank look of terror on her face feels somehow antiquated; she looks like a Victorian woman who has stumbled upon a ghost.",
+    "translation": "Ngay cả vẻ kinh hoàng trống rỗng trên gương mặt nó bằng cách nào đó cũng mang nét cổ xưa; trông nó hệt như một người phụ nữ thời Victoria vừa đụng phải một bóng ma.",
+    "para": 57,
+    "viStart": 435.88,
+    "viEnd": 441.84
+  },
+  {
+    "start": 369.55,
+    "end": 371.508,
+    "text": "By contrast, Clementine looks impossibly modern.",
+    "translation": "Trái ngược hoàn toàn, Clementine trông hiện đại đến mức khó tin.",
+    "para": 57,
+    "viStart": 442.14,
+    "viEnd": 444.66
+  },
+  {
+    "start": 371.808,
+    "end": 376.667,
+    "text": "Her expression is so bright and penetrating, her clothes so clean and colorful, that I suddenly feel like I’m staring into the sun.",
+    "translation": "Vẻ mặt con bé rạng rỡ và sắc sảo đến thế, quần áo nó sạch sẽ và rực rỡ sắc màu đến thế, khiến tôi bất chợt có cảm giác như mình đang nhìn thẳng vào mặt trời.",
+    "para": 57,
+    "viStart": 444.96,
+    "viEnd": 451.0
+  },
+  {
+    "start": 376.967,
+    "end": 379.519,
+    "text": "What I am thinking, what I am trying not to think: They look so much alike.",
+    "translation": "Điều tôi đang nghĩ, điều tôi đang cố không nghĩ tới: Hai đứa trông giống nhau quá.",
+    "para": 57,
+    "viStart": 451.3,
+    "viEnd": 454.14
+  },
+  {
+    "start": 380.019,
+    "end": 381.92,
+    "text": "“I’m Clementine,” she says to Mary. “I’m your sister.”",
+    "translation": "“Chị là Clementine,” con bé nói với Mary. “Chị là chị gái của em.”",
+    "para": 58,
+    "viStart": 454.64,
+    "viEnd": 457.48
+  },
+  {
+    "start": 382.42,
+    "end": 383.832,
+    "text": "I look at Mary, who looks at Clementine.",
+    "translation": "Tôi nhìn Mary, còn Mary thì nhìn Clementine.",
+    "para": 59,
+    "viStart": 457.98,
+    "viEnd": 460.02
+  },
+  {
+    "start": 384.132,
+    "end": 386.204,
+    "text": "For a split second, two compartments in my mind become one.",
+    "translation": "Trong một phần giây ngắn ngủi, hai ngăn tách biệt trong tâm trí tôi nhập làm một.",
+    "para": 59,
+    "viStart": 460.32,
+    "viEnd": 463.0
+  },
+  {
+    "start": 386.704,
+    "end": 387.729,
+    "text": "My sweet little sea creature.",
+    "translation": "Sinh vật biển bé nhỏ ngọt ngào của tôi.",
+    "para": 60,
+    "viStart": 463.5,
+    "viEnd": 464.98
+  },
+  {
+    "start": 388.229,
+    "end": 388.899,
+    "text": "“Mary,” I say.",
+    "translation": "“Mary,” tôi gọi.",
+    "para": 61,
+    "viStart": 465.48,
+    "viEnd": 466.44
+  },
+  {
+    "start": 389.399,
+    "end": 392.756,
+    "text": "My sixth child, my fourth daughter, looks at me the same way she always has: like I’m her mother.",
+    "translation": "Đứa con thứ sáu của tôi, cô con gái thứ tư của tôi, nhìn tôi theo đúng cái cách nó vẫn luôn nhìn: như thể tôi là mẹ nó.",
+    "para": 62,
+    "viStart": 466.94,
+    "viEnd": 471.7
+  },
+  {
+    "start": 393.056,
+    "end": 394.235,
+    "text": "Like she’s disappointed in this fact.",
+    "translation": "Như thể nó thất vọng vì sự thật này.",
+    "para": 62,
+    "viStart": 472.0,
+    "viEnd": 473.48
+  },
+  {
+    "start": 394.735,
+    "end": 396.575,
+    "text": "Then her gaze flickers past me to the kitchen window.",
+    "translation": "Rồi ánh mắt con bé liếc qua tôi hướng ra cửa sổ bếp.",
+    "para": 63,
+    "viStart": 473.98,
+    "viEnd": 475.98
+  },
+  {
+    "start": 396.875,
+    "end": 398.029,
+    "text": "She whispers, “What is that thing?”",
+    "translation": "Nó thì thầm: “Cái thứ kia là gì thế?”",
+    "para": 63,
+    "viStart": 476.28,
+    "viEnd": 477.88
+  },
+  {
+    "start": 398.529,
+    "end": 401.202,
+    "text": "“That’s a car. Caleb clears his throat, and all three of us turn to look at him.",
+    "translation": "“Đó là một chiếc ô tô.” Caleb hắng giọng, và cả ba mẹ con tôi cùng quay sang nhìn anh.",
+    "para": 64,
+    "viStart": 478.38,
+    "viEnd": 481.82
+  },
+  {
+    "start": 401.502,
+    "end": 403.292,
+    "text": "“You’ve seen it before,” he adds. “You were young.”",
+    "translation": "“Con đã từng thấy nó rồi,” anh nói thêm. “Lúc đó con còn nhỏ.”",
+    "para": 64,
+    "viStart": 482.12,
+    "viEnd": 484.68
+  },
+  {
+    "start": 403.792,
+    "end": 408.109,
+    "text": "A memory, fluttering past: me and Caleb, in the early days of the experiment, explaining the game to toddler Mary.",
+    "translation": "Một ký ức thoáng bay qua: tôi và Caleb, trong những ngày đầu của cuộc thử nghiệm, đang giải thích trò chơi cho bé Mary lúc mới chập chững biết đi.",
+    "para": 65,
+    "viStart": 485.18,
+    "viEnd": 490.62
+  },
+  {
+    "start": 408.409,
+    "end": 409.523,
+    "text": "That was how we talked about it then.",
+    "translation": "Hồi đó chúng tôi vẫn gọi nó như thế.",
+    "para": 65,
+    "viStart": 490.92,
+    "viEnd": 492.48
+  },
+  {
+    "start": 409.823,
+    "end": 412.18,
+    "text": "A game, an experiment, just a fun little trial! It was gradual.",
+    "translation": "Một trò chơi, một cuộc thử nghiệm, chỉ là một màn trải nghiệm nhỏ vui vẻ thôi! Mọi thứ diễn ra dần dần.",
+    "para": 65,
+    "viStart": 492.78,
+    "viEnd": 496.78
+  },
+  {
+    "start": 412.48,
+    "end": 416.376,
+    "text": "Sometimes deliberate and sometimes instinctual. Like checkers. Like chess. Cowboys and Indians.",
+    "translation": "Đôi khi có chủ đích, đôi khi theo bản năng. Như chơi cờ đam. Như chơi cờ vua. Trò Cao bồi và Thổ dân.",
+    "para": 65,
+    "viStart": 497.08,
+    "viEnd": 501.48
+  },
+  {
+    "start": 416.676,
+    "end": 417.741,
+    "text": "Barbie Dreamhouse, but backward.",
+    "translation": "Ngôi Nhà Mơ Ước Barbie, nhưng đi ngược thời gian.",
+    "para": 65,
+    "viStart": 501.78,
+    "viEnd": 503.7
+  },
+  {
+    "start": 418.041,
+    "end": 421.658,
+    "text": "We’re going to pretend it’s the olden days, sweetie pie. The pioneer days! Just play-pretend!",
+    "translation": "Nhà mình sẽ giả vờ đang ở thời xưa nhé, cưng ơi. Thời kỳ khai hoang ấy! Chỉ là chơi đóng vai thôi!",
+    "para": 65,
+    "viStart": 504.0,
+    "viEnd": 507.92
+  },
+  {
+    "start": 421.958,
+    "end": 422.761,
+    "text": "Just a summer activity.",
+    "translation": "Chỉ là một hoạt động mùa hè.",
+    "para": 65,
+    "viStart": 508.22,
+    "viEnd": 509.38
+  },
+  {
+    "start": 423.061,
+    "end": 428.668,
+    "text": "Just a creative way for the family to bond over traditional values while we hid from the outside world and figured out a plan. Just, just, just.",
+    "translation": "Chỉ là một cách sáng tạo để cả gia đình gắn kết quanh những giá trị truyền thống trong lúc chúng ta trốn tránh thế giới bên ngoài và nghĩ ra một kế hoạch. Chỉ là, chỉ là, chỉ là.",
+    "para": 65,
+    "viStart": 509.68,
+    "viEnd": 517.16
+  },
+  {
+    "start": 428.968,
+    "end": 430.021,
+    "text": "There was a greater plan, I swear.",
+    "translation": "Đã từng có một kế hoạch lớn hơn, tôi thề đấy.",
+    "para": 65,
+    "viStart": 517.46,
+    "viEnd": 519.26
+  },
+  {
+    "start": 430.321,
+    "end": 433.577,
+    "text": "But at some point over the years—I really can’t remember when—the hiding became the plan.",
+    "translation": "Nhưng đến một thời điểm nào đó qua nhiều năm tháng—tôi thực sự không nhớ nổi là khi nào—việc ẩn náu đã trở thành chính kế hoạch đó.",
+    "para": 65,
+    "viStart": 519.56,
+    "viEnd": 524.48
+  },
+  {
+    "start": 433.877,
+    "end": 434.727,
+    "text": "The beginning and the end.",
+    "translation": "Khởi đầu và kết thúc.",
+    "para": 65,
+    "viStart": 524.78,
+    "viEnd": 525.58
+  },
+  {
+    "start": 435.227,
+    "end": 436.976,
+    "text": "But the clothes—were they the beginning or the end?",
+    "translation": "Thế còn quần áo—chúng là khởi đầu hay kết thúc?",
+    "para": 66,
+    "viStart": 526.08,
+    "viEnd": 527.84
+  },
+  {
+    "start": 437.276,
+    "end": 438.487,
+    "text": "It was the winter I gave birth to Mary.",
+    "translation": "Đó là mùa đông tôi sinh Mary.",
+    "para": 66,
+    "viStart": 528.14,
+    "viEnd": 529.5
+  },
+  {
+    "start": 438.787,
+    "end": 442.619,
+    "text": "I spent my breastfeeding hours ordering piles and piles of pioneer reenactment outfits on my phone.",
+    "translation": "Tôi dành những giờ cho con bú để đặt mua hàng đống, hàng đống trang phục tái hiện thời kỳ khai hoang trên điện thoại.",
+    "para": 66,
+    "viStart": 529.8,
+    "viEnd": 534.12
+  },
+  {
+    "start": 442.919,
+    "end": 443.862,
+    "text": "I got them shipped to the ranch.",
+    "translation": "Tôi cho giao hết chúng về trang trại.",
+    "para": 66,
+    "viStart": 534.42,
+    "viEnd": 535.74
+  },
+  {
+    "start": 444.162,
+    "end": 445.6,
+    "text": "100 percent cotton, the labels read.",
+    "translation": "100 phần trăm cotton, nhãn mác ghi thế.",
+    "para": 66,
+    "viStart": 536.04,
+    "viEnd": 537.84
+  },
+  {
+    "start": 445.9,
+    "end": 446.828,
+    "text": "Hand-dyed for lasting use!",
+    "translation": "Nhuộm thủ công để bền màu dài lâu!",
+    "para": 66,
+    "viStart": 538.14,
+    "viEnd": 539.7
+  },
+  {
+    "start": 447.328,
+    "end": 449.312,
+    "text": "Labels. I haven’t thought about those clothing labels in years.",
+    "translation": "Nhãn mác. Hàng năm trời rồi tôi chẳng nghĩ tới những chiếc nhãn quần áo ấy.",
+    "para": 67,
+    "viStart": 540.2,
+    "viEnd": 542.96
+  },
+  {
+    "start": 449.612,
+    "end": 454.268,
+    "text": "They’ve long since been ripped out, and all that clothing has since been hemmed and patched within an inch of its life. Authentic, now.",
+    "translation": "Từ lâu chúng đã bị xé bỏ hết, và tất cả mớ quần áo đó đã được lên gấu và vá chằng vá đụp đến không còn chỗ trống. Giờ thì chân thực rồi.",
+    "para": 67,
+    "viStart": 543.26,
+    "viEnd": 549.18
+  },
+  {
+    "start": 454.568,
+    "end": 455.501,
+    "text": "It really does look authentic.",
+    "translation": "Trông chúng thực sự vô cùng chân thực.",
+    "para": 67,
+    "viStart": 549.48,
+    "viEnd": 550.88
+  },
+  {
+    "start": 456.001,
+    "end": 468.918,
+    "text": "Another memory, alive and twitching in my hand: “It’s fun,” I would say angrily at night, scrubbing furiously at some stupid iron pan while my children whined for a trip to Target, a weekend ride to a rodeo, anything to get out of the house, and Caleb stared wildly into the fire, his eyes alive and dead at the same time.",
+    "translation": "Một ký ức khác, sống động và giãy giụa trong lòng bàn tay tôi: “Vui mà,” tôi thường giận dữ gắt lên vào ban đêm, điên cuồng cọ rửa cái chảo gang ngu xuẩn nào đó trong khi lũ trẻ rên rỉ đòi đi siêu thị Target, đòi cuối tuần đi xem hội đấu bò, bất cứ thứ gì để được ra khỏi nhà, còn Caleb thì trân trân nhìn điên dại vào bếp lửa, đôi mắt anh vừa sống động vừa chết lặng cùng một lúc.",
+    "para": 68,
+    "viStart": 551.38,
+    "viEnd": 566.46
+  },
+  {
+    "start": 469.218,
+    "end": 471.218,
+    "text": "They didn’t yet realize that those days were over for good.",
+    "translation": "Chúng vẫn chưa nhận ra rằng những ngày tháng ấy đã chấm dứt vĩnh viễn.",
+    "para": 68,
+    "viStart": 566.76,
+    "viEnd": 569.28
+  }
+]
